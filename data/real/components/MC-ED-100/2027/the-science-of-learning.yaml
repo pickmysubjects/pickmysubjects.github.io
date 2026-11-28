@@ -1,0 +1,11 @@
+id: mc-ed-100-the-science-of-learning
+course: MC-ED-100
+year: 2027
+kind: specialisation
+title: The Science of Learning
+points: 50
+# 50 points of specialisation core: all four subjects.
+requirements:
+  - all: [EDUC90872, EDUC90873, EDUC91348, EDUC91349]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-ed-spec-9
+verified_on: 2026-11-28 # structure; source: 2027 Handbook

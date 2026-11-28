@@ -1,0 +1,25 @@
+code: INDO90002
+title: Graduate Indonesian A
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  placement: Indonesian
+  note: All students enrolling in Indonesian for the first time are required to complete the online language questionnaire/placement test at the link below. This applies to all students, from total beginners through to formal study, such as VCE or equivalent, or informally through family or overseas travel. Upon completion of the placement test, students will receive an email with the outcome. Within 5 working days of receiving the email, study plans will be updated and students will be able to self-enrol into this subject. The results of the test are binding and enrolment can only be changed with approval from the coordinator of the language major. Link
+corequisites: none
+non_allowed: []
+skills:
+  - languages
+  - writing
+topics:
+  - languages
+assessment:
+  - kind: assignment
+    weight: 100
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/indo90002
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

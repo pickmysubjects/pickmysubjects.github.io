@@ -1,0 +1,28 @@
+code: HIST90035
+title: International Relations Thesis Part 2
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: HIST90034
+corequisites: none
+non_allowed:
+  - ASIA90012
+  - ASIA90013
+  - POLS90009
+  - POLS90054
+  - POLS90055
+  - ASIA90010
+  - HIST90031
+  - POLS90027
+skills:
+  - writing
+topics:
+  - politics
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hist90035
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

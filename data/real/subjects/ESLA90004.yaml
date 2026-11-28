@@ -1,0 +1,45 @@
+code: ESLA90004
+title: Intercultural Professional Communication
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  manual: "Please note: this subject is only available to students for whom English is an additional language. It is not suitable for native speakers of English. This subject is compulsory in the Graduate Certificate in English for the Global Workplace, and Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+corequisites: none
+non_allowed: []
+skills:
+  - languages
+  - presentation
+  - exams
+topics:
+  - languages
+  - society
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/esla90004
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

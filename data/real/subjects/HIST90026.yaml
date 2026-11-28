@@ -1,0 +1,43 @@
+code: HIST90026
+title: History, Memory and Violence in Asia
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-IR
+      note: "Admission into or selection of one of the following: MC-IR Master of International Relations MC-CONTCS Master of Contemporary Chinese Studies 274AB Master of Criminology History specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) History informal specialisation in the BH-ARTS Bachelor of Arts (Degree with Honours) Graduate Certificate in Arts (Advanced) - History informal specialisation in the GCA-ARTS Graduate Certificate in Arts (Advanced) Cultural Studies specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) 150pt Program (1.5 years full-time) course entry point in the MC-EMA Executive Master of Arts 200pt Program (2 years full-time) course entry point in the MC-EMA Executive Master of Arts This subject is not available to Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+    - admission: MC-CONTCS
+      note: "Admission into or selection of one of the following: MC-IR Master of International Relations MC-CONTCS Master of Contemporary Chinese Studies 274AB Master of Criminology History specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) History informal specialisation in the BH-ARTS Bachelor of Arts (Degree with Honours) Graduate Certificate in Arts (Advanced) - History informal specialisation in the GCA-ARTS Graduate Certificate in Arts (Advanced) Cultural Studies specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) 150pt Program (1.5 years full-time) course entry point in the MC-EMA Executive Master of Arts 200pt Program (2 years full-time) course entry point in the MC-EMA Executive Master of Arts This subject is not available to Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+    - admission: 274AB
+      note: "Admission into or selection of one of the following: MC-IR Master of International Relations MC-CONTCS Master of Contemporary Chinese Studies 274AB Master of Criminology History specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) History informal specialisation in the BH-ARTS Bachelor of Arts (Degree with Honours) Graduate Certificate in Arts (Advanced) - History informal specialisation in the GCA-ARTS Graduate Certificate in Arts (Advanced) Cultural Studies specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) 150pt Program (1.5 years full-time) course entry point in the MC-EMA Executive Master of Arts 200pt Program (2 years full-time) course entry point in the MC-EMA Executive Master of Arts This subject is not available to Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+    - admission: MC-EMA
+      note: "Admission into or selection of one of the following: MC-IR Master of International Relations MC-CONTCS Master of Contemporary Chinese Studies 274AB Master of Criminology History specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) History informal specialisation in the BH-ARTS Bachelor of Arts (Degree with Honours) Graduate Certificate in Arts (Advanced) - History informal specialisation in the GCA-ARTS Graduate Certificate in Arts (Advanced) Cultural Studies specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) 150pt Program (1.5 years full-time) course entry point in the MC-EMA Executive Master of Arts 200pt Program (2 years full-time) course entry point in the MC-EMA Executive Master of Arts This subject is not available to Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - history
+  - society
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 60
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hist90026
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

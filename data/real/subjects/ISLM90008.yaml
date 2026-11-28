@@ -1,0 +1,39 @@
+code: ISLM90008
+title: "Islam and Politics: Interfaith Relations"
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - politics
+  - history
+  - society
+assessment:
+  - kind: quiz
+    weight: 15
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 30
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: project
+    weight: 40
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/islm90008
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

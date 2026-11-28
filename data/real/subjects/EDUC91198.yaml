@@ -1,0 +1,61 @@
+code: EDUC91198
+title: Research Project in Education Part 1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: GC-EDRES
+      note: Admission into the GC-EDRES Graduate Certificate in Educational Research
+    - all:
+        - any:
+            - admission: MC-ED
+              note: "Admission into one of the following: MC-ED Master of Education, MC-TESOL Master of TESOL, MC-MLED Master of Modern Languages Education"
+            - admission: MC-TESOL
+              note: "Admission into one of the following: MC-ED Master of Education, MC-TESOL Master of TESOL, MC-MLED Master of Modern Languages Education"
+            - admission: MC-MLED
+              note: "Admission into one of the following: MC-ED Master of Education, MC-TESOL Master of TESOL, MC-MLED Master of Modern Languages Education"
+        - manual: Enrolment in the 200-point program
+        - points:
+            min: 125
+        - manual: A Weighted Average Mark (WAM) of 75% or above, across all completed credit points
+        - EDUC90419
+    - all:
+        - admission: MC-ED
+          note: Admission into the 150pt Program course entry point in the MC-ED Master of Education
+        - points:
+            min: 100
+        - manual: A Weighted Average Mark (WAM) of 75% or above, across all completed credit points
+    - all:
+        - any:
+            - admission: MC-ED
+              note: "Admission into one of the following: MC-ED Master of Education, MC-TESOL Master of TESOL, MC-MLED Master of Modern Languages Education"
+            - admission: MC-TESOL
+              note: "Admission into one of the following: MC-ED Master of Education, MC-TESOL Master of TESOL, MC-MLED Master of Modern Languages Education"
+            - admission: MC-MLED
+              note: "Admission into one of the following: MC-ED Master of Education, MC-TESOL Master of TESOL, MC-MLED Master of Modern Languages Education"
+        - manual: Enrolment in the 100-point program
+        - points:
+            min: 50
+        - manual: A Weighted Average Mark (WAM) of 75% or above, across all completed credit points
+        - EDUC90419
+corequisites: EDUC90419
+non_allowed:
+  - EDUC91197
+skills:
+  - writing
+topics:
+  - society
+assessment:
+  - kind: project
+    weight: 10
+  - kind: project
+    weight: 90
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91198
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

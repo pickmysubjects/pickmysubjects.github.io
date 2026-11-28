@@ -1,0 +1,32 @@
+code: POLS90055
+title: International Relations Thesis Part 2
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: POLS90054
+corequisites: none
+non_allowed:
+  - POLS40012
+  - ASIA90012
+  - ASIA90013
+  - HIST90034
+  - HIST90035
+  - POLS90009
+  - ASIA90010
+  - HIST90031
+  - POLS90027
+skills:
+  - writing
+topics:
+  - politics
+assessment:
+  - kind: assignment
+    weight: 100
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/pols90055
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

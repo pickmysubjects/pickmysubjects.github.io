@@ -1,0 +1,11 @@
+id: mc-ed-100-educational-leadership
+course: MC-ED-100
+year: 2027
+kind: specialisation
+title: Educational Leadership
+points: 50
+# 50 points of specialisation core: all four subjects.
+requirements:
+  - all: [EDUC90137, EDUC91337, EDUC91338, EDUC91339]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-ed-spec-5
+verified_on: 2026-11-28 # structure; source: 2027 Handbook

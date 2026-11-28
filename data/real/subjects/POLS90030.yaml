@@ -1,0 +1,42 @@
+code: POLS90030
+title: Nuclear Weapons and Disarmament
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - politics
+  - security
+assessment:
+  - kind: quiz
+    weight: 10
+    hurdle: true
+  - kind: report
+    weight: 20
+    hurdle: true
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: report
+    weight: 50
+    group: true
+    hurdle: true
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/pols90030
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,34 @@
+code: POLS90070
+title: Gender, Peace and Security
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - exams
+  - writing
+topics:
+  - politics
+  - security
+  - society
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: test
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: presentation
+    weight: 50
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/pols90070
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

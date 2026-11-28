@@ -1,0 +1,42 @@
+code: POLS90009
+title: International Relations Internship
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-IR
+  note: "Admission into the MC-IR Master of International Relations The selection process for this subject includes consideration of academic performance. All students need to have a GPA of 70, and be in the second half of credit points of the degree in the semester they intend to enrol (e.g. completed 100 points in the 200 program). Permission from the internship coordinator is required. Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: Link The selection process for this subject includes consideration of academic performance in the first half of the degree. More application information please refer to Subject Notes."
+corequisites: none
+non_allowed:
+  - POLS90027
+skills:
+  - writing
+  - fieldwork
+topics:
+  - politics
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: presentation
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 0.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/pols90009
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

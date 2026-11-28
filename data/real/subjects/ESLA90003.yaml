@@ -1,0 +1,44 @@
+code: ESLA90003
+title: Professional Literacies
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: "Please note: this subject is only available to students for whom English is an additional language. It is not suitable for native speakers of English. This subject is compulsory in the Graduate Certificate in English for the Global Workplace, and Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+corequisites: none
+non_allowed: []
+skills:
+  - languages
+  - writing
+topics:
+  - languages
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/esla90003
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

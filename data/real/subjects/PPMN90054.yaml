@@ -1,0 +1,39 @@
+code: PPMN90054
+title: Global Issues in Indigenous Governance
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - indigenous-studies
+  - law
+  - politics
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: assignment
+    weight: 55
+    timing:
+      kind: afterTeaching
+      weeks: 6
+      text: 6 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90054
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

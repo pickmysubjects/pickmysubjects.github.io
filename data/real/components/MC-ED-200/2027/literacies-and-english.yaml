@@ -1,0 +1,11 @@
+id: mc-ed-200-literacies-and-english
+course: MC-ED-200
+year: 2027
+kind: specialisation
+title: Literacies and English
+points: 50
+# 50 points of specialisation core: all four subjects.
+requirements:
+  - all: [EDUC90683, EDUC90680, EDUC91344, EDUC91345]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-ed-spec-7
+verified_on: 2026-11-28 # structure; source: 2027 Handbook

@@ -1,0 +1,66 @@
+code: POLS90034
+title: International Policymaking in Practice
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-IR
+  note: Admission into the MC-IR Master of International Relations Students should complete this subject in the final 50 points of study.
+corequisites: none
+non_allowed:
+  - ASIA90012
+  - ASIA90013
+  - HIST90034
+  - HIST90035
+  - POLS40013
+  - POLS90054
+  - POLS90055
+  - POLS90009
+skills:
+  - teamwork
+  - presentation
+  - writing
+topics:
+  - politics
+assessment:
+  - kind: assignment
+    weight: 35
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: project
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: project
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: project
+    weight: 0
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/pols90034
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

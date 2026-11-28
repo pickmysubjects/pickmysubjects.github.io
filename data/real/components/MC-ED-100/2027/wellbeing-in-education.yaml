@@ -1,0 +1,11 @@
+id: mc-ed-100-wellbeing-in-education
+course: MC-ED-100
+year: 2027
+kind: specialisation
+title: Wellbeing in Education
+points: 50
+# 50 points of specialisation core: all four subjects.
+requirements:
+  - all: [EDUC90629, EDUC91350, EDUC91351, EDUC91352]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-ed-spec-10
+verified_on: 2026-11-28 # structure; source: 2027 Handbook

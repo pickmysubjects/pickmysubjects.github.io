@@ -1,0 +1,41 @@
+code: EDUC90930
+title: Literacies in Local and Global Contexts
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - languages
+  - society
+  - indigenous-studies
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: report
+    weight: 50
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90930
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

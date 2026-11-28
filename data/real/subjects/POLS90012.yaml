@@ -1,0 +1,52 @@
+code: POLS90012
+title: Trade Policy Politics & Governance
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - exams
+topics:
+  - politics
+  - economics
+assessment:
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 8
+      text: From Week 1 to Week 8
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 2
+      to: 8
+      text: From Week 2 to Week 8
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 2
+      to: 8
+      text: From Week 2 to Week 8
+  - kind: exam
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+recommended:
+  - POLS90026
+handbook: https://handbook.unimelb.edu.au/2027/subjects/pols90012
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

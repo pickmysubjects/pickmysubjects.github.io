@@ -1,0 +1,50 @@
+code: SOCI90010
+title: International Migration
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-IR
+      note: "Admission into one of the following: MC-IR Master of International Relations 097AB Master of Development Studies 097GD Master of Development Studies (Gender and Development) MC-PA Master of Public Administration MC-PAENH Master of Public Administration (Enhanced) 344AB Master of Public Policy and Management"
+    - admission: 097AB
+      note: "Admission into one of the following: MC-IR Master of International Relations 097AB Master of Development Studies 097GD Master of Development Studies (Gender and Development) MC-PA Master of Public Administration MC-PAENH Master of Public Administration (Enhanced) 344AB Master of Public Policy and Management"
+    - admission: 097GD
+      note: "Admission into one of the following: MC-IR Master of International Relations 097AB Master of Development Studies 097GD Master of Development Studies (Gender and Development) MC-PA Master of Public Administration MC-PAENH Master of Public Administration (Enhanced) 344AB Master of Public Policy and Management"
+    - admission: MC-PA
+      note: "Admission into one of the following: MC-IR Master of International Relations 097AB Master of Development Studies 097GD Master of Development Studies (Gender and Development) MC-PA Master of Public Administration MC-PAENH Master of Public Administration (Enhanced) 344AB Master of Public Policy and Management"
+    - admission: MC-PAENH
+      note: "Admission into one of the following: MC-IR Master of International Relations 097AB Master of Development Studies 097GD Master of Development Studies (Gender and Development) MC-PA Master of Public Administration MC-PAENH Master of Public Administration (Enhanced) 344AB Master of Public Policy and Management"
+    - admission: 344AB
+      note: "Admission into one of the following: MC-IR Master of International Relations 097AB Master of Development Studies 097GD Master of Development Studies (Gender and Development) MC-PA Master of Public Administration MC-PAENH Master of Public Administration (Enhanced) 344AB Master of Public Policy and Management"
+corequisites: none
+non_allowed: []
+skills:
+  - exams
+topics:
+  - society
+  - politics
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/soci90010
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

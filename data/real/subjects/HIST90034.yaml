@@ -1,0 +1,34 @@
+code: HIST90034
+title: International Relations Thesis Part 1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-IR
+  note: "Admission into the MC-IR Master of International Relations To be eligible to enrol in the thesis, all students must be in the final 100 points of their program, and must submit a 300 word thesis proposal for approval by the course coordinator prior to the first semester of enrolment in the thesis. For 150 point program: Students must have a minimum WAM of 80% (H1) in 25 points of completed core subjects within the program. For 200 point program: Students must have a minimum WAM of 80% (H1) in 37.5 points of completed compulsory or core subjects within the program. Students completing the thesis must enrol in Thesis Part 1 and Part 2 in consecutive semesters. This subject is a capstone in the Master of International Relations program and is not available to Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+corequisites: POLS90066
+non_allowed:
+  - ASIA90012
+  - ASIA90013
+  - POLS90009
+  - POLS90054
+  - POLS90055
+  - HIST90031
+  - POLS90027
+  - ASIA90010
+skills:
+  - writing
+topics:
+  - politics
+assessment:
+  - kind: assignment
+    weight: 100
+    hurdle: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hist90034
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

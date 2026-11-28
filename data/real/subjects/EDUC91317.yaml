@@ -1,0 +1,57 @@
+code: EDUC91317
+title: "Foundations: Curriculum"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-ED
+      note: Admission into the 150pt Program course entry point in the MC-ED Master of Education
+    - all:
+        - any:
+            - admission: MC-MLED
+              note: "Admission into one of the following: MC-MLED Master of Modern Languages Education, MC-TESOL Master of TESOL, 200pt Program course entry point in the MC-ED Master of Education"
+            - admission: MC-TESOL
+              note: "Admission into one of the following: MC-MLED Master of Modern Languages Education, MC-TESOL Master of TESOL, 200pt Program course entry point in the MC-ED Master of Education"
+            - admission: MC-ED
+              note: "Admission into one of the following: MC-MLED Master of Modern Languages Education, MC-TESOL Master of TESOL, 200pt Program course entry point in the MC-ED Master of Education"
+        - all:
+            - EDUC90929
+            - EDUC90930
+        - any:
+            - EDUC91316
+            - EDUC90900
+        - any:
+            - EDUC91029
+            - EDUC90830
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: report
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: project
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91317
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

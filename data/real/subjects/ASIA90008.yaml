@@ -1,0 +1,50 @@
+code: ASIA90008
+title: Asia and the World
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-IR
+      note: Admission into the MC-IR Master of International Relations
+    - permission: coordinator
+      note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+  - presentation
+topics:
+  - politics
+  - history
+  - economics
+assessment:
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 3
+      to: 12
+      text: From Week 3 to Week 12
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      to: 7
+      text: From Week 3 to Week 7
+  - kind: exam
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/asia90008
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

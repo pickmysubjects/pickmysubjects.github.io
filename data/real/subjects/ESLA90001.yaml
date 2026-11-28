@@ -1,0 +1,50 @@
+code: ESLA90001
+title: Professional Speaking Communication
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  manual: "Please note: this subject is only available to students for whom English is an additional language. It is not suitable for native speakers of English."
+corequisites: none
+non_allowed:
+  - LING90015
+skills:
+  - languages
+  - presentation
+  - exams
+topics:
+  - languages
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: week
+      from: 11
+      to: 12
+      text: From Week 11 to Week 12
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/esla90001
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

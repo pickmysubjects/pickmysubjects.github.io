@@ -1,0 +1,33 @@
+code: POLS90048
+title: Ethics and International Relations
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - politics
+  - ethics
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+recommended:
+  - POLS90028
+handbook: https://handbook.unimelb.edu.au/2027/subjects/pols90048
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

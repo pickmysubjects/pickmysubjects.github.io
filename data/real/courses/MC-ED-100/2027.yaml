@@ -1,0 +1,44 @@
+# Master of Education, 100-point entry program, 2027 Handbook. The Handbook runs MC-ED as
+# entry programs for new students (200/100 points, by prior study; the 150-point one is only for
+# students who started before 2026, so it is left out); each is kept as its own course here so
+# its specialisations sit with that program. Facts re-expressed in our own words.
+code: MC-ED-100
+title: Master of Education (100-point program)
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+# The 100 points of credit stand in for the 200-point program's first 100 points. Our reading:
+# the four compulsory subjects count as done; the foundation subjects are a free choice, so none
+# is assumed.
+assumed_done: [EDUC90930, EDUC90929, EDUC91029, EDUC91316]
+entry_note: mced100
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-ed/course-structure
+verified_on: 2026-11-28 # structure read from the 2027 Handbook course and entry-point pages
+rules:
+  - id: total
+    kind: points
+    category: course
+    min: 100
+    description: 100 points in total
+  # Final 100 points: the Capstone option (25 points of capstone plus 25 more elective points
+  # here; the other 50 come from the specialisation, or from electives without one) or the
+  # Research option (Education Research Methodology plus the Research Project, whole or in two
+  # parts; it needs a WAM of 75 in MC-ED so far, which a plan can't check).
+  # The Handbook puts both at the end of the course (an order, not a set year: part-time is longer).
+  - id: pathway
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [EDUC90989, EDUC91353] }
+        - choose: { points: 25, from: [EDUC90938, EDUC90939, EDUC91323, EDUC91324, EDUC91328, EDUC91325, EDUC91327, EDUC91326, EDUC91329, EDUC91330, EDUC91331, EDUC91332, EDUC91333, EDUC91334, EDUC91335, EDUC91336, EDUC90137, EDUC91337, EDUC91338, EDUC91339, EDUC91340, EDUC91341, EDUC91342, EDUC91343, EDUC90683, EDUC90680, EDUC91344, EDUC91345, EDUC90006, EDUC90953, EDUC91346, EDUC91347, EDUC90872, EDUC90873, EDUC91348, EDUC91349, EDUC90629, EDUC91350, EDUC91351, EDUC91352] }
+      - - all: [EDUC90419, EDUC91197]
+      - - all: [EDUC90419, EDUC91198, EDUC91199]
+    description: "Capstone option (25 points of capstone, 25 points of electives) or Research option (50 points of research subjects)"
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation (50 points of its core subjects), or 50 points of electives without one

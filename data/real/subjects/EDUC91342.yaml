@@ -1,0 +1,59 @@
+code: EDUC91342
+title: Diversity, Identities, and Education
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - admission: MC-ED
+          note: Admission into the 200pt Program course entry point in the MC-ED Master of Education
+        - manual: A minimum of 100 credit points in Master of Education
+        - EDUC91321
+    - all:
+        - admission: MC-ED
+          note: Admission into the 150pt Program course entry point in the MC-ED Master of Education
+        - manual: A minimum of 50 credit points in Master of Education
+        - EDUC91321
+    - admission: MC-ED
+      note: Admission into the 100pt Program course entry point in the MC-ED Master of Education
+    - admission: MC-INSLEAD
+      note: Admission into the MC-INSLEAD Master of Instructional Leadership
+    - admission: MC-ENV
+      note: Admission into the MC-ENV Master of Environment
+    - all:
+        - manual: Commencement prior to mid-year 2024 in the MC-ED Master of Education, MC-TESOL Master of TESOL, or MC-MLED Master of Modern Languages Education
+        - points:
+            min: 50
+            from:
+              - EDUC90929
+              - EDUC91316
+              - EDUC90900
+              - EDUC90930
+              - EDUC91029
+              - EDUC90830
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: mid
+      text: Mid Teaching Period
+  - kind: report
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91342
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

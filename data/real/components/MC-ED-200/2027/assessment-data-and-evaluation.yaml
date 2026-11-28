@@ -1,0 +1,11 @@
+id: mc-ed-200-assessment-data-and-evaluation
+course: MC-ED-200
+year: 2027
+kind: specialisation
+title: Assessment, Data and Evaluation
+points: 50
+# 50 points of specialisation core: all four subjects.
+requirements:
+  - all: [EDUC90938, EDUC90939, EDUC91323, EDUC91324]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-ed-spec-1
+verified_on: 2026-11-28 # structure; source: 2027 Handbook

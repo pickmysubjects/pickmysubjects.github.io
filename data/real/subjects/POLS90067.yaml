@@ -1,0 +1,41 @@
+code: POLS90067
+title: Global Environmental Politics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  admission: MC-IR
+  note: Admission into the MC-IR Master of International Relations
+corequisites: none
+non_allowed:
+  - POLS30022
+skills:
+  - writing
+  - exams
+topics:
+  - environment
+  - politics
+assessment:
+  - kind: participation
+    weight: 10
+  - kind: quiz
+    weight: 20
+  - kind: test
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/pols90067
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

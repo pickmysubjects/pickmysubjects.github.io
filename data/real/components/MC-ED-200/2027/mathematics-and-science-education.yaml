@@ -1,0 +1,11 @@
+id: mc-ed-200-mathematics-and-science-education
+course: MC-ED-200
+year: 2027
+kind: specialisation
+title: Mathematics and Science Education
+points: 50
+# 50 points of specialisation core: all four subjects.
+requirements:
+  - all: [EDUC90006, EDUC90953, EDUC91346, EDUC91347]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-ed-spec-8
+verified_on: 2026-11-28 # structure; source: 2027 Handbook

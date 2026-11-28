@@ -1,0 +1,31 @@
+code: ARBC90002
+title: Graduate Arabic B
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - ARBC90003
+        - admission: GD-ARTS
+          note: Selection of the Arabic Studies specialisation (formal) in the GD-ARTS Graduate Diploma in Arts
+    - permission: coordinator
+      note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - languages
+  - writing
+  - presentation
+topics:
+  - languages
+assessment:
+  - kind: assignment
+    weight: 100
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/arbc90002
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

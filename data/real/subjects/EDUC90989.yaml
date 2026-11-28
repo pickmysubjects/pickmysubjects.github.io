@@ -1,0 +1,69 @@
+code: EDUC90989
+title: Disciplined Inquiry Capstone
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - any:
+        - admission: MC-ED
+          note: Admission into the 200pt Program course entry point in the MC-ED Master of Education
+        - all:
+            - any:
+                - admission: MC-TESOL
+                  note: "Admission into the 200pt Program course entry point in one of the following: MC-TESOL Master of TESOL, or MC-MLED Master of Modern Languages Education"
+                - admission: MC-MLED
+                  note: "Admission into the 200pt Program course entry point in one of the following: MC-TESOL Master of TESOL, or MC-MLED Master of Modern Languages Education"
+            - manual: A minimum of 150 credit points in Master of Education, Master of TESOL, or Master of Modern Languages Education
+    - all:
+        - admission: MC-ED
+          note: Admission into the 150pt Program course entry point in the MC-ED Master of Education
+        - manual: A minimum of 100 credit points in Master of Education
+    - any:
+        - admission: MC-ED
+          note: Admission into the 100pt Program course entry point in the MC-ED Master of Education
+        - all:
+            - any:
+                - admission: MC-TESOL
+                  note: "Admission into one of the following: 100pt Program course entry point in the MC-TESOL Master of TESOL, or MC-MLED Master of Modern Languages Education"
+                - admission: MC-MLED
+                  note: "Admission into one of the following: 100pt Program course entry point in the MC-TESOL Master of TESOL, or MC-MLED Master of Modern Languages Education"
+            - manual: A minimum of 50 credit points in Master of Education, Master of TESOL, or Master of Modern Languages Education
+corequisites: none
+non_allowed:
+  - EDUC91353
+skills:
+  - writing
+  - presentation
+topics:
+  - management
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: report
+    weight: 25
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90989
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

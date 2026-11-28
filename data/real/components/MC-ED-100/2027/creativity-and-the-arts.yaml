@@ -1,0 +1,11 @@
+id: mc-ed-100-creativity-and-the-arts
+course: MC-ED-100
+year: 2027
+kind: specialisation
+title: Creativity and the Arts
+points: 50
+# 50 points of specialisation core: all four subjects.
+requirements:
+  - all: [EDUC91328, EDUC91325, EDUC91327, EDUC91326]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-ed-spec-2
+verified_on: 2026-11-28 # structure; source: 2027 Handbook

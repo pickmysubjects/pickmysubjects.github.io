@@ -1,0 +1,38 @@
+code: POLS90007
+title: US Foreign Policy
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - politics
+assessment:
+  - kind: assignment
+    weight: 15
+    group: true
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 60
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/pols90007
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

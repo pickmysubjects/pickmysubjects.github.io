@@ -1,0 +1,11 @@
+id: mc-ed-100-education-policy-and-governance
+course: MC-ED-100
+year: 2027
+kind: specialisation
+title: Education Policy and Governance
+points: 50
+# 50 points of specialisation core: all four subjects.
+requirements:
+  - all: [EDUC91333, EDUC91334, EDUC91335, EDUC91336]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-ed-spec-4
+verified_on: 2026-11-28 # structure; source: 2027 Handbook
