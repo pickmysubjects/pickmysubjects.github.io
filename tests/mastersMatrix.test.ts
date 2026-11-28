@@ -15,7 +15,8 @@ describe("master's plans across every specialisation, start and load", async () 
     // A course with no specialisations (MC-IS) is planned without one.
     const specs = data.components.filter((c) => c.course === course.code)
     for (const spec of specs.length ? specs : [{ id: undefined as unknown as string }]) {
-      for (const startPeriod of ['semester-1', 'semester-2'] as const) {
+      // Courses that only take new students in some periods (the JD starts in Summer Term) start there.
+      for (const startPeriod of (course.entryPeriods ?? ['semester-1', 'semester-2']) as ('semester-1' | 'semester-2')[]) {
         for (const load of [50, 25]) {
           it(`${spec.id ?? course.code} from ${startPeriod}, ${load} a semester`, () => {
             const r = generatePlan({ data, profile, course: course.code, courseYear: 2027, specialisation: spec.id, startYear: 2027, startPeriod, load })

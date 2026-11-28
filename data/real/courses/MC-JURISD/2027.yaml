@@ -1,0 +1,61 @@
+# Juris Doctor, 2027 Handbook. Facts re-expressed in our own words.
+# Three years full time, 300 points: 16 compulsory subjects (200 points) and 100 points of
+# electives. No majors or specialisations, and no entry programs or streams.
+code: MC-JURISD
+title: Juris Doctor
+year: 2027
+total_points: 300
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: jd
+# The Handbook's three-year plan opens with LAWS50023 Legal Method and Reasoning, run only in Summer
+# Term, and every Year 1 subject needs it: the JD starts in Summer Term.
+entry_periods: [summer]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-jurisd/course-structure
+verified_on: 2026-11-28 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 300
+    description: 300 points in total
+  # The compulsory subjects follow the Handbook's three-year full-time plan. The year is the
+  # recommended order only; accelerated and extended plans exist, so never flagged late.
+  - id: year1
+    kind: compulsory
+    # LAWS50023 Legal Method and Reasoning is the foundation subject, taught in Summer Term.
+    subjects: [LAWS50023, LAWS50024, LAWS50026, LAWS90140, LAWS50028, LAWS50029, LAWS50025, LAWS50031]
+    year: 1
+    description: Year 1 foundation and compulsory subjects (100 points)
+  - id: year2
+    kind: compulsory
+    subjects: [LAWS50032, LAWS50033, LAWS50030, LAWS50034, LAWS50035, LAWS50037]
+    year: 2
+    description: Year 2 compulsory subjects (75 points)
+  - id: year3
+    kind: compulsory
+    # Legal Research: self-enrol, but the topic is allocated after an application to the Law
+    # Academic Support Office.
+    subjects: [LAWS50039, LAWS50036]
+    year: 3
+    description: Year 3 compulsory subjects (25 points)
+  # 100 points of electives, taken in Years 2 and 3 (a fourth subject is not allowed in the
+  # first semester of Year 1). Quota and enrichment electives may each make up all 100 points;
+  # MLM electives are capped at 25 points and need an application. So at least 75 points come
+  # from the JD quota/enrichment lists and the last 25 from any of the three lists.
+  # Most enrichment electives and all MLM electives need an application and selection.
+  # LAWS90033 is listed as both a quota and an enrichment elective.
+  # Most of these LAWS70xxx/LAWS90xxx electives are not imported yet; they are imported in a
+  # later session. The Handbook page showed 100 of its 151 MLM electives; the rest are added then.
+  - id: jd-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 75, from: [LAWS90161, LAWS50055, LAWS90213, LAWS90059, LAWS50063, LAWS90319, LAWS50084, LAWS90197, LAWS90074, LAWS50050, LAWS90187, LAWS50064, LAWS50078, LAWS50047, LAWS90243, LAWS50049, LAWS50128, LAWS50094, LAWS90212, LAWS90245, LAWS90008, LAWS90033, LAWS90188, LAWS90036, LAWS50096, LAWS90039, LAWS50108, LAWS50106, LAWS90075, LAWS90260, LAWS50127, LAWS50041, LAWS50101, LAWS50046, LAWS50075, LAWS90240, LAWS50131, LAWS50098, LAWS50091, LAWS90191, LAWS90186, LAWS90136, LAWS90344, LAWS90350, LAWS50068, LAWS90261, LAWS50109, LAWS50122, LAWS50051, LAWS50118, LAWS90133, LAWS50093, LAWS90262, LAWS90256, LAWS90320, LAWS50119, LAWS50130, LAWS90294, LAWS90214, LAWS90209, LAWS50042, LAWS90006, LAWS50059, LAWS50060, LAWS50058, LAWS90164, LAWS90189, LAWS50114, LAWS90107, LAWS90241, LAWS50116, LAWS50102, LAWS50126, LAWS90257, LAWS90201, LAWS90259, LAWS90108, LAWS90258, LAWS90327] }
+    description: 75 points of JD quota or enrichment electives
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [LAWS90161, LAWS50055, LAWS90213, LAWS90059, LAWS50063, LAWS90319, LAWS50084, LAWS90197, LAWS90074, LAWS50050, LAWS90187, LAWS50064, LAWS50078, LAWS50047, LAWS90243, LAWS50049, LAWS50128, LAWS50094, LAWS90212, LAWS90245, LAWS90008, LAWS90033, LAWS90188, LAWS90036, LAWS50096, LAWS90039, LAWS50108, LAWS50106, LAWS90075, LAWS90260, LAWS50127, LAWS50041, LAWS50101, LAWS50046, LAWS50075, LAWS90240, LAWS50131, LAWS50098, LAWS50091, LAWS90191, LAWS90186, LAWS90136, LAWS90344, LAWS90350, LAWS50068, LAWS90261, LAWS50109, LAWS50122, LAWS50051, LAWS50118, LAWS90133, LAWS50093, LAWS90262, LAWS90256, LAWS90320, LAWS50119, LAWS50130, LAWS90294, LAWS90214, LAWS90209, LAWS50042, LAWS90006, LAWS50059, LAWS50060, LAWS50058, LAWS90164, LAWS90189, LAWS50114, LAWS90107, LAWS90241, LAWS50116, LAWS50102, LAWS50126, LAWS90257, LAWS90201, LAWS90259, LAWS90108, LAWS90258, LAWS90327, LAWS70336, LAWS90248, LAWS90287, LAWS70382, LAWS70081, LAWS90064, LAWS90267, LAWS70293, LAWS90290, LAWS70230, LAWS70415, LAWS90057, LAWS90058, LAWS90127, LAWS70353, LAWS90269, LAWS90086, LAWS90013, LAWS90255, LAWS90218, LAWS70270, LAWS70176, LAWS70149, LAWS90070, LAWS70207, LAWS70184, LAWS90266, LAWS90126, LAWS90087, LAWS90318, LAWS70197, LAWS90065, LAWS90271, LAWS90124, LAWS70013, LAWS70450, LAWS70031, LAWS90152, LAWS70451, LAWS70348, LAWS90217, LAWS70452, LAWS70391, LAWS90298, LAWS70304, LAWS70242, LAWS70392, LAWS70121, LAWS70033, LAWS70303, LAWS70308, LAWS70219, LAWS70110, LAWS70264, LAWS70234, LAWS90094, LAWS70173, LAWS70120, LAWS70093, LAWS70006, LAWS70169, LAWS70028, LAWS90096, LAWS90119, LAWS90208, LAWS90025, LAWS70209, LAWS70441, LAWS70259, LAWS70225, LAWS90238, LAWS70229, LAWS90080, LAWS70182, LAWS90055, LAWS70080, LAWS70239, LAWS90029, LAWS70082, LAWS70113, LAWS70112, LAWS70329, LAWS90229, LAWS70436, LAWS90283, LAWS70002, LAWS70319, LAWS70146, LAWS70185, LAWS70053, LAWS70322, LAWS70151, LAWS70379, LAWS90020, LAWS90174, LAWS90239, LAWS90325, LAWS90303, LAWS90304, LAWS90306] }
+    description: 25 more points of JD electives, or up to 25 points of MLM electives

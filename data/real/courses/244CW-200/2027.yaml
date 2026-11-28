@@ -1,0 +1,47 @@
+# Master of Public Health, 200-point entry program, 2027 Handbook. The Handbook runs 244CW as
+# entry programs by prior study (200/150/100 points); each is kept as its own course here.
+# Facts re-expressed in our own words. An old-style course code, so it is flagged `graduate` to
+# count as a coursework master's (graduateCourses.ts).
+# The MD/MPH entry (244cw-entry-mdmph) is left out: it is only for current University of Melbourne
+# Doctor of Medicine students after their third MD year, so a new student can't enter it on its own.
+code: 244CW-200
+title: Master of Public Health (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mph200
+handbook: https://handbook.unimelb.edu.au/2027/components/244cw-entry-200
+verified_on: 2026-11-28 # structure read from the 2027 Handbook course and entry program pages
+# Left out of the elective list because not in our subject data: POPH90131, POPH90256, POPH90267,
+# POPH90304, PSYT90092, SCWK90067.
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [POPH90217, POPH90013, POPH90014, POPH90231, POPH90274, POPH90218]
+    description: The six compulsory subjects (75 points)
+  - id: capstone
+    kind: requirement
+    # One capstone. The two-part capstones run Part 1 then Part 2 in the next semester (both in one
+    # semester only by exception). Public Health in Practice adds one 12.5-point elective, drawn
+    # from the same elective list as the electives rule but counted here.
+    paths:
+      - - all: [POPH90284, POPH90285]
+      - - all: [POPH90286, POPH90287]
+      - - all: [POPH90227]
+        - choose: { points: 12.5, from: [ABPL90022, COMP90094, ENST90004, ENST90033, ENST90034, FOOD90040, INFO90011, LING90002, MEDI90107, MULT90004, MULT90005, POPH90020, POPH90058, POPH90066, POPH90068, POPH90069, POPH90070, POPH90088, POPH90090, POPH90093, POPH90094, POPH90095, POPH90111, POPH90112, POPH90137, POPH90144, POPH90145, POPH90169, POPH90189, POPH90191, POPH90199, POPH90200, POPH90201, POPH90205, POPH90206, POPH90209, POPH90229, POPH90230, POPH90242, POPH90243, POPH90244, POPH90247, POPH90257, POPH90258, POPH90271, POPH90275, POPH90291, POPH90297, POPH90300, POPH90301, POPH90302, POPH90303, POPH90305, POPH90306, POPH90307, POPH90308, POPH90309, POPH90310, PAED90005] }
+      - - all: [PADM90027, PADM90028]
+    description: "One capstone (25 points): research project, professional practice, Public Health in Practice plus one elective, or Collaborative Global Leadership"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 100, from: [ABPL90022, COMP90094, ENST90004, ENST90033, ENST90034, FOOD90040, INFO90011, LING90002, MEDI90107, MULT90004, MULT90005, POPH90020, POPH90058, POPH90066, POPH90068, POPH90069, POPH90070, POPH90088, POPH90090, POPH90093, POPH90094, POPH90095, POPH90111, POPH90112, POPH90137, POPH90144, POPH90145, POPH90169, POPH90189, POPH90191, POPH90199, POPH90200, POPH90201, POPH90205, POPH90206, POPH90209, POPH90229, POPH90230, POPH90242, POPH90243, POPH90244, POPH90247, POPH90257, POPH90258, POPH90271, POPH90275, POPH90291, POPH90297, POPH90300, POPH90301, POPH90302, POPH90303, POPH90305, POPH90306, POPH90307, POPH90308, POPH90309, POPH90310, PAED90005] }
+    description: 100 points of public health electives

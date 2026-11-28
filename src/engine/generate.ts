@@ -390,6 +390,11 @@ function buildPlan(given: GenerateInput): GenerateResult {
       terms.splice(i, 0, between)
     }
   }
+  // A course that takes new students in a summer or winter term (MC-JURISD starts in Summer Term)
+  // begins there, even when the student did not ask for short terms.
+  if ((input.startPeriod === 'summer' || input.startPeriod === 'winter') && course?.entryPeriods?.includes(input.startPeriod) && terms.length && !(terms[0]?.year === input.startYear && terms[0]?.period === input.startPeriod)) {
+    terms.unshift({ year: input.startYear, period: input.startPeriod, subjects: [] })
+  }
   const isShort = (t: PlanTerm) => t.period === 'summer' || t.period === 'winter'
   // Points already on the record in a planned semester (a part-done one the plan carries on in).
   // Enrolled points, a fail included (a year-long result half in each of its semesters).
