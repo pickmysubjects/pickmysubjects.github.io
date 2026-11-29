@@ -1,0 +1,41 @@
+code: LAWS90257
+title: Access to Justice on Country
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - admission: MC-JURISD
+      note: Admission into the MC-JURISD Juris Doctor
+    - LAWS50023
+    - manual: At least a further 25 credit points from the JD compulsory subject program.
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+  - writing
+topics:
+  - law
+  - indigenous-studies
+  - society
+assessment:
+  - kind: assignment
+    weight: 15
+  - kind: assignment
+    weight: 15
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90257
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

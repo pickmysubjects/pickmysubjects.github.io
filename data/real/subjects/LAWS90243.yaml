@@ -1,0 +1,47 @@
+code: LAWS90243
+title: Future Lawyer
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - LAWS50023
+    - LAWS50024
+    - LAWS50025
+    - LAWS50026
+    - LAWS90140
+    - LAWS50028
+    - LAWS50029
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - management
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 2
+      to: 12
+      text: From Week 2 to Week 12
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: presentation
+    weight: 60
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 week after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90243
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

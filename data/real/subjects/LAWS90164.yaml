@@ -1,0 +1,31 @@
+code: LAWS90164
+title: Melbourne Law School Tax Clinic
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - all:
+        - LAWS50024
+        - LAWS50025
+        - LAWS50026
+        - LAWS50028
+        - LAWS50029
+        - LAWS90140
+    - admission: MC-JURISD
+      note: Admission into the MC-JURISD Juris Doctor
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+weekly_contact_hours: 7
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90164
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

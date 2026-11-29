@@ -1,0 +1,31 @@
+code: LAWS90094
+title: International IP Dispute Settlement
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+  - teamwork
+topics:
+  - law
+  - politics
+assessment:
+  - kind: participation
+    weight: 30
+    group: true
+  - kind: quiz
+    weight: 20
+  - kind: exam
+    weight: 50
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90094
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

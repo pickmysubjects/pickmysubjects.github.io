@@ -1,0 +1,24 @@
+code: LAWS70392
+title: International Business Transactions
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - LAWS70028
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - business
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70392
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

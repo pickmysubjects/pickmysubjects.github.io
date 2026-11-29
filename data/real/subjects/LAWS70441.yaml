@@ -1,0 +1,40 @@
+code: LAWS70441
+title: Managing Legal Risk in Construction
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - manual: Admission into a relevant Melbourne Law Masters program
+    - any:
+        - LAWS70176
+        - LAWS70314
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - law
+  - construction
+assessment:
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: exam
+    weight: 50
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70441
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

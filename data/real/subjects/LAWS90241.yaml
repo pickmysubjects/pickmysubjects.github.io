@@ -1,0 +1,43 @@
+code: LAWS90241
+title: Law and the Environment Lab
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - admission: MC-JURISD
+      note: Admission into the MC-JURISD Juris Doctor
+    - all:
+        - LAWS50024
+        - LAWS50032
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - writing
+topics:
+  - law
+  - environment
+assessment:
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90241
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

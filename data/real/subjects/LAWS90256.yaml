@@ -1,0 +1,43 @@
+code: LAWS90256
+title: Race and the Legal Profession
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - LAWS90140
+    - manual: Completion of a minimum of 75 credit points of core Juris Doctor coursework subjects
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - teamwork
+  - writing
+topics:
+  - law
+  - society
+  - indigenous-studies
+assessment:
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90256
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

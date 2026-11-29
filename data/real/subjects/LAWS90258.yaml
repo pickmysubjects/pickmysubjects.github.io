@@ -1,0 +1,53 @@
+code: LAWS90258
+title: Executive Branch Research Lab
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-JURISD
+      note: Admission into the MC-JURISD Juris Doctor
+    - all:
+        - LAWS50024
+        - LAWS50028
+corequisites: LAWS50032
+non_allowed: []
+skills:
+  - presentation
+  - teamwork
+  - writing
+topics:
+  - law
+  - politics
+assessment:
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: project
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: assignment
+    weight: 35
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90258
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

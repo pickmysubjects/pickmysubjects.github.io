@@ -1,0 +1,38 @@
+code: LAWS70415
+title: Comparative Criminal Justice in Asia
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - manual: Admission into a relevant Melbourne Law Masters program
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - all:
+            - LAWS50023
+            - LAWS50028
+            - LAWS50034
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - society
+assessment:
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 80
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70415
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

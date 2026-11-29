@@ -1,0 +1,49 @@
+code: LAWS90259
+title: Stateless Legal Clinic
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - all:
+        - LAWS50024
+        - LAWS90140
+    - admission: MC-JURISD
+      note: Admission into the MC-JURISD Juris Doctor
+corequisites: none
+non_allowed:
+  - LAWS50059
+skills:
+  - writing
+topics:
+  - law
+  - politics
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: participation
+    weight: 20
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90259
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,27 @@
+code: LAWS90070
+title: Consumer Protection
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - business
+assessment:
+  - kind: participation
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 70
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90070
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

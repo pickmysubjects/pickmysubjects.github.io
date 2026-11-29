@@ -1,0 +1,36 @@
+code: LAWS90262
+title: Law and Global Health
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - admission: MC-JURISD
+      note: Admission into the MC-JURISD Juris Doctor
+    - LAWS50024
+    - manual: an additional 37.5 credit points from the Juris Doctor program
+corequisites: none
+non_allowed:
+  - LAWS70151
+skills:
+  - writing
+topics:
+  - law
+  - health
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 80
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90262
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

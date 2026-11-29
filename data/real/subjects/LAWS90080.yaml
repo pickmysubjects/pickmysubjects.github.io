@@ -1,0 +1,40 @@
+code: LAWS90080
+title: Negotiation and Dispute Resolution
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - LAWS90140
+    - admission: MC-JURISD
+      note: OR Admission into MC-JURISD Juris Doctor
+corequisites: none
+non_allowed:
+  - LAWS90062
+  - LAWS70468
+  - LAWS90021
+skills:
+  - writing
+topics:
+  - law
+  - psychology
+assessment:
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 60
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90080
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
