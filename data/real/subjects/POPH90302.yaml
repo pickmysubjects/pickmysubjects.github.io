@@ -1,0 +1,39 @@
+code: POPH90302
+title: Introduction to Health Services Research
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+topics:
+  - health
+  - management
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: test
+    weight: 25
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90302
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

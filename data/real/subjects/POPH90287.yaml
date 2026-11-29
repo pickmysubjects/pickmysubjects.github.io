@@ -1,0 +1,21 @@
+code: POPH90287
+title: Professional Practice - Part 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: POPH90286
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90287
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

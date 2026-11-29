@@ -1,0 +1,37 @@
+code: LAWS70242
+title: Internat.Issues in Intellectual Property
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  any:
+    - manual: Admission into a Melbourne Law Masters program
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - LAWS90074
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - politics
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 30
+  - kind: assignment
+    weight: 50
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70242
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

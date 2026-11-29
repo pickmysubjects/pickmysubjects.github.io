@@ -1,0 +1,52 @@
+code: POPH90307
+title: Health System Transformation
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - all:
+        - all:
+            - POPH90217
+            - POPH90274
+        - POPH90206
+    - POPH90209
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - politics
+  - management
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: project
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: project
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90307
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

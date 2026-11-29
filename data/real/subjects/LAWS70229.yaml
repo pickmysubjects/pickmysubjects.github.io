@@ -1,0 +1,43 @@
+code: LAWS70229
+title: Negligence
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - manual: Admission into a relevant Melbourne Law Masters program
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - LAWS50025
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - exams
+topics:
+  - law
+assessment:
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: test
+    weight: 30
+  - kind: exam
+    weight: 30
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70229
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

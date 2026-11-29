@@ -1,0 +1,38 @@
+code: INFO90011
+title: Digital Learning Health Systems
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - data
+  - presentation
+  - writing
+topics:
+  - health
+  - data-science
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 60
+    hurdle: true
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 6.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/info90011
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,29 @@
+code: LAWS70151
+title: Law and Global Health
+level: 7
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: Admission into a related program (See course listed under Further Information > Related Handbook entries)
+corequisites: none
+non_allowed:
+  - LAWS90262
+skills:
+  - writing
+topics:
+  - law
+  - health
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 90
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70151
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

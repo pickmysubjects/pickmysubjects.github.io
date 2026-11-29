@@ -1,0 +1,55 @@
+code: POPH90227
+title: Public Health in Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - POPH90013
+    - POPH90014
+    - POPH90217
+    - POPH90231
+    - POPH90274
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+assessment:
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      to: 5
+      text: From Week 4 to Week 5
+  - kind: assignment
+    weight: 10
+    group: true
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: project
+    weight: 30
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: presentation
+    weight: 40
+    timing:
+      kind: week
+      from: 11
+      to: 12
+      text: From Week 11 to Week 12
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90227
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

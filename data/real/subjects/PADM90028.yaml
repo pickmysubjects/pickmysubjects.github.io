@@ -1,0 +1,43 @@
+code: PADM90028
+title: Collaborative Global Leadership Project
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: PADM90027
+corequisites: none
+non_allowed:
+  - POPH90284
+  - POPH90285
+  - POPH90286
+  - POPH90287
+  - POPH90227
+  - POPH90137
+  - NURS90164
+  - NURS90165
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+  - management
+assessment:
+  - kind: project
+    weight: 10
+  - kind: report
+    weight: 10
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: report
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/padm90028
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

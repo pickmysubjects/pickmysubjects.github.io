@@ -1,0 +1,40 @@
+code: LAWS50024
+title: Principles of Public Law
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: LAWS50023
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - exams
+topics:
+  - law
+  - politics
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: presentation
+    weight: 15
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 65
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50024
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

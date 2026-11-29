@@ -1,0 +1,61 @@
+code: PADM90027
+title: Collaborative Global Leadership Practice
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - all:
+        - POPH90217
+        - POPH90013
+        - POPH90014
+        - POPH90231
+        - POPH90274
+    - all:
+        - POPH90217
+        - POPH90013
+        - POPH90014
+        - POPH90231
+        - POPH90274
+    - all:
+        - NURS90069
+        - NURS90086
+        - NURS90120
+corequisites: none
+non_allowed:
+  - POPH90284
+  - POPH90285
+  - POPH90286
+  - POPH90287
+  - POPH90227
+  - POPH90137
+  - NURS90164
+  - NURS90165
+skills:
+  - writing
+  - presentation
+  - fieldwork
+  - teamwork
+topics:
+  - health
+  - management
+  - indigenous-studies
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: assignment
+    weight: 5
+    group: true
+  - kind: presentation
+    weight: 20
+    group: true
+  - kind: assignment
+    weight: 20
+  - kind: assignment
+    weight: 35
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/padm90027
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

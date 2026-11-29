@@ -1,0 +1,41 @@
+code: LAWS50122
+title: Animals and the Law
+level: 5
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - LAWS50024
+    - LAWS50030
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - ethics
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: week
+      from: 10
+      to: 12
+      text: From Week 10 to Week 12
+  - kind: assignment
+    weight: 65
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50122
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

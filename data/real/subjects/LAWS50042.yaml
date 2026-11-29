@@ -1,0 +1,33 @@
+code: LAWS50042
+title: Jessup Moot
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - LAWS50024
+    - LAWS50025
+    - LAWS50026
+corequisites: none
+non_allowed: []
+skills:
+  - teamwork
+  - writing
+  - presentation
+topics:
+  - law
+  - politics
+assessment:
+  - kind: assignment
+    weight: 70
+    group: true
+  - kind: presentation
+    weight: 30
+    group: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50042
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,42 @@
+code: LAWS50096
+title: Media Law
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - LAWS50023
+    - LAWS50024
+    - LAWS50025
+    - LAWS50026
+corequisites: none
+non_allowed:
+  - LAWS70082
+  - LAWS70181
+  - LAWS70184
+skills:
+  - writing
+  - exams
+topics:
+  - law
+  - media
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50096
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

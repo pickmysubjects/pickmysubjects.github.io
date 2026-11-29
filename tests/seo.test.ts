@@ -124,7 +124,8 @@ describe('page titles and descriptions', () => {
       for (const s of subjects) {
         const title = subjectPageTitle(t, s, code, sci[s.code] ? subjectDifficulty(sci, s.code, 'B-SCI', YEAR) : undefined)
         expect(title.startsWith(`${s.code} `)).toBe(true)
-        if (code === 'en' && !hasReviews(s)) expect(title).not.toMatch(/review/i)
+        // The subject's own name may hold the word (Melbourne University Law Review); only the rest counts.
+        if (code === 'en' && !hasReviews(s)) expect(title.replace(s.title, '')).not.toMatch(/review/i)
         // A long name may run past the width, but never at the cost of the page's own language.
         if (code !== 'en') expect(title, `${code} ${s.code}`).not.toBe(english.get(s.code))
         if (textWidth(title) <= TITLE_WIDTH) fit++
@@ -162,7 +163,7 @@ describe('page titles and descriptions', () => {
       const shown = title.match(/(\d+)% exam/)
       if (shown) expect(Number(shown[1]), s.code).toBe(exam)
       if (exam === undefined) expect(title, s.code).not.toMatch(/exam/)
-      if (!hasReviews(s)) expect(title, s.code).not.toMatch(/review/i)
+      if (!hasReviews(s)) expect(title.replace(s.title, ''), s.code).not.toMatch(/review/i)
     }
   })
 

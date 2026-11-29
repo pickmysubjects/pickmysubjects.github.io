@@ -1,0 +1,38 @@
+code: POPH90189
+title: Health Program Design & Implementation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - teamwork
+topics:
+  - health
+  - management
+assessment:
+  - kind: test
+    weight: 20
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90189
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

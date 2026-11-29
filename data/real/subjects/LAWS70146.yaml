@@ -1,0 +1,25 @@
+code: LAWS70146
+title: Tax Treaties
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - law
+  - accounting
+assessment:
+  - kind: exam
+    weight: 100
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70146
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

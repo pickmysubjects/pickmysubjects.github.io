@@ -1,0 +1,39 @@
+code: LAWS70006
+title: "International Tax: Principles, Structure"
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - exams
+topics:
+  - law
+  - accounting
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: test
+    weight: 30
+  - kind: exam
+    weight: 50
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70006
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

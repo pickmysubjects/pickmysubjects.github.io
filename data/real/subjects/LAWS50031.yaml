@@ -1,0 +1,38 @@
+code: LAWS50031
+title: Legal Theory
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-2
+prerequisites:
+  any:
+    - LAWS50024
+    - LAWS50025
+    - LAWS50026
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - law
+  - philosophy
+  - ethics
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 60
+  - kind: report
+    weight: 30
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50031
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

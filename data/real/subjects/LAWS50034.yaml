@@ -1,0 +1,33 @@
+code: LAWS50034
+title: Criminal Law and Procedure
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: LAWS50023
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - law
+assessment:
+  - kind: assignment
+    weight: 30
+    group: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 70
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50034
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

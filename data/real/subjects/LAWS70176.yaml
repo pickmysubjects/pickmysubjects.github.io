@@ -1,0 +1,35 @@
+code: LAWS70176
+title: Construction Law
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  manual: Admission into a related program (See course listed under Further Information > Related Handbook entries)
+corequisites: none
+non_allowed:
+  - LAWS50084
+  - LAWS70314
+  - LAWS70469
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - construction
+assessment:
+  - kind: presentation
+    weight: 20
+  - kind: test
+    weight: 30
+  - kind: assignment
+    weight: 50
+weekly_contact_hours: 2.5
+breadth_for: []
+recommended:
+  - LAWS70314
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70176
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

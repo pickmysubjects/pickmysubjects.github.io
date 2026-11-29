@@ -1,0 +1,39 @@
+code: LAWS90140
+title: Disputes and Ethics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - LAWS50024
+    - LAWS50025
+    - LAWS50026
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - law
+  - ethics
+assessment:
+  - kind: quiz
+    weight: 25
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 25
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90140
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,42 @@
+code: ENST90033
+title: Climate Change Mitigation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - environment
+  - earth-science
+assessment:
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 6
+      text: From Week 1 to Week 6
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: week
+      from: 4
+      to: 6
+      text: From Week 4 to Week 6
+  - kind: report
+    weight: 65
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/enst90033
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

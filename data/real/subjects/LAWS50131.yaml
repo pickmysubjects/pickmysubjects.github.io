@@ -1,0 +1,37 @@
+code: LAWS50131
+title: Negotiations
+level: 5
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - LAWS50023
+    - LAWS50024
+    - LAWS50025
+    - LAWS50026
+    - LAWS90140
+corequisites: none
+non_allowed:
+  - LAWS90062
+skills:
+  - presentation
+  - writing
+topics:
+  - law
+  - psychology
+assessment:
+  - kind: participation
+    weight: 25
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 35
+  - kind: assignment
+    weight: 40
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50131
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

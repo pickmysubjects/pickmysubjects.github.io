@@ -1,0 +1,35 @@
+code: LAWS50060
+title: Melbourne Journal of International Law
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - all:
+        - LAWS50025
+        - LAWS50028
+        - LAWS50029
+        - LAWS50031
+    - LAWS90140
+corequisites: none
+non_allowed:
+  - LAWS50058
+skills:
+  - writing
+topics:
+  - law
+assessment:
+  - kind: assignment
+    weight: 100
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50060
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

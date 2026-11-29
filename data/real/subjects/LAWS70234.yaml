@@ -1,0 +1,42 @@
+code: LAWS70234
+title: International Humanitarian Law
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - LAWS90295
+    - LAWS70173
+    - LAWS50041
+corequisites: none
+non_allowed: []
+skills:
+  - teamwork
+  - writing
+  - exams
+topics:
+  - law
+  - politics
+assessment:
+  - kind: participation
+    weight: 10
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 30
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+  - kind: exam
+    weight: 60
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70234
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,54 @@
+code: POPH90286
+title: Professional Practice - Part 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - POPH90217
+    - POPH90014
+    - POPH90013
+    - POPH90231
+corequisites: POPH90218
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+assessment:
+  - kind: project
+    weight: 10
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: participation
+    weight: 5
+    group: true
+    timing:
+      kind: weeks
+      weeks:
+        - 4
+        - 9
+      text: Week 4 and Week 9
+  - kind: report
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: project
+    weight: 20
+    hurdle: true
+weekly_contact_hours: 13.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90286
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

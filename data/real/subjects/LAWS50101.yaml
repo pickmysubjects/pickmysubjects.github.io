@@ -1,0 +1,48 @@
+code: LAWS50101
+title: Refugee Law
+level: 5
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - admission: MC-JURISD
+      note: Admission into the MC-JURISD Juris Doctor
+    - all:
+        - LAWS50023
+        - LAWS50024
+        - LAWS50028
+        - LAWS50032
+corequisites: none
+non_allowed:
+  - LAWS70366
+  - LAWS70394
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - politics
+assessment:
+  - kind: test
+    weight: 35
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+recommended:
+  - LAWS50041
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50101
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

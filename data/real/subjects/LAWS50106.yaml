@@ -1,0 +1,42 @@
+code: LAWS50106
+title: Murder
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - all:
+        - LAWS50023
+        - LAWS50024
+        - LAWS50026
+    - LAWS90140
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - society
+  - media
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+  - kind: report
+    weight: 70
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50106
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

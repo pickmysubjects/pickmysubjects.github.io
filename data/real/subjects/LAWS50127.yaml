@@ -1,0 +1,47 @@
+code: LAWS50127
+title: Philosophical Foundations of Law
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - LAWS50023
+    - LAWS50024
+    - LAWS50025
+    - LAWS50026
+    - LAWS50028
+    - LAWS50029
+    - LAWS50031
+    - LAWS90140
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - philosophy
+  - ethics
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: report
+    weight: 45
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: report
+    weight: 45
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50127
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,46 @@
+code: POPH90242
+title: Epidemiology 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - POPH90014
+    - any:
+        - MAST90100
+        - POPH90013
+corequisites: none
+non_allowed:
+  - POPH90146
+  - POPH90147
+skills:
+  - statistics
+  - data
+topics:
+  - health
+  - statistics
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90242
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

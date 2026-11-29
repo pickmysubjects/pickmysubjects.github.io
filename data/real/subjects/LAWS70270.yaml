@@ -1,0 +1,38 @@
+code: LAWS70270
+title: Construction Contract Analysis, Drafting
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  any:
+    - any:
+        - LAWS70176
+        - LAWS70314
+    - all:
+        - LAWS50084
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - law
+  - construction
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 85
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70270
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

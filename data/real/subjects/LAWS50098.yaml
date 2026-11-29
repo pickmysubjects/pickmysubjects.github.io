@@ -1,0 +1,44 @@
+code: LAWS50098
+title: Law Reform
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: LAWS50032
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - politics
+assessment:
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: assignment
+    weight: 70
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: participation
+    weight: 0
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50098
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

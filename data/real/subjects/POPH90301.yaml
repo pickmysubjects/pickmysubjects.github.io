@@ -1,0 +1,46 @@
+code: POPH90301
+title: Pandemic Preparedness and Response
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+  - politics
+assessment:
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: participation
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 1
+      to: 5
+      text: From Week 1 to Week 5
+  - kind: presentation
+    weight: 20
+    group: true
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90301
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,38 @@
+code: LAWS50102
+title: Street Law
+level: 5
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - LAWS50025
+    - LAWS50028
+    - LAWS50029
+    - LAWS90140
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - society
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 50
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50102
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

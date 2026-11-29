@@ -1,0 +1,42 @@
+code: POPH90199
+title: Gender and Health
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+  - society
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: weeks
+      weeks:
+        - 8
+        - 9
+      text: Week 8 and 9
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90199
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

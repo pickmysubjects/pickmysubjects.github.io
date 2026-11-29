@@ -1,0 +1,47 @@
+code: POPH90243
+title: Epidemiology in Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - POPH90013
+    - POPH90014
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+  - writing
+topics:
+  - health
+  - statistics
+assessment:
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: week
+      from: 1
+      to: 6
+      text: From Week 1 to Week 6
+  - kind: assignment
+    weight: 35
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90243
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

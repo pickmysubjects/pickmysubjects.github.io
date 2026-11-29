@@ -1,0 +1,37 @@
+code: POPH90284
+title: Research Project in Public Health Part 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - POPH90014
+    - POPH90013
+    - POPH90231
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+topics:
+  - health
+assessment:
+  - kind: project
+    weight: 0
+    hurdle: true
+  - kind: presentation
+    weight: 25
+  - kind: report
+    weight: 50
+    hurdle: true
+  - kind: report
+    weight: 25
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90284
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

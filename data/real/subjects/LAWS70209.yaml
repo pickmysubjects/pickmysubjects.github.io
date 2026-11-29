@@ -1,0 +1,36 @@
+code: LAWS70209
+title: Licensing Law and Technology Transfer
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - all:
+        - LAWS70021
+        - LAWS70046
+        - LAWS90125
+    - all:
+        - LAWS90075
+        - LAWS50075
+        - LAWS90074
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+  - exams
+topics:
+  - law
+  - business
+assessment:
+  - kind: participation
+    weight: 50
+  - kind: exam
+    weight: 50
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70209
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

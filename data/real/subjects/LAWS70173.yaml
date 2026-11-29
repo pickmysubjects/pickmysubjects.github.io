@@ -1,0 +1,40 @@
+code: LAWS70173
+title: International Law
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+prerequisites:
+  manual: Admission into a related program (See course listed under Further Information > Related Handbook entries)
+corequisites: none
+non_allowed:
+  - LAWS90295
+  - LAWS90290
+  - LAWS50041
+skills:
+  - writing
+  - exams
+topics:
+  - law
+  - politics
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 70
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70173
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

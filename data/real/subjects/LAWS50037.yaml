@@ -1,0 +1,28 @@
+code: LAWS50037
+title: Evidence and Proof
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+prerequisites: LAWS50023
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - law
+assessment:
+  - kind: assignment
+    weight: 30
+  - kind: exam
+    weight: 70
+    hurdle: true
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50037
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

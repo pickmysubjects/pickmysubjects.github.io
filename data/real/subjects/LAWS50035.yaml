@@ -1,0 +1,41 @@
+code: LAWS50035
+title: Corporations Law
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - all:
+        - LAWS50025
+        - LAWS50029
+    - any:
+        - LAWS50032
+        - LAWS50037
+    - LAWS50033
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - law
+  - business
+assessment:
+  - kind: test
+    weight: 25
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 75
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50035
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

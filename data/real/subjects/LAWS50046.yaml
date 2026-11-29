@@ -1,0 +1,44 @@
+code: LAWS50046
+title: Taxation Law and Policy
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - LAWS50023
+    - LAWS50024
+    - LAWS50026
+    - LAWS50029
+corequisites: LAWS50030
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - law
+  - economics
+  - finance
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 70
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50046
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

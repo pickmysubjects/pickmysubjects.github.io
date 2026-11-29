@@ -1,0 +1,26 @@
+code: LAWS70033
+title: International Criminal Law
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  any:
+    - LAWS90295
+    - LAWS70173
+    - LAWS50041
+corequisites: none
+non_allowed:
+  - LAWS50052
+skills:
+  - writing
+topics:
+  - law
+  - politics
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70033
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

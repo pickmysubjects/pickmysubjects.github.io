@@ -1,0 +1,49 @@
+code: LAWS50116
+title: Public Interest Law Clinic
+level: 5
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - all:
+        - LAWS50024
+        - LAWS50025
+        - LAWS50029
+        - LAWS90140
+    - admission: MC-JURISD
+      note: Admission into the MC-JURISD Juris Doctor
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - society
+  - ethics
+assessment:
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: report
+    weight: 40
+    timing:
+      kind: end
+      text: End of semester
+  - kind: assignment
+    weight: 15
+weekly_contact_hours: 9.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws50116
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

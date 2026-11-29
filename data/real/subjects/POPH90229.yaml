@@ -1,0 +1,47 @@
+code: POPH90229
+title: Health Economics 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: POPH90094
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+  - programming
+  - writing
+topics:
+  - health
+  - economics
+  - statistics
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: presentation
+    weight: 60
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+recommended:
+  - POPH90020
+  - POPH90144
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90229
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,21 @@
+code: MEDS90043
+title: "MD Discovery 3: Research Scholar"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+prerequisites: MEDS90004
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/meds90043
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

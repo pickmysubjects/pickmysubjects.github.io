@@ -1,0 +1,48 @@
+code: POPH90111
+title: Genetic Epidemiology
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - POPH90013
+        - POPH90014
+    - all:
+        - POPH90142
+        - POPH90143
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+topics:
+  - health
+  - biology
+  - statistics
+assessment:
+  - kind: test
+    weight: 10
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90111
+source_year: 2027
+verified_on: 2026-11-28
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
