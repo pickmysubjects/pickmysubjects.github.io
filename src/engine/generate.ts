@@ -146,11 +146,15 @@ function generateFrom(raw: GenerateInput): GenerateResult {
   const viaShort = buildPlan({ ...input, useShortTerms: true })
   if (shortfall(viaShort) === 0) return finishEarlier(input, viaShort, shortfall)
   // One semester more at a time, up to the usual ten, while required subjects are still left out
-  // (or a course rule still fails, for at most two extra): a student takes longer rather than
-  // drop part of the degree.
+  // (or a course rule still fails, for at most two full-time semesters' points more): a student
+  // takes longer rather than drop part of the degree.
   const base = semesters(result)
-  for (let terms = base + 1; terms <= Math.max(maxTerms(input), base + 2) && shortfall(result) > 0; terms++) {
-    if (terms > base + 2 && result.unplaced.length === 0) break
+  // "Two extra" is two full-time semesters' worth of points: a part-timer needs more semesters for
+  // the same points (B-DES at 37.5 a semester: a major's chains plus 50 breadth points need a third).
+  const course0Load = findCourse(input.data, input.course, input.courseYear)
+  const extraForRules = Math.ceil((2 * (course0Load?.standardLoad ?? FULL_LOAD)) / loadOf(input, course0Load))
+  for (let terms = base + 1; terms <= Math.max(maxTerms(input), base + extraForRules) && shortfall(result) > 0; terms++) {
+    if (terms > base + extraForRules && result.unplaced.length === 0) break
     const longer = buildPlan({ ...input, maxTerms: terms })
     if (shortfall(longer) >= shortfall(result)) continue
     const extra = terms - base

@@ -335,3 +335,13 @@ describe('generatePlan counts a done subject it has no data for', () => {
     expect(r.notes.filter((n) => n.key === 'chose')).toEqual([])
   })
 })
+
+describe('part-time plans get the same extra points as full-time ones for a course rule', () => {
+  it('a part-time B-DES double major with engineering chains still plans its breadth', () => {
+    const real = realData()
+    const year = Math.max(...real.courses.filter((c) => c.code === 'B-DES').map((c) => c.year))
+    const g = generatePlan({ data: real, profile: { results: [], skills: {}, interests: [], goal: 'challenge', workHours: 35 }, course: 'B-DES', courseYear: year, startYear: year, startPeriod: 'semester-1', major: 'des-architecture', major2: 'des-civil-engineering-systems', minors: [], load: 37.5 })
+    const fails = checkCourse(g.plan, real).statuses.filter((s) => s.status === 'fail').map((s) => s.ruleId)
+    expect(fails).toEqual([])
+  })
+})
