@@ -1,0 +1,47 @@
+code: ECON90027
+title: Public Economics
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - ECON40001
+    - ECON90002
+corequisites: none
+non_allowed:
+  - ECON40011
+skills:
+  - exams
+topics:
+  - economics
+  - politics
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: exam
+    weight: 70
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90027
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,44 @@
+# Master of Nursing Science, 2027 Handbook. Facts re-expressed in our own words.
+# One 200-point program for students starting in 2022 or later (no entry programs or credit listed):
+# 13 core subjects (187.5 points, needed for NMBA registered-nurse accreditation) and one elective.
+# Clinical placements sit inside the core subjects (NURS90154, NURS90155, NURS90157 run Year Long);
+# our subject data stores those as Semester 1 and 2 offerings, so the planner cannot show them as one
+# subject spread over the whole year, nor the fixed clinical blocks. Year order and points are right;
+# placement timing is not modelled.
+# Prerequisites the page spells out (NURS90154/NURS90155 before NURS90157, NURS90158, NURS90075;
+# NURS90153 before NURS90156) are left to the subjects' own data.
+code: MC-NURSC
+title: Master of Nursing Science
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcnursc
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-nursc/course-structure
+verified_on: 2026-11-30 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [NURS90066, HLTH90019, NURS90155, NURS90154, NURS90153, NURS90120, NURS90156]
+    year: 1
+    description: Year 1 core subjects (100 points)
+  - id: year2
+    kind: compulsory
+    subjects: [NURS90158, NURS90157, NURS90059, NURS90077, NURS90076, NURS90075]
+    year: 2
+    description: Year 2 core subjects (87.5 points)
+  - id: elective
+    kind: requirement
+    # Left out, marked "No longer available": NURS90117, NURS90079, POPH90260, PSYT90092.
+    # NURS90025 and NURS90141 are "Not available in 2027" but still listed, so they stay.
+    paths:
+      - - choose: { points: 12.5, from: [NURS90122, NURS90084, POPH90069, NURS90025, ISYS90069, POPH90308, POPH90257, NURS90142, NURS90141, NURS90121] }
+    description: One elective (12.5 points)

@@ -1,0 +1,22 @@
+code: SCWK90050
+title: Supervised Field Placement 2A
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-1
+prerequisites: SCWK90049
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+topics:
+  - society
+  - ethics
+pass_fail: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/scwk90050
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

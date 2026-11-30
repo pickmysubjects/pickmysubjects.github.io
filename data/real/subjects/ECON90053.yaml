@@ -1,0 +1,61 @@
+code: ECON90053
+title: Mathematics for Economists
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-COMFIN
+      note: Admission into the MC-COMFIN Master of Commerce (Finance)
+    - admission: MC-COMECO
+      note: Admission into the MC-COMECO Master of Commerce (Economics)
+    - any:
+        - ECON40001
+        - ECON90002
+corequisites: none
+non_allowed:
+  - ECON40017
+skills:
+  - maths
+  - exams
+topics:
+  - economics
+  - mathematics
+  - optimisation
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90053
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

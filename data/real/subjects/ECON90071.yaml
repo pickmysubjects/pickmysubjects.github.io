@@ -1,0 +1,42 @@
+code: ECON90071
+title: Economics Research Report Part 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - admission: MC-ECO
+      note: Admission into the MC-ECO Master of Economics
+    - points:
+        min: 100
+corequisites: none
+non_allowed:
+  - ECON90007
+skills:
+  - statistics
+  - writing
+  - presentation
+topics:
+  - economics
+assessment:
+  - kind: assignment
+    weight: 0
+  - kind: presentation
+    weight: 0
+  - kind: report
+    weight: 0
+    hurdle: true
+  - kind: presentation
+    weight: 0
+  - kind: report
+    weight: 0
+  - kind: report
+    weight: 100
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90071
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

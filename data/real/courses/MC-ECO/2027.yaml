@@ -1,0 +1,82 @@
+# Master of Economics, 2027 Handbook. Facts re-expressed in our own words.
+# One 200-point program (no entry programs); 100 points a year, Semester 1 starts only.
+# Honours or postgraduate economics graduates with a WAM of 75 may get up to 100 points of credit
+# for matching subjects (see entry_note); not tied to set subjects here, so no separate program.
+# Our reading of the econometrics and capstone rules, which the page states loosely:
+# - Year 1 has one econometrics subject (ECOM30002 or ECOM90013).
+# - Year 2 has one more econometrics subject plus the 25-point capstone. Option A (coursework,
+#   the default) is ECOM90013 with ECOM90008 or ECOM90011; Option B is the two-part Economics
+#   Research Report (WAM 80 in Year 1 and Program Director approval). We fold the Year 2
+#   econometrics subject and the capstone into one 37.5-point rule; with Option A it is the other
+#   listed econometrics subject. A student who already took ECOM90013 in Year 1 can't repeat it, so
+#   for them Option A as written does not fit: ask the Program Director (open question).
+# - Group A/B: one subject from each in Year 2 (two subjects, at least one per group).
+# - Eight electives in all (five in Year 1, three in Year 2), at most one at level 3. Level-9
+#   electives in Year 1 need the Program Director's permission, which a plan can't check.
+#   Honours exemption from the research report is not modelled.
+code: MC-ECO
+title: Master of Economics
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mceco
+entry_periods: [semester-1]
+# The entry page names these as prerequisite subjects (score 75), so they count as done.
+assumed_done: [ECON20001, ECON20002, ECOM20001, ECON20003]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-eco/course-structure
+verified_on: 2026-11-30 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: compulsory
+    subjects: [ECON40001, ECON40002]
+    year: 1
+    description: The two Year 1 core economics subjects
+  - id: econometrics-year1
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ECOM30002, ECOM90013] }
+          year: 1
+    description: One Year 1 econometrics subject
+  - id: groups
+    kind: requirement
+    # ECON90068, ECON90028, ECOM90012 and ECON90021 are "Not available in 2027" but still listed.
+    paths:
+      - - choose: { points: 12.5, from: [ECON90002, ECON90068, ECON90013, ECON90022, ECON90023, ECON90028] }
+          year: 2
+        - choose: { points: 12.5, from: [ECON90003, ECOM90012, ECON90011, ECON90021] }
+          year: 2
+    description: "Year 2: one Group A and one Group B economics subject"
+  - id: econometrics-capstone
+    kind: requirement
+    paths:
+      - - all: [ECOM90013, ECOM90008]
+          year: 2
+        - choose: { points: 12.5, from: [ECOM90005, ECOM90007, ECOM90010, ECOM90011] }
+          year: 2
+      - - all: [ECOM90013, ECOM90011]
+          year: 2
+        - choose: { points: 12.5, from: [ECOM90005, ECOM90007, ECOM90010] }
+          year: 2
+      - - all: [ECON90071, ECON90072]
+          year: 2
+        - choose: { points: 12.5, from: [ECOM90005, ECOM90007, ECOM90008, ECOM90010, ECOM90011, ECOM90013] }
+          year: 2
+    description: "Year 2 econometrics subject and capstone: Option A (ECOM90013 with ECOM90008 or ECOM90011) or Option B (research report)"
+  - id: electives
+    kind: requirement
+    # At most one level-3 elective, so each path is one mix. Subjects marked "Not available in
+    # 2027" stay listed.
+    paths:
+      - - choose: { points: 100, from: [ECOM90003, ECOM90004, ECOM90005, ECOM90006, ECOM90007, ECOM90008, ECOM90011, ECOM90014, ECOM90017, ECOM90020, ECOM90023, ECON90004, ECON90005, ECON90081, ECON90011, ECON90012, ECON90013, ECON90014, ECON90019, ECON90022, ECON90023, ECON90027, ECON90028, ECON90037, ECON90052, ECON90053, ECON90054, ECON90075, BUSA90473, BUSA90485, BUSA90525] }
+      - - choose: { points: 87.5, from: [ECOM90003, ECOM90004, ECOM90005, ECOM90006, ECOM90007, ECOM90008, ECOM90011, ECOM90014, ECOM90017, ECOM90020, ECOM90023, ECON90004, ECON90005, ECON90081, ECON90011, ECON90012, ECON90013, ECON90014, ECON90019, ECON90022, ECON90023, ECON90027, ECON90028, ECON90037, ECON90052, ECON90053, ECON90054, ECON90075, BUSA90473, BUSA90485, BUSA90525] }
+        - choose: { points: 12.5, from: [ECOM30003, ECOM30004, ECON30001, ECON30002, ECON30003, ECON30005, ECON30007, ECON30011, ECON30017, ECON30018, ECON30019, ECON30022, ECON30013, ECON30024] }
+    description: Eight electives (100 points), at most one at level 3

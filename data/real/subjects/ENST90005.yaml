@@ -1,0 +1,61 @@
+code: ENST90005
+title: Environmental Politics and Policy
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - any:
+        - admission: MC-ENV
+          note: "Admission into or selection of one of the following: MC-ENV Master of Environment 344AB Master of Public Policy and Management 706AA Master of Social Policy"
+        - admission: 344AB
+          note: "Admission into or selection of one of the following: MC-ENV Master of Environment 344AB Master of Public Policy and Management 706AA Master of Social Policy"
+        - admission: 706AA
+          note: "Admission into or selection of one of the following: MC-ENV Master of Environment 344AB Master of Public Policy and Management 706AA Master of Social Policy"
+    - permission: coordinator
+      note: Permission of the subject coordinator.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - teamwork
+topics:
+  - environment
+  - politics
+assessment:
+  - kind: presentation
+    weight: 10
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 3
+      to: 12
+      text: From Week 3 to Week 12
+  - kind: report
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      to: 11
+      text: From Week 8 to Week 11
+  - kind: report
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/enst90005
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

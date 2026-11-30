@@ -1,0 +1,34 @@
+code: HPSC90012
+title: Trust, Communication and Expertise
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - science-communication
+  - philosophy
+  - media
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 70
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hpsc90012
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

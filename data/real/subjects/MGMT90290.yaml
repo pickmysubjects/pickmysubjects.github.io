@@ -1,0 +1,42 @@
+code: MGMT90290
+title: Social Enterprise Incubator
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed:
+  - MULT90059
+skills:
+  - business
+  - presentation
+  - teamwork
+topics:
+  - entrepreneurship
+  - business
+  - society
+assessment:
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: presentation
+    weight: 60
+    group: true
+  - kind: report
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90290
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

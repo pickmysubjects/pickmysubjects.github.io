@@ -1,0 +1,45 @@
+code: TRAN90022
+title: Translation Industry Project
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  points:
+    min: 50
+corequisites: none
+non_allowed: []
+skills:
+  - languages
+  - writing
+  - presentation
+topics:
+  - languages
+  - management
+assessment:
+  - kind: report
+    weight: 20
+    hurdle: true
+    timing:
+      kind: week
+      from: 1
+      to: 6
+      text: From Week 1 to Week 6
+  - kind: presentation
+    weight: 20
+    hurdle: true
+    timing:
+      kind: week
+      from: 4
+      to: 10
+      text: From Week 4 to Week 10
+  - kind: project
+    weight: 60
+    hurdle: true
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/tran90022
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

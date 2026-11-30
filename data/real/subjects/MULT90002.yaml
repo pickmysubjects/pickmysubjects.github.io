@@ -1,0 +1,28 @@
+code: MULT90002
+title: Supervised Reading (Asia Institute)
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  manual: "Admission into one of the following: Bachelor of Arts (Degree with Honours) in Arabic Studies, Chinese Studies, Indonesian Studies, Islamic Studies or Japanese Studies. Graduate Certificate in Arts in Asian Studies Graduate Diploma in Arts in Islamic Studies Graduate Diploma in Arts (Advanced) Arabic Studies, Chinese Studies, Indonesian Studies, Islamic Studies or Japanese Studies. Master of Contemporary Chinese Studies Master of Translation and Interpreting"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+  - history
+assessment:
+  - kind: report
+    weight: 100
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mult90002
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

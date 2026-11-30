@@ -1,0 +1,60 @@
+code: ECON90003
+title: Macroeconomics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - admission: MC-ECO
+          note: Admission into the MC-ECO Master of Economics
+        - points:
+            min: 100
+    - admission: MC-COMECO
+      note: Admission into the MC-COMECO Master of Commerce (Economics)
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - exams
+topics:
+  - economics
+  - mathematics
+assessment:
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 8
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: assignment
+    weight: 7
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: test
+    weight: 25
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 55
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90003
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

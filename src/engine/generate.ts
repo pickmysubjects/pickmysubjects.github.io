@@ -136,8 +136,17 @@ function generateFrom(raw: GenerateInput): GenerateResult {
   // calls the total "unknown" for it.
   const listedOnly = !!findCourse(raw.data, raw.course, raw.courseYear)?.listedOnly
   const outsideCount = (r: GenerateResult) => (listedOnly ? r.plan.terms.flatMap((t) => t.subjects).filter((c) => input.data.subjects[c]?.categories[raw.course] === undefined).length : 0)
+  // Two planned (or done) subjects the Handbook doesn't allow together (ECON30020 with ECON90063,
+  // the prerequisite a retry brought in) make a plan worse than a failing rule: the student
+  // couldn't enrol at all, while an outside prerequisite (ECON40001) only costs a subject.
+  const barredPairs = (r: GenerateResult) => {
+    const codes = new Set([...r.plan.completed, ...r.plan.terms.flatMap((t) => t.subjects)])
+    let n = 0
+    for (const c of codes) for (const x of input.data.subjects[c]?.nonAllowed ?? []) if (codes.has(typeof x === 'string' ? x : (x as { code: string }).code)) n++
+    return n
+  }
   const shortfall = (r: GenerateResult) =>
-    r.unplaced.length * 100 + checkCourse(r.plan, input.data).statuses.filter((st) => st.status === 'fail').length + outsideCount(r)
+    r.unplaced.length * 100 + checkCourse(r.plan, input.data).statuses.filter((st) => st.status === 'fail').length + outsideCount(r) + barredPairs(r) * 10
   let result = buildPlan(input)
   if (input.maxTerms !== undefined) return result
   if (shortfall(result) === 0) return finishEarlier(input, result, shortfall)
@@ -225,6 +234,17 @@ function generateFrom(raw: GenerateInput): GenerateResult {
       const other = buildPlan({ ...input, avoid: [...(input.avoid ?? []), c] })
       if (shortfall(other) === 0 && semesters(other) <= base) return finishEarlier(input, other, shortfall)
       withRoom([c])
+    }
+    // Two at once, when no single one does it: the first Semester 1 that has to reach a capstone's
+    // 100 points can need one option out of it (ECOM90020 for ECON90075) and another whose
+    // prerequisite then has no room (ECOM90017 resting on ECON90063).
+    const list = [...chosen]
+    for (let i = 0; i < list.length; i++) {
+      for (let j = i + 1; j < list.length; j++) {
+        const other = buildPlan({ ...input, avoid: [...(input.avoid ?? []), list[i]!, list[j]!] })
+        if (shortfall(other) === 0 && semesters(other) <= base) return finishEarlier(input, other, shortfall)
+        withRoom([list[i]!, list[j]!])
+      }
     }
     if (best !== result) {
       const extra = semesters(best) - base
@@ -1173,10 +1193,14 @@ function resolvePrereqs(expr: ReqExpr, done: Set<string>, required: Set<string>,
     // non-allowed with one of those clashes as surely as with a required subject (ABPL10004
     // against the ARCH10004 a landscape subject needs).
     const coming = new Set([...required, ...[...required].flatMap((r) => certainNeeds(data.subjects[r]?.prerequisites))])
+    // A listed-only course (most coursework master's) counts only subjects its rules list: an option
+    // outside those lists is taken only when no listed one can be met (ECON90063 over ECON40001).
+    const listedOnly = !!data.courses.find((c) => c.code === course)?.listedOnly
+    const outside = (c: string) => (listedOnly && !required.has(c) && data.subjects[c]?.categories[course] === undefined ? 500 : 0)
     const cost = (o: string[]) =>
       o.reduce(
         (sum, c) =>
-          sum + (closedTo(c, course, data, held) ? 10_000 : required.has(c) ? 0 : clashes(c, done, coming, data) ? 10_000 : !data.subjects[c] || needsMissing(c, data) ? 100 : data.subjects[c]!.campus ? 40 : noCredit(data.subjects[c]!, course, data) ? 30 : semesterless(data.subjects[c]!) ? 20 : 1),
+          sum + outside(c) + (closedTo(c, course, data, held) ? 10_000 : required.has(c) ? 0 : clashes(c, done, coming, data) ? 10_000 : !data.subjects[c] || needsMissing(c, data) ? 100 : data.subjects[c]!.campus ? 40 : noCredit(data.subjects[c]!, course, data) ? 30 : semesterless(data.subjects[c]!) ? 20 : 1),
         0,
       )
     let best: string[] | null = null

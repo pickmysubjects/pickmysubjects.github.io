@@ -1,0 +1,47 @@
+# Master of Translation and Interpreting, 200-point entry program, 2027 Handbook. The Handbook
+# runs MC-TRANINT as two entry programs (200/150 points, by prior study); each is kept as its own
+# course here. Facts re-expressed in our own words. English and Chinese only.
+# Capstone: Stream 1 (two of TRAN90021/TRAN90022/TRAN90027, or the 25-point TRAN90010 internship)
+# or Stream 2 (the two-part thesis, 37.5 points, by application to the coordinator). The Handbook
+# says capstones go in the final hundred points: an order, not a set year (part-time is longer), so
+# it is not pinned. Our reading of the points: a 25-point capstone adds one elective (counted in the
+# capstone rule) so every way totals 200. The Handbook's upper bound of 62.5 capstone points
+# names no option of that size, so none is offered here.
+# External subjects (outside the list, with permission) are not offered.
+code: MC-TRANINT-200
+title: Master of Translation and Interpreting (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mctranint200
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-tranint-entry-1
+verified_on: 2026-11-30 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [TRAN90001, TRAN90006, TRAN90007, TRAN90008, TRAN90009, TRAN90011]
+    description: The 6 compulsory subjects (75 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [TRAN90021, TRAN90022, TRAN90027] }
+        - choose: { points: 12.5, from: [ASIA90008, ASIA90014, ESLA90001, INTS90007, LING90002, LING90016, LING90021, LING90026, MECM90044, MULT90002, PUBL90006, TRAN90003, TRAN90020, TRAN90023, TRAN90024, TRAN90025, TRAN90026] }
+      - - all: [TRAN90010]
+        - choose: { points: 12.5, from: [ASIA90008, ASIA90014, ESLA90001, INTS90007, LING90002, LING90016, LING90021, LING90026, MECM90044, MULT90002, PUBL90006, TRAN90003, TRAN90020, TRAN90023, TRAN90024, TRAN90025, TRAN90026] }
+      - - all: [TRAN90012, TRAN90013]
+    description: "Capstone: two Stream 1 subjects or the internship (plus one elective), or the two-part thesis"
+  - id: electives
+    kind: requirement
+    # ASIA90014 and LING90021 are "Not available in 2027" but still listed, so they stay.
+    paths:
+      - - choose: { points: 87.5, from: [ASIA90008, ASIA90014, ESLA90001, INTS90007, LING90002, LING90016, LING90021, LING90026, MECM90044, MULT90002, PUBL90006, TRAN90003, TRAN90020, TRAN90023, TRAN90024, TRAN90025, TRAN90026] }
+    description: 87.5 points of electives

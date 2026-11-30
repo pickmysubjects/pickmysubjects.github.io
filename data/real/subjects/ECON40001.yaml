@@ -1,0 +1,54 @@
+code: ECON40001
+title: Advanced Microeconomics
+level: 4
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - any:
+        - admission: GD-ECO
+          note: "Admission into or selection of one of the following: BH-COM Bachelor of Commerce (Degree with Honours) GD-ECO Graduate Diploma in Economics MC-ECO Master of Economics Economics specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours)"
+        - admission: MC-ECO
+          note: "Admission into or selection of one of the following: BH-COM Bachelor of Commerce (Degree with Honours) GD-ECO Graduate Diploma in Economics MC-ECO Master of Economics Economics specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours)"
+    - ECON30010
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - exams
+topics:
+  - economics
+  - mathematics
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: exam
+    weight: 60
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ40001
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

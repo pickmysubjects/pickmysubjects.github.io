@@ -1,0 +1,36 @@
+code: NURS90157
+title: Transition to Nursing Practice
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: NURS90154
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - teamwork
+  - exams
+topics:
+  - health
+assessment:
+  - kind: quiz
+    weight: 10
+    group: true
+  - kind: exam
+    weight: 20
+  - kind: assignment
+    weight: 10
+  - kind: test
+    weight: 10
+  - kind: assignment
+    weight: 50
+    hurdle: true
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90157
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,33 @@
+code: NURS90025
+title: Child and Family Health
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+  - society
+assessment:
+  - kind: report
+    weight: 70
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90025
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

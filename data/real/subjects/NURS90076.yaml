@@ -1,0 +1,56 @@
+code: NURS90076
+title: Applied Pathophysiology
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites:
+  any:
+    - any:
+        - any:
+            - admission: GD-MHNP
+              note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
+            - admission: 244CW
+              note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
+            - admission: MC-ANP
+              note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
+        - manual: Any of the Graduate Certificate in Nursing Practice courses
+    - all:
+        - admission: MC-NURSC
+          note: Admission into the MC-NURSC Master of Nursing Science
+        - all:
+            - NURS90153
+            - NURS90156
+            - NURS90154
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - health
+  - biology
+assessment:
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: exam
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90076
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

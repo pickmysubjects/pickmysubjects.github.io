@@ -1,0 +1,44 @@
+code: NURS90142
+title: Alcohol, Other Drugs and Recovery
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+  - psychology
+  - society
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      to: 9
+      text: From Week 4 to Week 9
+  - kind: assignment
+    weight: 40
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90142
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

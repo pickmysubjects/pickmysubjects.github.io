@@ -1,0 +1,59 @@
+code: ECON90013
+title: Labour Economics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - ECON40001
+        - ECON90002
+    - any:
+        - ECOM40006
+        - ECOM90013
+corequisites: none
+non_allowed:
+  - ECON40008
+skills:
+  - statistics
+  - presentation
+  - teamwork
+  - exams
+topics:
+  - economics
+assessment:
+  - kind: report
+    weight: 10
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: presentation
+    weight: 5
+    timing:
+      kind: week
+      from: 3
+      to: 11
+      text: From Week 3 to Week 11
+  - kind: assignment
+    weight: 15
+    group: true
+    timing:
+      kind: week
+      from: 5
+      to: 11
+      text: From Week 5 to Week 11
+  - kind: exam
+    weight: 70
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 14
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90013
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

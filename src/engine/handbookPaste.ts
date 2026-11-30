@@ -74,6 +74,13 @@ export function parseHandbookPaste(text: string): PasteResult {
   // "Concurrent prerequisites" (or a note that subjects "can also be taken concurrently") may be
   // taken in the same semester: that's what a corequisite means here.
   const split = pre ? splitConcurrent(pre) : undefined
+  // A corequisite section that only sets an order ("should be completed in the following order:
+  // SCWK90048 (May) and SCWK90049 (June)") names the next subject, which already needs this one
+  // first: not a corequisite. Kept as a warning so the order is still read by hand.
+  if (sections.co?.some((l) => /in the following order|in sequential offerings/i.test(l))) {
+    warnings.push('Corequisites only set an order of placements; recorded as none.')
+    sections.co = ['None']
+  }
   const coLines = [...(sections.co ?? []).filter((l) => !(split?.concurrent.length && /^none\.?$/i.test(l))), ...(split?.concurrent ?? [])]
   const degrees = sections.pre ? perDegree(latestRuleOnly(sections.pre, [], handbookYear(text)), warnings) : null
   const result: PasteResult = {
@@ -83,7 +90,7 @@ export function parseHandbookPaste(text: string): PasteResult {
     // A subject not running that year has no Availability row; its "Dates & times" says so instead.
     offerings: sections.avail ? parseAvailability(sections.avail.join('\n'), text) : /^Dates & times\s*\n\s*Not available in \d{4}\s*$/im.test(text) ? [] : 'unknown',
     assessment: sections.assess ? parseAssessment(sections.assess, warnings) : 'unknown',
-    weeklyContactHours: parseContactHours(text),
+    weeklyContactHours: classHours(parseContactHours(text), warnings),
     ...(/marked on a pass\s*\/\s*fail basis|pass\s*\/\s*fail grade/i.test(text) ? { passFail: true } : {}),
     ...parseHeader(text),
     warnings,
@@ -647,6 +654,17 @@ export function parseHeader(text: string): Pick<PasteResult, 'code' | 'title' | 
  * "3 x one hour lectures per week, 1 x one hour practice class per week" or
  * "36 one-hour lectures (three per week); 12 one-hour practice classes".
  */
+/**
+ * More than 40 hours a week isn't class time: it's a placement's hours (Social Work field
+ * education, 250 hours in a study period). Left out, with a warning, rather than a number the
+ * stress check would read as forty-odd hours of classes.
+ */
+function classHours(hours: number | undefined, warnings: string[]): number | undefined {
+  if (hours === undefined || hours <= 40) return hours
+  warnings.push(`Contact hours work out at ${hours} a week: placement hours, not classes; left out.`)
+  return undefined
+}
+
 export function parseContactHours(text: string): number | undefined {
   // One line per teaching period: a semester's, not a summer or winter intensive's (MAST10007
   // runs twice as many classes a week in January). The period's dates follow its contact hours.

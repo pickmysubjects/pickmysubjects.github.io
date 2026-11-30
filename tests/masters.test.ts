@@ -233,3 +233,21 @@ describe('a new student starts in the chosen semester', () => {
     }
   }, 300000)
 })
+
+// A listed-only master's counts only the subjects its rules list: where a prerequisite has an
+// option inside the course and one outside it (ECOM90017: ECON90063 or ECON40001), the plan takes
+// the listed one.
+describe('a listed-only course resolves prerequisites inside its lists', () => {
+  it('MC-APPECON plans no subject outside the course', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const data = realData()
+    for (const startPeriod of ['semester-1', 'semester-2'] as const) {
+      for (const load of [50, 25]) {
+        const r = generatePlan({ data, profile: { results: [], skills: {}, interests: [], goal: 'balanced' } as never, course: 'MC-APPECON', courseYear: 2027, startYear: 2027, startPeriod, load } as never)
+        const codes = r.plan.terms.flatMap((t) => t.subjects)
+        expect(codes.filter((c) => data.subjects[c]?.categories['MC-APPECON'] === undefined), `${startPeriod} ${load}`).toEqual([])
+        expect(r.unplaced.map((u) => u.code), `${startPeriod} ${load}`).toEqual([])
+      }
+    }
+  }, 300000)
+})

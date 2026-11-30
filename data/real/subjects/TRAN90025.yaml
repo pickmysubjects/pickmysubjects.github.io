@@ -1,0 +1,36 @@
+code: TRAN90025
+title: Consecutive Interpreting
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: MC-TRANINT
+  note: Admission into the MC-TRANINT Master of Translation and Interpreting
+corequisites: none
+non_allowed: []
+skills:
+  - languages
+topics:
+  - languages
+  - law
+  - health
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 3
+      to: 11
+      text: From Week 3 to Week 11
+  - kind: assignment
+    weight: 20
+  - kind: report
+    weight: 40
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/tran90025
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,24 @@
+code: ECON90054
+title: Special Reading Topics in Economics 2
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - all:
+        - ECON90002
+        - ECON90003
+    - permission: coordinator
+      note: Approval of the Department of Economics Postgraduate Program Director.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - economics
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90054
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

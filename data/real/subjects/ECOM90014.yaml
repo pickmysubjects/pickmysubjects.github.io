@@ -1,0 +1,46 @@
+code: ECOM90014
+title: Advanced Econometric Techniques 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-COMECO
+      note: Admission into the MC-COMECO Master of Commerce (Economics)
+    - ECOM90005
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - statistics
+  - exams
+topics:
+  - economics
+  - statistics
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      to: 6
+      text: From Week 4 to Week 6
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ecom90014
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

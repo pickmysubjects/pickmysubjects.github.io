@@ -1,0 +1,46 @@
+code: ECON90002
+title: Microeconomics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - ECON40001
+    - admission: MC-COMECO
+      note: Admission into the MC-COMECO Master of Commerce (Economics)
+    - admission: MC-COMFIN
+      note: Admission into the MC-COMFIN Master of Commerce (Finance)
+    - admission: MC-COMDRFS
+      note: Admission into the MC-COMDRFS Master of Commerce (Decision, Risk and Financial Sciences)
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - exams
+topics:
+  - economics
+  - mathematics
+assessment:
+  - kind: test
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 14
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90002
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

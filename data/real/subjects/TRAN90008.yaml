@@ -1,0 +1,47 @@
+code: TRAN90008
+title: Translating in a Chinese Context
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - any:
+        - admission: MC-TRANINT
+          note: "Admission into or selection of one of the following: MC-TRANINT Master of Translation and Interpreting MC-CCS Master of Contemporary Chinese Studies"
+        - admission: MC-CCS
+          note: "Admission into or selection of one of the following: MC-TRANINT Master of Translation and Interpreting MC-CCS Master of Contemporary Chinese Studies"
+    - permission: coordinator
+      note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - languages
+  - writing
+  - presentation
+topics:
+  - languages
+assessment:
+  - kind: assignment
+    weight: 40
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: project
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/tran90008
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

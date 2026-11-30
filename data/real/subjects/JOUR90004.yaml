@@ -1,0 +1,46 @@
+code: JOUR90004
+title: New Media Storytelling
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-JOURN
+      note: Admission into the MC-JOURN Master of Journalism, MC-INTJOUR Master of International Journalism, MC-GMCOM Master of Global Media Communication, GDA-JOURN Graduate Diploma in Journalism (Advanced)
+    - permission: coordinator
+      note: Program Coordinator approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+  - teamwork
+topics:
+  - media
+  - entrepreneurship
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: project
+    weight: 30
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: project
+    weight: 50
+    group: true
+weekly_contact_hours: 2
+breadth_for: []
+recommended:
+  - JOUR90001
+handbook: https://handbook.unimelb.edu.au/2027/subjects/jour90004
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

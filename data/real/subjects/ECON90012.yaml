@@ -1,0 +1,33 @@
+code: ECON90012
+title: Microeconomics II
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-COMECO
+      note: Admission into the MC-COMECO Master of Commerce (Economics)
+    - ECON90002
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - exams
+topics:
+  - economics
+assessment:
+  - kind: assignment
+    weight: 30
+  - kind: exam
+    weight: 70
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90012
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

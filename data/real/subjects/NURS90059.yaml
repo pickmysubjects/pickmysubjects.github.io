@@ -1,0 +1,44 @@
+code: NURS90059
+title: Nursing Research
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - NURS90120
+    - any:
+        - admission: MC-ANP
+          note: "Admission into or selection of one of the following: MC-ANP Master of Advanced Nursing Practice MC-ADVNPPH Master of Advanced Nursing Practice/Master of Public Health"
+        - admission: MC-ADVNPPH
+          note: "Admission into or selection of one of the following: MC-ANP Master of Advanced Nursing Practice MC-ADVNPPH Master of Advanced Nursing Practice/Master of Public Health"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 45
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90059
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

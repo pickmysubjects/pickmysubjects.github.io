@@ -1,0 +1,43 @@
+code: JOUR90008
+title: Video Journalism
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: unknown
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - media
+  - film-and-screen
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 12
+      text: From Week 1 to Week 12
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: project
+    weight: 40
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/jour90008
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,60 @@
+code: ARTS90032
+title: Research Principles & Practices Graduate
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites:
+  any:
+    - ACUR90009
+    - CWRI90015
+    - JOUR90015
+    - MECM90029
+    - MECM90032
+    - PUBL90022
+non_allowed:
+  - ARTS40001
+  - MULT50001
+skills:
+  - writing
+  - presentation
+topics:
+  - media
+  - society
+assessment:
+  - kind: test
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/arts90032
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

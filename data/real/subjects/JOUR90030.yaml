@@ -1,0 +1,41 @@
+code: JOUR90030
+title: Advanced Video - Studio Production
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: JOUR90008
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - media
+  - film-and-screen
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 6
+      to: 9
+      text: From Week 6 to Week 9
+  - kind: assignment
+    weight: 25
+  - kind: participation
+    weight: 40
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/jour90030
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

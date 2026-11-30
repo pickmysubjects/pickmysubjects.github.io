@@ -1,0 +1,31 @@
+code: PUBL90003
+title: The Contemporary Publishing Industry
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - any:
+        - admission: MC-PUBCOM
+          note: "Admission into or selection of one of the following: MC-PUBCOM Master of Publishing and Communications GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced) GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced) D01LF Master of Creative Writing, Publishing and Editing MC-JOURN Master of Journalism MC-INTJOUR Master of International Journalism"
+        - admission: MC-JOURN
+          note: "Admission into or selection of one of the following: MC-PUBCOM Master of Publishing and Communications GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced) GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced) D01LF Master of Creative Writing, Publishing and Editing MC-JOURN Master of Journalism MC-INTJOUR Master of International Journalism"
+        - admission: MC-INTJOUR
+          note: "Admission into or selection of one of the following: MC-PUBCOM Master of Publishing and Communications GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced) GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced) D01LF Master of Creative Writing, Publishing and Editing MC-JOURN Master of Journalism MC-INTJOUR Master of International Journalism"
+    - permission: coordinator
+      note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - media
+  - business
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/publ90003
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

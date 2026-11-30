@@ -1,0 +1,46 @@
+# Master of International Journalism, 100-point entry program, 2027 Handbook. The Handbook runs
+# MC-INTJOUR as three entry programs (200/150/100 points, by prior study); each is kept as its own
+# course here. Facts re-expressed in our own words.
+# Entry with 100 points of credit (see entry_note); not tied to set subjects, so nothing is assumed done.
+# This program's elective list is Media/Journalism only.
+# JOUR90020 is strongly advised in the first semester (it is a prerequisite for JOUR90005,
+# JOUR90008, JOUR90013, JOUR90023); advice, so not pinned. The thesis and the Journalism Project
+# each run over two consecutive semesters. Subjects marked "Not available in 2027" stay listed.
+code: MC-INTJOUR-100
+title: Master of International Journalism (100-point program)
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcintjour100
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-intjour-entry-3
+verified_on: 2026-11-30 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [JOUR90020, JOUR90006]
+    description: The two compulsory subjects (37.5 points)
+  - id: capstone
+    kind: requirement
+    # Thesis (50 points), or the internship or Journalism Project (25 points) plus 25 points of core
+    # elective or elective subjects, counted here so every way totals 100.
+    paths:
+      - - all: [ARTS90032, JOUR90015, JOUR90016]
+      - - all: [JOUR90031]
+        - choose: { points: 25, from: [JOUR90021, JOUR90023, JOUR90022, JOUR90004, JOUR90005, JOUR90008, JOUR90013, JOUR90011, JOUR90024, JOUR90027, JOUR90028, JOUR90030, PUBL90003, PUBL90006, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90027] }
+      - - all: [JOUR90025, JOUR90026]
+        - choose: { points: 25, from: [JOUR90021, JOUR90023, JOUR90022, JOUR90004, JOUR90005, JOUR90008, JOUR90013, JOUR90011, JOUR90024, JOUR90027, JOUR90028, JOUR90030, PUBL90003, PUBL90006, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90027] }
+    description: "Capstone: minor thesis, internship or Journalism Project"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [JOUR90021, JOUR90023, JOUR90022, JOUR90004, JOUR90005, JOUR90008, JOUR90013, JOUR90011, JOUR90024, JOUR90027, JOUR90028, JOUR90030, PUBL90003, PUBL90006, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90027] }
+    description: 12.5 points of core elective or elective subjects

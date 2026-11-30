@@ -1,0 +1,36 @@
+code: JOUR90031
+title: Journalism Internship
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-JOURN
+      note: "Students must meet all of the following: Admission into or selection of one of the following: MC-JOURN Master of Journalism MC-INTJOUR Master of International Journalism • This subject should be completed during the second half of the course • A grade point average over 70 in the subjects completed as part of current Masters. Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: LINK Applications will be reviewed in three rounds: • Round 1 (Summer and Semester 1 availability): closing 31 October • Round 2 (Semester 1 availability): closing 31 January • Round 3 (Semester 2 availability): closing 31 May Students will receive outcomes within two weeks of the closing date for the relevant round. For further information including FAQS on the Application and Selection Process see: LINK"
+    - admission: MC-INTJOUR
+      note: "Students must meet all of the following: Admission into or selection of one of the following: MC-JOURN Master of Journalism MC-INTJOUR Master of International Journalism • This subject should be completed during the second half of the course • A grade point average over 70 in the subjects completed as part of current Masters. Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: LINK Applications will be reviewed in three rounds: • Round 1 (Summer and Semester 1 availability): closing 31 October • Round 2 (Semester 1 availability): closing 31 January • Round 3 (Semester 2 availability): closing 31 May Students will receive outcomes within two weeks of the closing date for the relevant round. For further information including FAQS on the Application and Selection Process see: LINK"
+corequisites: none
+non_allowed:
+  - JOUR90003
+skills:
+  - writing
+topics:
+  - media
+assessment:
+  - kind: project
+    weight: 25
+  - kind: presentation
+    weight: 50
+  - kind: report
+    weight: 25
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/jour90031
+source_year: 2027
+verified_on: 2026-11-30
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
