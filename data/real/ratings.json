@@ -1,1 +1,21 @@
-{}
+{
+  "MAST10006": {
+    "reviews": 4,
+    "difficulty": 3,
+    "workload": null,
+    "grading": null,
+    "hoursMedian": null,
+    "recommendRate": null,
+    "skills": [],
+    "examDifficulty": null,
+    "usefulness": null,
+    "interest": null,
+    "teaching": null,
+    "overall": null,
+    "overallCount": 1,
+    "tags": {
+      "clear-lectures": 1,
+      "maths-heavy": 1
+    }
+  }
+}
