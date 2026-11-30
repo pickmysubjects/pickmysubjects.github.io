@@ -479,7 +479,7 @@ export function recommend(raw: Dataset, given: Profile, opts: RecommendOptions =
   const capCourse = goal && opts.course ? findCourse(raw, opts.course, opts.programme?.courseYear ?? opts.year ?? thisYear()) : undefined
   const takenList = [...taken]
 
-  const creditCourses = new Set(Object.values(data.subjects).flatMap((x) => Object.keys(x.categories)))
+  const creditCourses = creditCoursesOf(data)
   const ratingMean = siteRatingMean(data)
 
   // Prerequisites are checked against what's done and planned (the plan builder narrows it to
@@ -1134,8 +1134,24 @@ function usefulLater(code: string, dependents: Map<string, string[]>, data: Data
   }).length
 }
 
-/** code -> subjects whose prerequisites mention it. */
+/** Courses whose subjects carry categories, once per dataset view (read-only). */
+const creditCoursesCache = new WeakMap<Dataset, Set<string>>()
+function creditCoursesOf(data: Dataset): Set<string> {
+  let out = creditCoursesCache.get(data)
+  if (!out) creditCoursesCache.set(data, (out = new Set(Object.values(data.subjects).flatMap((x) => Object.keys(x.categories)))))
+  return out
+}
+
+/** code -> subjects whose prerequisites mention it. Read-only; built once per dataset view and course. */
+const dependentsCache = new WeakMap<Dataset, Map<string | undefined, Map<string, string[]>>>()
 function buildDependents(data: Dataset, course?: string): Map<string, string[]> {
+  let byCourse = dependentsCache.get(data)
+  if (!byCourse) dependentsCache.set(data, (byCourse = new Map()))
+  let out = byCourse.get(course)
+  if (!out) byCourse.set(course, (out = dependentsOf(data, course)))
+  return out
+}
+function dependentsOf(data: Dataset, course?: string): Map<string, string[]> {
   const map = new Map<string, string[]>()
   // In a course whose subjects are categorised, one with no category there gives no credit, so
   // it isn't somewhere this student's subjects lead (FNCE30014 for a science student).
@@ -1167,8 +1183,14 @@ function runsSoon(s: Subject, year: number): boolean {
   return false
 }
 
-/** Average ease (0–1) over all rated subjects; 0.5 until enough are rated. */
+/** Average ease (0–1) over all rated subjects; 0.5 until enough are rated. Once per dataset view. */
+const ratingMeanCache = new WeakMap<Dataset, number>()
 function siteRatingMean(data: Dataset): number {
+  let out = ratingMeanCache.get(data)
+  if (out === undefined) ratingMeanCache.set(data, (out = ratingMeanOf(data)))
+  return out
+}
+function ratingMeanOf(data: Dataset): number {
   const vals: number[] = []
   for (const s of Object.values(data.subjects)) {
     const g = s.signals

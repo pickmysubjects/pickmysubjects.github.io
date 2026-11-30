@@ -215,7 +215,11 @@ function evaluatePoints(
   const areas = req.areas ?? (req.area !== undefined ? [req.area] : undefined)
   let total = 0
   let unknownCompleted = false
-  for (const code of ctx.completed) {
+  // A named list checked against a large completed set (every subject, when asking whether a
+  // condition can ever be met) is walked from the list's side: same members, far fewer lookups.
+  // Points are multiples of 1/8, so the sum is exact in any order.
+  const pool = req.from && req.from.length < ctx.completed.size ? [...new Set(req.from)].filter((c) => ctx.completed.has(c)) : ctx.completed
+  for (const code of pool) {
     if (req.from && !req.from.includes(code)) continue
     const s = ctx.subjects[code]
     if (!s) {
@@ -354,8 +358,16 @@ function joinParts(parts: ReqExpr[], sep: string): string {
 }
 
 /** Every subject code referenced anywhere in an expression. */
+// Asked over and over for the same (read-only) expressions while planning: walked once each.
+// Callers get their own copy, so changing the returned list never touches the cache.
+const referencedCache = new WeakMap<object, string[]>()
 export function referencedSubjects(field: ReqField): string[] {
   if (field === 'none' || field === 'unknown') return []
+  let hit = referencedCache.get(field)
+  if (!hit) referencedCache.set(field, (hit = walkReferenced(field)))
+  return hit.slice()
+}
+function walkReferenced(field: ReqExpr): string[] {
   const out: string[] = []
   const walk = (e: ReqExpr): void => {
     if ('subject' in e) out.push(e.subject)

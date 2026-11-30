@@ -21,23 +21,26 @@ const PATHWAY_DEPTH = 3
  */
 export function subjectRoles(data: Dataset, code: string, course: string): SubjectRole[] {
   const out: SubjectRole[] = []
-  const blocked = blockedWithout(data, code, course)
-  for (const { c, core, options, all } of componentSets(data, course)) {
-    const base = { component: c.id, title: c.title, kind: c.kind }
-    if (core.has(code)) out.push({ ...base, role: 'core' })
-    else if (options.has(code)) out.push({ ...base, role: 'option' })
-    else {
-      // Prefer leading to a compulsory subject over an option.
-      const needed = all.filter((x) => blocked.has(x)).sort()
-      const via = needed.find((x) => core.has(x)) ?? needed[0]
-      if (via) out.push({ ...base, role: 'pathway', via })
-      else {
-        const route = leadsTo(data, code, [...core]) ?? leadsTo(data, code, [...options])
-        if (route) out.push({ ...base, role: 'route', via: route })
-      }
-    }
+  for (const sets of componentSets(data, course)) {
+    const role = roleIn(data, code, course, sets)
+    if (role) out.push(role)
   }
   return out
+}
+
+/** The subject's role in one component (as subjectRoles gives it), if any. */
+function roleIn(data: Dataset, code: string, course: string, { c, core, options, all }: ComponentSets): SubjectRole | undefined {
+  const base = { component: c.id, title: c.title, kind: c.kind }
+  if (core.has(code)) return { ...base, role: 'core' }
+  if (options.has(code)) return { ...base, role: 'option' }
+  const blocked = blockedWithout(data, code, course)
+  // Prefer leading to a compulsory subject over an option.
+  const needed = all.filter((x) => blocked.has(x)).sort()
+  const via = needed.find((x) => core.has(x)) ?? needed[0]
+  if (via) return { ...base, role: 'pathway', via }
+  const route = leadsTo(data, code, [...core]) ?? leadsTo(data, code, [...options])
+  if (route) return { ...base, role: 'route', via: route }
+  return undefined
 }
 
 type ComponentSets = { c: Dataset['components'][number]; core: Set<string>; options: Set<string>; all: string[] }
@@ -203,11 +206,15 @@ function overviewOf(data: Dataset, id: string, course: string): MajorOverview | 
   const routes: MajorOverview['routes'] = []
   // Cheap test first: only subjects some listed subject's prerequisites reach (within the pathway
   // depth) are worth the full check; gathered once instead of asking per subject.
+  const mine = componentSets(data, course).filter((x) => x.c.id === id)
   const reach = new Set<string>()
   for (const target of listed) for (const code of ancestors(data, target).keys()) reach.add(code)
   for (const s of Object.values(data.subjects)) {
     if (listed.has(s.code) || !reach.has(s.code)) continue
-    const role = subjectRoles(data, s.code, course).find((r) => r.component === id)
+    // Only this component's role: the same as subjectRoles(...).find for it, without working out
+    // every other major's (the stress check reads every Science major's overview).
+    let role: SubjectRole | undefined
+    for (const sets of mine) if ((role = roleIn(data, s.code, course, sets))) break
     if (role?.role === 'pathway' && role.via) pathway.push({ code: s.code, via: role.via })
     else if (role?.role === 'route' && role.via) routes.push({ code: s.code, via: role.via })
   }

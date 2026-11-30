@@ -1083,8 +1083,19 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
     // Each subject an option brings in first takes an elective's place (and, in a full plan, can
     // push a cap over): it has to fit clearly better than an option that needs nothing more.
     const fit = (c: string) => (score.get(c) ?? -1) - EXTRA_SUBJECT_COST * adds(c)
+    // Each key is pure while sorting (done and required stay put), so it is worked out once per
+    // option rather than on every comparison: the comparator asked again for the same options.
+    const once = (f: (c: string) => number) => {
+      const seen = new Map<string, number>()
+      return (c: string) => {
+        let v = seen.get(c)
+        if (v === undefined) seen.set(c, (v = f(c)))
+        return v
+      }
+    }
+    const [barredK, offK, byHandK, extraK, fitK] = [once(barred), once(off), once(byHand), once(extra), once(fit)]
     const order = [...req.choose.from].sort(
-      (a, b) => barred(a) - barred(b) || off(a) - off(b) || Number(contested.has(a)) - Number(contested.has(b)) || byHand(a) - byHand(b) || Number(named.has(b)) - Number(named.has(a)) || extra(a) - extra(b) || fit(b) - fit(a) || busy(a) - busy(b),
+      (a, b) => barredK(a) - barredK(b) || offK(a) - offK(b) || Number(contested.has(a)) - Number(contested.has(b)) || byHandK(a) - byHandK(b) || Number(named.has(b)) - Number(named.has(a)) || extraK(a) - extraK(b) || fitK(b) - fitK(a) || busy(a) - busy(b),
     )
     // Options within the course's caps first (B-ARTS: 125 points from one discipline, the record
     // included); only when none is left does an option over a cap fill the choice.
@@ -1413,7 +1424,13 @@ function pickForPoints(
   }, 0)
   const runs = (s: Subject) => (s.offerings === 'unknown' ? 0 : Math.max(0, ...Object.values(s.offerings).map((p) => p.length)))
   // Lowest level first, so the requirement can be met early.
-  const candidates = Object.values(data.subjects)
+  // A named list (often dozens of codes) is looked up directly rather than scanned for across
+  // every subject; the sort below is a total order (codes are unique), so the result is the same.
+  const pool =
+    req.from !== undefined
+      ? [...new Set(req.from)].flatMap((c) => (Object.hasOwn(data.subjects, c) ? [data.subjects[c]!] : []))
+      : [...new Set(areas)].flatMap((a) => subjectsByArea(data).get(a) ?? [])
+  const candidates = pool
     .filter(
       (s) =>
         fits(s) &&
@@ -1490,6 +1507,18 @@ function pickForPoints(
   return picks
 }
 
+/** Subjects by area, per dataset (worked out once; read-only). */
+const byAreaCache = new WeakMap<Dataset, Map<string, Subject[]>>()
+function subjectsByArea(data: Dataset): Map<string, Subject[]> {
+  let out = byAreaCache.get(data)
+  if (!out) {
+    out = new Map()
+    for (const s of Object.values(data.subjects)) out.set(s.area, [...(out.get(s.area) ?? []), s])
+    byAreaCache.set(data, out)
+  }
+  return out
+}
+
 /** Courses whose subjects carry categories, per dataset (worked out once). */
 const categorisedCache = new WeakMap<Dataset, Set<string>>()
 /** In a course whose subjects are categorised, one with no category there counts for nothing. */
@@ -1501,13 +1530,28 @@ function noCredit(s: Subject, course: string, data: Dataset): boolean {
 
 /** False only when we know the subject doesn't run in any of the next few years. */
 /** Whether some set of subjects that run (or whose timetable we don't know) meets its prerequisites. */
+// Asked for many subjects on every pass: the running subjects (per dataset and start year) and each
+// answer are worked out once; both depend only on the (unchanging) dataset and the arguments.
+const runningCache = new WeakMap<Dataset, Map<number, string[]>>()
+const canRunCache = new WeakMap<Dataset, Map<string, boolean>>()
 function prereqsCanRun(code: string, startYear: number, data: Dataset, course: string, held: Held = {}): boolean {
   const s = data.subjects[code]
   if (!s || s.prerequisites === 'none' || s.prerequisites === 'unknown') return true
-  const running = new Set(
-    [...Object.keys(data.subjects), ...referencedSubjects(s.prerequisites)].filter((c) => c !== code && runsDuringPlan(data.subjects[c], startYear)),
-  )
-  return evaluateField(s.prerequisites, { completed: running, subjects: data.subjects, admittedCourse: course, ...held }).status !== 'fail'
+  let answers = canRunCache.get(data)
+  if (!answers) canRunCache.set(data, (answers = new Map()))
+  const key = JSON.stringify([code, startYear, course, held.majors ?? null, held.minors ?? null])
+  const known = answers.get(key)
+  if (known !== undefined) return known
+  let byYear = runningCache.get(data)
+  if (!byYear) runningCache.set(data, (byYear = new Map()))
+  let base = byYear.get(startYear)
+  if (!base) byYear.set(startYear, (base = Object.keys(data.subjects).filter((c) => runsDuringPlan(data.subjects[c], startYear))))
+  // Same members, in the same order, as filtering every subject code and then the referenced ones.
+  const running = new Set(base.filter((c) => c !== code))
+  for (const c of referencedSubjects(s.prerequisites)) if (c !== code && runsDuringPlan(data.subjects[c], startYear)) running.add(c)
+  const out = evaluateField(s.prerequisites, { completed: running, subjects: data.subjects, admittedCourse: course, ...held }).status !== 'fail'
+  answers.set(key, out)
+  return out
 }
 
 function runsDuringPlan(s: Subject | undefined, startYear: number): boolean {
