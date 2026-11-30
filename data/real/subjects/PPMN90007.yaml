@@ -1,0 +1,42 @@
+code: PPMN90007
+title: Theories of Policy Process
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+prerequisites:
+  admission: 344AB
+  note: Admission into the 344AB Master of Public Policy and Management
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - politics
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90007
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

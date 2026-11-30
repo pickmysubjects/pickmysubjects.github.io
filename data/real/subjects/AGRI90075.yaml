@@ -1,0 +1,45 @@
+code: AGRI90075
+title: Research Methods For Life Sciences
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+  - programming
+  - exams
+topics:
+  - statistics
+  - data-science
+  - agriculture
+  - biology
+assessment:
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: week
+      from: 2
+      to: 12
+      text: From Week 2 to Week 12
+  - kind: exam
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/agri90075
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

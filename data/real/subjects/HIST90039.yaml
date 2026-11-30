@@ -1,0 +1,42 @@
+code: HIST90039
+title: "Venice: Communication, Power, Globality"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - fieldwork
+  - teamwork
+topics:
+  - history
+  - media
+  - environment
+assessment:
+  - kind: quiz
+    weight: 15
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: project
+    weight: 40
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: report
+    weight: 45
+    timing:
+      kind: afterTeaching
+      weeks: 5
+      text: 5 Weeks after the end of teaching
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hist90039
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

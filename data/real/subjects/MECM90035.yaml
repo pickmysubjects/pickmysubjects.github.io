@@ -1,0 +1,72 @@
+code: MECM90035
+title: Integrated Marketing Communications
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - admission: MC-MKTCOMM
+          note: Admission into the 200pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
+        - all:
+            - MKTG90004
+            - MECM90034
+            - MECM90036
+            - MECM90044
+    - any:
+        - all:
+            - admission: MC-MKTCOMM
+              note: Admission into the 150pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
+            - MECM90034
+        - permission: coordinator
+          note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - marketing
+  - media
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: report
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: weeks
+      weeks:
+        - 4
+        - 7
+        - 11
+      text: Weeks 4, 7, 11
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90035
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

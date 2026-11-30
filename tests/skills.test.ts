@@ -82,11 +82,13 @@ describe('skillsOf', () => {
       // but their pages name no lab classes, so they aren't tagged lab: precision 0.63.
       // Environment batch (2026-12-01): forestry, geography and environmental science graduate
       // subjects in lab-guessing areas whose pages show fieldwork or desk work, not labs: 0.59.
+      // Agriculture batch (2026-12-01): faculty boilerplate on every AGRI/ANSC page ("participate in
+      // field excursions and laboratory activities") and R computer practicals aren't lab classes: 0.56.
       // Digital infrastructure batch (2026-11-27): earth-science and geography electives (ERTH90062/
       // 90063, GEOG90020) sit in lab areas but their pages name no lab work: 0.62.
       // Master of Science batch (2026-11-27): BIOL90041 (its "practical skills" are programming) and
       // BTCH90010 sit in lab areas but name no lab work: 0.61.
-      const minPrecision = skill === 'lab' ? 0.59 : skill === 'maths' ? 0.61 : skill === 'programming' ? 0.67 : skill === 'statistics' ? 0.66 : 0.75
+      const minPrecision = skill === 'lab' ? 0.56 : skill === 'maths' ? 0.61 : skill === 'programming' ? 0.67 : skill === 'statistics' ? 0.66 : 0.75
       expect(tp / (tp + fp), `${skill} precision`).toBeGreaterThanOrEqual(minPrecision)
       // Optometry and biomedical physics subjects with practical classes (2026-10-21 import) are
       // tagged lab, but their area isn't a lab area and the assessment kinds don't say "practical",

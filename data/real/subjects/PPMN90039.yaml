@@ -1,0 +1,41 @@
+code: PPMN90039
+title: Executive Internship
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: 344AB
+  note: "Admission into the 344AB Master of Public Policy and Management All Internship students need to have a GPA of 70, and be in the second half points of the degree in the semester they intend to enrol (e.g. final 100 points of the 200 program). Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: Application Form More application information please refer to Subject Notes."
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - politics
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: presentation
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 0.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90039
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

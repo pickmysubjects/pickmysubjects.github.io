@@ -1,0 +1,32 @@
+code: PPMN90037
+title: "Public Governance: Theories and Dynamics"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - PPMN40004
+skills:
+  - writing
+topics:
+  - politics
+assessment:
+  - kind: assignment
+    weight: 30
+  - kind: assignment
+    weight: 30
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90037
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,47 @@
+code: AGRI90096
+title: Advances in Crop Monitoring Methods
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - AGRI30042
+    - AGRI90066
+    - AGRI90091
+    - BOTA30005
+corequisites: none
+non_allowed: []
+skills:
+  - lab
+  - fieldwork
+  - data
+  - exams
+topics:
+  - agriculture
+  - biology
+  - environment
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: project
+    weight: 40
+    timing:
+      kind: end
+      text: End of semester
+  - kind: exam
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/agri90096
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,23 @@
+code: MECM90030
+title: Media and Communications Thesis Part 2
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: MECM90029
+corequisites: none
+non_allowed:
+  - MECM40017
+  - MECM90012
+skills:
+  - writing
+topics:
+  - media
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90030
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,50 @@
+code: SOCI90005
+title: Social Research Design and Evaluation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - any:
+        - admission: 706AA
+          note: "Admission into one of the following: 706AA Master of Social Policy, MC-EMPA Executive Master of Public Administration, 344AB Master of Public Policy and Management, MC-EMA Executive Master of Arts"
+        - admission: MC-EMPA
+          note: "Admission into one of the following: 706AA Master of Social Policy, MC-EMPA Executive Master of Public Administration, 344AB Master of Public Policy and Management, MC-EMA Executive Master of Arts"
+        - admission: 344AB
+          note: "Admission into one of the following: 706AA Master of Social Policy, MC-EMPA Executive Master of Public Administration, 344AB Master of Public Policy and Management, MC-EMA Executive Master of Arts"
+        - admission: MC-EMA
+          note: "Admission into one of the following: 706AA Master of Social Policy, MC-EMPA Executive Master of Public Administration, 344AB Master of Public Policy and Management, MC-EMA Executive Master of Arts"
+    - permission: coordinator
+      note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - society
+  - politics
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 12
+      text: From Week 1 to Week 12
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: presentation
+    weight: 50
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/soci90005
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

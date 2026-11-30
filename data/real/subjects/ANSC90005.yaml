@@ -1,0 +1,40 @@
+code: ANSC90005
+title: Behaviour of Farm & Companion Animals
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - teamwork
+topics:
+  - biology
+  - agriculture
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 25
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ansc90005
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,62 @@
+code: PUBL90025
+title: Grattan Street Press (Extended)
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - PUBL90001
+        - PUBL90002
+    - all:
+        - PUBL90002
+        - any:
+            - PUBL90006
+            - PUBL90010
+corequisites: none
+non_allowed:
+  - MULT90019
+  - PUBL90026
+  - PUBL90015
+skills:
+  - writing
+  - presentation
+  - teamwork
+topics:
+  - literature
+  - media
+  - business
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 55
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: report
+    weight: 25
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: presentation
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/publ90025
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

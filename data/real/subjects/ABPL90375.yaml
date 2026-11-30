@@ -1,0 +1,40 @@
+code: ABPL90375
+title: Landscape Architecture Design Thesis
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-LARCH
+      note: "Admission into one of the following: MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture"
+    - any:
+        - ABPL90072
+        - ABPL90273
+corequisites: none
+non_allowed: []
+skills:
+  - design
+topics:
+  - architecture
+  - design
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 70
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90375
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

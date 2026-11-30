@@ -1,0 +1,56 @@
+code: MGMT90127
+title: Leadership Theory & Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-EMA
+      note: Admission into the MC-EMA Executive Master of Arts
+    - permission: coordinator
+      note: Written permission from a graduate coursework coordinator and the subject coordinator.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - teamwork
+topics:
+  - management
+  - literature
+assessment:
+  - kind: presentation
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 2
+      to: 3
+      text: From Week 2 to Week 3
+  - kind: assignment
+    weight: 15
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 45
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90127
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

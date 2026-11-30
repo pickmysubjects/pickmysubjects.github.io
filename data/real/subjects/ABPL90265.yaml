@@ -1,0 +1,54 @@
+code: ABPL90265
+title: History of Landscape Architecture
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-LARCH
+      note: "Admission into or selection of one of the following: MC-LARCH3Y Master of Landscape Architecture 300 point Master of Landscape Architecture major in the MC-LARCH Master of Landscape Architecture"
+    - manual: Approval from the MC-LARCH Course coordinator.
+corequisites: none
+non_allowed:
+  - LARC30002
+  - ABPL10006
+  - ABPL20039
+skills:
+  - writing
+  - exams
+topics:
+  - architecture
+  - history
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      to: 6
+      text: From Week 3 to Week 6
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: exam
+    weight: 20
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90265
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

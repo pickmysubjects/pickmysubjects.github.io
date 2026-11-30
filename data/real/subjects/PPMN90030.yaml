@@ -1,0 +1,37 @@
+code: PPMN90030
+title: Public Policy in the Asian Century
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - politics
+assessment:
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 12
+      text: From Week 1 to Week 12
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 50
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90030
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

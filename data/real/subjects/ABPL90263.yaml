@@ -7,6 +7,10 @@ offerings:
     - semester-1
 prerequisites:
   any:
+    # MC-LARCH2Y is the old code of the Master of Landscape Architecture's 200-point entry; in 2027
+    # that program is MC-LARCH-200 here (our reading), so its students are admitted.
+    - admission: MC-LARCH-200
+      note: Admission into the MC-LARCH2Y Master of Landscape Architecture (200-point entry)
     - admission: MC-LARCH2Y
       note: Admission into the MC-LARCH2Y Master of Landscape Architecture
     - all:

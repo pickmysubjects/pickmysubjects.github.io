@@ -1,0 +1,40 @@
+code: MECM90026
+title: Advanced Industry Practice - Advertising
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: MC-MKTCOMM
+  note: Admission into the MC-MKTCOMM Master of Marketing Communications
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - teamwork
+  - business
+topics:
+  - marketing
+  - media
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: presentation
+    weight: 35
+    group: true
+  - kind: project
+    weight: 50
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90026
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

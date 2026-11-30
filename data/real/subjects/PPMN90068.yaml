@@ -1,0 +1,33 @@
+code: PPMN90068
+title: Wicked Problems in the Asia-Pacific
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: 344AB
+  note: Admission into the 344AB Master of Public Policy and Management An application process applies for this overseas intensive subject. Students who wish to apply to enrol in this subject please visit https://arts.unimelb.edu.au/students/overseas-experience#graduate-subjects for further information.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - politics
+  - society
+assessment:
+  - kind: presentation
+    weight: 50
+  - kind: report
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 5
+      text: 5 Weeks after the end of teaching
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90068
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

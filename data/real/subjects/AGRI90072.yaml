@@ -1,0 +1,57 @@
+code: AGRI90072
+title: Major Research Project
+level: 9
+points: 50
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - AGRI90075
+    - NRMT90003
+corequisites:
+  permission: coordinator
+  note: Undertaking a research project is conditional upon obtaining approval from a supervisor. Details regarding to the research area of academic supervisors and enrolment method, please visit https://science.unimelb.edu.au/students/plan-your-study/agriculture-food-science-research-projects
+non_allowed:
+  - AGRI90070
+  - AGRI90079
+  - AGRI90080
+  - AGRI90081
+  - AGRI90082
+skills:
+  - writing
+  - presentation
+topics:
+  - agriculture
+assessment:
+  - kind: report
+    weight: 15
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: project
+    weight: 0
+    hurdle: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 65
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: presentation
+    weight: 10
+    hurdle: true
+  - kind: presentation
+    weight: 10
+    hurdle: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/agri90072
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

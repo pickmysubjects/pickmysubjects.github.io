@@ -1,0 +1,58 @@
+code: MECM90024
+title: Strategic Content Creation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - admission: MC-MKTCOMM
+          note: Admission into the 200pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
+        - all:
+            - MKTG90004
+            - MECM90036
+            - MECM90044
+    - any:
+        - admission: MC-MKTCOMM
+          note: Admission into the 150pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
+        - permission: coordinator
+          note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - teamwork
+topics:
+  - media
+  - marketing
+assessment:
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: weeks
+      weeks:
+        - 4
+        - 7
+        - 10
+      text: Weeks 4, 7 and 10
+  - kind: project
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90024
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

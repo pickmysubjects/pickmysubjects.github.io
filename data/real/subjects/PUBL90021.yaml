@@ -1,0 +1,46 @@
+code: PUBL90021
+title: Editing Masterclass
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - all:
+        - PUBL90001
+        - PUBL90002
+    - all:
+        - PUBL90001
+        - CWRI90020
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - teamwork
+topics:
+  - literature
+  - media
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: weeks
+      weeks:
+        - 3
+        - 4
+      text: Weeks 3 and 4
+  - kind: report
+    weight: 50
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 5
+      to: 12
+      text: From Week 5 to Week 12
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/publ90021
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

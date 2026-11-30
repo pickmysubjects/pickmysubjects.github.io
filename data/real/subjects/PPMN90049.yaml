@@ -1,0 +1,35 @@
+code: PPMN90049
+title: Public /Social Policy Thesis Part 1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - PPMN90058
+        - POLS90066
+    - any:
+        - admission: 344AB
+          note: "All students must submit a 300 word thesis proposal for approval by the course coordinator prior to the semester of enrolment in the thesis. For Master of Public Policy and Management students: Admission into the 344AB Master of Public Policy and Management Students admitted into the 200 point program must be in their final 100 points and must have completed 50 points of compulsory and/or core subjects within the program, with an average of H1 (80%), prior to enrolment in the thesis. Students admitted into the 150 point program must have completed at least 25 points of compulsory and/or core subjects within the program with an average of H1 (80%) prior to enrolment in the thesis. Students admitted into the 100 point program must achieved an average of H1 (80%) from the last one hundred points of previous study (or equivalent) prior to enrolment in the thesis. For Master of Social Policy students: Admission into the 706AA Master of Social Policy Students admitted into the 200 point program must have a minimum Weighted Average Mark (WAM) of 80% (H1) in the first 100 points of the program. Students admitted into the 150 point program must have a minimum Weighted Average Mark (WAM) of 80% (H1) in the first 50 points of the program. Students admitted into the 100 point program must achieved an average of H1 (80%) from the last one hundred points of previous study (or equivalent) prior to enrolment in the thesis. Students completing the thesis must enrol in Thesis Part 1 and Part 2 in consecutive semesters. This subject is a capstone in the Master of Public Policy and Management or Master of Social Policy programs and is not available to Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+        - admission: 706AA
+          note: "All students must submit a 300 word thesis proposal for approval by the course coordinator prior to the semester of enrolment in the thesis. For Master of Public Policy and Management students: Admission into the 344AB Master of Public Policy and Management Students admitted into the 200 point program must be in their final 100 points and must have completed 50 points of compulsory and/or core subjects within the program, with an average of H1 (80%), prior to enrolment in the thesis. Students admitted into the 150 point program must have completed at least 25 points of compulsory and/or core subjects within the program with an average of H1 (80%) prior to enrolment in the thesis. Students admitted into the 100 point program must achieved an average of H1 (80%) from the last one hundred points of previous study (or equivalent) prior to enrolment in the thesis. For Master of Social Policy students: Admission into the 706AA Master of Social Policy Students admitted into the 200 point program must have a minimum Weighted Average Mark (WAM) of 80% (H1) in the first 100 points of the program. Students admitted into the 150 point program must have a minimum Weighted Average Mark (WAM) of 80% (H1) in the first 50 points of the program. Students admitted into the 100 point program must achieved an average of H1 (80%) from the last one hundred points of previous study (or equivalent) prior to enrolment in the thesis. Students completing the thesis must enrol in Thesis Part 1 and Part 2 in consecutive semesters. This subject is a capstone in the Master of Public Policy and Management or Master of Social Policy programs and is not available to Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+corequisites: none
+non_allowed:
+  - PPMN90002
+  - POLS40013
+skills:
+  - writing
+topics:
+  - politics
+  - society
+assessment:
+  - kind: assignment
+    weight: 100
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90049
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

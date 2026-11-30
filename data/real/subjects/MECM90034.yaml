@@ -1,0 +1,60 @@
+code: MECM90034
+title: Marketing & Media in a Global Context
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - admission: MC-MKTCOMM
+          note: Admission into the 200pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
+        - all:
+            - MKTG90004
+            - MECM90036
+            - MECM90044
+    - any:
+        - admission: MC-MKTCOMM
+          note: Admission into the 150pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
+        - permission: coordinator
+          note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - teamwork
+topics:
+  - marketing
+  - media
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 12
+      text: From Week 1 to Week 12
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 12
+      text: From Week 1 to Week 12
+  - kind: presentation
+    weight: 40
+    group: true
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90034
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

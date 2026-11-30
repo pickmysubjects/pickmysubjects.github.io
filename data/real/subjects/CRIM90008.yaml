@@ -1,0 +1,39 @@
+code: CRIM90008
+title: Sovereignty, Justice, Indigenous Peoples
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - indigenous-studies
+  - law
+  - history
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 70
+    timing:
+      kind: afterTeaching
+      weeks: 5
+      text: 5 Weeks after the end of teaching
+  - kind: presentation
+    weight: 0
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/crim90008
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,31 @@
+code: MECM90032
+title: Marketing Communications Thesis Part 1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-MKTCOMM
+  note: Admission into the MC-MKTCOMM Master of Marketing Communications All potential students must contact the director of the Master of Marketing Communications, must complete a thesis proposal form and have their topic approved before enrolling in the subject. To be enrolled into the minor thesis, students must be in the final 100 points of their degree, with a weighted average mark of H2A (75%) across their previous 50 points of study (or equivalent) prior to enrolment in the thesis. This subject is a capstone in the Master of Marketing Communications program and is not available to Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: MECM90042
+non_allowed:
+  - MKTG90019
+  - MKTG90032
+  - MULT90019
+  - MKTG90031
+skills:
+  - writing
+topics:
+  - marketing
+  - media
+assessment:
+  - kind: assignment
+    weight: 100
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90032
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

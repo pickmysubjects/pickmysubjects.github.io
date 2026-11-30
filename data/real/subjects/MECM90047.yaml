@@ -1,0 +1,55 @@
+code: MECM90047
+title: Risk and Crisis Communication
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - MECM90044
+        - MECM90036
+        - MKTG90004
+        - MECM40006
+    - admission: MC-MKTCOMM
+      note: Admission into the 150pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
+    - all:
+        - MECM90039
+        - MECM90038
+    - admission: MC-GMCOM
+      note: Admission into the 150pt Program course entry point in the MC-GMCOM Master of Global Media Communication
+    - admission: MC-GMCOM
+      note: Admission into the 100pt Program course entry point in the MC-GMCOM Master of Global Media Communication
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - media
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      to: 8
+      text: From Week 3 to Week 8
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 9
+      to: 10
+      text: From Week 9 to Week 10
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90047
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

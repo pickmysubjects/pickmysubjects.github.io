@@ -1,0 +1,37 @@
+code: PPMN90033
+title: Public Budgets and Financial Management
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - politics
+  - finance
+  - economics
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: assignment
+    weight: 30
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90033
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

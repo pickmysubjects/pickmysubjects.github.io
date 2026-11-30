@@ -1,0 +1,50 @@
+# Master of Publishing and Communications, 200-point entry program, 2027 Handbook. Facts
+# re-expressed in our own words. Three entry programs (200/150/100 points, by prior study); each
+# kept as its own course.
+# Our readings:
+# - One capstone: the minor thesis (50 points: ARTS90032 plus two thesis parts over two consecutive
+#   semesters), or a 25-point one (the semester-long internship, Grattan Street Press (Extended),
+#   Grattan Street Press with the Summer School, or Advanced Book Publishing). A 25-point capstone
+#   carries 25 more points of electives, counted in the capstone rule so every way totals the program.
+# - "Capstone subjects must be completed in the final hundred points": not pinned.
+# - Electives marked "Not available in 2027" stay listed.
+code: MC-PUBCOM-200
+title: Master of Publishing and Communications (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcpubcom200
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-pubcom-entry-3
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [PUBL90001, PUBL90002, PUBL90003]
+    description: The three compulsory subjects (37.5 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [ARTS90032, PUBL90022, PUBL90023]
+      - - all: [MULT90019]
+        - choose: { points: 25, from: [CWRI90022, CWRI90023, CWRI90024, CWRI90026, JOUR90029, LING90002, MECM90017, MECM90037, MECM90045, MECM90046, MECM90048, MGMT90290, MGMT90292, MULT90018, PUBL90004, PUBL90006, PUBL90007, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90016, PUBL90019, PUBL90021, PUBL90027] }
+      - - all: [PUBL90025]
+        - choose: { points: 25, from: [CWRI90022, CWRI90023, CWRI90024, CWRI90026, JOUR90029, LING90002, MECM90017, MECM90037, MECM90045, MECM90046, MECM90048, MGMT90290, MGMT90292, MULT90018, PUBL90004, PUBL90006, PUBL90007, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90016, PUBL90019, PUBL90021, PUBL90027] }
+      - - all: [PUBL90015, PUBL90026]
+        - choose: { points: 25, from: [CWRI90022, CWRI90023, CWRI90024, CWRI90026, JOUR90029, LING90002, MECM90017, MECM90037, MECM90045, MECM90046, MECM90048, MGMT90290, MGMT90292, MULT90018, PUBL90004, PUBL90006, PUBL90007, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90016, PUBL90019, PUBL90021, PUBL90027] }
+      - - all: [PUBL90020]
+        - choose: { points: 25, from: [CWRI90022, CWRI90023, CWRI90024, CWRI90026, JOUR90029, LING90002, MECM90017, MECM90037, MECM90045, MECM90046, MECM90048, MGMT90290, MGMT90292, MULT90018, PUBL90004, PUBL90006, PUBL90007, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90016, PUBL90019, PUBL90021, PUBL90027] }
+    description: "One capstone: minor thesis, work-integrated learning or the industry project"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 112.5, from: [CWRI90022, CWRI90023, CWRI90024, CWRI90026, JOUR90029, LING90002, MECM90017, MECM90037, MECM90045, MECM90046, MECM90048, MGMT90290, MGMT90292, MULT90018, PUBL90004, PUBL90006, PUBL90007, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90016, PUBL90019, PUBL90021, PUBL90027] }
+    description: 112.5 points of electives

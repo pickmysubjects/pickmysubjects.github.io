@@ -1,0 +1,40 @@
+code: ANSC90002
+title: Nutrition and Feed Science
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - agriculture
+  - biology
+  - modelling
+assessment:
+  - kind: assignment
+    weight: 45
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: assignment
+    weight: 45
+    timing:
+      kind: afterTeaching
+      weeks: 6
+      text: 6 Weeks after the end of teaching
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ansc90002
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,44 @@
+code: PUBL90026
+title: Publishing and Writing Summer School
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  any:
+    - all:
+        - PUBL90001
+        - PUBL90002
+    - all:
+        - PUBL90002
+        - any:
+            - PUBL90006
+            - PUBL90010
+corequisites: none
+non_allowed:
+  - PUBL90025
+skills:
+  - writing
+  - teamwork
+topics:
+  - literature
+  - media
+  - marketing
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: project
+    weight: 30
+    group: true
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/publ90026
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

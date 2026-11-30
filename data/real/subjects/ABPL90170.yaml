@@ -1,0 +1,54 @@
+code: ABPL90170
+title: Landscape Studio 4 Strategies
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - any:
+        - admission: MC-LARCH
+          note: "Admission into one of the following: 200pt Program course entry point in the MC-LARCH Master of Landscape Architecture 300pt Program course entry point in the MC-ARCLARC Master of Architecture/Master of Landscape Architecture 300pt Program course entry point in the MC-LARCHUD Master of Landscape Architecture/Master of Urban Design 300pt Program course entry point in the MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning"
+        - admission: MC-ARCLARC
+          note: "Admission into one of the following: 200pt Program course entry point in the MC-LARCH Master of Landscape Architecture 300pt Program course entry point in the MC-ARCLARC Master of Architecture/Master of Landscape Architecture 300pt Program course entry point in the MC-LARCHUD Master of Landscape Architecture/Master of Urban Design 300pt Program course entry point in the MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning"
+        - admission: MC-LARCHUD
+          note: "Admission into one of the following: 200pt Program course entry point in the MC-LARCH Master of Landscape Architecture 300pt Program course entry point in the MC-ARCLARC Master of Architecture/Master of Landscape Architecture 300pt Program course entry point in the MC-LARCHUD Master of Landscape Architecture/Master of Urban Design 300pt Program course entry point in the MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning"
+        - admission: MC-LARCHUP
+          note: "Admission into one of the following: 200pt Program course entry point in the MC-LARCH Master of Landscape Architecture 300pt Program course entry point in the MC-ARCLARC Master of Architecture/Master of Landscape Architecture 300pt Program course entry point in the MC-LARCHUD Master of Landscape Architecture/Master of Urban Design 300pt Program course entry point in the MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning"
+    - ABPL90172
+corequisites: none
+non_allowed: []
+skills:
+  - design
+  - data
+topics:
+  - architecture
+  - urban-planning
+  - ecology
+  - design
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 7
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90170
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

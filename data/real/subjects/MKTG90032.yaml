@@ -1,0 +1,75 @@
+code: MKTG90032
+title: Applied Syndicate Project
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - admission: MC-MKTCOMM
+          note: Admission into the 200pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
+        - points:
+            min: 100
+    - all:
+        - admission: MC-MKTCOMM
+          note: Admission into the 150pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
+        - points:
+            min: 50
+        - MGMT90148
+corequisites: MGMT90148
+non_allowed:
+  - MECM90032
+  - MECM90033
+  - MULT90019
+  - MKTG90031
+skills:
+  - writing
+  - presentation
+  - teamwork
+  - business
+topics:
+  - marketing
+  - business
+assessment:
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 4
+      to: 11
+      text: From Week 4 to Week 11
+  - kind: report
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: presentation
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: end
+      text: End of semester
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mktg90032
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

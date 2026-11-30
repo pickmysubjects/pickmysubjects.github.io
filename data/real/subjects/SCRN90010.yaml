@@ -1,0 +1,34 @@
+code: SCRN90010
+title: "Censorship: Film, Art and Media"
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed:
+  - SCRN40013
+skills:
+  - writing
+  - presentation
+topics:
+  - film-and-screen
+  - art
+  - media
+  - law
+assessment:
+  - kind: presentation
+    weight: 40
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: report
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/scrn90010
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

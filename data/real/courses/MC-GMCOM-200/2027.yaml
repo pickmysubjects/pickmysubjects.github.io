@@ -1,0 +1,62 @@
+# Master of Global Media Communication, 200-point entry program, 2027 Handbook. Facts
+# re-expressed in our own words. Three entry programs (200/150/100 points, by prior study); each
+# kept as its own course.
+# Our readings:
+# - One capstone: the thesis (50 points: two parts over two consecutive semesters plus MECM90042, a
+#   summer/winter subject), the semester-long internship or MECM90043 (25 points each). A 25-point
+#   capstone carries 25 more points of electives, counted in the capstone rule so every way totals
+#   the program. The thesis is listed last here (first in the Handbook): with paths equally good
+#   the planner takes the first, and the thesis needs MECM90042 in a summer or winter term first.
+# - "Capstone subjects must be completed in the final hundred points": not pinned.
+# - MECM90019 is listed both as a core elective and as an elective. Subjects marked "Not available
+#   in 2027" stay listed.
+code: MC-GMCOM-200
+title: Master of Global Media Communication (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcgmcom200
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-gmcom-entry-3
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: foundation
+    kind: compulsory
+    subjects: [MECM90039, MECM90038]
+    first_year: true
+    description: The two foundation subjects, in the first year (37.5 points)
+  - id: foundation-elective
+    kind: requirement
+    # "In the first semester" (mid-year starters: their second semester); plans hold it in the
+    # first year.
+    first_year: true
+    paths:
+      - - choose: { points: 12.5, from: [ESLA90004, LING90002, PUBL90014] }
+    description: One foundation elective, in the first semester
+  - id: core-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 75, from: [MECM90002, MECM90003, MECM90007, MECM90015, MECM90016, MECM90017, MECM90019, MECM90031, MECM90041, JOUR90027] }
+    description: 75 points of core electives
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [MULT90019]
+        - choose: { points: 25, from: [HPSC90012, HPSC90013, HPSC90010, JOUR90004, JOUR90011, JOUR90029, MGMT90290, MECM90019, MECM90037, MECM90045, MECM90046, MECM90047, MECM90048, POLS90042, PUBL90006, PUBL90014, SCRN90010, HIST90039] }
+      - - all: [MECM90043]
+        - choose: { points: 25, from: [HPSC90012, HPSC90013, HPSC90010, JOUR90004, JOUR90011, JOUR90029, MGMT90290, MECM90019, MECM90037, MECM90045, MECM90046, MECM90047, MECM90048, POLS90042, PUBL90006, PUBL90014, SCRN90010, HIST90039] }
+      - - all: [MECM90042, MECM90029, MECM90030]
+    description: "One capstone: thesis, internship or Global Communication: Theory & Practice"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [HPSC90012, HPSC90013, HPSC90010, JOUR90004, JOUR90011, JOUR90029, MGMT90290, MECM90019, MECM90037, MECM90045, MECM90046, MECM90047, MECM90048, POLS90042, PUBL90006, PUBL90014, SCRN90010, HIST90039] }
+    description: 25 points of electives

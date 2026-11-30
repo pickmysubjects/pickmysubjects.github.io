@@ -1,0 +1,45 @@
+code: PPMN90006
+title: The Principles of Public Management
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: 344AB
+      note: Admission into the 344AB Master of Public Policy and Management
+    - manual: Students in the 200 Point program or 150 Point program should complete this subject in the first 100 points of their program.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - politics
+  - management
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90006
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

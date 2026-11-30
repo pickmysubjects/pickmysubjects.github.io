@@ -1,0 +1,28 @@
+code: PUBL90022
+title: Publishing and Communications Thesis Pt1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-PUBCOM
+  note: "Students must meet all of the following prerequisite requirements: Admission into or selection of one of the following: MC-PUBCOM Master of Publishing and Communications To be eligible to enrol in the minor thesis, all students must submit a 300 word thesis proposal on a relevant topic for approval by the course coordinator at least 2 weeks prior to the semester of enrolment in the thesis. To be admitted into the minor thesis, students must be in the final 100 points of their degree, with weighted average mark of H2A (75%) from the most recent 50 points (or equivalent) of prior study."
+corequisites: ARTS90032
+non_allowed:
+  - PUBL90017
+skills:
+  - writing
+topics:
+  - literature
+  - media
+assessment:
+  - kind: assignment
+    weight: 100
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/publ90022
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

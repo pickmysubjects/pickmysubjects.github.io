@@ -1,0 +1,40 @@
+code: PPMN90059
+title: Foundations of Government
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  admission: 344AB
+  note: Admission into the 200pt Program course entry point in the 344AB Master of Public Policy and Management
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - politics
+assessment:
+  - kind: quiz
+    weight: 5
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 45
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90059
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

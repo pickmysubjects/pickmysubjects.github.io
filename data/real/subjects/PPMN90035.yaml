@@ -1,0 +1,48 @@
+code: PPMN90035
+title: Public Consultation & Policy Negotiation
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - admission: 706AA
+      note: "Admission into one of the following: 706AA Master of Social Policy, 344AB Master of Public Policy and Management, MC-EMPA Executive Master of Public Administration"
+    - admission: 344AB
+      note: "Admission into one of the following: 706AA Master of Social Policy, 344AB Master of Public Policy and Management, MC-EMPA Executive Master of Public Administration"
+    - admission: MC-EMPA
+      note: "Admission into one of the following: 706AA Master of Social Policy, 344AB Master of Public Policy and Management, MC-EMPA Executive Master of Public Administration"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - teamwork
+topics:
+  - politics
+  - society
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 2
+      to: 6
+      text: From Week 2 to Week 6
+  - kind: project
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 9
+      to: 11
+      text: From Week 9 to Week 11
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ppmn90035
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

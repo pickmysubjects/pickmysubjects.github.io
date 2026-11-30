@@ -1,0 +1,49 @@
+code: ABPL90048
+title: Landscape Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - ABPL90074
+    - admission: MC-ARCLARC
+      note: Admission into the MC-ARCLARC Master of Architecture/Master of Landscape Architecture
+corequisites: none
+non_allowed:
+  - ABPL40004
+  - ABPL40025
+skills:
+  - design
+  - business
+topics:
+  - architecture
+  - construction
+  - law
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90048
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

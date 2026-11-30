@@ -1,0 +1,52 @@
+code: MECM90031
+title: Audiovisual Communication
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-GMCOM
+      note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-MKTCOMM Master of Marketing Communications Media and Communications specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced) Media and Communications specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)"
+    - admission: MC-MKTCOMM
+      note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-MKTCOMM Master of Marketing Communications Media and Communications specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced) Media and Communications specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)"
+corequisites: none
+non_allowed:
+  - MECM40016
+skills:
+  - presentation
+  - teamwork
+topics:
+  - film-and-screen
+  - media
+  - ethics
+assessment:
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: presentation
+    weight: 60
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90031
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

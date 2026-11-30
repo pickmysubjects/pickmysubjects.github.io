@@ -1,0 +1,27 @@
+code: MULT90018
+title: Internship I (Placement Only)
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: "Students who have already completed an internship subject must obtain the approval of the course coordinator to enrol in this subject. This subject should be completed during the second half of the degree. It is expected that students will have achieved an average grade of 70% or higher during the first half of their degree or have secured special permission to enrol from the subject coordinator. Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: Link Applications will be reviewed in three rounds: Round 1 (Summer and Semester 1 availability): closing 31 October Round 2 (Semester 1 availability): closing 31 January Round 3 (Semester 2 availability): closing 31 May Students will receive outcomes within two weeks of the closing date for the relevant round. For further information including FAQS on the Application and Selection Process see: Link"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics: []
+assessment:
+  - kind: assignment
+    weight: 30
+  - kind: report
+    weight: 70
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mult90018
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

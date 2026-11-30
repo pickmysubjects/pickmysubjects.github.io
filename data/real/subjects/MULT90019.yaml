@@ -1,0 +1,48 @@
+code: MULT90019
+title: Internship II (Semester Long)
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  manual: "This subject should be completed during the second half of the degree. It is expected that students will have achieved an average grade of 70% or higher during the first half of their degree or have secured special permission to enrol from the subject coordinator. Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: Link Applications will be reviewed in three rounds: Round 1 (Semester 1 availability): closing 31 October Round 2 (Semester 1 availability): closing 31 January Round 3 (Semester 2 availability): closing 31 May Students will receive outcomes within two weeks of the closing date for the relevant round. For further information including FAQS on the Application and Selection Process see: Link"
+corequisites: none
+non_allowed:
+  - MULT90018
+  - MULT90025
+skills:
+  - writing
+  - presentation
+topics:
+  - management
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: weeks
+      weeks:
+        - 5
+        - 7
+      text: Weeks 5, 7
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: weeks
+      weeks:
+        - 3
+        - 9
+        - 11
+      text: Weeks 3, 9, and 11
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mult90019
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

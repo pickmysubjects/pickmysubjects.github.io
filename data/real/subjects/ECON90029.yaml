@@ -1,0 +1,39 @@
+code: ECON90029
+title: Economics For Public Policy
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - admission: 344AB
+      note: "Admission into or selection of one of the following: PD-ARTS Public Policy and Management informal specialisation in the PD-ARTS Postgraduate Diploma in Arts 344AB Master of Public Policy and Management 706AA Master of Social Policy"
+    - admission: 706AA
+      note: "Admission into or selection of one of the following: PD-ARTS Public Policy and Management informal specialisation in the PD-ARTS Postgraduate Diploma in Arts 344AB Master of Public Policy and Management 706AA Master of Social Policy"
+corequisites: none
+non_allowed: []
+skills:
+  - teamwork
+  - exams
+topics:
+  - economics
+  - politics
+assessment:
+  - kind: assignment
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: exam
+    weight: 70
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90029
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

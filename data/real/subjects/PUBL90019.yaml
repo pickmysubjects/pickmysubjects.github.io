@@ -1,0 +1,51 @@
+code: PUBL90019
+title: "Book Markets: Structures and Strategies"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-PUBCOM
+      note: "Admission into one of the following: GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), MC-PUBCOM Master of Publishing and Communications, D01LF Master of Creative Writing, Publishing and Editing, 175AA Master of Arts and Cultural Management"
+    - admission: 175AA
+      note: "Admission into one of the following: GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), MC-PUBCOM Master of Publishing and Communications, D01LF Master of Creative Writing, Publishing and Editing, 175AA Master of Arts and Cultural Management"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - business
+topics:
+  - marketing
+  - media
+  - business
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      to: 12
+      text: From Week 2 to Week 12
+  - kind: report
+    weight: 15
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: report
+    weight: 25
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: presentation
+    weight: 50
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/publ90019
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

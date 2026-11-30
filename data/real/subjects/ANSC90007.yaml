@@ -1,0 +1,42 @@
+code: ANSC90007
+title: Animal Welfare
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - teamwork
+topics:
+  - biology
+  - agriculture
+  - ethics
+assessment:
+  - kind: assignment
+    weight: 35
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: presentation
+    weight: 35
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ansc90007
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,56 @@
+code: MECM90038
+title: Researching Media & Communications
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-GMCOM
+      note: Admission into the MC-GMCOM Master of Global Media Communication
+    - permission: coordinator
+      note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+topics:
+  - media
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: participation
+    weight: 15
+    timing:
+      kind: weeks
+      weeks:
+        - 3
+        - 5
+        - 8
+        - 9
+        - 11
+      text: Weeks 3, 5, 8, 9, and 11
+  - kind: project
+    weight: 15
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90038
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

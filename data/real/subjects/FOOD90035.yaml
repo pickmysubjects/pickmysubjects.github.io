@@ -1,0 +1,50 @@
+code: FOOD90035
+title: Plant Food Products
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed:
+  - AGRI90019
+  - FOOD90009
+skills:
+  - lab
+  - writing
+  - exams
+topics:
+  - agriculture
+  - chemistry
+  - health
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: report
+    weight: 25
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: exam
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/food90035
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

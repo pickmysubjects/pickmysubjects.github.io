@@ -1,0 +1,55 @@
+# Master of Marketing Communications, 200-point entry program, 2027 Handbook. Facts re-expressed
+# in our own words. Two entry programs (200/150 points, by prior study); each kept as its own course.
+# Our readings:
+# - One capstone stream: the syndicate project or marketing research, each with MGMT90148
+#   (25 points), the semester-long internship (25), or the thesis (50: two parts over two
+#   consecutive semesters plus MECM90042, a summer/winter subject). The 25-point streams carry one
+#   more 25 points of electives, counted in the capstone rule so every way totals the program.
+# - "Capstone subjects must be completed in the final hundred points": not pinned (a plan places
+#   them after their prerequisites; the thesis parts follow each other).
+# - Up to 25 (200-point) or 12.5 (150-point) points of external subjects need approval: not offered.
+code: MC-MKTCOMM-200
+title: Master of Marketing Communications (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcmktcomm200
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-mktcomm-entry-1
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: foundation
+    kind: compulsory
+    subjects: [MECM90036, MKTG90004, MECM90044]
+    # "Must be taken in the first 50 points of the program": the first semester full-time; plans
+    # hold them in the first year (a part-time student takes them over it).
+    first_year: true
+    description: The three foundation subjects, in the first 50 points (50 points)
+  - id: compulsory
+    kind: compulsory
+    subjects: [MECM90024, MECM90034, MECM90035, MGMT90204, MKTG90026, MKTG90037]
+    description: The six compulsory subjects (75 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [MKTG90032, MGMT90148]
+        - choose: { points: 25, from: [MGMT90289, LING90026, MECM90025, MECM90026, MECM90031, MGMT90165, MKTG90003, MKTG90006, MKTG90007, MKTG90009, MGMT90290, PPMN90030, PPMN90032, PUBL90004, PUBL90006, MKTG90008, MECM90037, CWRI90025, MECM90048, MECM90047, MGMT90128, TRAN90011, MECM90046] }
+      - - all: [MKTG90011, MGMT90148]
+        - choose: { points: 25, from: [MGMT90289, LING90026, MECM90025, MECM90026, MECM90031, MGMT90165, MKTG90003, MKTG90006, MKTG90007, MKTG90009, MGMT90290, PPMN90030, PPMN90032, PUBL90004, PUBL90006, MKTG90008, MECM90037, CWRI90025, MECM90048, MECM90047, MGMT90128, TRAN90011, MECM90046] }
+      - - all: [MULT90019]
+        - choose: { points: 25, from: [MGMT90289, LING90026, MECM90025, MECM90026, MECM90031, MGMT90165, MKTG90003, MKTG90006, MKTG90007, MKTG90009, MGMT90290, PPMN90030, PPMN90032, PUBL90004, PUBL90006, MKTG90008, MECM90037, CWRI90025, MECM90048, MECM90047, MGMT90128, TRAN90011, MECM90046] }
+      - - all: [MECM90042, MECM90032, MECM90033]
+    description: "One capstone stream: syndicate project, marketing research, internship or thesis"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [MGMT90289, LING90026, MECM90025, MECM90026, MECM90031, MGMT90165, MKTG90003, MKTG90006, MKTG90007, MKTG90009, MGMT90290, PPMN90030, PPMN90032, PUBL90004, PUBL90006, MKTG90008, MECM90037, CWRI90025, MECM90048, MECM90047, MGMT90128, TRAN90011, MECM90046] }
+    description: 25 points of electives

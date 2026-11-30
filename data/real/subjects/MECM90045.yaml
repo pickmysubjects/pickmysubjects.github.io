@@ -1,0 +1,43 @@
+code: MECM90045
+title: Writing for the Media
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - MECM40011
+skills:
+  - writing
+  - teamwork
+topics:
+  - media
+assessment:
+  - kind: project
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 5
+      to: 11
+      text: From Week 5 to Week 11
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 6
+      to: 7
+      text: From Week 6 to Week 7
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90045
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

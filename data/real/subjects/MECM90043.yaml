@@ -1,0 +1,44 @@
+code: MECM90043
+title: "Global Communication: Theory & Practice"
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-GMCOM
+  note: Admission into the MC-GMCOM Master of Global Media Communication This subject covers advanced levels and is only suitable for final year Masters of Global Media and Communication students.
+corequisites: none
+non_allowed:
+  - MECM90020
+skills:
+  - writing
+  - presentation
+topics:
+  - media
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      to: 6
+      text: From Week 3 to Week 6
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: project
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90043
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,54 @@
+code: AGRI90086
+title: Communicating Agricultural Sciences
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - SCIE90012
+skills:
+  - writing
+  - presentation
+topics:
+  - science-communication
+  - agriculture
+assessment:
+  - kind: report
+    weight: 15
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: test
+    weight: 20
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/agri90086
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

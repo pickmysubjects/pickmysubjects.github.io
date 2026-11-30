@@ -1,0 +1,33 @@
+code: MECM90019
+title: Social Media and Change
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  permission: application
+  note: "This subject is taught intensively over five days in July on location in China, with students spending 3 further days in Shanghai. An application process applies for enrolment into this subject. Students who wish to apply to undertake this subject please visit: https://arts.unimelb.edu.au/students/overseas-experience"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - media
+  - politics
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90019
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

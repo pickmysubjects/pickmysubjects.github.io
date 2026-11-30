@@ -1,0 +1,34 @@
+code: MECM90042
+title: Media & Communications Research Design
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites:
+  admission: MC-GMCOM
+  note: Admission into the MC-GMCOM Master of Global Media Communication, MC-MKTCOMM Master of Marketing Communications, Media and Communications informal specialisation in the BH-ARTS Bachelor of Arts (Degree with Honours), Media and Communications specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - media
+assessment:
+  - kind: quiz
+    weight: 10
+  - kind: assignment
+    weight: 40
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90042
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

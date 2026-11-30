@@ -1,0 +1,48 @@
+code: ABPL90107
+title: "Landscape Studio 1: Design Techniques"
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: MC-LARCH
+  note: "Admission into one of the following: 300pt Program course entry point in the MC-LARCH Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture"
+corequisites: none
+non_allowed: []
+skills:
+  - design
+topics:
+  - architecture
+  - design
+  - visual-communication
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 7
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90107
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

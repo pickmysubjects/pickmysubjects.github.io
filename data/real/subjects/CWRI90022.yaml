@@ -1,0 +1,39 @@
+code: CWRI90022
+title: Writing The Climate
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - CWRI40010
+skills:
+  - writing
+  - presentation
+topics:
+  - literature
+  - environment
+assessment:
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      to: 8
+      text: From Week 2 to Week 8
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: participation
+    weight: 60
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/cwri90022
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

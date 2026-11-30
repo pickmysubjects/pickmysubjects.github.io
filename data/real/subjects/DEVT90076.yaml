@@ -1,0 +1,29 @@
+code: DEVT90076
+title: Social Policy and Development
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  permission: application
+  note: "An application process applies for the November offering of this subject which is taught as an overseas intensive in conjunction with the Universitas Indonesia and Gadjah Mada Universitas. Students who wish to apply to enrol in the November offering of this subject please visit the following link for further information: https://arts.unimelb.edu.au/students/overseas-experience#graduate-subjects"
+corequisites: none
+non_allowed:
+  - POLS90056
+skills:
+  - writing
+topics:
+  - politics
+  - society
+  - economics
+assessment:
+  - kind: assignment
+    weight: 40
+  - kind: report
+    weight: 60
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90076
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

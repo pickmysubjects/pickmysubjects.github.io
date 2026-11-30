@@ -1,0 +1,45 @@
+code: MECM90037
+title: Online Community Management
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  any:
+    - admission: MC-GMCOM
+      note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-PUBCOM Master of Publishing and Communications 175AA Master of Arts and Cultural Management MC-JOURN Master of Journalism MC-MKTCOMM Master of Marketing Communications"
+    - admission: MC-PUBCOM
+      note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-PUBCOM Master of Publishing and Communications 175AA Master of Arts and Cultural Management MC-JOURN Master of Journalism MC-MKTCOMM Master of Marketing Communications"
+    - admission: 175AA
+      note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-PUBCOM Master of Publishing and Communications 175AA Master of Arts and Cultural Management MC-JOURN Master of Journalism MC-MKTCOMM Master of Marketing Communications"
+    - admission: MC-JOURN
+      note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-PUBCOM Master of Publishing and Communications 175AA Master of Arts and Cultural Management MC-JOURN Master of Journalism MC-MKTCOMM Master of Marketing Communications"
+    - admission: MC-MKTCOMM
+      note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-PUBCOM Master of Publishing and Communications 175AA Master of Arts and Cultural Management MC-JOURN Master of Journalism MC-MKTCOMM Master of Marketing Communications"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - exams
+topics:
+  - media
+  - society
+assessment:
+  - kind: exam
+    weight: 30
+  - kind: presentation
+    weight: 30
+  - kind: report
+    weight: 40
+    timing:
+      kind: afterTeaching
+      weeks: 6
+      text: 6 Weeks after the end of teaching
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mecm90037
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

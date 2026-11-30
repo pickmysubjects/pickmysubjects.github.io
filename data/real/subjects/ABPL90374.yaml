@@ -1,0 +1,44 @@
+code: ABPL90374
+title: GeoDesign Models & Applications
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - design
+  - data
+  - writing
+topics:
+  - urban-planning
+  - geography
+  - design
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: project
+    weight: 50
+    hurdle: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90374
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

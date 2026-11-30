@@ -1,0 +1,59 @@
+# Master of Public Policy and Management, 150-point entry program, 2027 Handbook. The Handbook
+# runs 344AB as entry programs by prior study (200/150/100 points); each is kept as its own course
+# here. Facts re-expressed in our own words. An old-style course code, so it is flagged `graduate`
+# to count as a coursework master's (graduateCourses.ts).
+# Entry with 50 points of credit (see entry_note); not tied to set subjects, so nothing is
+# assumed done.
+# Our readings:
+# - Compulsory subjects "in the first 100 points of study": the first year full-time, so held there.
+# - One capstone stream: the minor thesis (50 points: PPMN90058 plus two parts over two consecutive
+#   semesters; needs an H1 average and an approved proposal, and in the 200/150 programs the final
+#   100 points), the Executive Internship or Professional Practice in Policy Research (25 points).
+#   The coursework streams carry 25 more points of electives, counted in the capstone rule (from
+#   the elective clusters other than management practice, and without PPMN90058, the thesis
+#   stream's own subject, so a plan can tell the streams apart) so every way totals the program.
+# - Electives: all the clusters in one list. Management practice counts for at most 25 points,
+#   written as three ways through the electives (none, 12.5 or 25 points of it).
+# - PPMN90058 is listed both in the thesis stream and as an elective. Subjects marked "Not
+#   available in 2027" stay listed. External subjects need approval: not offered.
+code: 344AB-150
+title: Master of Public Policy and Management (150-point program)
+year: 2027
+total_points: 150
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mppm150
+handbook: https://handbook.unimelb.edu.au/2027/components/344ab-entry-2
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [PPMN90006, PPMN90007]
+    first_year: true
+    description: The two compulsory subjects (25 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [PPMN90058, PPMN90049, PPMN90050]
+      - - all: [PPMN90039]
+        - choose: { points: 25, from: [PPMN90032, PPMN90033, PPMN90048, PPMN90062, PPMN90065, PPMN90030, PPMN90031, PPMN90035, PPMN90061, PPMN90067, PPMN90037, PPMN90054, PPMN90056, PPMN90060, PPMN90057, LING90002, ECON90029, HPSC90012, HPSC90013, PPMN90066, SOCI90005, POLS90012, POLS90013, POLS90045, ASIA90018, SOCI90010, SOCI90012, SOCI90018, SOCI90025, SOCI90021, DEVT90076, CRIM90008, MGMT90290, POPH90206, POPH90189, SOCI90024, SOCI90026, ENST90004, ENST90005, ENST90032, FOOD90041, ASIA90016, ASIA90017, DEVT90067, PPMN90068] }
+      - - all: [PPMN90010]
+        - choose: { points: 25, from: [PPMN90032, PPMN90033, PPMN90048, PPMN90062, PPMN90065, PPMN90030, PPMN90031, PPMN90035, PPMN90061, PPMN90067, PPMN90037, PPMN90054, PPMN90056, PPMN90060, PPMN90057, LING90002, ECON90029, HPSC90012, HPSC90013, PPMN90066, SOCI90005, POLS90012, POLS90013, POLS90045, ASIA90018, SOCI90010, SOCI90012, SOCI90018, SOCI90025, SOCI90021, DEVT90076, CRIM90008, MGMT90290, POPH90206, POPH90189, SOCI90024, SOCI90026, ENST90004, ENST90005, ENST90032, FOOD90041, ASIA90016, ASIA90017, DEVT90067, PPMN90068] }
+    description: "One capstone stream: minor thesis, Executive Internship or Professional Practice in Policy Research"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 75, from: [PPMN90032, PPMN90033, PPMN90048, PPMN90062, PPMN90065, PPMN90030, PPMN90031, PPMN90035, PPMN90061, PPMN90067, PPMN90037, PPMN90054, PPMN90056, PPMN90060, PPMN90057, PPMN90058, LING90002, ECON90029, HPSC90012, HPSC90013, PPMN90066, SOCI90005, POLS90012, POLS90013, POLS90045, ASIA90018, SOCI90010, SOCI90012, SOCI90018, SOCI90025, SOCI90021, DEVT90076, CRIM90008, MGMT90290, POPH90206, POPH90189, SOCI90024, SOCI90026, ENST90004, ENST90005, ENST90032, FOOD90041, ASIA90016, ASIA90017, DEVT90067, PPMN90068] }
+      - - choose: { points: 62.5, from: [PPMN90032, PPMN90033, PPMN90048, PPMN90062, PPMN90065, PPMN90030, PPMN90031, PPMN90035, PPMN90061, PPMN90067, PPMN90037, PPMN90054, PPMN90056, PPMN90060, PPMN90057, PPMN90058, LING90002, ECON90029, HPSC90012, HPSC90013, PPMN90066, SOCI90005, POLS90012, POLS90013, POLS90045, ASIA90018, SOCI90010, SOCI90012, SOCI90018, SOCI90025, SOCI90021, DEVT90076, CRIM90008, MGMT90290, POPH90206, POPH90189, SOCI90024, SOCI90026, ENST90004, ENST90005, ENST90032, FOOD90041, ASIA90016, ASIA90017, DEVT90067, PPMN90068] }
+        - choose: { points: 12.5, from: [MGMT90031, MGMT90037, MGMT90127, MGMT90292] }
+      - - choose: { points: 50, from: [PPMN90032, PPMN90033, PPMN90048, PPMN90062, PPMN90065, PPMN90030, PPMN90031, PPMN90035, PPMN90061, PPMN90067, PPMN90037, PPMN90054, PPMN90056, PPMN90060, PPMN90057, PPMN90058, LING90002, ECON90029, HPSC90012, HPSC90013, PPMN90066, SOCI90005, POLS90012, POLS90013, POLS90045, ASIA90018, SOCI90010, SOCI90012, SOCI90018, SOCI90025, SOCI90021, DEVT90076, CRIM90008, MGMT90290, POPH90206, POPH90189, SOCI90024, SOCI90026, ENST90004, ENST90005, ENST90032, FOOD90041, ASIA90016, ASIA90017, DEVT90067, PPMN90068] }
+        - choose: { points: 25, from: [MGMT90031, MGMT90037, MGMT90127, MGMT90292] }
+    description: 75 points of electives (at most 25 from management practice)
