@@ -335,3 +335,21 @@ describe("a career goal adds no undergraduate route to a master's", () => {
     expect(check.statuses.filter((s) => s.status === 'fail').map((s) => s.ruleId)).toEqual([])
   }, 300000)
 })
+
+// A subject two "choose" lists share counts where the other list can't do without it: MKTG90049
+// is both a Governance, Policy and Markets specialisation subject and an elective. With
+// ACCT90031, ENST90032, MKTG90049 and PPMN90056 the first list takes the three it alone can use
+// (PPMN90056 included) and leaves MKTG90049 for the electives; it once took MKTG90049 there and
+// left PPMN90056 counting for nothing, 12.5 points short.
+describe('a subject two lists share counts for the list that needs it', () => {
+  it('MC-ENV-200 Governance, Policy and Markets one year in is complete', async () => {
+    const { checkCourse } = await import('../src/engine/courseRules')
+    const completed = ['MULT90004', 'PPMN90056', 'MKTG90049', 'SOCI90004', 'LING90002', 'ENST90005', 'ABPL90315', 'NRMT90007']
+    const terms = [
+      { year: 2028, period: 'semester-1', subjects: ['PPMN90031', 'ENST90032', 'DEVT90002', 'MGMT90031'] },
+      { year: 2028, period: 'semester-2', subjects: ['MULT90005', 'MKTG90009', 'MGMT90030', 'ACCT90031'] },
+    ]
+    const r = checkCourse({ course: 'MC-ENV-200', courseYear: 2027, specialisation: 'mc-env-200-governance-policy-and-markets', minors: [], completed, terms } as never, realData())
+    expect(r.statuses.filter((s) => s.status !== 'ok').map((s) => `${s.ruleId}: ${s.detail}`)).toEqual([])
+  })
+})

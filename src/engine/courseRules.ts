@@ -401,7 +401,7 @@ function allocate(ctx: RuleCtx): void {
     const used = new Set(mine)
     const limits = (c.limits ?? []).map((l) => ({ ...l, taken: 0 }))
     const ordered = [...c.requirements.filter((r) => 'all' in r), ...c.requirements.filter((r) => !('all' in r))]
-    ordered.forEach((r) => unmetRequirement(r, ctx, used, limits, ctx.contested.get(c.id)))
+    unmetAll(ordered, ctx, used, limits, ctx.contested.get(c.id))
     counted.set(c.id, new Set([...used].filter((x) => !mine.has(x))))
   }
 }
@@ -606,7 +606,7 @@ function checkRule(rule: CourseRule, ctx: RuleCtx): RuleStatus {
       const results = rule.paths.map((path) => {
         const used = new Set<string>()
         const ordered = [...path.filter((r) => 'all' in r), ...path.filter((r) => !('all' in r))]
-        return ordered.map((r) => unmetRequirement(r, ctx, used)).filter((x): x is Unmet => x !== null)
+        return unmetAll(ordered, ctx, used)
       })
       const notFinal = lastStatus(base, lastCodes(rule), ctx.plan)
       if (results.some((u) => u.length === 0) && notFinal) return notFinal
@@ -697,7 +697,7 @@ function componentStatus(
   // Points already counted from each limited pool; past its max a subject counts towards nothing.
   const limits = (component.limits ?? []).map((l) => ({ ...l, taken: 0 }))
   const ordered = [...component.requirements.filter((r) => 'all' in r), ...component.requirements.filter((r) => !('all' in r))]
-  const unmet = ordered.map((r) => unmetRequirement(r, ctx, used, limits, ctx.contested.get(component.id))).filter((x): x is Unmet => x !== null)
+  const unmet = unmetAll(ordered, ctx, used, limits, ctx.contested.get(component.id))
   // Subjects the Handbook says must be done in a course year (MC-SOFTENG Business: Year 3), planned
   // earlier. Course years count the plan's semesters from its start; done subjects aren't judged.
   const semesters = ctx.plan.terms.filter((t) => t.period === 'semester-1' || t.period === 'semester-2')
@@ -736,14 +736,27 @@ interface Unmet {
   part: string
 }
 
-function unmetRequirement(req: ComponentReq, ctx: RuleCtx, used: Set<string>, limits: (ComponentLimit & { taken: number })[] = [], last?: Set<string>): Unmet | null {
+/**
+ * Each requirement in order, what it still misses. A "choose" group takes subjects that a later
+ * group can't use first: a subject two lists share (a Governance, Policy and Markets elective that
+ * is also a specialisation subject) is kept for the later list when this one has enough without it.
+ */
+function unmetAll(ordered: ComponentReq[], ctx: RuleCtx, used: Set<string>, limits: (ComponentLimit & { taken: number })[] = [], last?: Set<string>): Unmet[] {
+  return ordered
+    .map((r, i) => unmetRequirement(r, ctx, used, limits, last, new Set(codesOf(ordered.slice(i + 1).filter((q) => !('all' in q))))))
+    .filter((x): x is Unmet => x !== null)
+}
+
+function unmetRequirement(req: ComponentReq, ctx: RuleCtx, used: Set<string>, limits: (ComponentLimit & { taken: number })[] = [], last?: Set<string>, later?: Set<string>): Unmet | null {
   if ('all' in req) {
     req.all.forEach((c) => used.add(c))
     const missing = req.all.filter((c) => !ctx.codes.includes(c))
     return missing.length ? { text: `missing ${missing.join(', ')}`, part: `all:${missing.join(',')}` } : null
   }
   let have = 0
-  const from = last?.size ? [...req.choose.from.filter((c) => !last.has(c)), ...req.choose.from.filter((c) => last.has(c))] : req.choose.from
+  // Order: subjects only this list can use, then ones a later list shares, then contested ones.
+  const rank = (c: string) => (last?.has(c) ? 2 : later?.has(c) ? 1 : 0)
+  const from = [...req.choose.from].sort((a, b) => rank(a) - rank(b))
   for (const c of from) {
     if (have >= req.choose.points) break
     if (!ctx.codes.includes(c) || used.has(c)) continue
