@@ -47,6 +47,12 @@ export interface GenerateInput {
   useShortTerms?: boolean
   /** The student's own changes to how subjects count (faculty-approved exceptions), by subject code. */
   countsAs?: Record<string, string>
+  /**
+   * Subjects passed in an earlier degree (a UniMelb bachelor's, for a master's plan). They meet
+   * prerequisites and the Handbook's non-allowed lists, but never count towards this course's
+   * rules, totals or WAM.
+   */
+  priorStudy?: string[]
 }
 
 export interface GenerateResult {
@@ -127,7 +133,8 @@ function generateFrom(raw: GenerateInput): GenerateResult {
   // Periods as this course's students see them (breadth-only periods for breadth subjects).
   // A subject the student's major won't let count as breadth is never picked to fill breadth.
   // Credit from elsewhere stands in as completed subjects, so every sum and cap counts it.
-  const assumed = [...(findCourse(raw.data, raw.course, raw.courseYear)?.assumedDone ?? []), ...planComponentIds(raw).flatMap((id) => findComponent(raw.data, id)?.assumedDone ?? [])]
+  // Prior study (an earlier degree) meets prerequisites the same way.
+  const assumed = [...(findCourse(raw.data, raw.course, raw.courseYear)?.assumedDone ?? []), ...planComponentIds(raw).flatMap((id) => findComponent(raw.data, id)?.assumedDone ?? []), ...(raw.priorStudy ?? [])]
   const input = { ...raw, data: planningData(raw, assumed) }
   // Unplaced subjects weigh most; then course rules the plan fails (e.g. breadth
   // squeezed out by a heavy major + specialisation).
@@ -140,7 +147,7 @@ function generateFrom(raw: GenerateInput): GenerateResult {
   // the prerequisite a retry brought in) make a plan worse than a failing rule: the student
   // couldn't enrol at all, while an outside prerequisite (ECON40001) only costs a subject.
   const barredPairs = (r: GenerateResult) => {
-    const codes = new Set([...r.plan.completed, ...r.plan.terms.flatMap((t) => t.subjects)])
+    const codes = new Set([...r.plan.completed, ...(raw.priorStudy ?? []), ...r.plan.terms.flatMap((t) => t.subjects)])
     let n = 0
     for (const c of codes) for (const x of input.data.subjects[c]?.nonAllowed ?? []) if (codes.has(typeof x === 'string' ? x : (x as { code: string }).code)) n++
     return n
@@ -386,7 +393,10 @@ function buildPlan(given: GenerateInput): GenerateResult {
   let course = plannedCourse(given)
   const notes: Note[] = []
   const completed = [...passedCodes(given.profile.results, given.data.subjects), ...creditCodes(given.profile.credit)]
-  const done = new Set([...completed, ...(findCourse(given.data, given.course, given.courseYear)?.assumedDone ?? [])])
+  // Prior study is done for prerequisites and non-allowed clashes, but not in `completed`, so it
+  // never counts towards this course's rules or totals.
+  const done = new Set([...completed, ...(findCourse(given.data, given.course, given.courseYear)?.assumedDone ?? []), ...(given.priorStudy ?? [])])
+  const prior = given.priorStudy?.length ? { priorStudy: given.priorStudy } : {}
   const load = loadOf(given, course)
 
   // needs: subjects the generator added as prerequisites for each required subject.
@@ -613,7 +623,7 @@ function buildPlan(given: GenerateInput): GenerateResult {
   // latest electives no rule needs, so the degree isn't longer than it has to be.
   if (course) {
     const total = () => [...completed, ...allPlaced()].reduce((sum, c) => sum + (data.subjects[c]?.points ?? 12.5), 0)
-    const draftOf = (): Plan => ({ course: input.course, courseYear: input.courseYear, major: input.major, major2: input.major2, specialisation: input.specialisation, minors: input.minors, diploma: input.diploma, diplomaStream: input.diplomaStream, completed, terms })
+    const draftOf = (): Plan => ({ course: input.course, courseYear: input.courseYear, major: input.major, major2: input.major2, specialisation: input.specialisation, minors: input.minors, diploma: input.diploma, diplomaStream: input.diplomaStream, completed, ...prior, terms })
     const failing = () => checkCourse(draftOf(), data).statuses.filter((st) => st.status === 'fail').length
     const errorCount = () => checkTerms(draftOf(), data).filter((x) => x.severity === 'error').length
     for (let i = terms.length - 1; i >= 0 && total() > course.totalPoints; i--) {
@@ -641,7 +651,7 @@ function buildPlan(given: GenerateInput): GenerateResult {
   while (terms.length > 1 && (terms.at(-1) as PlanTerm).subjects.length === 0 && termLoad(terms, terms.length - 1, data) === 0) terms.pop()
 
   // Spread the load, so the hard subjects don't all land in one semester.
-  const draft: Plan = { course: input.course, courseYear: input.courseYear, major: input.major, major2: input.major2, specialisation: input.specialisation, minors: input.minors, diploma: input.diploma, diplomaStream: input.diplomaStream, completed, terms }
+  const draft: Plan = { course: input.course, courseYear: input.courseYear, major: input.major, major2: input.major2, specialisation: input.specialisation, minors: input.minors, diploma: input.diploma, diplomaStream: input.diplomaStream, completed, ...prior, terms }
   for (const { a, b } of balanceTerms(draft, data, input.profile)) {
     notes.push(note('balanced', { a, b }, `Swapped ${a} and ${b} between semesters to spread the load.`))
   }
@@ -685,7 +695,7 @@ function buildPlan(given: GenerateInput): GenerateResult {
         return comp && comp.requirements !== 'unknown' ? comp.requirements.flatMap((r) => ('all' in r && r.last ? r.all : [])) : []
       }),
     ])]
-    const draftOf = (): Plan => ({ course: input.course, courseYear: input.courseYear, major: input.major, major2: input.major2, specialisation: input.specialisation, minors: input.minors, diploma: input.diploma, diplomaStream: input.diplomaStream, completed, terms })
+    const draftOf = (): Plan => ({ course: input.course, courseYear: input.courseYear, major: input.major, major2: input.major2, specialisation: input.specialisation, minors: input.minors, diploma: input.diploma, diplomaStream: input.diplomaStream, completed, ...prior, terms })
     const failing = () => checkCourse(draftOf(), data).statuses.filter((st) => st.status === 'fail').length
     const errorCount = () => checkTerms(draftOf(), data).filter((x) => x.severity === 'error').length
     for (const code of notLast(lastSet, draftOf())) {
@@ -769,6 +779,7 @@ function buildPlan(given: GenerateInput): GenerateResult {
     minors: input.minors,
     ...(input.diploma ? { diploma: input.diploma, diplomaStream: input.diplomaStream } : {}),
     completed,
+    ...prior,
     terms,
   }
   return { plan, unplaced, notes }
@@ -798,15 +809,17 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
   const chosen: { key: string; fixed: string[] }[] = []
   const course = findCourse(data, input.course, input.courseYear)
   const required = new Set<string>()
+  // A compulsory subject (the course's, or a major's or specialisation's) the Handbook doesn't
+  // allow alongside one already passed (here or in an earlier degree) can't be planned: the course
+  // coordinator decides the replacement, so the student is told instead.
+  const barredByDone = (c: string): boolean => {
+    const other = done.has(c) ? undefined : [...done].find((d) => clashes(c, new Set([d]), new Set(), data))
+    if (other && !notes.some((n) => n.key === 'compulsoryNonAllowed' && n.params.code === c)) notes.push(note('compulsoryNonAllowed', { code: c, other }, `${c} is compulsory but can't be taken with ${other}, which you've passed; ask the course coordinator what to take instead.`))
+    return !!other
+  }
   for (const rule of course?.rules ?? []) {
     if (rule.kind !== 'compulsory') continue
-    for (const c of rule.subjects) {
-      // A compulsory subject the Handbook doesn't allow alongside one already passed can't be
-      // planned: the course coordinator decides the replacement, so the student is told instead.
-      const other = [...done].find((d) => clashes(c, new Set([d]), new Set(), data))
-      if (other && !done.has(c)) notes.push(note('compulsoryNonAllowed', { code: c, other }, `${c} is compulsory but can't be taken with ${other}, which you've passed; ask the course coordinator what to take instead.`))
-      else required.add(c)
-    }
+    for (const c of rule.subjects) if (!barredByDone(c)) required.add(c)
   }
 
   const groups: { title: string; req: Extract<ComponentReq, { choose: unknown }>; used: Set<string>; owner?: string; limits?: (ComponentLimit & { taken: number })[] }[] = []
@@ -828,7 +841,7 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
     const route = component?.routes?.find((r) => r.requirements === needs)
     const limits = [...(component?.limits ?? []), ...(route?.limits ?? [])].map((l) => ({ ...l, taken: 0 }))
     for (const req of needs) {
-      if ('all' in req) req.all.forEach((c) => (required.add(c), used.add(c)))
+      if ('all' in req) req.all.forEach((c) => !barredByDone(c) && (required.add(c), used.add(c)))
       else groups.push({ title: component?.title ?? id ?? '', req, used, owner: component?.id, limits })
     }
   }
@@ -893,7 +906,7 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
     if (rule.paths.length > 1) chosen.push({ key: `${rule.id}:${rule.paths.indexOf(path)}`, fixed: path.flatMap((r) => ('all' in r ? r.all : [])) })
     const used = new Set<string>()
     for (const req of path) {
-      if ('all' in req) req.all.forEach((c) => (required.add(c), used.add(c)))
+      if ('all' in req) req.all.forEach((c) => !barredByDone(c) && (required.add(c), used.add(c)))
       else groups.push({ title: rule.description, req, used })
     }
   }
@@ -1804,7 +1817,7 @@ function pickElective(ctx: PickCtx): { code: string; why: string; ruleId: string
         category: rule.category,
         level,
         term: { year: term.year, period: term.period },
-        planned: [...ctx.placed, ...ctx.reserved],
+        planned: [...ctx.placed, ...ctx.reserved, ...(input.priorStudy ?? [])],
         eligibleWith: [...ctx.before],
       })
       const loadsUp = (c: string) => heavierWith(term.subjects, c, data, input.profile, input.course)
@@ -2002,7 +2015,7 @@ function trySwap(r: PointsRule, terms: PlanTerm[], all: string[], ctx: RepairCtx
         category: r.category,
         level: r.level,
         term: { year: term.year, period: term.period },
-        planned: [...all, ...ctx.reserved],
+        planned: [...all, ...ctx.reserved, ...(input.priorStudy ?? [])],
         eligibleWith: before,
       })
       const rest = term.subjects.filter((c) => c !== e)

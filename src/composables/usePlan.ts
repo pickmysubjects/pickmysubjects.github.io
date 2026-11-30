@@ -35,7 +35,7 @@ import {
 import { activePlan, books, commencementYear, type PlanSetup, type PlanState, type SavedPlan } from './planStore'
 import { bookOf, planBody } from '@/utils/planBook'
 import { useDataset } from './useDataset'
-import { useProfile } from './useProfile'
+import { useBachelorRecord, useProfile } from './useProfile'
 import { isDone, recordMarks, unstaleRecord } from '@/utils/pastTerms'
 import { usePersisted } from './usePersisted'
 import { cloneJson } from '@/utils/clone'
@@ -50,8 +50,17 @@ export type { PlanSetup } from './planStore'
 /** Points a semester: full-time unless the student chose part-time. */
 const FULL_LOAD = 50
 
+/**
+ * A master's plan by a UniMelb graduate: the bachelor's passed subjects, which meet prerequisites
+ * and non-allowed lists but never count towards the master's. Undefined otherwise (the bachelor's
+ * side never records a background).
+ */
+export function priorStudyFor(setup: PlanSetup, passed: string[] | undefined): string[] | undefined {
+  return setup.background?.where === 'unimelb' && passed?.length ? passed : undefined
+}
+
 /** A saved plan as the engine reads it, with the student's record (shared by every plan). */
-export function planFor(state: PlanState, profile: Profile, data: Dataset): Plan {
+export function planFor(state: PlanState, profile: Profile, data: Dataset, priorStudy?: string[]): Plan {
   return {
     course: state.setup.course,
     courseYear: commencementYear(state.setup, profile.results),
@@ -65,6 +74,7 @@ export function planFor(state: PlanState, profile: Profile, data: Dataset): Plan
     // Done only: a graded subject on the record with no mark isn't (see isDone).
     completed: passedCodes(profile.results, data.subjects),
     ...(profile.credit?.length ? { credit: profile.credit } : {}),
+    ...(priorStudy?.length ? { priorStudy } : {}),
     terms: state.terms,
     international: state.setup.international === true,
     ...(state.setup.load !== undefined ? { load: state.setup.load } : {}),
@@ -88,7 +98,9 @@ export function usePlan() {
   // No plan yet: the empty terms start where the default setup does (the next semester).
   const state = computed<PlanState>(() => current.value ?? defaultState(data.value))
 
-  const plan = computed<Plan>(() => planFor(state.value, profile.value, data.value))
+  const bachelor = useBachelorRecord()
+  const priorStudy = computed(() => priorStudyFor(state.value.setup, bachelor.value?.passed))
+  const plan = computed<Plan>(() => planFor(state.value, profile.value, data.value, priorStudy.value))
 
   const course = computed(() => findCourse(data.value, plan.value.course, plan.value.courseYear))
   // Points a semester this plan is built for: the student's part-time choice, else the course's standard.
@@ -256,6 +268,7 @@ export function usePlan() {
       startPeriod: start.period,
       ...(setup.load !== undefined ? { load: setup.load } : {}),
       ...(state.value.countsAs ? { countsAs: state.value.countsAs } : {}),
+      ...(priorStudy.value ? { priorStudy: priorStudy.value } : {}),
       keepOpen: !setup.major && setup.field
         ? data.value.components.filter((c) => c.kind === 'major' && c.course === componentCourse(data.value, setup.course) && majorGroupOf(c.id) === setup.field && (c.closedFrom === undefined || start.year < c.closedFrom)).map((c) => c.id)
         : undefined,

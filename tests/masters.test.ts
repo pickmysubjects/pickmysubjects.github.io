@@ -169,6 +169,45 @@ describe("master's plans after a bachelor's", () => {
   })
 })
 
+// A UniMelb graduate's bachelor's is prior study: it meets prerequisites and the Handbook's
+// non-allowed lists, but never counts towards the master's rules or totals.
+describe("a UniMelb bachelor's as prior study", () => {
+  const profile = { results: [], skills: {}, interests: [], goal: 'balanced' as const }
+  it('MC-IT-200 after COMP20007: COMP90038 is left out, the totals are master\'s subjects only', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const { checkCourse } = await import('../src/engine/courseRules')
+    const { checkTerms } = await import('../src/engine/planCheck')
+    const data = realData()
+    const input = { data, profile, course: 'MC-IT-200', courseYear: 2027, specialisation: 'mc-it-200-artificial-intelligence', startYear: 2027, startPeriod: 'semester-1' }
+    // Without the bachelor's, COMP90038 is planned.
+    expect(generatePlan(input as never).plan.terms.flatMap((t) => t.subjects)).toContain('COMP90038')
+    const r = generatePlan({ ...input, priorStudy: ['COMP20007'] } as never)
+    // COMP90038 is compulsory in the specialisation: left out and explained, the coordinator decides.
+    expect(r.notes.find((n) => n.key === 'compulsoryNonAllowed')?.params).toEqual({ code: 'COMP90038', other: 'COMP20007' })
+    expect(checkCourse(r.plan, data).statuses.filter((s) => s.status === 'fail').map((s) => s.ruleId)).toEqual(['specialisation'])
+    const codes = r.plan.terms.flatMap((t) => t.subjects)
+    expect(codes).not.toContain('COMP90038')
+    expect(codes).not.toContain('COMP20007')
+    expect(r.plan.completed).toEqual([])
+    expect(codes.reduce((sum, c) => sum + (data.subjects[c]?.points ?? 12.5), 0)).toBe(200)
+    expect(codes.filter((c) => data.subjects[c]?.categories['MC-IT-200'] === undefined)).toEqual([])
+    expect(checkTerms(r.plan, data).filter((i) => i.kind === 'non-allowed')).toEqual([])
+    // Planned by hand anyway, the semester check says it's barred by the bachelor's subject.
+    const terms = r.plan.terms.map((t, i) => (i === 0 ? { ...t, subjects: [...t.subjects, 'COMP90038'] } : t))
+    expect(checkTerms({ ...r.plan, terms }, data).some((i) => i.kind === 'non-allowed' && i.params.other === 'COMP20007')).toBe(true)
+  })
+  it('MC-SOFTENG business after a B-SCI: no rule fails', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const { checkCourse } = await import('../src/engine/courseRules')
+    const data = realData()
+    const bsci = generatePlan({ data, profile, course: 'B-SCI', courseYear: 2027, startYear: 2024, startPeriod: 'semester-1', minors: [] } as never).plan
+    const priorStudy = bsci.terms.flatMap((t) => t.subjects)
+    const r = generatePlan({ data, profile, course: 'MC-SOFTENG', courseYear: 2027, specialisation: 'mc-softeng-business', startYear: 2027, startPeriod: 'semester-1', priorStudy } as never)
+    expect(checkCourse(r.plan, data).statuses.filter((s) => s.status === 'fail').map((s) => `${s.ruleId}: ${s.detail}`)).toEqual([])
+    expect(r.plan.terms.flatMap((t) => t.subjects).filter((c) => priorStudy.includes(c))).toEqual([])
+  })
+})
+
 // A JD student who failed the Summer Term subject every Year 1 subject builds on (LAWS50023, run
 // only in summer): the retake goes in the very next summer, before the next semester, and the
 // subjects after it follow, rather than the retake waiting a year and leaving them out.

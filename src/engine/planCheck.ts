@@ -23,8 +23,9 @@ export function checkTerms(plan: Plan, given: Dataset, standardLoad = 50): Issue
   const data = withCredit(given, plan.credit, plan.course)
   // A lighter load the student chose (part-time); the course's standard one says nothing new.
   const chosen = plan.load !== undefined && plan.load < standardLoad ? plan.load : undefined
-  const seen = new Set([...plan.completed, ...creditCodes(plan.credit), ...(findCourse(data, plan.course, plan.courseYear)?.assumedDone ?? []), ...planComponentIds(plan).flatMap((id) => findComponent(data, id)?.assumedDone ?? [])])
-  const everywhere = new Set([...plan.completed, ...plan.terms.flatMap((t) => t.subjects)])
+  // Prior study (an earlier degree) meets prerequisites and clashes like a done subject.
+  const seen = new Set([...plan.completed, ...(plan.priorStudy ?? []), ...creditCodes(plan.credit), ...(findCourse(data, plan.course, plan.courseYear)?.assumedDone ?? []), ...planComponentIds(plan).flatMap((id) => findComponent(data, id)?.assumedDone ?? [])])
+  const everywhere = new Set([...plan.completed, ...(plan.priorStudy ?? []), ...plan.terms.flatMap((t) => t.subjects)])
   // Subjects the student's course has closed to them (B-COM's ACCT10002).
   const closed = new Set(findCourse(data, plan.course, plan.courseYear)?.closed ?? [])
   const reportedPairs = new Set<string>()

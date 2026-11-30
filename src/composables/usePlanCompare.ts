@@ -5,8 +5,8 @@ import { summariseAssessment } from '@/utils/assessment'
 import { careerJobLabels } from '@/utils/careersHtml'
 import { commencementYear, withPrefs, type PlanSetup } from './planStore'
 import { useDataset } from './useDataset'
-import { useProfile } from './useProfile'
-import { planFor } from './usePlan'
+import { useBachelorRecord, useProfile } from './useProfile'
+import { planFor, priorStudyFor } from './usePlan'
 import type { PlanEntry } from './usePlans'
 
 /** A plan's major (+ specialisation) and minor titles, '' for whichever isn't picked. */
@@ -50,12 +50,13 @@ export interface ComparedPlan {
 export function useComparePlans(entries: Ref<PlanEntry[]>, locale: Ref<string>) {
   const { all } = useDataset()
   const { stored } = useProfile()
+  const bachelor = useBachelorRecord()
 
   function compared(entry: PlanEntry): ComparedPlan {
     const { setup, terms } = entry.state
     const profile = withPrefs(stored.value, entry.prefs)
     const data = forCourse(all, setup.course)
-    const plan = planFor(entry.state, profile, data)
+    const plan = planFor(entry.state, profile, data, priorStudyFor(setup, bachelor.value?.passed))
     const codes = terms.flatMap((t) => t.subjects)
     const year = commencementYear(setup, stored.value.results)
     const components = planComponentIds(setup).filter((id): id is string => !!id)

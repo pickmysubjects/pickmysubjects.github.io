@@ -254,13 +254,15 @@ if (mastersOnly) {
           }
           checkPlan(L, input)
         })
-        // A UniMelb bachelor's graduate: nothing they passed, and nothing the Handbook rules out
-        // alongside it, is planned again.
+        // A UniMelb bachelor's graduate: the bachelor's is prior study (prerequisites and non-allowed
+        // only, never the master's totals). Nothing it rules out is planned, either way round.
         for (const [k, rec] of Object.entries(records)) {
-          const got = checkPlan(`${L0} ${start} ${load} unimelb-${k}`, { ...base, profile: { ...blankP(), results: rec } })
+          const prior = rec.map((r: any) => r.code)
+          const got = checkPlan(`${L0} ${start} ${load} unimelb-${k}`, { ...base, profile: blankP(), priorStudy: prior })
           if (got) {
-            const passed = new Set(rec.map((r: any) => r.code))
-            const clash = got.plan.terms.flatMap((t: any) => t.subjects).filter((c: string) => (data.subjects[c]?.nonAllowed ?? []).some((x: any) => passed.has(typeof x === 'string' ? x : x.code)))
+            const passed = new Set(prior)
+            const codeOf = (x: any) => (typeof x === 'string' ? x : x.code)
+            const clash = got.plan.terms.flatMap((t: any) => t.subjects).filter((c: string) => (data.subjects[c]?.nonAllowed ?? []).some((x: any) => passed.has(codeOf(x))) || prior.some((d: string) => (data.subjects[d]?.nonAllowed ?? []).some((x: any) => codeOf(x) === c)))
             if (clash.length) add(`${L0} ${start} ${load} unimelb-${k}`, 'non-allowed-planned', clash.join(','))
           }
         }

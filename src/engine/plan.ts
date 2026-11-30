@@ -27,6 +27,11 @@ export interface Plan {
   completed: string[]
   /** Credit for study elsewhere with no named subject: counts in the course rules, done before the plan. */
   credit?: Credit[]
+  /**
+   * Subjects passed in an earlier degree (a UniMelb bachelor's before this master's): they meet
+   * prerequisites and non-allowed lists, but don't count towards this course's rules or totals.
+   */
+  priorStudy?: string[]
   terms: PlanTerm[]
   /** On a student visa: each half-year normally needs 50 points. */
   international?: boolean
