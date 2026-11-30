@@ -162,7 +162,7 @@ function personaFrom(row: any[], n: number, courseJobs: string[]) {
 const labelOf = (p: any, start: string, load: any, record: string) => `[${p.goal};${Object.entries(p.skills).map(([k, v]) => k.slice(0, 3) + v).join('')};${p.interests.join('+')}${p.career ? ';' + p.career : ''}${p.workHours ? ';w' + p.workHours : ''}${start === 'semester-2' ? ';S2' : ''}${load ? ';pt' : ''};${record}]`
 
 function runProgramme(L0: string, base: any, personas: number, withRecs: boolean) {
-  if (++done % 20 === 0) console.error(`progress: ${done} programmes, ${plans} plans, ${rows.length} problems`)
+  if (++done % 5 === 0) console.error(`progress: ${done} programmes, ${plans} plans, ${rows.length} problems, ${new Date().toTimeString().slice(0, 8)}`)
   const blank = checkPlan(`${L0} blank`, { ...base, profile: blankP() })
   const personaRows = personas >= DESIGN.length ? DESIGN : Array.from({ length: personas }, (_, i) => DESIGN[(i * 7) % DESIGN.length])
   personaRows.forEach((row, n) => {

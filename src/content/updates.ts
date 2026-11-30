@@ -22,7 +22,7 @@ export interface SiteRelease {
 export const SITE_RELEASES: SiteRelease[] = [
   {
     version: '1.2.0',
-    date: null,
+    date: '2026-11-30',
     links: [['plan/'], ['majors/'], ['guide/']],
     points: [
       {
