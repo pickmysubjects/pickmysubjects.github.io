@@ -251,3 +251,17 @@ describe('a listed-only course resolves prerequisites inside its lists', () => {
     }
   }, 300000)
 })
+
+// An elective every way into which needs a subject a compulsory one bars (ECOM90017: ECON90063
+// and ECON40001 are both non-allowed with ECON30020) is passed over for one that can be taken.
+describe('an elective whose prerequisites a compulsory subject bars is not picked', () => {
+  it('MC-APPECON from semester-2 plans no non-allowed pair', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const { checkTerms } = await import('../src/engine/planCheck')
+    const data = realData()
+    for (const load of [50, 25]) {
+      const r = generatePlan({ data, profile: { results: [], skills: {}, interests: [], goal: 'balanced' } as never, course: 'MC-APPECON', courseYear: 2027, startYear: 2027, startPeriod: 'semester-2', load } as never)
+      expect(checkTerms(r.plan, data).filter((i) => i.kind === 'non-allowed'), `load ${load}`).toEqual([])
+    }
+  }, 300000)
+})

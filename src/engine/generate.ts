@@ -544,7 +544,8 @@ function buildPlan(given: GenerateInput): GenerateResult {
       !before.has(c) &&
       (needs.get(c) ?? []).every((n) => before.has(n) || group.includes(n) || (term.subjects.includes(n) && alongsideOf(c).includes(n))) &&
       canTake(c, term, before, data, input.course, group, majorsOf(input)) !== 'fail' &&
-      (!firstSemester.has(c) || termIndex === 0) &&
+      // The plan's first semester, not its first term: a leading summer/winter comes before it.
+      (!firstSemester.has(c) || terms.slice(0, termIndex).every(isShort)) &&
       (!firstYearBound(c) || inFirstYear(termIndex)) &&
       (mustYear.get(c) ?? 1) <= yearAt(termIndex)
     // Again after each pass: a subject placed this term can let its one-way corequisite partner in.
@@ -1047,12 +1048,21 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
       if (!sub || sub.prerequisites === 'none' || sub.prerequisites === 'unknown') return 0
       return resolvePrereqs(sub.prerequisites, done, required, data, input.course, c, majorsOf(input)).filter((x) => !required.has(x) && data.subjects[x]?.categories[input.course] === undefined).length
     }
+    // An option every way into which needs a subject barred by a required or done one (ECOM90017
+    // when the compulsory ECON30020 rules out both ECON90063 and ECON40001) can't honestly be
+    // taken: it comes after every option that can.
+    const comingAll = new Set([...required, ...[...required].flatMap((r) => certainNeeds(data.subjects[r]?.prerequisites))])
+    const barred = (c: string) => {
+      const sub = data.subjects[c]
+      if (!sub || sub.prerequisites === 'none' || sub.prerequisites === 'unknown') return 0
+      return resolvePrereqs(sub.prerequisites, done, required, data, input.course, c, majorsOf(input)).some((x) => !required.has(x) && clashes(x, done, comingAll, data)) ? 1 : 0
+    }
     const extra = (c: string) => (course?.listedOnly ? adds(c) + 100 * outside(c) : adds(c) >= 3 ? adds(c) : adds(c) > 0 && chain(c) >= 4 ? chain(c) : 0)
     // Each subject an option brings in first takes an elective's place (and, in a full plan, can
     // push a cap over): it has to fit clearly better than an option that needs nothing more.
     const fit = (c: string) => (score.get(c) ?? -1) - EXTRA_SUBJECT_COST * adds(c)
     const order = [...req.choose.from].sort(
-      (a, b) => off(a) - off(b) || Number(contested.has(a)) - Number(contested.has(b)) || byHand(a) - byHand(b) || Number(named.has(b)) - Number(named.has(a)) || extra(a) - extra(b) || fit(b) - fit(a) || busy(a) - busy(b),
+      (a, b) => barred(a) - barred(b) || off(a) - off(b) || Number(contested.has(a)) - Number(contested.has(b)) || byHand(a) - byHand(b) || Number(named.has(b)) - Number(named.has(a)) || extra(a) - extra(b) || fit(b) - fit(a) || busy(a) - busy(b),
     )
     // Options within the course's caps first (B-ARTS: 125 points from one discipline, the record
     // included); only when none is left does an option over a cap fill the choice.

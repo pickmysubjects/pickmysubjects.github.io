@@ -157,3 +157,18 @@ describe('a part-way B-COM Accounting plan stays within the breadth cap', () => 
     expect(breadthCap(input)?.status).toBe('ok')
   })
 })
+
+describe('a failed first-semester subject behind a leading summer term', () => {
+  it('is retaken in the plan\'s first semester, not left out because a summer term comes first', () => {
+    // Three years done with the first-semester compulsory subject failed, and a required
+    // summer-only subject still to do: the plan opens with that summer, then the semester.
+    const g = generatePlan({ data, profile: empty, course: 'B-SCI', courseYear: 2027, major: 'marine-biology', startYear: 2027, startPeriod: 'semester-1', minors: [] })
+    const done = g.plan.terms.filter((t) => t.period === 'semester-1' || t.period === 'semester-2').slice(0, 6)
+    const failed = done[0]!.subjects[0]!
+    const results = done.flatMap((t) => t.subjects.map((code) => ({ code, year: t.year, period: t.period, mark: code === failed ? 42 : 72 })))
+    const r = generatePlan({ data, profile: { ...empty, results }, course: 'B-SCI', courseYear: 2027, major: 'marine-biology', startYear: 2030, startPeriod: 'semester-1', minors: [] })
+    expect(r.plan.terms[0]?.period).toBe('summer')
+    expect(r.unplaced.map((u) => u.code)).toEqual([])
+    expect(r.plan.terms.flatMap((t) => t.subjects)).toContain(failed)
+  })
+})
