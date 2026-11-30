@@ -323,6 +323,9 @@ function diplomaOnlyAsCore(input: GenerateInput, required: Set<string>): { input
   const done = new Set(input.profile.results.map((r) => r.code))
   for (const [code, s] of Object.entries(subjects)) {
     if (required.has(code) || named.has(code) || !inDiploma(input.data, diploma, stream, code)) continue
+    // One already passed that the diploma won't hold (it's full) stays the degree's, in its own
+    // category, as the course check counts it (a spare MAST10007 is breadth).
+    if (done.has(code) && !held.has(code)) continue
     subjects[code] = { ...s, categories: { ...s.categories, [input.course]: DIPLOMA_ONLY } }
   }
   return { input: { ...input, data: { ...input.data, subjects } }, moved }
@@ -855,7 +858,7 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
       if (pick) required.add(pick)
     }
   }
-  if (!graduateRoute) addRoute(false)
+  if (!graduateRoute) addRoute(true)
 
   // "Choose N points from" groups, once every fixed subject is known. Ties in
   // score go to subjects that run in the least crowded teaching period.

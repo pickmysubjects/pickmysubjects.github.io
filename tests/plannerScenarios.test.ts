@@ -136,3 +136,24 @@ describe('a graded subject on the record without a mark', () => {
     expect(recommend(data, p, { course: 'B-SCI' }).map((r) => r.code)).not.toContain('COMP10001')
   })
 })
+
+describe('a part-way B-COM Accounting plan stays within the breadth cap', () => {
+  const breadthCap = (input: Parameters<typeof generatePlan>[0]) => checkCourse(generatePlan(input).plan, data).statuses.find((s) => s.ruleId === 'breadth-cap')
+  /** The blank plan's first four semesters as the record, then planned on from the next. */
+  const onFrom = (extra: object, profile: Partial<Profile>) => {
+    const base = { data, course: 'B-COM', courseYear: 2026, major: 'accounting', minors: [], startYear: 2026, startPeriod: 'semester-1' as Period, ...extra }
+    const sems = generatePlan({ ...base, profile: empty }).plan.terms.filter((t) => t.period === 'semester-1' || t.period === 'semester-2').slice(0, 4)
+    const results = sems.flatMap((t, ti) => t.subjects.map((code, ci) => ({ code, mark: 70, year: t.year, period: (ti === 1 && ci === 0 ? 'winter' : t.period) as Period })))
+    return { ...base, profile: { ...empty, ...profile, results }, startYear: sems[3]!.year + 1, startPeriod: 'semester-1' as Period }
+  }
+
+  it("the accountant route's business-law breadth fits what breadth the record left", () => {
+    const input = onFrom({}, { career: 'accountant' })
+    expect(breadthCap({ ...input, load: 37.5, useShortTerms: true, fillShortTerms: true })?.status).toBe('ok')
+  })
+
+  it('with the Diploma in Mathematical Sciences, a passed subject the full diploma no longer holds counts as breadth', () => {
+    const input = onFrom({ diploma: 'D-MATHSC', diplomaStream: 'mathematics-and-statistics-statistics' }, { goal: 'challenge', skills: { maths: 1, programming: 1, statistics: 1, teamwork: 1 }, interests: ['chemistry'], career: 'chemical-engineer', workHours: 25 })
+    expect(breadthCap(input)?.status).toBe('ok')
+  })
+})
