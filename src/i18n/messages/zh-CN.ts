@@ -517,6 +517,7 @@ export const zhCN: Messages = {
     firstYearLate: '从这个学期入学，{codes} 排不进第一年（前面的课每年只开一个学期），所以尽量往前排了。',
     entryMoved: "这个学位只在部分学期招新生，所以计划从 {year} 年{period}开始。",
     markUnmet: '{code} 要求的成绩你目前还没达到，选课前先问问课程协调人。',
+    compulsoryNonAllowed: '{code} 是必修课，但手册规定它不能和你已经通过的 {other} 同时计分。请问课程协调人改修什么。',
   },
   expr: {
     anyOf: "满足下面任意一条即可：",

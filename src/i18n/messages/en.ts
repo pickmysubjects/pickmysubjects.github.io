@@ -523,6 +523,7 @@ export const en = {
     firstYearLate: '{codes} can’t fit in your first year from this start (the subjects before them run in one semester only), so they’re planned as early as they can be.',
     entryMoved: "This degree only takes new students in some semesters, so the plan starts in {period} {year}.",
     markUnmet: '{code} needs a mark your record doesn’t reach yet. Talk to the coordinator before enrolling.',
+    compulsoryNonAllowed: '{code} is compulsory, but the Handbook doesn’t allow it alongside {other}, which you’ve passed. Ask the course coordinator what to take instead.',
   },
   expr: {
     anyOf: "Any one of these is enough:",

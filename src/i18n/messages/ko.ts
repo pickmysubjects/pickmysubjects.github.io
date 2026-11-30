@@ -517,6 +517,7 @@ export const ko: Messages = {
     firstYearLate: '이 시작 학기로는 {codes}을(를) 1학년 안에 넣을 수 없어서(앞 과목이 한 학기에만 개설됨) 가능한 한 이른 학기에 넣었습니다.',
     entryMoved: "이 학위는 일부 학기에만 신입생을 받아서 {year}년 {period}부터 시작해요.",
     markUnmet: '{code}에 필요한 성적에 아직 못 미칩니다. 수강 신청 전에 코디네이터와 상의하세요.',
+    compulsoryNonAllowed: '{code}은(는) 필수 과목이지만, 이미 통과한 {other}과(와) 함께 들을 수 없다고 핸드북에 나와 있습니다. 대신 무엇을 들을지 코디네이터에게 문의하세요.',
   },
   expr: {
     anyOf: "아래 중 하나만 충족하면 돼요:",

@@ -517,6 +517,7 @@ export const zhTW: Messages = {
     firstYearLate: '從這個學期入學，{codes} 排不進第一年（前面的課每年只開一個學期），所以盡量往前排了。',
     entryMoved: "這個學位只在部分學期招新生，所以計畫從 {year} 年{period}開始。",
     markUnmet: '{code} 要求的成績你目前還沒達到，選課前先問問課程協調人。',
+    compulsoryNonAllowed: '{code} 是必修課，但手冊規定它不能和你已經通過的 {other} 同時計分。請問課程協調人改修什麼。',
   },
   expr: {
     anyOf: "滿足下面任一條即可：",

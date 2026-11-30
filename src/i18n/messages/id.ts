@@ -517,6 +517,7 @@ export const id: Messages = {
     firstYearLate: 'Dengan mulai di semester ini, {codes} tidak muat di tahun pertama (mata kuliah sebelumnya hanya dibuka satu semester), jadi direncanakan sedini mungkin.',
     entryMoved: "Gelar ini hanya menerima mahasiswa baru di semester tertentu, jadi rencana dimulai {period} {year}.",
     markUnmet: '{code} butuh nilai yang belum tercapai di transkripmu. Tanyakan ke koordinator sebelum mendaftar.',
+    compulsoryNonAllowed: '{code} wajib, tapi Handbook tidak mengizinkannya bersama {other} yang sudah kamu lulusi. Tanyakan ke koordinator mata kuliah pengganti.',
   },
   expr: {
     anyOf: "Cukup penuhi salah satu:",

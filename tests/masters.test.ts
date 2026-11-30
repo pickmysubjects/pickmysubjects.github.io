@@ -120,3 +120,51 @@ describe('admission to a course entry program', () => {
     for (const c of ['MC-IT-200', 'MC-IT-150', 'MC-IT-100']) expect(await status('COMP90041', c)).toBe('ok')
   })
 })
+
+// An option that can only be taken alongside a summer- or winter-only subject (POPH90145 needs
+// POPH90144, run in July) comes after the others: a semester-only plan otherwise left it out.
+describe('options that need a short-term subject first', () => {
+  it('a Public Health plan for a student who likes a challenge leaves nothing out', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const data = realData()
+    const profile = { results: [], skills: { statistics: 4, writing: 2, lab: 5, presentation: 3 }, interests: ['probability'], goal: 'challenge', workHours: 25 } as never
+    for (const course of ['244CW-100', '244CW-200'])
+      for (const startPeriod of ['semester-1', 'semester-2'] as const)
+        for (const load of [50, 25]) {
+          const r = generatePlan({ data, profile, course, courseYear: 2027, startYear: 2027, startPeriod, load } as never)
+          expect(r.unplaced.map((u) => u.code), `${course} ${startPeriod} ${load}`).toEqual([])
+        }
+  }, 300000)
+})
+
+// A first-year choice holds only the subjects it chose to the first year: an option also picked
+// for a later rule (FNCE90065, a foundation selective that is also an elective) may go later.
+describe('an option shared by a first-year choice and a later rule', () => {
+  it('a part-time International Business plan places every elective and meets the total', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const { checkCourse } = await import('../src/engine/courseRules')
+    const data = realData()
+    const profile = { results: [], skills: { maths: 4, programming: 3, statistics: 4, lab: 2, exams: 1, teamwork: 3, presentation: 5 }, interests: ['economics', 'finance', 'accounting'], goal: 'wam', workHours: 25 } as never
+    const r = generatePlan({ data, profile, course: 'MC-IB-200', courseYear: 2027, startYear: 2027, startPeriod: 'semester-1', load: 25 } as never)
+    expect(r.unplaced.map((u) => u.code)).toEqual([])
+    const total = checkCourse(r.plan, data).statuses.find((x) => x.ruleId === 'total')
+    expect(total?.status).toBe('ok')
+  }, 300000)
+})
+
+// A graduate's earlier bachelor's can rule a master's subject out (non-allowed in the Handbook):
+// a stream path with it is passed over, and a compulsory one is left to the coordinator with a note.
+describe("master's plans after a bachelor's", () => {
+  it('never plans a subject non-allowed with one already passed', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const { checkTerms } = await import('../src/engine/planCheck')
+    const data = realData()
+    const profile = { results: [], skills: {}, interests: [], goal: 'balanced' as const }
+    const bcom = generatePlan({ data, profile, course: 'B-COM', courseYear: 2027, startYear: 2024, startPeriod: 'semester-1', minors: [] } as never).plan
+    const results = bcom.terms.flatMap((t) => t.subjects.map((code) => ({ code, mark: 70, year: t.year, period: t.period })))
+    for (const [course, startPeriod, load] of [['MC-SCIBIT', 'semester-1', 50], ['MC-SCIBIT', 'semester-1', 25], ['MC-SCIBIF-200', 'semester-2', 25]] as const) {
+      const r = generatePlan({ data, profile: { ...profile, results }, course, courseYear: 2027, startYear: 2027, startPeriod, load, minors: [] } as never)
+      expect(checkTerms(r.plan, data).filter((i) => i.kind === 'non-allowed'), `${course} ${load}`).toEqual([])
+    }
+  })
+})

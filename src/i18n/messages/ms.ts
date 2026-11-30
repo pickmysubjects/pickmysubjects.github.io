@@ -517,6 +517,7 @@ export const ms: Messages = {
     firstYearLate: 'Jika bermula semester ini, {codes} tidak muat dalam tahun pertama (subjek sebelumnya hanya ditawarkan satu semester), jadi dirancang seawal mungkin.',
     entryMoved: "Ijazah ini hanya menerima pelajar baharu pada semester tertentu, jadi rancangan bermula {period} {year}.",
     markUnmet: '{code} memerlukan markah yang belum dicapai dalam rekod anda. Tanya penyelaras sebelum mendaftar.',
+    compulsoryNonAllowed: '{code} ialah subjek wajib, tetapi Handbook tidak membenarkannya bersama {other} yang sudah anda lulus. Tanya penyelaras subjek pengganti.',
   },
   expr: {
     anyOf: "Cukup penuhi salah satu:",

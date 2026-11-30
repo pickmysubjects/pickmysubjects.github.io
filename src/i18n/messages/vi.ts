@@ -517,6 +517,7 @@ export const vi: Messages = {
     firstYearLate: 'Bắt đầu từ kỳ này thì {codes} không xếp được vào năm nhất (các môn trước chỉ mở một kỳ mỗi năm), nên được xếp sớm nhất có thể.',
     entryMoved: "Ngành này chỉ nhận sinh viên mới vào một số kỳ, nên kế hoạch bắt đầu từ {period} {year}.",
     markUnmet: '{code} cần điểm mà bảng điểm của bạn chưa đạt. Hãy hỏi người điều phối trước khi đăng ký.',
+    compulsoryNonAllowed: '{code} là môn bắt buộc, nhưng Handbook không cho học cùng {other} mà bạn đã qua. Hãy hỏi người điều phối nên học môn nào thay thế.',
   },
   expr: {
     anyOf: "Chỉ cần đáp ứng một trong các điều sau:",

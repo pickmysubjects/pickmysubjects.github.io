@@ -161,6 +161,15 @@ function courseLoad(data: Dataset, course: string): CourseLoad | null {
 }
 
 const factorCache = new WeakMap<Dataset['subjects'], Map<string, CourseFactors>>()
+// The reference course's load is the same whichever course is being planned: a plan's own copy of
+// the dataset (its assumed and credited subjects) keeps the same components, so it is worked out
+// once per set of components, not once per copy (every Science major's overview, seconds).
+const referenceCache = new WeakMap<Dataset['components'], CourseLoad | null>()
+function referenceLoad(data: Dataset): CourseLoad | null {
+  if (!referenceCache.has(data.components)) referenceCache.set(data.components, courseLoad(data, REFERENCE_COURSE))
+  return referenceCache.get(data.components) ?? null
+}
+
 
 /**
  * Per rule, how much more a course's own subjects carry than the reference course's: that
@@ -177,7 +186,7 @@ export function courseStressFactors(data: Dataset, course?: string): CourseFacto
   let f = byCourse.get(course)
   if (!f) {
     const own = courseLoad(data, course)
-    const ref = courseLoad(data, REFERENCE_COURSE)
+    const ref = referenceLoad(data)
     if (!own || !ref) f = NO_FACTORS
     else {
       const ratio = (k: keyof CourseLoad) => (ref[k] > 0 ? Math.round(Math.min(MAX_COURSE_FACTOR, Math.max(1, own[k] / ref[k])) * 1000) / 1000 : 1)

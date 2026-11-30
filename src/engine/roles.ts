@@ -22,20 +22,12 @@ const PATHWAY_DEPTH = 3
 export function subjectRoles(data: Dataset, code: string, course: string): SubjectRole[] {
   const out: SubjectRole[] = []
   const blocked = blockedWithout(data, code, course)
-  for (const c of data.components) {
-    if (c.course !== componentCourse(data, course) || c.requirements === 'unknown') continue
-    // Across every route: core if every route needs it, otherwise one way through.
-    const lists = c.routes ? c.routes.map((r) => r.requirements) : [c.requirements]
-    const allOf = (reqs: typeof c.requirements & unknown[]) => new Set(reqs.flatMap((r) => ('all' in r ? r.all : [])))
-    const cores = lists.map(allOf)
-    const core = new Set([...cores[0]!].filter((x) => cores.every((s) => s.has(x))))
-    const options = new Set(lists.flatMap((reqs) => reqs.flatMap((r) => ('all' in r ? r.all : r.choose.from))).filter((x) => !core.has(x)))
+  for (const { c, core, options, all } of componentSets(data, course)) {
     const base = { component: c.id, title: c.title, kind: c.kind }
     if (core.has(code)) out.push({ ...base, role: 'core' })
     else if (options.has(code)) out.push({ ...base, role: 'option' })
     else {
       // Prefer leading to a compulsory subject over an option.
-      const all = [...core, ...options]
       const needed = all.filter((x) => blocked.has(x)).sort()
       const via = needed.find((x) => core.has(x)) ?? needed[0]
       if (via) out.push({ ...base, role: 'pathway', via })
@@ -45,6 +37,29 @@ export function subjectRoles(data: Dataset, code: string, course: string): Subje
       }
     }
   }
+  return out
+}
+
+type ComponentSets = { c: Dataset['components'][number]; core: Set<string>; options: Set<string>; all: string[] }
+const COMPONENT_SETS = new WeakMap<Dataset, Map<string, ComponentSets[]>>()
+/** Each of the course's components with its core (every route needs it) and option subjects, once per dataset. */
+function componentSets(data: Dataset, course: string): ComponentSets[] {
+  let cache = COMPONENT_SETS.get(data)
+  if (!cache) COMPONENT_SETS.set(data, (cache = new Map()))
+  const hit = cache.get(course)
+  if (hit) return hit
+  const out: ComponentSets[] = []
+  for (const c of data.components) {
+    if (c.course !== componentCourse(data, course) || c.requirements === 'unknown') continue
+    // Across every route: core if every route needs it, otherwise one way through.
+    const lists = c.routes ? c.routes.map((r) => r.requirements) : [c.requirements]
+    const allOf = (reqs: typeof c.requirements & unknown[]) => new Set(reqs.flatMap((r) => ('all' in r ? r.all : [])))
+    const cores = lists.map(allOf)
+    const core = new Set([...cores[0]!].filter((x) => cores.every((q) => q.has(x))))
+    const options = new Set(lists.flatMap((reqs) => reqs.flatMap((r) => ('all' in r ? r.all : r.choose.from))).filter((x) => !core.has(x)))
+    out.push({ c, core, options, all: [...core, ...options] })
+  }
+  cache.set(course, out)
   return out
 }
 
@@ -98,6 +113,18 @@ function ancestors(data: Dataset, target: string): Map<string, number> {
   return seen
 }
 
+const DEPENDENTS = new WeakMap<Dataset, Map<string, string[]>>()
+/** Subjects whose prerequisites name `code` (the reverse of prereqRefs), built once per dataset. */
+function dependents(data: Dataset, code: string): string[] {
+  let index = DEPENDENTS.get(data)
+  if (!index) {
+    index = new Map()
+    for (const c of Object.keys(data.subjects)) for (const r of prereqRefs(data, c)) index.set(r, [...(index.get(r) ?? []), c])
+    DEPENDENTS.set(data, index)
+  }
+  return index.get(code) ?? []
+}
+
 const BLOCKED = new WeakMap<Dataset, Map<string, Set<string>>>()
 
 /**
@@ -113,16 +140,23 @@ function blockedWithout(data: Dataset, code: string, course: string): Set<string
   const key = `${course}|${code}`
   const hit = cache.get(key)
   if (hit) return hit
+  // Only subjects whose prerequisites name a blocked one can fail, so walk out from `code` through
+  // the subjects that name it (worked out once per dataset), re-checking each as its references
+  // drop out, instead of rescanning every subject until nothing changes. Same result, far less work.
   const blocked = new Set([code])
-  let changed = true
-  while (changed) {
-    changed = false
-    const completed = new Set(Object.keys(data.subjects).filter((c) => !blocked.has(c)))
-    for (const s of Object.values(data.subjects)) {
-      if (blocked.has(s.code) || !prereqRefs(data, s.code).some((r) => blocked.has(r))) continue
+  const completed = new Set(Object.keys(data.subjects))
+  completed.delete(code)
+  const queue = [code]
+  while (queue.length) {
+    const gone = queue.pop()!
+    for (const d of dependents(data, gone)) {
+      if (blocked.has(d)) continue
+      const s = data.subjects[d]
+      if (!s) continue
       if (evaluateField(s.prerequisites, { completed, subjects: data.subjects, admittedCourse: course }).status === 'fail') {
-        blocked.add(s.code)
-        changed = true
+        blocked.add(d)
+        completed.delete(d)
+        queue.push(d)
       }
     }
   }
@@ -167,10 +201,12 @@ function overviewOf(data: Dataset, id: string, course: string): MajorOverview | 
   const listed = new Set([...core, ...choices.flatMap((x) => x.from)])
   const pathway: MajorOverview['pathway'] = []
   const routes: MajorOverview['routes'] = []
+  // Cheap test first: only subjects some listed subject's prerequisites reach (within the pathway
+  // depth) are worth the full check; gathered once instead of asking per subject.
+  const reach = new Set<string>()
+  for (const target of listed) for (const code of ancestors(data, target).keys()) reach.add(code)
   for (const s of Object.values(data.subjects)) {
-    if (listed.has(s.code)) continue
-    // Cheap test first: only subjects some listed subject's prerequisites reach are worth the full check.
-    if (!leadsTo(data, s.code, [...listed])) continue
+    if (listed.has(s.code) || !reach.has(s.code)) continue
     const role = subjectRoles(data, s.code, course).find((r) => r.component === id)
     if (role?.role === 'pathway' && role.via) pathway.push({ code: s.code, via: role.via })
     else if (role?.role === 'route' && role.via) routes.push({ code: s.code, via: role.via })

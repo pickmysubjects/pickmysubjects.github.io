@@ -49,7 +49,14 @@ const rows: Row[] = []
 //   limits it to the Italian major (and D-LANG / GD-ARTS Italian); the site shows a note to ask.
 const EXPECTED = [/ \+minor italian-studies-minor /]
 let expected = 0
-const add = (label: string, kind: string, detail: string) => (EXPECTED.some((r) => r.test(label + ' ')) ? expected++ : rows.push({ label, kind, detail }))
+// Each problem is also appended to the report as it is found, so a stopped run keeps what it saw.
+import { appendFileSync } from 'node:fs'
+writeFileSync(process.argv[2], '')
+const add = (label: string, kind: string, detail: string) => {
+  if (EXPECTED.some((r) => r.test(label + ' '))) return expected++
+  rows.push({ label, kind, detail })
+  appendFileSync(process.argv[2], `${kind}\t${label}\t${detail}\n`)
+}
 let plans = 0, recLists = 0
 const stats = { interestShareBlank: 0, interestSharePers: 0, n: 0, weakStackBlank: 0, weakStackPers: 0 }
 
@@ -206,7 +213,62 @@ for (const course of courses) {
   if (maxMajors(data, course, YEAR) >= 2) majors.forEach((m, i) => { const m2 = majors[(i + 1) % majors.length]; if (m2 !== m && !majorClash(data, m, m2) && mine()) runProgramme(`${course} ${m} +major2 ${m2}`, base({ major: m, major2: m2 }), 4, false) })
   for (const d of (data as any).diplomas ?? []) for (const stream of d.streams?.length ? d.streams : [undefined]) if (!diplomaClash(data, findDiploma(data, d.code), { course, major: first, diplomaStream: stream }) && mine()) runProgramme(`${course} ${first} +${d.code} ${stream ?? ''}`, base({ major: first, diploma: d.code, diplomaStream: stream }), 3, false)
 }
+// ---- Master's courses (`npm run simulate -- <report> MASTERS [shard/of]`, or one graduate code).
+const { isGraduateCode } = await import(R + 'src/engine/graduateCourses')
+const mastersOnly = only === 'MASTERS' || (only !== undefined && isGraduateCode(only))
+if (mastersOnly) {
+  // A finished UniMelb bachelor's record: a blank B-SCI and B-COM plan, all passed, dated before the master's.
+  const bachelorRecord = (course: string) => {
+    const r = generatePlan({ data, profile: blankP(), course, courseYear: YEAR, startYear: YEAR - 3, startPeriod: 'semester-1', minors: [] } as any)
+    return r.plan.terms.flatMap((t: any) => t.subjects.map((code: string) => ({ code, mark: 70, year: t.year, period: t.period })))
+  }
+  const records = { sci: bachelorRecord('B-SCI'), com: bachelorRecord('B-COM') }
+  const latest = new Map<string, any>()
+  for (const c of data.courses as any[]) if (isGraduateCode(c.code) && (only === 'MASTERS' || c.code === only) && (latest.get(c.code)?.year ?? 0) < c.year) latest.set(c.code, c)
+  for (const course of latest.values()) {
+    const specs = data.components.filter((c: any) => c.course === course.code && open(c)).map((c: any) => c.id)
+    const starts: string[] = course.entryPeriods ?? ['semester-1', 'semester-2']
+    for (const spec of specs.length ? specs : [undefined]) {
+      if (!mine()) continue
+      const L0 = `${course.code} ${spec ?? '-'}`
+      const t0 = Date.now(); const p0 = plans
+      for (const start of starts) for (const load of [50, 25]) {
+        const base = { data, course: course.code, courseYear: course.year, specialisation: spec, startYear: YEAR, startPeriod: start, load, minors: [] }
+        const blank = checkPlan(`${L0} ${start} ${load} blank`, { ...base, profile: blankP() })
+        // A few personas per start and load (the pairwise rows, spread), first year or one year done.
+        DESIGN.filter((_, i) => i % 9 === 0).forEach((row, n) => {
+          const { profile: p, stage, record } = personaFrom(row, n, [])
+          const L = `${L0} ${start} ${load} p${n}${labelOf(p, start, load === 25 ? 25 : undefined, (stage === 'y1' ? 'y1' : 'y2') + '/' + record)}`
+          let input: any = { ...base, profile: p }
+          if (stage !== 'y1' && blank) {
+            // Everything up to the end of the second semester, summer and winter terms included (the
+            // JD's Summer Term subject comes before Year 1): a record without it reads as skipped.
+            const sems = blank.plan.terms.filter((t: any) => t.period.startsWith('semester'))
+            const upTo = sems.length >= 2 ? blank.plan.terms.indexOf(sems[1]) : -1
+            const terms = upTo < 0 ? [] : blank.plan.terms.slice(0, upTo + 1).filter((t: any) => t.subjects.length)
+            if (upTo >= 0) {
+              const res = terms.flatMap((t: any, ti: number) => t.subjects.map((code: string, ci: number) => ({ code, mark: record === 'fail' && ti === 0 && ci === 0 ? 42 : 60 + Math.floor(rnd() * 35), year: t.year, period: t.period })))
+              const last = sems[1]
+              input = { ...input, profile: { ...p, results: res }, startYear: last.period === 'semester-2' ? last.year + 1 : last.year, startPeriod: last.period === 'semester-2' ? 'semester-1' : 'semester-2' }
+            }
+          }
+          checkPlan(L, input)
+        })
+        // A UniMelb bachelor's graduate: nothing they passed, and nothing the Handbook rules out
+        // alongside it, is planned again.
+        for (const [k, rec] of Object.entries(records)) {
+          const got = checkPlan(`${L0} ${start} ${load} unimelb-${k}`, { ...base, profile: { ...blankP(), results: rec } })
+          if (got) {
+            const passed = new Set(rec.map((r: any) => r.code))
+            const clash = got.plan.terms.flatMap((t: any) => t.subjects).filter((c: string) => (data.subjects[c]?.nonAllowed ?? []).some((x: any) => passed.has(typeof x === 'string' ? x : x.code)))
+            if (clash.length) add(`${L0} ${start} ${load} unimelb-${k}`, 'non-allowed-planned', clash.join(','))
+          }
+        }
+      }
+      console.error(`done ${L0}: ${plans - p0} plans in ${((Date.now() - t0) / 1000).toFixed(0)}s, ${rows.length} problems so far`)
+    }
+  }
+}
 const byKind: Record<string, number> = {}
 for (const r of rows) byKind[r.kind] = (byKind[r.kind] ?? 0) + 1
-writeFileSync(process.argv[2], rows.map((r) => `${r.kind}\t${r.label}\t${r.detail}`).join('\n'))
 console.log(JSON.stringify({ plans, recLists, problems: rows.length, expectedHandbookConflicts: expected, byKind, interestShare: { blank: stats.n ? +(stats.interestShareBlank / stats.n).toFixed(3) : null, personal: stats.n ? +(stats.interestSharePers / stats.n).toFixed(3) : null, n: stats.n } }, null, 1))

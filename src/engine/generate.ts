@@ -104,12 +104,31 @@ export function generatePlan(given: GenerateInput): GenerateResult {
   return result
 }
 
+/**
+ * The dataset as this course and student plan it (course periods, assumed and credited subjects,
+ * barred breadth, counts-as, diploma credit). The same inputs give the same object back, so the
+ * per-dataset caches behind the stress check and subject roles carry over between plans: each new
+ * copy started them empty, and a course whose overview reaches far (MC-BIOMENG) took ~12 s a plan.
+ */
+const PLANNING_DATA = new WeakMap<Dataset, Map<string, Dataset>>()
+function planningData(raw: GenerateInput, assumed: string[]): Dataset {
+  const key = JSON.stringify([raw.course, raw.courseYear, assumed, planComponentIds(raw), raw.countsAs ?? null, raw.profile.credit ?? null, raw.diploma ?? null, raw.diplomaStream ?? null])
+  let cache = PLANNING_DATA.get(raw.data)
+  if (!cache) PLANNING_DATA.set(raw.data, (cache = new Map()))
+  let out = cache.get(key)
+  if (!out) {
+    out = withDiplomaCredit(withCredit(withCountsAs(withBarredBreadth(withAssumedDone(forCourse(raw.data, raw.course), assumed), raw.course, planComponentIds(raw)), raw.course, raw.countsAs), raw.profile.credit, raw.course), raw)
+    cache.set(key, out)
+  }
+  return out
+}
+
 function generateFrom(raw: GenerateInput): GenerateResult {
   // Periods as this course's students see them (breadth-only periods for breadth subjects).
   // A subject the student's major won't let count as breadth is never picked to fill breadth.
   // Credit from elsewhere stands in as completed subjects, so every sum and cap counts it.
   const assumed = [...(findCourse(raw.data, raw.course, raw.courseYear)?.assumedDone ?? []), ...planComponentIds(raw).flatMap((id) => findComponent(raw.data, id)?.assumedDone ?? [])]
-  const input = { ...raw, data: withDiplomaCredit(withCredit(withCountsAs(withBarredBreadth(withAssumedDone(forCourse(raw.data, raw.course), assumed), raw.course, planComponentIds(raw)), raw.course, raw.countsAs), raw.profile.credit, raw.course), raw) }
+  const input = { ...raw, data: planningData(raw, assumed) }
   // Unplaced subjects weigh most; then course rules the plan fails (e.g. breadth
   // squeezed out by a heavy major + specialisation).
   // A listed-only course (a coursework master's) counts nothing outside its lists: a subject from
@@ -355,8 +374,23 @@ function buildPlan(given: GenerateInput): GenerateResult {
     (course?.rules ?? []).flatMap((r) => (r.kind === 'compulsory' && r.firstSemester ? r.subjects : [])),
   )
   // Subjects normally done in the first year (a foundation year): only in the first two semesters.
+  // Of a first-year choice, only the subjects that meet it: an option also picked for a later rule
+  // (FNCE90065, a foundation selective that is also an elective) isn't held to the first year.
+  // Picks are in rule order, so the first ones from the list are the ones this rule chose.
+  const chosenFor = (q: { points: number; from: string[] }) => {
+    const out: string[] = []
+    let have = 0
+    for (const c of [...done, ...required]) {
+      if (have >= q.points || !q.from.includes(c) || out.includes(c)) continue
+      out.push(c)
+      have += data.subjects[c]?.points ?? 12.5
+    }
+    return out
+  }
   const firstYear = new Set(
-    (course?.rules ?? []).flatMap((r) => (r.kind === 'compulsory' && r.firstYear ? r.subjects : r.kind === 'requirement' && r.firstYear ? r.paths.flat().flatMap((q) => ('all' in q ? q.all : q.choose.from)) : [])),
+    (course?.rules ?? []).flatMap((r) =>
+      r.kind === 'compulsory' && r.firstYear ? r.subjects : r.kind === 'requirement' && r.firstYear ? r.paths.flat().flatMap((q) => ('all' in q ? q.all : chosenFor(q.choose))) : [],
+    ),
   )
   const early = new Set([...firstSemester, ...firstYear])
   // Compulsory subjects of a later course year (MC-SOFTENG Year 2 and 3): the Handbook's
@@ -669,7 +703,14 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
   const course = findCourse(data, input.course, input.courseYear)
   const required = new Set<string>()
   for (const rule of course?.rules ?? []) {
-    if (rule.kind === 'compulsory') rule.subjects.forEach((c) => required.add(c))
+    if (rule.kind !== 'compulsory') continue
+    for (const c of rule.subjects) {
+      // A compulsory subject the Handbook doesn't allow alongside one already passed can't be
+      // planned: the course coordinator decides the replacement, so the student is told instead.
+      const other = [...done].find((d) => clashes(c, new Set([d]), new Set(), data))
+      if (other && !done.has(c)) notes.push(note('compulsoryNonAllowed', { code: c, other }, `${c} is compulsory but can't be taken with ${other}, which you've passed; ask the course coordinator what to take instead.`))
+      else required.add(c)
+    }
   }
 
   const groups: { title: string; req: Extract<ComponentReq, { choose: unknown }>; used: Set<string>; owner?: string; limits?: (ComponentLimit & { taken: number })[] }[] = []
@@ -750,7 +791,9 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
       const codes = codesOf(path)
       return codes.filter((c) => done.has(c) || required.has(c)).length * 10 + codes.filter((c) => named.has(c)).length
     }
-    const path = (usable.length ? usable : rule.paths).reduce((best, p) => (score(p) > score(best) ? p : best))
+    // With every path passed over, a retry's skipped subjects come back before a clash would.
+    const clashFree = rule.paths.filter((p) => !p.flatMap((r) => ('all' in r ? r.all : [])).some((c) => clashes(c, done, ahead, data)))
+    const path = (usable.length ? usable : clashFree.length ? clashFree : rule.paths).reduce((best, p) => (score(p) > score(best) ? p : best))
     if (rule.paths.length > 1) chosen.push({ key: `${rule.id}:${rule.paths.indexOf(path)}`, fixed: path.flatMap((r) => ('all' in r ? r.all : [])) })
     const used = new Set<string>()
     for (const req of path) {
@@ -859,7 +902,11 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
     // Not running in any year we know of (ITAL30012 lists no 2026 periods) comes last of all;
     // summer- or winter-only just before it.
     const notRunning = (x: Subject) => x.offerings !== 'unknown' && Object.values(x.offerings).flat().length === 0
-    const off = (c: string) => { const x = data.subjects[c]; return !x ? 0 : notRunning(x) ? 2 : semesterless(x) ? 1 : 0 }
+    // So does one whose own prerequisite or corequisite (not yet done) runs only then: POPH90145
+    // (Semester 2) can be taken only with POPH90144, a July subject, so it needs a winter term too.
+    const needsShort = (x: Subject) =>
+      [...referencedSubjects(x.prerequisites), ...referencedSubjects(x.corequisites)].some((r) => !done.has(r) && !!data.subjects[r] && semesterless(data.subjects[r]!))
+    const off = (c: string) => { const x = data.subjects[c]; return !x ? 0 : notRunning(x) ? 2 : semesterless(x) || needsShort(x) ? 1 : 0 }
     // An option the required subjects build on comes first: picking another would add it anyway.
     // An option only a by-hand condition can open ("excellent results", coordinator approval),
     // whatever else is done, comes after the ones the plan can show are open.
@@ -1132,11 +1179,20 @@ function semesterless(s: Subject): boolean {
 }
 
 /** Its prerequisites can only be met through a subject we have no data for (AGRI10046 needs AGRI10045). */
+// Asked for every option of every choose-N list, again on each retry: once per dataset and subject
+// (each answer copied all ~6,000 subject codes; an MC-SOFTENG plan took ~5 s on this alone).
+const missingCache = new WeakMap<Dataset, Map<string, boolean>>()
 function needsMissing(code: string, data: Dataset): boolean {
   const s = data.subjects[code]
   if (!s || s.prerequisites === 'none' || s.prerequisites === 'unknown') return false
-  const known = new Set(Object.keys(data.subjects).filter((c) => c !== code))
-  return evaluateField(s.prerequisites, { completed: known, subjects: data.subjects }).status === 'fail'
+  let cache = missingCache.get(data)
+  if (!cache) missingCache.set(data, (cache = new Map()))
+  let out = cache.get(code)
+  if (out === undefined) {
+    const known = new Set(Object.keys(data.subjects).filter((c) => c !== code))
+    cache.set(code, (out = evaluateField(s.prerequisites, { completed: known, subjects: data.subjects }).status === 'fail'))
+  }
+  return out
 }
 
 function closedTo(code: string, course: string, data: Dataset, held: Held = {}): boolean {
