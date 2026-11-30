@@ -168,3 +168,26 @@ describe("master's plans after a bachelor's", () => {
     }
   })
 })
+
+// A JD student who failed the Summer Term subject every Year 1 subject builds on (LAWS50023, run
+// only in summer): the retake goes in the very next summer, before the next semester, and the
+// subjects after it follow, rather than the retake waiting a year and leaving them out.
+describe('a failed summer-only subject retaken in the next summer', () => {
+  it('a Juris Doctor student a year in places everything and meets every rule', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const { checkCourse } = await import('../src/engine/courseRules')
+    const data = realData()
+    const base = { data, course: 'MC-JURISD', courseYear: 2027, startYear: 2027, startPeriod: 'summer', load: 50, minors: [] }
+    const p = { results: [], skills: { statistics: 2, writing: 5, lab: 2, exams: 1, teamwork: 1 }, interests: ['security', 'systems'], goal: 'balanced', workHours: 35 }
+    const blank = generatePlan({ ...base, profile: p } as never).plan.terms
+    const upTo = blank.indexOf(blank.filter((t) => t.period.startsWith('semester'))[1]!)
+    const record = blank.slice(0, upTo + 1).filter((t) => t.subjects.length)
+    const results = record.flatMap((t, ti) => t.subjects.map((code, ci) => ({ code, mark: ti === 0 && ci === 0 ? 42 : 75, year: t.year, period: t.period })))
+    const r = generatePlan({ ...base, profile: { ...p, results }, startYear: 2028, startPeriod: 'semester-1' } as never)
+    expect(r.unplaced.map((u) => u.code)).toEqual([])
+    const failed = results[0]!.code
+    expect(r.plan.terms[0]).toMatchObject({ year: 2028, period: 'summer' })
+    expect(r.plan.terms[0]!.subjects).toContain(failed)
+    expect(checkCourse(r.plan, data).statuses.filter((s) => s.status === 'fail').map((s) => s.ruleId)).toEqual([])
+  }, 300000)
+})

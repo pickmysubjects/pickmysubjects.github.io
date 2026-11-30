@@ -436,6 +436,20 @@ function buildPlan(given: GenerateInput): GenerateResult {
   if ((input.startPeriod === 'summer' || input.startPeriod === 'winter') && course?.entryPeriods?.includes(input.startPeriod) && terms.length && !(terms[0]?.year === input.startYear && terms[0]?.period === input.startPeriod)) {
     terms.unshift({ year: input.startYear, period: input.startPeriod, subjects: [] })
   }
+  // The summer (or winter) just before the first semester, when nothing on the record is in it or
+  // later: a required subject still to do that runs only then (a failed Summer Term subject the
+  // rest of the course builds on) whose prerequisites are already met is taken there, not a year later with its dependants behind it.
+  const first0 = terms[0]
+  if (first0 && (first0.period === 'semester-1' || first0.period === 'semester-2')) {
+    const lead: PlanTerm = { year: first0.year, period: first0.period === 'semester-1' ? 'summer' : 'winter', subjects: [] }
+    const leadKey = termKey(lead.year, lead.period)
+    const recordAfter = profile.results.some((r) => r.year !== undefined && r.period !== undefined && termKey(r.year, r.period) >= leadKey)
+    const wanted = [...required].some((c) => {
+      const s = data.subjects[c]
+      return !done.has(c) && !!s && semesterless(s) && offeredIn(s, lead.year, lead.period).status === 'ok' && canTake(c, lead, new Set(completed), data, input.course, [], majorsOf(input)) !== 'fail'
+    })
+    if (!recordAfter && wanted) terms.unshift(lead)
+  }
   const isShort = (t: PlanTerm) => t.period === 'summer' || t.period === 'winter'
   // Points already on the record in a planned semester (a part-done one the plan carries on in).
   // Enrolled points, a fail included (a year-long result half in each of its semesters).
