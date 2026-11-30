@@ -1,0 +1,42 @@
+code: AGRI90089
+title: Leading workforce change in agri-food
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - agriculture
+  - human-resources
+  - management
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      to: 12
+      text: From Week 7 to Week 12
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: participation
+    weight: 30
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the semester
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/agri90089
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,45 @@
+code: ENST90006
+title: Environmental Research Review (12.5)
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - semester-2
+prerequisites:
+  permission: coordinator
+  note: Permission from Subject Coordinator required to enrol in this subject and is dependent on having an approved project and supervisor.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - environment
+assessment:
+  - kind: report
+    weight: 80
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: presentation
+    weight: 10
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: presentation
+    weight: 10
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 10
+breadth_for: []
+recommended:
+  - MULT90004
+handbook: https://handbook.unimelb.edu.au/2027/subjects/enst90006
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

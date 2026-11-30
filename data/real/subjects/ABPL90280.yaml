@@ -1,0 +1,68 @@
+code: ABPL90280
+title: "City Lights: Cities, Culture and History"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-URPL
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+    - admission: MC-URBDES
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+    - admission: MC-ARCH
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+    - admission: MC-LARCH
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+    - admission: MC-ARCHUP
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+    - admission: MC-ARCHUD
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+    - admission: MC-UPUD
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+    - admission: MC-LARCHUP
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+    - admission: MC-UCH
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+    - admission: MC-ARCHCM
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+    - admission: MC-PROPUP
+      note: "Admission into or selection of one of the following: MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design MC-ARCH Master of Architecture MC-LARCH Master of Landscape Architecture MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCHUD Master of Architecture/Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning MC-UCH Master of Urban and Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-PROPUP Master of Property/Master of Urban Planning"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - history
+  - urban-planning
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90280
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

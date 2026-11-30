@@ -1,0 +1,54 @@
+code: ENST90046
+title: Environmental Governance & Decisions
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - teamwork
+  - fieldwork
+topics:
+  - environment
+  - politics
+assessment:
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: weeks
+      weeks:
+        - 1
+        - 4
+        - 7
+        - 9
+        - 12
+      text: Weeks 1, 4, 7, 9, 12
+  - kind: assignment
+    weight: 10
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: participation
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: report
+    weight: 40
+weekly_contact_hours: 2
+breadth_for: []
+recommended:
+  - ENST90043
+handbook: https://handbook.unimelb.edu.au/2027/subjects/enst90046
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

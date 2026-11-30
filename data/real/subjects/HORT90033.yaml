@@ -1,0 +1,45 @@
+code: HORT90033
+title: Plants in the Landscape
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - agriculture
+  - design
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: end
+      text: End of semester
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: exam
+    weight: 30
+    timing:
+      kind: end
+      text: End of semester
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hort90033
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

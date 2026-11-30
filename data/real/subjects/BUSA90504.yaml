@@ -1,0 +1,41 @@
+code: BUSA90504
+title: Individual Research Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - all:
+        - BUSA90543
+        - BUSA90542
+        - BUSA90541
+        - BUSA90540
+        - BUSA90539
+        - BUSA90538
+        - BUSA90536
+        - BUSA90537
+    - permission: coordinator
+      note: Students will need to organise approval from the Academic Director before enrolling in this research pathway subject
+corequisites: none
+non_allowed:
+  - BUSA90502
+skills:
+  - presentation
+  - writing
+topics:
+  - data-science
+  - business
+assessment:
+  - kind: report
+    weight: 70
+    hurdle: true
+  - kind: presentation
+    weight: 30
+weekly_contact_hours: 26.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90504
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

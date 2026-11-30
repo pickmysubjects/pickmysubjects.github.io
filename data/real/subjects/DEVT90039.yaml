@@ -1,0 +1,37 @@
+code: DEVT90039
+title: Civil Society, NGOs and the State
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  permission: coordinator
+  note: Admission into the Master of Development Studies or Master of Environment (Development specialisation). All other enrolment with subject co-ordinator permission.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - politics
+  - society
+assessment:
+  - kind: report
+    weight: 50
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90039
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

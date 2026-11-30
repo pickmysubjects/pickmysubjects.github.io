@@ -1,0 +1,30 @@
+code: DEVT90007
+title: "Development Policy: Independent Project"
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+  - politics
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: report
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90007
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

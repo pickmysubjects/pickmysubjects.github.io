@@ -1,0 +1,45 @@
+code: DEVT90084
+title: Rethinking Rights and Global Development
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed:
+  - GEND90007
+skills:
+  - writing
+  - presentation
+topics:
+  - society
+  - politics
+  - law
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 2
+      to: 12
+      text: From Week 2 to Week 12
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: weeks
+      weeks:
+        - 11
+        - 12
+      text: Weeks 11 and 12
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90084
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

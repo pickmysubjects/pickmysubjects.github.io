@@ -1,0 +1,40 @@
+code: DEVT90003
+title: The Political Ecology of Development
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  permission: coordinator
+  note: Admission to a postgraduate coursework program or fourth year honours in development studies, environment, urban planning, gender and development, resource management, public policy, international politics, geography or anthropology, or permission of the subject coordinator.
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - writing
+topics:
+  - environment
+  - politics
+  - society
+assessment:
+  - kind: report
+    weight: 80
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90003
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,47 @@
+code: BUSA90537
+title: Programming Foundations
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-BUSANA
+      note: "Admissions Admission into one of the following: MC-BUSANA Master of Business Analytics, GD-BUSANA Graduate Diploma in Business Analytics, GC-BUSANA Graduate Certificate in Business Analytics, PR-BUSANA Professional Certificate in Business Analytics Students admitted to the MBA course may enrol in this subject as an elective subject. Students are required to achieve 70% or above in Data Analysis"
+    - admission: GD-BUSANA
+      note: "Admissions Admission into one of the following: MC-BUSANA Master of Business Analytics, GD-BUSANA Graduate Diploma in Business Analytics, GC-BUSANA Graduate Certificate in Business Analytics, PR-BUSANA Professional Certificate in Business Analytics Students admitted to the MBA course may enrol in this subject as an elective subject. Students are required to achieve 70% or above in Data Analysis"
+corequisites: none
+non_allowed: []
+skills:
+  - exams
+  - programming
+topics:
+  - programming
+  - security
+assessment:
+  - kind: test
+    weight: 15
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: project
+    weight: 25
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: exam
+    weight: 60
+    hurdle: true
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90537
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,44 @@
+code: DEVT90060
+title: Internship in Development
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: 097AB
+      note: "Admission into one of the following: 097AB Master of Development Studies, MC-ENV Master of Environment The selection process for this subject includes consideration of academic performance. All students need to have a WAM of 70 or above, and be in the second half of points of the degree in the semester they intend to enrol (e.g. final 100 points in the 200 program). Permission from the subject coordinator is required. Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: Link The selection process for this subject includes consideration of academic performance in the first half of the degree. More application information please refer to Subject Notes."
+    - admission: MC-ENV
+      note: "Admission into one of the following: 097AB Master of Development Studies, MC-ENV Master of Environment The selection process for this subject includes consideration of academic performance. All students need to have a WAM of 70 or above, and be in the second half of points of the degree in the semester they intend to enrol (e.g. final 100 points in the 200 program). Permission from the subject coordinator is required. Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: Link The selection process for this subject includes consideration of academic performance in the first half of the degree. More application information please refer to Subject Notes."
+corequisites: none
+non_allowed:
+  - DEVT90002
+skills:
+  - writing
+topics:
+  - society
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: presentation
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 17
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90060
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,20 @@
+# Waste Management, Master of Environment (100-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 75 points are here:
+# at least three specialisation subjects (exactly three here; more count as electives).
+# The 100-point program is normally exempt from the capstone, so there is none here. The
+# research and internship subjects are left out of the electives (their parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: AGRI90076, DEVT90042, ENST90020, ENST90025, GEOG90022, SCIE90017.
+id: mc-env-100-waste-management
+course: MC-ENV-100
+year: 2027
+kind: specialisation
+title: Waste Management
+points: 75
+requirements:
+  - choose: { points: 37.5, from: [ENEN90005, ENEN90006, ENEN90029, ENEN90031, ENEN90032] }
+  - choose: { points: 37.5, from: [CHEM90007, ECON90016, ENEN90028, ENST90002, EVSC90014, EVSC90015, FRST90034, GEOL90005, LAWS70068, MAST90007, POPH90014, EVSC90025, GEOG90020, MGMT90031, POPH90230, ENST90032, ENEN90005, ENEN90006, ENEN90029, ENEN90031, ENEN90032, DEVT90002, LING90002, ABPL90315, ENST90045, MKTG90049, ENST90044, ENST90047] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-11
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

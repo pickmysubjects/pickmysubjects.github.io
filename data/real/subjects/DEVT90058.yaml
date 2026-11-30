@@ -1,0 +1,32 @@
+code: DEVT90058
+title: Disaster and Humanitarian Aid
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  permission: coordinator
+  note: Admission into the Master of Development Studies or Master of Environment (Development specialisation). All other enrolment with subject co-ordinator permission.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+  - politics
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 60
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90058
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

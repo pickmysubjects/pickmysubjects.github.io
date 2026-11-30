@@ -1,0 +1,47 @@
+code: AGRI90094
+title: Managing Innovation and Change
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed:
+  - AGRI30011
+skills:
+  - writing
+topics:
+  - agriculture
+  - management
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 50
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: participation
+    weight: 20
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the semester
+weekly_contact_hours: 24
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/agri90094
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

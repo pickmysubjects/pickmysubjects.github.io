@@ -1,0 +1,34 @@
+code: DEVT90043
+title: Advocacy in Development
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+  - politics
+assessment:
+  - kind: report
+    weight: 50
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+recommended:
+  - DEVT90009
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90043
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,81 @@
+code: BUSA90551
+title: Prof Development & Application II
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  points:
+    min: 93.75
+    from:
+      - BUSA90539
+      - BUSA90537
+      - BUSA90538
+      - BUSA90536
+      - BUSA90542
+      - BUSA90541
+      - BUSA90543
+      - BUSA90550
+corequisites: none
+non_allowed: []
+skills:
+  - teamwork
+  - presentation
+  - writing
+topics:
+  - data-science
+  - business
+assessment:
+  - kind: presentation
+    weight: 50
+    group: true
+    hurdle: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: presentation
+    weight: 30
+    group: true
+    hurdle: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 10
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 10
+    hurdle: true
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: participation
+    weight: 0
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90551
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,48 @@
+code: CHEM90007
+title: Environmental Chemistry
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - CHEM10003
+    - CHEM10004
+    - CHEM10006
+corequisites: none
+non_allowed:
+  - CHEM20011
+skills:
+  - exams
+  - lab
+topics:
+  - chemistry
+  - environment
+assessment:
+  - kind: report
+    weight: 40
+    hurdle: true
+    timing:
+      kind: week
+      from: 4
+      to: 11
+      text: From Week 4 to Week 11
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90007
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,20 @@
+# Development, Master of Environment (100-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 75 points are here:
+# three specialisation subjects.
+# The 100-point program is normally exempt from the capstone, so there is none here. The
+# research and internship subjects are left out of the electives (their parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: ENST90020, ENST90025, POLS90016, POPH90131.
+id: mc-env-100-development
+course: MC-ENV-100
+year: 2027
+kind: specialisation
+title: Development
+points: 75
+requirements:
+  - choose: { points: 37.5, from: [DEVT90003, DEVT90009, DEVT90041, ENST90002, EVSC90015] }
+  - choose: { points: 37.5, from: [ABPL90064, ABPL90065, ABPL90279, GEOG90021, DEVT90001, DEVT90039, DEVT90040, ENEN90011, ENST90005, EVSC90014, EVSC90020, GEOM90006, LAWS70068, NRMT90007, ASIA90001, ACCT90031, POPH90066, ENEN90027, POLS90013, DEVT90085, LAWS70093, DEVT90045, FOOD90041, ENST90032, GEOG90020, DEVT90007, POPH90137, ENST90034, ENST90002, DEVT90003, DEVT90009, EVSC90015, DEVT90041, LING90002, POPH90020, MECM90016, POPH90088, GEOG90025, ABPL90371, ASIA90016, DEVT90058, EDUC90848, POPH90112, GEOG90003, MKTG90049, ENST90044, ENST90004, DEVT90043, POLS90042, DEVT90072, LAWS90088] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-3
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

@@ -1,0 +1,20 @@
+# Climate Change, Master of Environment (100-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 75 points are here:
+# three specialisation subjects.
+# The 100-point program is normally exempt from the capstone, so there is none here. The
+# research and internship subjects are left out of the electives (their parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: AGRI90076, ENGR90030, ENST90020, ENST90025, ENST90039, ENST90040, ENST90041, ENST90042, SCIE90027.
+id: mc-env-100-climate-change
+course: MC-ENV-100
+year: 2027
+kind: specialisation
+title: Climate Change
+points: 75
+requirements:
+  - choose: { points: 37.5, from: [AGRI90057, ATOC90002, ENST90004, FRST90032, LAWS70293, EVSC90017, ENST90034, ENST90033] }
+  - choose: { points: 37.5, from: [ENEN90014, ENEN90005, ENEN90011, ENEN90027, ENST90002, ENST90005, EVSC90014, EVSC90015, EVSC90020, FRST90025, LAWS70068, DEVT90001, POPH90230, FRST90034, LAWS70219, GEOM90006, FOOD90041, ENST90032, FRST90033, EDUC90006, ENST90043, FRST90032, ENEN90033, ENGR90028, GEOG90020, SCIE90014, AGRI90057, ATOC90002, ENST90004, ENST90033, ENST90034, EVSC90017, LAWS70293, LING90002, GEOG90026, ASIA90016, ABPL90064, ENST90045, ENEN90028, NRMT90003, SCIE90012, MAST90044, MKTG90049, ENST90044, POPH90303, ERTH90026] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-1
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

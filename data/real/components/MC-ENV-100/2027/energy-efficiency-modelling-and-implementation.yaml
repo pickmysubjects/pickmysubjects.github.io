@@ -1,0 +1,20 @@
+# Energy Efficiency Modelling and Implementation, Master of Environment (100-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 75 points are here:
+# all four compulsory specialisation subjects.
+# The 100-point program is normally exempt from the capstone, so there is none here. The
+# research and internship subjects are left out of the electives (their parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: ENST90020, ENST90025.
+id: mc-env-100-energy-efficiency-modelling-and-implementation
+course: MC-ENV-100
+year: 2027
+kind: specialisation
+title: Energy Efficiency Modelling and Implementation
+points: 75
+requirements:
+  - all: [ABPL90086, ABPL90153, ENEN90011, ENEN90033]
+  - choose: { points: 25, from: [ABPL90032, ABPL90283, ENEN90014, ENEN90031, ENEN90032, ABPL90016, ABPL90030, DEVT90009, ECON90016, ENST90002, EVSC90014, EVSC90015, FRST90034, LAWS70068, MAST90007, MGMT90022, NRMT90003, ABPL90056, ABPL90309, ABPL90153, ENEN90011, ENEN90033, DEVT90002, LING90002, MGMT90030, ENST90033, CVEN90062, GEOM90006, MKTG90049, ENST90044, ENST90046] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-5
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

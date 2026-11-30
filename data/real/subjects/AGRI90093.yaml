@@ -1,0 +1,46 @@
+code: AGRI90093
+title: Agricultural Extension
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - agriculture
+  - society
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      to: 9
+      text: From Week 3 to Week 9
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: project
+    weight: 20
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: project
+    weight: 40
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/agri90093
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

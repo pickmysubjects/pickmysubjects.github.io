@@ -1,0 +1,52 @@
+code: SCIE90014
+title: Renewable Energy
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - manual: Admission to a Masters level program
+    - any:
+        - ENGR90029
+        - ATOC90002
+        - MULT90004
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - exams
+topics:
+  - physics
+  - engineering
+  - environment
+assessment:
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: weeks
+      weeks:
+        - 2
+        - 11
+      text: Week 2 and Week 11
+  - kind: assignment
+    weight: 45
+    timing:
+      kind: weeks
+      weeks:
+        - 4
+        - 7
+        - 9
+      text: Weeks 4, 7 and 9
+  - kind: exam
+    weight: 45
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/scie90014
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

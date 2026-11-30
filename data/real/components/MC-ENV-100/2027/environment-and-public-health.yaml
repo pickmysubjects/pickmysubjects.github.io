@@ -1,0 +1,20 @@
+# Environment and Public Health, Master of Environment (100-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 75 points are here:
+# "two compulsory specialisation subjects" in the text, but three are listed (POPH90014, POPH90217, POPH90230); we read it as two of the three (open question).
+# The 100-point program is normally exempt from the capstone, so there is none here. The
+# research and internship subjects are left out of the electives (their parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: AGRI90076, ENST90020, ENST90025, GEOG90022, POPH90131.
+id: mc-env-100-environment-and-public-health
+course: MC-ENV-100
+year: 2027
+kind: specialisation
+title: Environment and Public Health
+points: 75
+requirements:
+  - choose: { points: 25, from: [POPH90014, POPH90217, POPH90230] }
+  - choose: { points: 50, from: [POPH90013, GEOG90021, CHEM90007, ENST90002, EVSC90014, EVSC90015, LAWS70068, POPH90020, POPH90058, POPH90066, POPH90088, POPH90093, POPH90112, POPH90137, POPH90200, POPH90201, POPH90205, POPH90206, POPH90209, POPH90229, POPH90230, POPH90231, HORT90011, ABPL90022, FOOD90040, POPH90242, POPH90243, FOOD90041, POPH90069, POPH90094, LING90002, ASIA90016, DEVT90058, EDUC90848, GEOG90020, GEOM90006, MKTG90049, ENST90044, ENST90047, ENST90046] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-6
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

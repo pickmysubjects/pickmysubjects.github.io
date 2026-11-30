@@ -1,0 +1,20 @@
+# Conservation and Restoration, Master of Environment (100-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 75 points are here:
+# three specialist subjects.
+# The 100-point program is normally exempt from the capstone, so there is none here. The
+# research and internship subjects are left out of the electives (their parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: ENST90020, ENST90025, SCIE90017, SCIE90027.
+id: mc-env-100-conservation-and-restoration
+course: MC-ENV-100
+year: 2027
+kind: specialisation
+title: Conservation and Restoration
+points: 75
+requirements:
+  - choose: { points: 37.5, from: [ANSC90001, FRST90034, GEOG90003, NRMT90002] }
+  - choose: { points: 37.5, from: [AGRI90066, BIOL90002, BOTA90005, ENST90002, ENST90005, EVSC90014, EVSC90015, GEOL90005, LAWS70068, NRMT90007, FRST90033, ENST90043, GEOG90021, ECON90016, FRST90015, FRST90032, ENST90044, FRST90030, DEVT90002, FRST90034, GEOG90003, NRMT90002, ENST90032, LING90002, EVSC90020, SCIE90012, ENST90033, FRST90025, FRST90022, FRST90078, SCIE90005, ENST90045, EDUC90006, GEOM90006, GEOG90020, MGMT90031, EVSC90017, MKTG90049, SCIE90034, BIOL90041, ENST90047, ENST90046, ANSC90001] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-2
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

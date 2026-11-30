@@ -1,0 +1,31 @@
+code: GEOG90007
+title: China Field Class PG
+level: 9
+points: 25
+offerings:
+  "2027": []
+prerequisites:
+  manual: Usually completion of 300 points including at least 50 points from subjects in geography, resource management, urban planning, environmental studies or environmental science at second/third year or by permission of the subject coordinator. Students enrolled in the Master of Contemporary Asian Analysis or Development Studies and student completing a Major in Asian Studies within the BA degree are exempt from these prerequisites.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - fieldwork
+  - teamwork
+topics:
+  - geography
+  - environment
+  - society
+assessment:
+  - kind: assignment
+    weight: 25
+  - kind: assignment
+    weight: 25
+  - kind: report
+    weight: 50
+    group: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/geog90007
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

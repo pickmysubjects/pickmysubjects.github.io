@@ -1,0 +1,37 @@
+code: ABPL90337
+title: Managing Urban Landscapes
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  manual: To be undertaken in the last 100 points of the program
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - teamwork
+topics:
+  - urban-planning
+  - management
+  - environment
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: assignment
+    weight: 40
+  - kind: presentation
+    weight: 10
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 30
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90337
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

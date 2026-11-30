@@ -1,0 +1,48 @@
+code: ERTH90028
+title: Urban Soils, Substrates and Water
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+  - lab
+  - teamwork
+  - presentation
+  - writing
+topics:
+  - earth-science
+  - environment
+assessment:
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      to: 11
+      text: From Week 4 to Week 11
+  - kind: test
+    weight: 10
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: presentation
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: report
+    weight: 60
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/erth90028
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

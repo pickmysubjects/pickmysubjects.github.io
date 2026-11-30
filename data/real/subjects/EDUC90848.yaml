@@ -1,0 +1,32 @@
+code: EDUC90848
+title: Applied Research Methodology
+level: 9
+points: 12.5
+offerings: unknown
+prerequisites: none
+corequisites: none
+non_allowed:
+  - EDUC90713
+skills:
+  - writing
+topics:
+  - society
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 3
+      to: 6
+      text: From Week 3 to Week 6
+  - kind: report
+    weight: 60
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90848
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

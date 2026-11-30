@@ -1,0 +1,43 @@
+code: AGRI90057
+title: Climate Change:Agric.Impacts&Adaptation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  manual: Admission into an honours or graduate degree
+corequisites: none
+non_allowed: []
+skills:
+  - teamwork
+  - writing
+topics:
+  - agriculture
+  - environment
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+  - kind: assignment
+    weight: 65
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/agri90057
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

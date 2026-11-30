@@ -1,0 +1,49 @@
+code: ABPL90441
+title: Urban Futures Studio
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - manual: Admission into a Melbourne School of Design coursework Masters
+    - points:
+        min: 100
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - teamwork
+  - design
+  - fieldwork
+topics:
+  - urban-planning
+  - environment
+  - design
+assessment:
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 40
+    group: true
+    hurdle: true
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: presentation
+    weight: 40
+    group: true
+    hurdle: true
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90441
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,44 @@
+code: ASIA90016
+title: China and the Environment
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: unknown
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - teamwork
+  - writing
+topics:
+  - environment
+  - politics
+assessment:
+  - kind: report
+    weight: 25
+    timing:
+      kind: week
+      from: 2
+      to: 6
+      text: From Week 2 to Week 6
+  - kind: presentation
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 6
+      to: 12
+      text: From Week 6 to Week 12
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/asia90016
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

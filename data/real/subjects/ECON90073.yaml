@@ -1,0 +1,29 @@
+code: ECON90073
+title: Economics Thesis Workshop Part 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: MC-COMECO
+  note: Admission into the MC-COMECO Master of Commerce (Economics)
+corequisites: none
+non_allowed:
+  - ECON90059
+skills:
+  - writing
+  - presentation
+topics:
+  - economics
+assessment:
+  - kind: presentation
+    weight: 40
+  - kind: project
+    weight: 60
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90073
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,49 @@
+code: AGRI90092
+title: Agricultural Advisory Practice & Theory
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - writing
+topics:
+  - agriculture
+  - society
+assessment:
+  - kind: report
+    weight: 25
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: presentation
+    weight: 15
+    hurdle: true
+    timing:
+      kind: week
+      from: 5
+      to: 12
+      text: From Week 5 to Week 12
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/agri90092
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

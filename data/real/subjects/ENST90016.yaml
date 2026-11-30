@@ -1,0 +1,54 @@
+code: ENST90016
+title: Environmental Research Project (50)
+level: 9
+points: 50
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  permission: coordinator
+  note: Permission from Subject Coordinator required to enrol in this subject, and is dependent on having an approved project and supervisor
+corequisites: none
+non_allowed:
+  - ENST90007
+  - ENST90035
+  - ENST90036
+  - ENST90037
+  - ENST90038
+skills:
+  - writing
+  - presentation
+topics:
+  - environment
+assessment:
+  - kind: report
+    weight: 15
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 65
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: presentation
+    weight: 10
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: presentation
+    weight: 10
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 10
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/enst90016
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

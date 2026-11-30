@@ -1,0 +1,59 @@
+code: EVSC90020
+title: Environmental Modelling
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - MAST90044
+    - all:
+        - BIOL90002
+        - MAST20031
+    - manual: 600-615 Thinking and Reasoning with Data
+    - permission: coordinator
+      note: An equivalent statistical subject that is approved by the Subject Coordinator
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - statistics
+  - exams
+  - presentation
+  - writing
+topics:
+  - environment
+  - modelling
+assessment:
+  - kind: report
+    weight: 15
+    timing:
+      kind: week
+      from: 3
+      to: 5
+      text: Week 3-5
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: week
+      from: 8
+      to: 12
+      text: From Week 8 to Week 12
+  - kind: exam
+    weight: 45
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/evsc90020
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

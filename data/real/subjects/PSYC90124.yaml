@@ -1,0 +1,53 @@
+code: PSYC90124
+title: Principles of consulting
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  admission: MC-AP
+  note: Admission into the MC-AP Master of Applied Psychology Students who are not enrolled in the Master of Applied Psychology but who wish to enrol in this subject, must seek permission from the Course Coordinator for the Master of Applied Psychology (details in the course's Handbook entry). In order to be considered, students must have completed an accredited psychology major as part of their undergraduate degree or equivalent.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - teamwork
+topics:
+  - psychology
+  - management
+assessment:
+  - kind: quiz
+    weight: 40
+    timing:
+      kind: week
+      from: 3
+      to: 12
+      text: From Week 3 to Week 12
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: report
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: participation
+    weight: 0
+    hurdle: true
+    timing:
+      kind: week
+      from: 1
+      to: 12
+      text: From Week 1 to Week 12
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90124
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

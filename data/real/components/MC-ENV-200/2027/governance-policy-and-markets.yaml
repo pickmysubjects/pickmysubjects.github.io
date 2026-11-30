@@ -1,0 +1,50 @@
+# Governance, Policy and Markets, Master of Environment (200-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 175 points are here:
+# a third core subject, ENST90005, and three specialisation subjects.
+# At least 12.5 points of capstone subjects. Our reading: one capstone way per route (a 12.5-
+# point subject, a 25- or 50-point project, whole or in two consecutive parts), and the
+# electives make up the rest so every way totals 200. The capstone subjects are also listed
+# as electives; a second capstone subject as an elective is not offered (parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: ENST90020, ENST90025.
+id: mc-env-200-governance-policy-and-markets
+course: MC-ENV-200
+year: 2027
+kind: specialisation
+title: Governance, Policy and Markets
+points: 175
+routes:
+  - title: A 12.5-point capstone subject
+    requirements:
+    - all: [ENST90005]
+    - choose: { points: 37.5, from: [MGMT90165, MGMT90208, LAWS70068, ACCT90031, ECON90081, ENST90004, ENST90032, FNCE90087, LAWS90268, MKTG90049, PPMN90056] }
+    - choose: { points: 12.5, from: [ENST90006, DEVT90002, SCIE90039] }
+    - choose: { points: 112.5, from: [NRMT90003, ENST90002, LAWS70068, ABPL90315, GEOG90021, EDUC90006, ENST90004, MGMT90018, MGMT90031, MKTG90009, NRMT90007, SOCI90004, MGMT90030, FOOD90041, SOCI90011, MGMT90208, PPMN90031, ACCT90031, DEVT90003, ECON90016, ENST90032, HPSC90010, MGMT90165, LING90002, SCIE90012, ABPL90371, EDUC90848, GEOG90020, GEOM90006, MKTG90049, ENST90044, BUSA90279, ENST90046] }
+  - title: A 25-point capstone subject
+    requirements:
+    - all: [ENST90005]
+    - choose: { points: 37.5, from: [MGMT90165, MGMT90208, LAWS70068, ACCT90031, ECON90081, ENST90004, ENST90032, FNCE90087, LAWS90268, MKTG90049, PPMN90056] }
+    - choose: { points: 25, from: [ENST90007, GEOG90007, SCIE90040] }
+    - choose: { points: 100, from: [NRMT90003, ENST90002, LAWS70068, ABPL90315, GEOG90021, EDUC90006, ENST90004, MGMT90018, MGMT90031, MKTG90009, NRMT90007, SOCI90004, MGMT90030, FOOD90041, SOCI90011, MGMT90208, PPMN90031, ACCT90031, DEVT90003, ECON90016, ENST90032, HPSC90010, MGMT90165, LING90002, SCIE90012, ABPL90371, EDUC90848, GEOG90020, GEOM90006, MKTG90049, ENST90044, BUSA90279, ENST90046] }
+  - title: The 25-point research project in two parts
+    requirements:
+    - all: [ENST90005]
+    - choose: { points: 37.5, from: [MGMT90165, MGMT90208, LAWS70068, ACCT90031, ECON90081, ENST90004, ENST90032, FNCE90087, LAWS90268, MKTG90049, PPMN90056] }
+    - all: [ENST90035, ENST90036]
+    - choose: { points: 100, from: [NRMT90003, ENST90002, LAWS70068, ABPL90315, GEOG90021, EDUC90006, ENST90004, MGMT90018, MGMT90031, MKTG90009, NRMT90007, SOCI90004, MGMT90030, FOOD90041, SOCI90011, MGMT90208, PPMN90031, ACCT90031, DEVT90003, ECON90016, ENST90032, HPSC90010, MGMT90165, LING90002, SCIE90012, ABPL90371, EDUC90848, GEOG90020, GEOM90006, MKTG90049, ENST90044, BUSA90279, ENST90046] }
+  - title: The 50-point research project
+    requirements:
+    - all: [ENST90005]
+    - choose: { points: 37.5, from: [MGMT90165, MGMT90208, LAWS70068, ACCT90031, ECON90081, ENST90004, ENST90032, FNCE90087, LAWS90268, MKTG90049, PPMN90056] }
+    - all: [ENST90016]
+    - choose: { points: 75, from: [NRMT90003, ENST90002, LAWS70068, ABPL90315, GEOG90021, EDUC90006, ENST90004, MGMT90018, MGMT90031, MKTG90009, NRMT90007, SOCI90004, MGMT90030, FOOD90041, SOCI90011, MGMT90208, PPMN90031, ACCT90031, DEVT90003, ECON90016, ENST90032, HPSC90010, MGMT90165, LING90002, SCIE90012, ABPL90371, EDUC90848, GEOG90020, GEOM90006, MKTG90049, ENST90044, BUSA90279, ENST90046] }
+  - title: The 50-point research project in two parts
+    requirements:
+    - all: [ENST90005]
+    - choose: { points: 37.5, from: [MGMT90165, MGMT90208, LAWS70068, ACCT90031, ECON90081, ENST90004, ENST90032, FNCE90087, LAWS90268, MKTG90049, PPMN90056] }
+    - all: [ENST90037, ENST90038]
+    - choose: { points: 75, from: [NRMT90003, ENST90002, LAWS70068, ABPL90315, GEOG90021, EDUC90006, ENST90004, MGMT90018, MGMT90031, MKTG90009, NRMT90007, SOCI90004, MGMT90030, FOOD90041, SOCI90011, MGMT90208, PPMN90031, ACCT90031, DEVT90003, ECON90016, ENST90032, HPSC90010, MGMT90165, LING90002, SCIE90012, ABPL90371, EDUC90848, GEOG90020, GEOM90006, MKTG90049, ENST90044, BUSA90279, ENST90046] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-8
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

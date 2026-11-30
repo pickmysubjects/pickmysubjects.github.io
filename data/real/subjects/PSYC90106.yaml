@@ -1,0 +1,46 @@
+code: PSYC90106
+title: Research Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - PSYC90100
+    - PSYC40005
+corequisites: none
+non_allowed:
+  - PSYC90107
+skills:
+  - writing
+  - presentation
+  - teamwork
+topics:
+  - psychology
+assessment:
+  - kind: project
+    weight: 10
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: project
+    weight: 70
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: project
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90106
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

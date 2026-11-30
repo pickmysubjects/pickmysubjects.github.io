@@ -1,0 +1,49 @@
+code: ENST90043
+title: Sustainable Landscapes
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  # The Handbook's first item, "Graduate Environmental Program (OEP)", names no course code; the
+  # Master of Environment is that program (our reading), so its students are admitted.
+  any:
+    - admission: MC-ENV
+      note: "Admission into the Graduate Environmental Program (OEP)"
+    - admission: MC-URPL
+      note: "Admission into one of the following: Graduate Environmental Program (OEP) MC-URPL Master of Urban Planning MC-URBHORT Master of Urban Horticulture MC-ECOSMC Master of Ecosystem Management and Conservation MC-GEOG Master of Geography Honours in the School of Ecosystem and Forest Sciences Students who have already undertaken Building Resilient Communities may wish to discuss taking this subject with coordinator."
+    - admission: MC-URBHORT
+      note: "Admission into one of the following: Graduate Environmental Program (OEP) MC-URPL Master of Urban Planning MC-URBHORT Master of Urban Horticulture MC-ECOSMC Master of Ecosystem Management and Conservation MC-GEOG Master of Geography Honours in the School of Ecosystem and Forest Sciences Students who have already undertaken Building Resilient Communities may wish to discuss taking this subject with coordinator."
+    - admission: MC-ECOSMC
+      note: "Admission into one of the following: Graduate Environmental Program (OEP) MC-URPL Master of Urban Planning MC-URBHORT Master of Urban Horticulture MC-ECOSMC Master of Ecosystem Management and Conservation MC-GEOG Master of Geography Honours in the School of Ecosystem and Forest Sciences Students who have already undertaken Building Resilient Communities may wish to discuss taking this subject with coordinator."
+    - admission: MC-GEOG
+      note: "Admission into one of the following: Graduate Environmental Program (OEP) MC-URPL Master of Urban Planning MC-URBHORT Master of Urban Horticulture MC-ECOSMC Master of Ecosystem Management and Conservation MC-GEOG Master of Geography Honours in the School of Ecosystem and Forest Sciences Students who have already undertaken Building Resilient Communities may wish to discuss taking this subject with coordinator."
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - fieldwork
+topics:
+  - environment
+  - geography
+  - ecology
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 60
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/enst90043
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

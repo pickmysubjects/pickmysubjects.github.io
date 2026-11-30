@@ -1,0 +1,45 @@
+# Master of Urban Planning, 2027 Handbook. Facts re-expressed in our own words.
+# One 200-point program (no entry programs or credit options listed): 100 points of core, the
+# 25-point two-part MSD Minor Thesis, and 75 points of electives.
+# Our readings:
+# - Electives: at least 50 points of specialisation electives and at most 25 of multidisciplinary
+#   electives (any Melbourne School of Design graduate subject, or other graduate subjects with
+#   approval). The multidisciplinary pool is open-ended and names no subjects, so all 75 points
+#   come from the specialisation elective list here, which always meets both limits.
+# - The specialisation electives are grouped by theme with no minimum per theme, so one pool.
+#   Subjects marked "Not available in 2027" stay listed; ABPL90377 Design for Ageing is marked
+#   "No longer available", so left out. ABPL90320 is listed under two themes, once here.
+# - Exchange, Travelling Studio and approved outside subjects are not offered.
+# Entry: any bachelor's with a WAM of 65; no UniMelb subject is named, so nothing is assumed done.
+code: MC-URPL
+title: Master of Urban Planning
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcurpl
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-urpl/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: compulsory
+    subjects: [ABPL90134, ABPL90135, ABPL90130, ABPL90246, ABPL90131, ABPL90064, ABPL90132, ABPL90315]
+    description: The eight core subjects (100 points)
+  - id: capstone
+    kind: compulsory
+    # Two consecutive semesters, Part 1 then Part 2.
+    subjects: [ABPL90396, ABPL90397]
+    description: MSD Minor Thesis Parts 1 and 2 (25 points)
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 75, from: [ABPL90341, ABPL90320, EVSC90015, ABPL90283, ENST90048, FOOD90041, ABPL90405, ABPL90404, ABPL90451, ABPL90441, ABPL90280, ABPL90322, ABPL90321, ABPL90266, ABPL90022, ENST90002, SOCI90011, ABPL90450, ABPL90065, ABPL90279, ABPL90055, PLAN90003, PLAN90002, ABPL90077, ABPL90090, CVEN90048, ABPL90056, CVEN90061, ABPL90319, ABPL90017, PLAN90001, NRMT90003, ABPL90281, ABPL90040, ABPL90339, ABPL90026, ABPL90406, ABPL90409, EVSC90022, EVSC90023, FRST90025, FRST90017] }
+    description: 75 points of specialisation electives

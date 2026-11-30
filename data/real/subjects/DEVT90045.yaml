@@ -1,0 +1,44 @@
+code: DEVT90045
+title: Political Economy of Development
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  permission: coordinator
+  note: Admission into the Master of Development Studies or Master of Environment (Development specialisation). All other enrolment with subject co-ordinator permission.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - economics
+  - politics
+  - society
+assessment:
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 10
+      to: 12
+      text: From Week 10 to Week 12
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+recommended:
+  - DEVT90009
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90045
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

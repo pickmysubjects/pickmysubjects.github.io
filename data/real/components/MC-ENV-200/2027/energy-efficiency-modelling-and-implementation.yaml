@@ -1,0 +1,45 @@
+# Energy Efficiency Modelling and Implementation, Master of Environment (200-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 175 points are here:
+# all four compulsory specialisation subjects.
+# At least 12.5 points of capstone subjects. Our reading: one capstone way per route (a 12.5-
+# point subject, a 25- or 50-point project, whole or in two consecutive parts), and the
+# electives make up the rest so every way totals 200. The capstone subjects are also listed
+# as electives; a second capstone subject as an elective is not offered (parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: ENST90020, ENST90025.
+id: mc-env-200-energy-efficiency-modelling-and-implementation
+course: MC-ENV-200
+year: 2027
+kind: specialisation
+title: Energy Efficiency Modelling and Implementation
+points: 175
+routes:
+  - title: A 12.5-point capstone subject
+    requirements:
+    - all: [ABPL90086, ABPL90153, ENEN90011, ENEN90033]
+    - choose: { points: 12.5, from: [ENST90006, SCIE90039] }
+    - choose: { points: 112.5, from: [ABPL90032, ABPL90283, ENEN90014, ENEN90031, ENEN90032, ABPL90016, ABPL90030, DEVT90009, ECON90016, ENST90002, EVSC90014, EVSC90015, FRST90034, LAWS70068, MAST90007, MGMT90022, NRMT90003, ABPL90056, ABPL90309, ABPL90153, ENEN90011, ENEN90033, DEVT90002, LING90002, MGMT90030, ENST90033, CVEN90062, GEOM90006, MKTG90049, ENST90044, ENST90046] }
+  - title: A 25-point capstone subject
+    requirements:
+    - all: [ABPL90086, ABPL90153, ENEN90011, ENEN90033]
+    - choose: { points: 25, from: [ENST90007, SCIE90040] }
+    - choose: { points: 100, from: [ABPL90032, ABPL90283, ENEN90014, ENEN90031, ENEN90032, ABPL90016, ABPL90030, DEVT90009, ECON90016, ENST90002, EVSC90014, EVSC90015, FRST90034, LAWS70068, MAST90007, MGMT90022, NRMT90003, ABPL90056, ABPL90309, ABPL90153, ENEN90011, ENEN90033, DEVT90002, LING90002, MGMT90030, ENST90033, CVEN90062, GEOM90006, MKTG90049, ENST90044, ENST90046] }
+  - title: The 25-point research project in two parts
+    requirements:
+    - all: [ABPL90086, ABPL90153, ENEN90011, ENEN90033]
+    - all: [ENST90035, ENST90036]
+    - choose: { points: 100, from: [ABPL90032, ABPL90283, ENEN90014, ENEN90031, ENEN90032, ABPL90016, ABPL90030, DEVT90009, ECON90016, ENST90002, EVSC90014, EVSC90015, FRST90034, LAWS70068, MAST90007, MGMT90022, NRMT90003, ABPL90056, ABPL90309, ABPL90153, ENEN90011, ENEN90033, DEVT90002, LING90002, MGMT90030, ENST90033, CVEN90062, GEOM90006, MKTG90049, ENST90044, ENST90046] }
+  - title: The 50-point research project
+    requirements:
+    - all: [ABPL90086, ABPL90153, ENEN90011, ENEN90033]
+    - all: [ENST90016]
+    - choose: { points: 75, from: [ABPL90032, ABPL90283, ENEN90014, ENEN90031, ENEN90032, ABPL90016, ABPL90030, DEVT90009, ECON90016, ENST90002, EVSC90014, EVSC90015, FRST90034, LAWS70068, MAST90007, MGMT90022, NRMT90003, ABPL90056, ABPL90309, ABPL90153, ENEN90011, ENEN90033, DEVT90002, LING90002, MGMT90030, ENST90033, CVEN90062, GEOM90006, MKTG90049, ENST90044, ENST90046] }
+  - title: The 50-point research project in two parts
+    requirements:
+    - all: [ABPL90086, ABPL90153, ENEN90011, ENEN90033]
+    - all: [ENST90037, ENST90038]
+    - choose: { points: 75, from: [ABPL90032, ABPL90283, ENEN90014, ENEN90031, ENEN90032, ABPL90016, ABPL90030, DEVT90009, ECON90016, ENST90002, EVSC90014, EVSC90015, FRST90034, LAWS70068, MAST90007, MGMT90022, NRMT90003, ABPL90056, ABPL90309, ABPL90153, ENEN90011, ENEN90033, DEVT90002, LING90002, MGMT90030, ENST90033, CVEN90062, GEOM90006, MKTG90049, ENST90044, ENST90046] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-5
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

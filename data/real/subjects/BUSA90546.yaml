@@ -1,0 +1,39 @@
+code: BUSA90546
+title: Risk Analytics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: BUSA90541
+corequisites: none
+non_allowed: []
+skills:
+  - exams
+  - data
+topics:
+  - finance
+  - data-science
+assessment:
+  - kind: quiz
+    weight: 15
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 35
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90546
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

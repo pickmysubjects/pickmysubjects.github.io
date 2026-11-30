@@ -1,0 +1,40 @@
+code: EVSC90014
+title: Environmental Risk Assessment
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed:
+  - EVSC30003
+skills:
+  - statistics
+  - writing
+topics:
+  - environment
+  - statistics
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/evsc90014
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

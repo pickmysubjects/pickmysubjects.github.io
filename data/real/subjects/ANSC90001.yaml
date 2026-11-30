@@ -1,0 +1,46 @@
+code: ANSC90001
+title: Wildlife Management
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - VETS90016
+  - BIOL90020
+skills:
+  - exams
+  - presentation
+topics:
+  - ecology
+  - environment
+  - biology
+assessment:
+  - kind: participation
+    weight: 10
+  - kind: assignment
+    weight: 20
+  - kind: presentation
+    weight: 5
+    timing:
+      kind: week
+      from: 4
+      to: 6
+      text: From Week 4 to Week 6
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: exam
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ansc90001
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

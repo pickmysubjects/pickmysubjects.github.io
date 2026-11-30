@@ -1,0 +1,20 @@
+# Environmental Management and Science, Master of Environment (100-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 75 points are here:
+# two specialisation subjects (the text also says "three core subjects" but lists only the two course-wide ones).
+# The 100-point program is normally exempt from the capstone, so there is none here. The
+# research and internship subjects are left out of the electives (their parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: DEVT90042, ENST90020, SCIE90017.
+id: mc-env-100-environmental-management-and-science
+course: MC-ENV-100
+year: 2027
+kind: specialisation
+title: Environmental Management and Science
+points: 75
+requirements:
+  - choose: { points: 25, from: [EVSC90014, EVSC90020, ENEN90028, EVSC90017] }
+  - choose: { points: 50, from: [ABPL90315, AGRI90057, AGRI90066, ATOC90002, ATOC90004, BOTA90005, CHEM90007, ENEN90005, ENEN90011, ENEN90027, ENEN90028, ENST90005, EVSC90015, FRST90032, FRST90034, GEOG90003, GEOL90005, GEOM90006, MAST90044, NRMT90002, SKIL90004, ANSC90001, SCIE90012, MAST90072, MKTG90022, EVSC90014, EVSC90019, EVSC90020, DEVT90002, GEOG90007, GEOG90020, LING90002, MGMT90171, ENST90033, FRST90025, FRST90078, EVSC90025, FRST90015, GEOG90026, ERTH90026, ENEN90006, ENEN90029, ENEN90031, ENEN90032, SCIE90005, ENST90045, GEOM90005, MKTG90049, ENST90044, COMP90016, ENST90046, ENST90047] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-7
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

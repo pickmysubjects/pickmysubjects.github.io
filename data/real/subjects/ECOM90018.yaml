@@ -1,0 +1,50 @@
+code: ECOM90018
+title: Advanced Studies in Econometrics 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: MC-COMECO
+  note: Admission into the MC-COMECO Master of Commerce (Economics)
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - writing
+  - exams
+topics:
+  - economics
+  - statistics
+assessment:
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 14
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ecom90018
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,53 @@
+code: NRMT90002
+title: "Biosecurity: Managing Invasive Species"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-ENV
+      note: "Admission into or selection of one of the following: MC-ENV Master of Environment MC-AGSC Master of Agricultural Sciences MC-ENVSC Master of Environmental Science MC-SCIBIO Master of Science (BioSciences) MC-SCIECO Master of Science (Ecosystem Science) GD-URBHORT Graduate Diploma in Urban Horticulture GD-AGSC Graduate Diploma in Agricultural Sciences GC-AGSC Graduate Certificate in Agricultural Sciences"
+    - admission: MC-AGSC
+      note: "Admission into or selection of one of the following: MC-ENV Master of Environment MC-AGSC Master of Agricultural Sciences MC-ENVSC Master of Environmental Science MC-SCIBIO Master of Science (BioSciences) MC-SCIECO Master of Science (Ecosystem Science) GD-URBHORT Graduate Diploma in Urban Horticulture GD-AGSC Graduate Diploma in Agricultural Sciences GC-AGSC Graduate Certificate in Agricultural Sciences"
+    - admission: MC-ENVSC
+      note: "Admission into or selection of one of the following: MC-ENV Master of Environment MC-AGSC Master of Agricultural Sciences MC-ENVSC Master of Environmental Science MC-SCIBIO Master of Science (BioSciences) MC-SCIECO Master of Science (Ecosystem Science) GD-URBHORT Graduate Diploma in Urban Horticulture GD-AGSC Graduate Diploma in Agricultural Sciences GC-AGSC Graduate Certificate in Agricultural Sciences"
+    - admission: MC-SCIBIO
+      note: "Admission into or selection of one of the following: MC-ENV Master of Environment MC-AGSC Master of Agricultural Sciences MC-ENVSC Master of Environmental Science MC-SCIBIO Master of Science (BioSciences) MC-SCIECO Master of Science (Ecosystem Science) GD-URBHORT Graduate Diploma in Urban Horticulture GD-AGSC Graduate Diploma in Agricultural Sciences GC-AGSC Graduate Certificate in Agricultural Sciences"
+    - admission: MC-SCIECO
+      note: "Admission into or selection of one of the following: MC-ENV Master of Environment MC-AGSC Master of Agricultural Sciences MC-ENVSC Master of Environmental Science MC-SCIBIO Master of Science (BioSciences) MC-SCIECO Master of Science (Ecosystem Science) GD-URBHORT Graduate Diploma in Urban Horticulture GD-AGSC Graduate Diploma in Agricultural Sciences GC-AGSC Graduate Certificate in Agricultural Sciences"
+    - admission: GD-URBHORT
+      note: "Admission into or selection of one of the following: MC-ENV Master of Environment MC-AGSC Master of Agricultural Sciences MC-ENVSC Master of Environmental Science MC-SCIBIO Master of Science (BioSciences) MC-SCIECO Master of Science (Ecosystem Science) GD-URBHORT Graduate Diploma in Urban Horticulture GD-AGSC Graduate Diploma in Agricultural Sciences GC-AGSC Graduate Certificate in Agricultural Sciences"
+    - admission: GD-AGSC
+      note: "Admission into or selection of one of the following: MC-ENV Master of Environment MC-AGSC Master of Agricultural Sciences MC-ENVSC Master of Environmental Science MC-SCIBIO Master of Science (BioSciences) MC-SCIECO Master of Science (Ecosystem Science) GD-URBHORT Graduate Diploma in Urban Horticulture GD-AGSC Graduate Diploma in Agricultural Sciences GC-AGSC Graduate Certificate in Agricultural Sciences"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - ecology
+  - environment
+assessment:
+  - kind: report
+    weight: 80
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: report
+    weight: 5
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nrmt90002
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,35 @@
+code: FRST90015
+title: Landscape Ecology
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - fieldwork
+  - data
+topics:
+  - ecology
+  - environment
+  - geography
+assessment:
+  - kind: report
+    weight: 25
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 25
+  - kind: assignment
+    weight: 50
+weekly_contact_hours: 7
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/frst90015
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

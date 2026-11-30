@@ -1,0 +1,57 @@
+# Master of Applied Psychology, 2027 Handbook. Facts re-expressed in our own words.
+# One 150-point program (no entry programs or credit options listed): 125 points of compulsory
+# subjects and a 25-point capstone, laid out by year (Year 1 in two semesters, Year 2 Semester 1).
+# Our readings:
+# - Year 1 Semester 1 has a choice of one marketing subject (MKTG90008 or MKTG90004); it is a
+#   requirement here, the other nine are compulsory.
+# - The overview puts the internship or research project "in the final semester", so the capstone
+#   is pinned last. PSYC90100 and PSYC40005 must come first; that order is left to the subjects'
+#   own prerequisites.
+# - POPH90231 sits in the Year 1 Semester 2 list but also runs in Semester 1; only the year is pinned.
+# Entry: a bachelor's with a psychology major or a Graduate Diploma in Psychology; no UniMelb
+# subject is named, so nothing is assumed done.
+code: MC-AP
+title: Master of Applied Psychology
+year: 2027
+total_points: 150
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcap
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-ap/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [PSYC40005, PSYC90101, PSYC90103, PSYC90102, PSYC90100, PSYC90124, POPH90231]
+    year: 1
+    description: First-year compulsory subjects (87.5 points)
+  - id: marketing
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [MKTG90008, MKTG90004] }
+          year: 1
+    description: One first-year marketing subject
+  - id: year2
+    kind: compulsory
+    subjects: [PSYC90104, PSYC90105]
+    year: 2
+    description: Second-year compulsory subjects (25 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [PSYC90106]
+          year: 2
+          # Overview: an internship or research project "in the final semester".
+          last: true
+      - - all: [PSYC90107]
+          year: 2
+          last: true
+    description: "Capstone: the Research Project or the Internship (25 points), in the final semester"

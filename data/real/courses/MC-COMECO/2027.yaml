@@ -1,0 +1,50 @@
+# Master of Commerce (Economics), 2027 Handbook. Facts re-expressed in our own words.
+# One 200-point program, Semester 1 starts only. It is years 1 and 2 of the five-year doctoral
+# program in Economics and only open to students in that program.
+# Our readings:
+# - The page says 137.5 points of compulsory subjects and 62.5 of electives, but its lists give
+#   ten compulsory subjects (125 points: eight in Year 1, the two-part Thesis Workshop in Year 2)
+#   and six Year 2 electives (75 points). We follow the lists, which add up to 200.
+# - Electives: three in Semester 1 and three in Semester 2, from the list or graduate subjects the
+#   Program Director approves (not offered here). In 2027 only two listed electives run in
+#   Semester 1 (ECOM90018, ECON90055), so the 3+3 split is not pinned (open question). Subjects
+#   marked "Not available in 2027" stay listed.
+# - Progression (an average of 75 in Year 1; 80 in Year 2 and a pass in the Thesis Workshop to go
+#   on to the PhD) is about marks, which a plan can't check.
+# - A relevant two-year postgraduate economics degree with H2A may earn up to 100 points of credit
+#   (see entry_note); not tied to set subjects, so no separate program.
+code: MC-COMECO
+title: Master of Commerce (Economics)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mccomeco
+entry_periods: [semester-1]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-comeco/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [ECON90002, ECON90003, ECOM90005, ECON90053, ECON90012, ECON90014, ECOM90014, ECON90056]
+    year: 1
+    description: The eight Year 1 core subjects (100 points)
+  - id: year2
+    kind: compulsory
+    subjects: [ECON90073, ECON90074]
+    year: 2
+    description: Economics Thesis Workshop Parts 1 and 2 (25 points)
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 75, from: [ECON90064, ECON90065, ECOM90018, ECOM90019, ECON90067, ECON90052, ECON90054, ECON90055, ECOM90015, ECON90004, ECOM90006] }
+          year: 2
+    description: Six Year 2 electives (75 points)

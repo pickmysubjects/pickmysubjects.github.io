@@ -1,0 +1,44 @@
+code: BUSA90550
+title: Prof Development & Application I
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - teamwork
+  - presentation
+  - writing
+topics:
+  - business
+assessment:
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 4
+      to: 5
+      text: From Week 4 to Week 5
+  - kind: quiz
+    weight: 60
+    hurdle: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 10
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90550
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

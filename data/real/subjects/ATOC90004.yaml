@@ -1,0 +1,45 @@
+code: ATOC90004
+title: Current Topics in Climate Science
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  manual: "Master of Climate Science: This subject is a capstone requirement and should be taken towards the end of the course along with either the Climate Science Industry Project or Climate Science Research Project."
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - teamwork
+  - writing
+topics:
+  - earth-science
+  - environment
+  - physics
+assessment:
+  - kind: participation
+    weight: 10
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 9
+      to: 12
+      text: From Week 9 to Week 12
+  - kind: report
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/atoc90004
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

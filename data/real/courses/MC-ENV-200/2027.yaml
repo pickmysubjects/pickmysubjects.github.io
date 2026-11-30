@@ -1,0 +1,36 @@
+# Master of Environment, 200-point program, 2027 Handbook. Facts re-expressed in our own words.
+# The Handbook describes a 200-point course and a 100-point pathway (a relevant honours degree,
+# five years' relevant work, or the Graduate Diploma in Environment: up to 100 points of credit);
+# each is kept as its own course here so its specialisations sit with that program.
+# A Graduate Certificate in Environment may earn up to 50 points of credit (see entry_note); the
+# Handbook names no 150-point structure, so there is no separate program for it.
+# Two core subjects for everyone; the rest is one specialisation (eleven fields or the tailored
+# one), each with its own subject lists and at least 12.5 points of capstone subjects; see the
+# component files.
+code: MC-ENV-200
+title: Master of Environment (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcenv200
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-env/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and specialisation pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: compulsory
+    subjects: [MULT90004, MULT90005]
+    description: The two core subjects (25 points)
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation (a field of study or the tailored specialisation), with its capstone and electives (175 points)

@@ -1,0 +1,46 @@
+code: DEVT90040
+title: Gender Issues in Development
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  permission: coordinator
+  note: Admission into the Master of Development Studies or Master of Environment (Development specialisation). All other enrolment with subject co-ordinator permission
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - teamwork
+topics:
+  - society
+  - politics
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      to: 7
+      text: From Week 6 to Week 7
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 7
+      to: 12
+      text: From Week 7 to Week 12
+  - kind: report
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90040
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

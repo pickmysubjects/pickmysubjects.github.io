@@ -1,0 +1,36 @@
+code: ABPL90055
+title: Planning Asia Pacific Cities Studio
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+  - writing
+topics:
+  - urban-planning
+  - geography
+assessment:
+  - kind: report
+    weight: 10
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: report
+    weight: 35
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: report
+    weight: 55
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90055
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,46 @@
+code: BUSA90545
+title: Supply Chain Analytics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: BUSA90538
+corequisites: none
+non_allowed: []
+skills:
+  - exams
+  - teamwork
+  - maths
+topics:
+  - supply-chain
+  - optimisation
+  - modelling
+assessment:
+  - kind: assignment
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      to: 5
+      text: From Week 4 to Week 5
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90545
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

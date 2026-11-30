@@ -1,0 +1,45 @@
+code: PSYC40005
+title: Advanced Design and Data Analysis
+level: 4
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-AP
+      note: "Admission into or selection of one of the following: GDA-PSYCH Graduate Diploma in Psychology (Advanced) MC-AP Master of Applied Psychology MC-PROPSYC Master of Professional Psychology Psychology specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours) Psychology informal specialisation in the BH-BMED Bachelor of Biomedicine (Degree with Honours) Psychology informal specialisation in the BH-SCI Bachelor of Science (Degree with Honours)"
+    - admission: MC-PROPSYC
+      note: "Admission into or selection of one of the following: GDA-PSYCH Graduate Diploma in Psychology (Advanced) MC-AP Master of Applied Psychology MC-PROPSYC Master of Professional Psychology Psychology specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours) Psychology informal specialisation in the BH-BMED Bachelor of Biomedicine (Degree with Honours) Psychology informal specialisation in the BH-SCI Bachelor of Science (Degree with Honours)"
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+  - writing
+  - exams
+topics:
+  - psychology
+  - statistics
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: report
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc40005
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

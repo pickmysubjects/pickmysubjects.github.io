@@ -1,0 +1,41 @@
+code: ENST90048
+title: Green Infrastructure for Liveable Cities
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - environment
+  - ecology
+  - urban-planning
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: report
+    weight: 60
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/enst90048
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

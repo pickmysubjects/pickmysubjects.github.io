@@ -1,0 +1,73 @@
+code: BUSA90279
+title: Organisational Change
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - points:
+        min: 100
+        from:
+          - BUSA90480
+          - BUSA90481
+          - BUSA90060
+          - BUSA90243
+          - BUSA90224
+          - BUSA90001
+          - BUSA90093
+          - BUSA90193
+          - BUSA90482
+          - BUSA90483
+          - BUSA90026
+          - BUSA90227
+    - all:
+        - BUSA90002
+        - BUSA90226
+        - BUSA90061
+        - BUSA90245
+        - BUSA90094
+        - BUSA90194
+        - BUSA90027
+corequisites:
+  all:
+    - BUSA90072
+    - BUSA90228
+non_allowed: []
+skills:
+  - exams
+  - teamwork
+topics:
+  - management
+  - business
+assessment:
+  - kind: assignment
+    weight: 30
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90279
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

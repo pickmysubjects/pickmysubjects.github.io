@@ -1,0 +1,45 @@
+# Sustainable Cities, Sustainable Regions, Master of Environment (200-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 175 points are here:
+# both compulsory specialisation subjects.
+# At least 12.5 points of capstone subjects. Our reading: one capstone way per route (a 12.5-
+# point subject, a 25- or 50-point project, whole or in two consecutive parts), and the
+# electives make up the rest so every way totals 200. The capstone subjects are also listed
+# as electives; a second capstone subject as an elective is not offered (parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: AGRI90076, ENST90020, ENST90025, GEOG90022.
+id: mc-env-200-sustainable-cities-sustainable-regions
+course: MC-ENV-200
+year: 2027
+kind: specialisation
+title: Sustainable Cities, Sustainable Regions
+points: 175
+routes:
+  - title: A 12.5-point capstone subject
+    requirements:
+    - all: [ABPL90064, ENST90043]
+    - choose: { points: 12.5, from: [ENST90006, DEVT90002, NRMT90003, ABPL90135, SCIE90039] }
+    - choose: { points: 137.5, from: [ABPL90315, AGRI90057, ABPL90022, ABPL90065, ABPL90077, ABPL90078, ABPL90132, ABPL90246, ECON90016, ENST90002, GEOM90006, LAWS70068, NRMT90007, HORT90038, FOOD90041, ENST90032, ABPL90341, ABPL90320, FOOD90040, SOCI90011, EVSC90025, FOOD90033, FOOD90034, HORT90033, HORT90004, ABPL90337, ERTH90028, LING90002, ABPL90056, ENST90033, HORT90011, ABPL90371, ASIA90016, EDUC90848, ENST90045, GEOG90020, MKTG90049, ENST90044, ENST90046, ENST90048, ABPL90266] }
+  - title: A 25-point capstone subject
+    requirements:
+    - all: [ABPL90064, ENST90043]
+    - choose: { points: 25, from: [ENST90007, DEVT90060, SCIE90040] }
+    - choose: { points: 125, from: [ABPL90315, AGRI90057, ABPL90022, ABPL90065, ABPL90077, ABPL90078, ABPL90132, ABPL90246, ECON90016, ENST90002, GEOM90006, LAWS70068, NRMT90007, HORT90038, FOOD90041, ENST90032, ABPL90341, ABPL90320, FOOD90040, SOCI90011, EVSC90025, FOOD90033, FOOD90034, HORT90033, HORT90004, ABPL90337, ERTH90028, LING90002, ABPL90056, ENST90033, HORT90011, ABPL90371, ASIA90016, EDUC90848, ENST90045, GEOG90020, MKTG90049, ENST90044, ENST90046, ENST90048, ABPL90266] }
+  - title: The 25-point research project in two parts
+    requirements:
+    - all: [ABPL90064, ENST90043]
+    - all: [ENST90035, ENST90036]
+    - choose: { points: 125, from: [ABPL90315, AGRI90057, ABPL90022, ABPL90065, ABPL90077, ABPL90078, ABPL90132, ABPL90246, ECON90016, ENST90002, GEOM90006, LAWS70068, NRMT90007, HORT90038, FOOD90041, ENST90032, ABPL90341, ABPL90320, FOOD90040, SOCI90011, EVSC90025, FOOD90033, FOOD90034, HORT90033, HORT90004, ABPL90337, ERTH90028, LING90002, ABPL90056, ENST90033, HORT90011, ABPL90371, ASIA90016, EDUC90848, ENST90045, GEOG90020, MKTG90049, ENST90044, ENST90046, ENST90048, ABPL90266] }
+  - title: The 50-point research project
+    requirements:
+    - all: [ABPL90064, ENST90043]
+    - all: [ENST90016]
+    - choose: { points: 100, from: [ABPL90315, AGRI90057, ABPL90022, ABPL90065, ABPL90077, ABPL90078, ABPL90132, ABPL90246, ECON90016, ENST90002, GEOM90006, LAWS70068, NRMT90007, HORT90038, FOOD90041, ENST90032, ABPL90341, ABPL90320, FOOD90040, SOCI90011, EVSC90025, FOOD90033, FOOD90034, HORT90033, HORT90004, ABPL90337, ERTH90028, LING90002, ABPL90056, ENST90033, HORT90011, ABPL90371, ASIA90016, EDUC90848, ENST90045, GEOG90020, MKTG90049, ENST90044, ENST90046, ENST90048, ABPL90266] }
+  - title: The 50-point research project in two parts
+    requirements:
+    - all: [ABPL90064, ENST90043]
+    - all: [ENST90037, ENST90038]
+    - choose: { points: 100, from: [ABPL90315, AGRI90057, ABPL90022, ABPL90065, ABPL90077, ABPL90078, ABPL90132, ABPL90246, ECON90016, ENST90002, GEOM90006, LAWS70068, NRMT90007, HORT90038, FOOD90041, ENST90032, ABPL90341, ABPL90320, FOOD90040, SOCI90011, EVSC90025, FOOD90033, FOOD90034, HORT90033, HORT90004, ABPL90337, ERTH90028, LING90002, ABPL90056, ENST90033, HORT90011, ABPL90371, ASIA90016, EDUC90848, ENST90045, GEOG90020, MKTG90049, ENST90044, ENST90046, ENST90048, ABPL90266] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-10
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

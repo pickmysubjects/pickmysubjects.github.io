@@ -1,0 +1,42 @@
+code: ENST90037
+title: Environmental Research Project - 50 Pt1
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  permission: coordinator
+  note: Permission from Subject Coordinator required to enrol in this subject, and is dependent on having an approved project and supervisor
+corequisites: none
+non_allowed:
+  - ENST90007
+  - ENST90016
+  - ENST90035
+  - ENST90036
+skills:
+  - writing
+  - presentation
+topics:
+  - environment
+assessment:
+  - kind: report
+    weight: 15
+  - kind: project
+    weight: 0
+    hurdle: true
+  - kind: assignment
+    weight: 65
+  - kind: presentation
+    weight: 10
+    hurdle: true
+  - kind: presentation
+    weight: 10
+    hurdle: true
+weekly_contact_hours: 7
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/enst90037
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

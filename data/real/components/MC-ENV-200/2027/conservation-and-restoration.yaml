@@ -1,0 +1,45 @@
+# Conservation and Restoration, Master of Environment (200-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook gives each specialisation the whole course's structure; the
+# two course-wide core subjects are in the course rules, the other 175 points are here:
+# three specialist subjects.
+# At least 12.5 points of capstone subjects. Our reading: one capstone way per route (a 12.5-
+# point subject, a 25- or 50-point project, whole or in two consecutive parts), and the
+# electives make up the rest so every way totals 200. The capstone subjects are also listed
+# as electives; a second capstone subject as an elective is not offered (parts could be split).
+# Electives: the Handbook's recommended list (others need the coordinator's approval, not
+# offered). Subjects marked "Not available in 2027" stay listed.
+# Marked "No longer available", so left out: ENST90020, ENST90025, SCIE90017, SCIE90027.
+id: mc-env-200-conservation-and-restoration
+course: MC-ENV-200
+year: 2027
+kind: specialisation
+title: Conservation and Restoration
+points: 175
+routes:
+  - title: A 12.5-point capstone subject
+    requirements:
+    - choose: { points: 37.5, from: [ANSC90001, FRST90034, GEOG90003, NRMT90002] }
+    - choose: { points: 12.5, from: [ENST90006, SCIE90039] }
+    - choose: { points: 125, from: [AGRI90066, BIOL90002, BOTA90005, ENST90002, ENST90005, EVSC90014, EVSC90015, GEOL90005, LAWS70068, NRMT90007, FRST90033, ENST90043, GEOG90021, ECON90016, FRST90015, FRST90032, ENST90044, FRST90030, DEVT90002, FRST90034, GEOG90003, NRMT90002, ENST90032, LING90002, EVSC90020, SCIE90012, ENST90033, FRST90025, FRST90022, FRST90078, SCIE90005, ENST90045, EDUC90006, GEOM90006, GEOG90020, MGMT90031, EVSC90017, MKTG90049, SCIE90034, BIOL90041, ENST90047, ENST90046, ANSC90001] }
+  - title: A 25-point capstone subject
+    requirements:
+    - choose: { points: 37.5, from: [ANSC90001, FRST90034, GEOG90003, NRMT90002] }
+    - choose: { points: 25, from: [ENST90007, SCIE90040] }
+    - choose: { points: 112.5, from: [AGRI90066, BIOL90002, BOTA90005, ENST90002, ENST90005, EVSC90014, EVSC90015, GEOL90005, LAWS70068, NRMT90007, FRST90033, ENST90043, GEOG90021, ECON90016, FRST90015, FRST90032, ENST90044, FRST90030, DEVT90002, FRST90034, GEOG90003, NRMT90002, ENST90032, LING90002, EVSC90020, SCIE90012, ENST90033, FRST90025, FRST90022, FRST90078, SCIE90005, ENST90045, EDUC90006, GEOM90006, GEOG90020, MGMT90031, EVSC90017, MKTG90049, SCIE90034, BIOL90041, ENST90047, ENST90046, ANSC90001] }
+  - title: The 25-point research project in two parts
+    requirements:
+    - choose: { points: 37.5, from: [ANSC90001, FRST90034, GEOG90003, NRMT90002] }
+    - all: [ENST90035, ENST90036]
+    - choose: { points: 112.5, from: [AGRI90066, BIOL90002, BOTA90005, ENST90002, ENST90005, EVSC90014, EVSC90015, GEOL90005, LAWS70068, NRMT90007, FRST90033, ENST90043, GEOG90021, ECON90016, FRST90015, FRST90032, ENST90044, FRST90030, DEVT90002, FRST90034, GEOG90003, NRMT90002, ENST90032, LING90002, EVSC90020, SCIE90012, ENST90033, FRST90025, FRST90022, FRST90078, SCIE90005, ENST90045, EDUC90006, GEOM90006, GEOG90020, MGMT90031, EVSC90017, MKTG90049, SCIE90034, BIOL90041, ENST90047, ENST90046, ANSC90001] }
+  - title: The 50-point research project
+    requirements:
+    - choose: { points: 37.5, from: [ANSC90001, FRST90034, GEOG90003, NRMT90002] }
+    - all: [ENST90016]
+    - choose: { points: 87.5, from: [AGRI90066, BIOL90002, BOTA90005, ENST90002, ENST90005, EVSC90014, EVSC90015, GEOL90005, LAWS70068, NRMT90007, FRST90033, ENST90043, GEOG90021, ECON90016, FRST90015, FRST90032, ENST90044, FRST90030, DEVT90002, FRST90034, GEOG90003, NRMT90002, ENST90032, LING90002, EVSC90020, SCIE90012, ENST90033, FRST90025, FRST90022, FRST90078, SCIE90005, ENST90045, EDUC90006, GEOM90006, GEOG90020, MGMT90031, EVSC90017, MKTG90049, SCIE90034, BIOL90041, ENST90047, ENST90046, ANSC90001] }
+  - title: The 50-point research project in two parts
+    requirements:
+    - choose: { points: 37.5, from: [ANSC90001, FRST90034, GEOG90003, NRMT90002] }
+    - all: [ENST90037, ENST90038]
+    - choose: { points: 87.5, from: [AGRI90066, BIOL90002, BOTA90005, ENST90002, ENST90005, EVSC90014, EVSC90015, GEOL90005, LAWS70068, NRMT90007, FRST90033, ENST90043, GEOG90021, ECON90016, FRST90015, FRST90032, ENST90044, FRST90030, DEVT90002, FRST90034, GEOG90003, NRMT90002, ENST90032, LING90002, EVSC90020, SCIE90012, ENST90033, FRST90025, FRST90022, FRST90078, SCIE90005, ENST90045, EDUC90006, GEOM90006, GEOG90020, MGMT90031, EVSC90017, MKTG90049, SCIE90034, BIOL90041, ENST90047, ENST90046, ANSC90001] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-env-spec-2
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

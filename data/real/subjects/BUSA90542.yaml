@@ -1,0 +1,43 @@
+code: BUSA90542
+title: Machine Learning & AI for Business
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: BUSA90537
+corequisites: none
+non_allowed: []
+skills:
+  - exams
+  - statistics
+  - data
+topics:
+  - machine-learning
+  - ai
+  - business
+assessment:
+  - kind: quiz
+    weight: 25
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90542
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

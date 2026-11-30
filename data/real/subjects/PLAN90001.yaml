@@ -1,0 +1,51 @@
+code: PLAN90001
+title: Urban Economic Analysis
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: ABPL90135
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+  - presentation
+  - teamwork
+topics:
+  - urban-planning
+  - economics
+  - statistics
+assessment:
+  - kind: presentation
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: teaching
+      text: During the teaching period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/plan90001
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
