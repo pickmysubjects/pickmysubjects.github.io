@@ -38,7 +38,8 @@ rules:
     description: One elective
   - id: capstone
     kind: compulsory
-    # Taken in the final semester.
+    # Handbook: "Students must complete the Capstone subject in their final semester of study"
     subjects: [ACCT90033]
     year: 2
+    last: true
     description: The capstone, ACCT90033, in the final semester

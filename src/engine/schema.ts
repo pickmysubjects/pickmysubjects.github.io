@@ -518,9 +518,12 @@ export type SubjectCategory = 'science' | 'commerce' | 'arts' | 'design' | 'musi
 
 // `year`: the Handbook says these must be completed in that course year (MC-SOFTENG Business:
 // "Must be completed in Year 3 of the course"); plans don't place them earlier.
+// `last` (on an `all` list, or a compulsory rule): the Handbook says these are taken in the final
+// semester of study (MC-IB's IBUS90001). Nothing may be planned in any term after the one holding
+// them; a later summer/winter term counts too (an empty one is dropped from plans anyway).
 const courseYear = z.number().int().min(1).max(6).optional()
 const componentReq = z.union([
-  z.object({ all: z.array(subjectCode).min(1), year: courseYear }).strict(),
+  z.object({ all: z.array(subjectCode).min(1), year: courseYear, last: z.boolean().optional() }).strict(),
   z.object({ choose: z.object({ points: z.number().positive(), from: z.array(subjectCode).min(1) }).strict(), year: courseYear }).strict(),
 ])
 
@@ -538,6 +541,8 @@ const courseRule = z.discriminatedUnion('kind', [
       // The course year these belong to (MC-SOFTENG's "Year 2 compulsory subjects"): earlier
       // years' subjects are placed first; a later one may still come early when a chain needs it.
       year: z.number().int().min(1).max(6).optional(),
+      // Taken in the final semester of study (see `last` on requirement items above).
+      last: z.boolean().default(false),
     })
     .strict(),
   z
@@ -681,7 +686,7 @@ export const courseFileSchema = z
 function camelRule(r: z.output<typeof courseRule>): CourseRule {
   switch (r.kind) {
     case 'compulsory':
-      return { id: r.id, description: r.description, kind: r.kind, subjects: r.subjects, firstSemester: r.first_semester, ...(r.first_year ? { firstYear: true } : {}), ...(r.year ? { year: r.year } : {}) }
+      return { id: r.id, description: r.description, kind: r.kind, subjects: r.subjects, firstSemester: r.first_semester, ...(r.first_year ? { firstYear: true } : {}), ...(r.year ? { year: r.year } : {}), ...(r.last ? { last: true } : {}) }
     case 'points':
       return { id: r.id, description: r.description, kind: r.kind, min: r.min, max: r.max, level: r.level, category: r.category }
     case 'major':
@@ -716,7 +721,7 @@ function camelRule(r: z.output<typeof courseRule>): CourseRule {
 }
 
 export type CourseRule =
-  | { id: string; description: string; kind: 'compulsory'; subjects: string[]; firstSemester: boolean; firstYear?: boolean; year?: number }
+  | { id: string; description: string; kind: 'compulsory'; subjects: string[]; firstSemester: boolean; firstYear?: boolean; year?: number; last?: boolean }
   | { id: string; description: string; kind: 'points'; min?: number; max?: number; level?: number; category?: string }
   | { id: string; description: string; kind: 'major'; count: number; max: number; noDoubleCount: boolean | [string, string][] }
   | { id: string; description: string; kind: 'area-cap'; max: number; category?: string; areas?: string[]; levels?: number[]; groups: string[][]; exceptions: { components: string[] }[] }
@@ -736,7 +741,7 @@ export type CourseRule =
 export type Course = z.output<typeof courseFileSchema>
 
 
-export type ComponentReq = { all: string[]; year?: number } | { choose: { points: number; from: string[] }; year?: number }
+export type ComponentReq = { all: string[]; year?: number; last?: boolean } | { choose: { points: number; from: string[] }; year?: number }
 
 // At most `max` points from these subjects across the whole major (French: one "other" elective in all).
 const componentLimit = z.object({ max: z.number().positive(), from: z.array(subjectCode).min(1) }).strict()

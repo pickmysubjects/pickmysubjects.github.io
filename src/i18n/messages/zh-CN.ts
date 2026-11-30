@@ -440,6 +440,7 @@ export const zhCN: Messages = {
     missing: '缺少 {codes}',
     firstSemester: '{codes} 必须安排在第一个学期',
     firstYear: '{codes} 必须安排在第一年',
+    finalSemester: '{codes} 必须在最后一个学期修读',
     pointsMin: '{have} / {need} 学分',
     pointsMax: '{have} 学分（上限 {need}）',
     uncategorised: '{n} 学分尚未分类',

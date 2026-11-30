@@ -191,3 +191,45 @@ describe('a failed summer-only subject retaken in the next summer', () => {
     expect(checkCourse(r.plan, data).statuses.filter((s) => s.status === 'fail').map((s) => s.ruleId)).toEqual([])
   }, 300000)
 })
+
+// The Handbook puts MC-IB's IBUS90001 in the final semester of study (`last` in the course file):
+// no semester with subjects comes after it, part-time or full-time.
+describe('a final-semester capstone', () => {
+  it('MC-IB-200 plans IBUS90001 in the final semester and meets every rule', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const { checkCourse } = await import('../src/engine/courseRules')
+    const data = realData()
+    const profile = { results: [], skills: { statistics: 3, writing: 3, lab: 3, exams: 3, teamwork: 3 }, interests: [], goal: 'balanced', workHours: 0 }
+    for (const load of [25, 50]) {
+      const r = generatePlan({ data, profile, course: 'MC-IB-200', courseYear: 2027, startYear: 2027, startPeriod: 'semester-1', load, minors: [] } as never)
+      const terms = r.plan.terms.filter((t) => t.subjects.length)
+      expect(terms.at(-1)!.subjects, `load ${load}`).toContain('IBUS90001')
+      expect(r.unplaced.map((u) => u.code), `load ${load}`).toEqual([])
+      expect(checkCourse(r.plan, data).statuses.filter((s) => s.status === 'fail').map((s) => s.ruleId), `load ${load}`).toEqual([])
+    }
+  }, 300000)
+
+  it('the course check reports a semester after the capstone', async () => {
+    const { checkCourse } = await import('../src/engine/courseRules')
+    const terms = [
+      { year: 2027, period: 'semester-1', subjects: ['IBUS90001'] },
+      { year: 2027, period: 'semester-2', subjects: ['IBUS90003'] },
+    ]
+    const r = checkCourse({ course: 'MC-IB-200', courseYear: 2027, completed: [], terms } as never, realData())
+    expect(r.statuses.find((s) => s.ruleId === 'capstone')?.detailKey).not.toBe('done')
+  })
+})
+
+// The summer added before a restart (a failed Summer Term subject retaken) is for students already
+// under way: a new student's plan starts in the semester they chose.
+describe('a new student starts in the chosen semester', () => {
+  it('a new MC-IB-200 student is not put into a summer term before starting', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const data = realData()
+    for (const load of [50, 25]) {
+      const r = generatePlan({ data, profile: { results: [], skills: {}, interests: [], goal: 'balanced' } as never, course: 'MC-IB-200', courseYear: 2027, startYear: 2027, startPeriod: 'semester-1', load } as never)
+      const first = r.plan.terms.find((t) => t.subjects.length)!
+      expect(`${first.year} ${first.period}`, `load ${load}`).toBe('2027 semester-1')
+    }
+  }, 300000)
+})

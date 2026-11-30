@@ -42,7 +42,8 @@ rules:
     description: At least four finance electives
   - id: capstone
     kind: compulsory
-    # Taken in the final semester.
+    # Handbook: "Students must complete the following subject in their final semester of study"
     subjects: [FNCE90062]
     year: 2
+    last: true
     description: The capstone, FNCE90062, in the final semester

@@ -440,6 +440,7 @@ export const ms: Messages = {
     missing: 'kurang {codes}',
     firstSemester: '{codes} mesti pada semester pertama',
     firstYear: '{codes} mesti pada tahun pertama',
+    finalSemester: '{codes} mesti pada semester terakhir',
     pointsMin: '{have} / {need} mata',
     pointsMax: '{have} mata (maks. {need})',
     uncategorised: '{n} mata belum dikategorikan',

@@ -440,6 +440,7 @@ export const id: Messages = {
     missing: 'kurang {codes}',
     firstSemester: '{codes} harus di semester pertama',
     firstYear: '{codes} harus di tahun pertama',
+    finalSemester: '{codes} harus di semester terakhir',
     pointsMin: '{have} / {need} poin',
     pointsMax: '{have} poin (maks. {need})',
     uncategorised: '{n} poin belum dikategorikan',

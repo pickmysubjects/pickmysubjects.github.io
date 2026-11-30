@@ -1,7 +1,7 @@
 import { forCourse } from './forCourse'
 import { creditCodes, creditPoints, isCreditCode, withAssumedDone, withCredit } from './credit'
 import { offeredIn, periodsFor, termKey } from './availability'
-import { capExempt, categoryOf, matches, pointRules, sumPoints, withinCaps, type PointsRule, disciplineOf, checkCourse, componentNeeds, diplomaSplit, diplomaStream, findComponent, findCourse, findDiploma, inDiploma, heldMajorIds, majorTitles, minorTitles, planComponentIds, sharesAllowed, withBarredBreadth, withCountsAs } from './courseRules'
+import { capExempt, categoryOf, matches, pointRules, sumPoints, withinCaps, type PointsRule, disciplineOf, checkCourse, componentNeeds, diplomaSplit, diplomaStream, findComponent, findCourse, findDiploma, lastCodes, notLast, inDiploma, heldMajorIds, majorTitles, minorTitles, planComponentIds, sharesAllowed, withBarredBreadth, withCountsAs } from './courseRules'
 import { careerGoal } from './careerGoal'
 import { admits, evaluateField, isGraduateCourse, referencedSubjects, type EvalContext, type Tri } from './expr'
 import type { Note, Params, Plan, PlanTerm } from './plan'
@@ -448,7 +448,10 @@ function buildPlan(given: GenerateInput): GenerateResult {
       const s = data.subjects[c]
       return !done.has(c) && !!s && semesterless(s) && offeredIn(s, lead.year, lead.period).status === 'ok' && canTake(c, lead, new Set(completed), data, input.course, [], majorsOf(input)) !== 'fail'
     })
-    if (!recordAfter && wanted) terms.unshift(lead)
+    // Only for a student already under way: a new student starts in the period they chose, and
+    // a summer- or winter-only subject goes in a short term after it (MC-IB's IBUS90004).
+    const started = profile.results.some((r) => r.year !== undefined && r.period !== undefined)
+    if (started && !recordAfter && wanted) terms.unshift(lead)
   }
   const isShort = (t: PlanTerm) => t.period === 'summer' || t.period === 'winter'
   // Points already on the record in a planned semester (a part-done one the plan carries on in).
@@ -649,6 +652,57 @@ function buildPlan(given: GenerateInput): GenerateResult {
     const was = `${n.params.year} ${n.params.period}`
     Object.assign(n.params, { year: where.year, period: where.period })
     n.text = n.text.replace(was, `${where.year} ${where.period}`)
+  }
+  // Subjects the Handbook puts in the final semester of study (`last`): one with anything planned
+  // after it moves into the final semester, or trades places with a subject there, when that
+  // keeps every prerequisite, offering and other rule as it was.
+  if (course) {
+    const lastSet = [...new Set([
+      ...course.rules.flatMap(lastCodes),
+      ...planComponentIds(input).flatMap((id) => {
+        const comp = findComponent(data, id)
+        return comp && comp.requirements !== 'unknown' ? comp.requirements.flatMap((r) => ('all' in r && r.last ? r.all : [])) : []
+      }),
+    ])]
+    const draftOf = (): Plan => ({ course: input.course, courseYear: input.courseYear, major: input.major, major2: input.major2, specialisation: input.specialisation, minors: input.minors, diploma: input.diploma, diplomaStream: input.diplomaStream, completed, terms })
+    const failing = () => checkCourse(draftOf(), data).statuses.filter((st) => st.status === 'fail').length
+    const errorCount = () => checkTerms(draftOf(), data).filter((x) => x.severity === 'error').length
+    for (const code of notLast(lastSet, draftOf())) {
+      if (isYearLong(data.subjects[code])) continue
+      const from = terms.find((t) => t.subjects.includes(code)) as PlanTerm
+      const end = terms.reduce((at, t, i) => (t.subjects.length ? i : at), -1)
+      const to = terms[end] as PlanTerm
+      const failsBefore = failing()
+      const errorsBefore = errorCount()
+      const earlyBefore = notLast(lastSet, draftOf()).length
+      const better = () => notLast(lastSet, draftOf()).length < earlyBefore && failing() <= failsBefore && errorCount() <= errorsBefore
+      // Straight into the final semester when there's room.
+      from.subjects.splice(from.subjects.indexOf(code), 1)
+      to.subjects.push(code)
+      if (preload(to) + termLoad(terms, end, data) <= load && better()) continue
+      to.subjects.pop()
+      // Otherwise trade places with one of the final semester's subjects.
+      let swapped = false
+      for (const other of [...to.subjects]) {
+        if (isYearLong(data.subjects[other])) continue
+        to.subjects.splice(to.subjects.indexOf(other), 1, code)
+        from.subjects.push(other)
+        if (better()) {
+          swapped = true
+          break
+        }
+        from.subjects.pop()
+        to.subjects.splice(to.subjects.indexOf(code), 1, other)
+      }
+      if (!swapped) from.subjects.push(code)
+    }
+    // Notes say where each subject now sits.
+    for (const n of notes) {
+      const where = typeof n.params.code === 'string' && 'year' in n.params ? terms.find((t) => t.subjects.includes(n.params.code as string)) : undefined
+      if (!where || (n.params.year === where.year && n.params.period === where.period)) continue
+      n.text = n.text.replace(`${n.params.year} ${n.params.period}`, `${where.year} ${where.period}`)
+      Object.assign(n.params, { year: where.year, period: where.period })
+    }
   }
   const placed = allPlaced()
   // A subject failed on the record and planned again is a retake, not something new.

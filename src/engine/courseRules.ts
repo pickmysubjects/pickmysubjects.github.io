@@ -406,6 +406,30 @@ function allocate(ctx: RuleCtx): void {
   }
 }
 
+/** The subjects a rule says go in the final semester of study (`last`). */
+export function lastCodes(rule: CourseRule): string[] {
+  if (rule.kind === 'compulsory') return rule.last ? rule.subjects : []
+  if (rule.kind === 'requirement') return rule.paths.flat().flatMap((r) => ('all' in r && r.last ? r.all : []))
+  return []
+}
+
+/**
+ * Planned subjects that must be in the final semester but have a term with subjects after them.
+ * Done subjects aren't judged.
+ */
+export function notLast(codes: string[], plan: Plan): string[] {
+  const at = (c: string) => plan.terms.findIndex((t) => t.subjects.includes(c))
+  const end = plan.terms.reduce((last, t, i) => (t.subjects.length ? i : last), -1)
+  return codes.filter((c) => { const i = at(c); return i >= 0 && i < end })
+}
+
+function lastStatus(base: { ruleId: string; description: string }, codes: string[], plan: Plan): RuleStatus | undefined {
+  const early = notLast(codes, plan)
+  if (!early.length) return undefined
+  const list = early.join(', ')
+  return { ...base, status: 'fail', detail: `${list} must be in your final semester`, detailKey: 'finalSemester', params: { codes: list } }
+}
+
 function checkRule(rule: CourseRule, ctx: RuleCtx): RuleStatus {
   const base = { ruleId: rule.id, description: rule.description }
   switch (rule.kind) {
@@ -424,6 +448,8 @@ function checkRule(rule: CourseRule, ctx: RuleCtx): RuleStatus {
         const late = rule.subjects.filter((c) => !ctx.plan.completed.includes(c) && !year.includes(c))
         if (late.length > 0) return { ...base, status: 'fail', detail: `${late.join(', ')} must be in your first year`, detailKey: 'firstYear', params: { codes: late.join(', ') } }
       }
+      const notFinal = lastStatus(base, lastCodes(rule), ctx.plan)
+      if (notFinal) return notFinal
       return { ...base, status: 'ok', detail: 'done', detailKey: 'done', params: {} }
     }
     case 'points': {
@@ -576,6 +602,8 @@ function checkRule(rule: CourseRule, ctx: RuleCtx): RuleStatus {
         const ordered = [...path.filter((r) => 'all' in r), ...path.filter((r) => !('all' in r))]
         return ordered.map((r) => unmetRequirement(r, ctx, used)).filter((x): x is Unmet => x !== null)
       })
+      const notFinal = lastStatus(base, lastCodes(rule), ctx.plan)
+      if (results.some((u) => u.length === 0) && notFinal) return notFinal
       if (results.some((u) => u.length === 0)) return { ...base, status: 'ok', detail: 'done', detailKey: 'done', params: {} }
       const best = results.reduce((a, b) => (b.length < a.length ? b : a))
       const missing = best.map((u) => u.text).join('; ')
@@ -679,6 +707,8 @@ function componentStatus(
       return { ...base, status: 'fail', detail: `${component.title}: ${codes} must be in year ${r.year}`, detailKey: 'componentTooEarly', params: { title: component.title, codes, year: r.year } }
     }
   }
+  const notFinal = lastStatus(base, component.requirements.flatMap((r) => ('all' in r && r.last ? r.all : [])), ctx.plan)
+  if (notFinal) return notFinal
   if (unmet.length === 0) {
     return { ...base, status: 'ok', detail: `${component.title} complete`, detailKey: 'componentDone', params: { title: component.title } }
   }

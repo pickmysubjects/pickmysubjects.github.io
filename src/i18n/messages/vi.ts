@@ -440,6 +440,7 @@ export const vi: Messages = {
     missing: 'thiếu {codes}',
     firstSemester: '{codes} phải ở học kỳ đầu tiên',
     firstYear: '{codes} phải ở năm đầu tiên',
+    finalSemester: '{codes} phải ở học kỳ cuối cùng',
     pointsMin: '{have} / {need} tín chỉ',
     pointsMax: '{have} tín chỉ (tối đa {need})',
     uncategorised: '{n} tín chỉ chưa được phân loại',

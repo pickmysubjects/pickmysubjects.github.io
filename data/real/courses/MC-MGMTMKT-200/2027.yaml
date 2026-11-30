@@ -40,6 +40,8 @@ rules:
     paths:
       - - all: [MKTG90005]
           year: 2
+          # Handbook: "Students must complete the following subject in their final semester of study"
+          last: true
         - choose: { points: 12.5, from: [BUSA90473, BUSA90485, BUSA90525, MKTG90026, ENGR90034] }
       - - all: [MGMT90206]
         - choose: { points: 12.5, from: [MGMT90195, MKTG90024, IBUS90006, MGMT90193, MGMT90196, MGMT90197, MGMT90200, MKTG90023] }
