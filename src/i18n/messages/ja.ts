@@ -2840,6 +2840,7 @@ export const ja: Messages = {
     copy: "このプランをコピー",
     fresh: "最初から作る",
     switchMajor: "別のメジャーで試す",
+    switchMajorMaster: "別の専攻で試す",
     tryAsNew: "別のメジャーを新しいプランで比べる",
     tryAsNewMaster: "別の専攻分野で新しいプランを試す",
     switchLead: "{name} をコピーして、メジャーだけ変えます。成績はそのまま。作成すると、2つのプランを並べて比べられます。",

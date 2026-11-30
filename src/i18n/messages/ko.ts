@@ -2840,6 +2840,7 @@ export const ko: Messages = {
     copy: "이 계획 복사",
     fresh: "처음부터 시작",
     switchMajor: "다른 전공으로 해 보기",
+    switchMajorMaster: "다른 세부 전공으로 해 보기",
     tryAsNew: "다른 전공을 새 계획으로 비교하기",
     tryAsNewMaster: "다른 세부 전공으로 새 계획 만들어 보기",
     switchLead: "{name}을(를) 복사해 전공만 바꿔요. 성적은 그대로예요. 만들고 나면 두 계획을 나란히 비교해요.",

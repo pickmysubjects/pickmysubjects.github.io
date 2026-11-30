@@ -1,9 +1,10 @@
-import { computed, watchEffect } from 'vue'
+import { computed, nextTick, onMounted, watch, watchEffect, type Ref } from 'vue'
 import type { ComponentReq, Course, Dataset, Subject } from '@/engine'
 import { degreeCourses } from '@/engine/courseRules'
 import { usePersisted } from './usePersisted'
 import { MASTER_PLANNING } from '@/release'
 import { isGraduateCode } from '@/engine/graduateCourses'
+import { link } from './useView'
 
 /**
  * Bachelor's or master's: which side of the site a student is on. Kept apart so an undergraduate
@@ -84,6 +85,7 @@ const MASTER_LABELS: Record<string, string> = {
   'menu.d.new-students': 'guide.catMaster.newStudentsDesc',
   'menu.d.basics': 'guide.catMaster.basicsDesc',
   'plans.tryAsNew': 'plans.tryAsNewMaster',
+  'plans.switchMajor': 'plans.switchMajorMaster',
   'plan.tagOption': 'plan.tagOptionMaster',
   'plan.tagLegend': 'plan.tagLegendMaster',
 }
@@ -91,4 +93,21 @@ const MASTER_LABELS: Record<string, string> = {
 /** The i18n key to show for a menu or page name on this side. */
 export function sideKey(key: string, side: StudyLevel): string {
   return side === 'master' ? (MASTER_LABELS[key] ?? key) : key
+}
+
+/**
+ * A page that belongs to one side only (a master's course page, a subject only one side takes):
+ * opened on the other side, it switches to its own, so the look and the content agree. Switched
+ * away afterwards on purpose, the student goes to that side's list (`listPath`) instead of keeping
+ * one side's content in the other side's look.
+ */
+export function useOwnSide(own: Ref<StudyLevel | null>, listPath: string): void {
+  let ready = false
+  onMounted(() => {
+    if (own.value && level.value !== own.value) level.value = own.value
+    void nextTick(() => (ready = true))
+  })
+  watch(level, (now) => {
+    if (ready && own.value && now !== own.value) location.assign(link(listPath))
+  })
 }

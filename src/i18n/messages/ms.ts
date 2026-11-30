@@ -2840,6 +2840,7 @@ export const ms: Messages = {
     copy: "Salin rancangan ini",
     fresh: "Mula dari awal",
     switchMajor: "Cuba major lain",
+    switchMajorMaster: "Cuba pengkhususan lain",
     tryAsNew: "Cuba major lain dalam pelan baharu dan bandingkan",
     tryAsNewMaster: "Cuba pengkhususan lain sebagai rancangan baharu",
     switchLead: "Salinan {name} dengan major yang berbeza. Keputusan anda kekal sama. Setelah siap, kedua-dua rancangan dipaparkan bersebelahan.",

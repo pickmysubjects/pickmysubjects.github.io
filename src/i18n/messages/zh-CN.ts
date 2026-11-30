@@ -2840,6 +2840,7 @@ export const zhCN: Messages = {
     copy: "复制当前计划",
     fresh: "从头开始",
     switchMajor: "换个主修试试",
+    switchMajorMaster: "换个专业方向试试",
     tryAsNew: "换个主修，另建一份比比看",
     tryAsNewMaster: "用另一个专业方向新建一个计划试试",
     switchLead: "复制{name}，只换主修。成绩不变，排好后两个计划会并排对比。",

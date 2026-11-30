@@ -2840,6 +2840,7 @@ export const id: Messages = {
     copy: "Salin rencana ini",
     fresh: "Mulai dari awal",
     switchMajor: "Coba jurusan lain",
+    switchMajorMaster: "Coba peminatan lain",
     tryAsNew: "Coba jurusan lain di rencana baru dan bandingkan",
     tryAsNewMaster: "Coba peminatan lain sebagai rencana baru",
     switchLead: "Salinan {name} dengan jurusan yang berbeda. Nilaimu tetap sama. Setelah jadi, kedua rencana tampil berdampingan.",

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onSide, useStudyLevel, type StudyLevel } from '@/composables/useStudyLevel'
 import { MASTER_PLANNING } from '@/release'
-import { computed, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
 import { ArrowLeft, BookOpen, ChartNoAxesColumn, Check, Link2, MapPin, Plus, Share2, Star } from 'lucide-vue-next'
 import { isDone, isFail, isQuotaSubject, passedCodes, knownNotRunning, listPlace, periodsFor, prereqStatus, prerequisiteRoute, referencedSubjects, simplifyFor, standingOf, RANK_SLUGS, type Period, type Subject } from '@/engine'
 import { link } from '@/composables/useView'
@@ -211,6 +211,13 @@ onBeforeUnmount(() => {
   clearTimeout(copiedTimer)
 })
 const { planningOpen, level } = useStudyLevel()
+// Switched away on purpose from a subject only the other side takes: to this side's subjects,
+// rather than one side's subject in the other side's look.
+let leaveReady = false
+onMounted(() => void nextTick(() => (leaveReady = true)))
+watch(level, () => {
+  if (leaveReady && otherSide.value) location.assign(link('subjects/'))
+})
 </script>
 
 <template>

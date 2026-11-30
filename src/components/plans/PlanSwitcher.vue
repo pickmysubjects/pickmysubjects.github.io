@@ -3,6 +3,7 @@ import { useImeGuard } from '@/utils/ime'
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
 import { usePlans } from '@/composables/usePlans'
 import { useTryMajor } from '@/composables/useTryMajor'
+import { sideKey, useStudyLevel } from '@/composables/useStudyLevel'
 import { MAX_PLANS } from '@/utils/planBook'
 import { useI18n } from '@/i18n'
 import { link } from '@/composables/useView'
@@ -106,6 +107,8 @@ function confirmDelete(): void {
   else plans.clear(id)
   closeToButton()
 }
+// On the master's side the menu tries another specialisation, not another major.
+const { level: side } = useStudyLevel()
 </script>
 
 <template>
@@ -147,7 +150,7 @@ function confirmDelete(): void {
           <template v-if="plans.canAdd.value">
             <button class="item" type="button" @click="create('copy')">{{ t('plans.copy') }}</button>
             <button class="item" type="button" @click="create('fresh')">{{ t('plans.fresh') }}</button>
-            <button v-if="canSwitch" class="item" type="button" @click="tryMajor">{{ t('plans.switchMajor') }}</button>
+            <button v-if="canSwitch" class="item" type="button" @click="tryMajor">{{ t(sideKey('plans.switchMajor', side)) }}</button>
           </template>
           <p v-else class="note">{{ t('plans.max', { n: MAX_PLANS }) }}</p>
         </template>

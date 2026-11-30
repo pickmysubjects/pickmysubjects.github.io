@@ -16,6 +16,7 @@ import { useDataset } from '@/composables/useDataset'
 import { isCourseCard, withCourseCards } from '@/engine/courseCards'
 import { usePlan } from '@/composables/usePlan'
 import { useI18n } from '@/i18n'
+import { isMasterCourse, useOwnSide } from '@/composables/useStudyLevel'
 
 /**
  * One major, minor or specialisation, laid out like a subject page: the hero with what it adds
@@ -30,6 +31,8 @@ const plan = usePlan()
 const { t } = useI18n()
 
 const major = computed(() => data.value.components.find((c) => c.id === props.id))
+// A master's course or specialisation shows on the master's side, a bachelor's major on the bachelor's.
+useOwnSide(computed(() => (major.value ? (isMasterCourse(major.value.course) ? 'master' : 'bachelor') : null)), 'majors/')
 // Not found (a mistyped or shortened address): the closest by name, to go on from.
 const close = computed(() => (major.value ? [] : closeComponents(data.value.components, props.id)))
 const overview = computed(() => (major.value ? majorOverview(data.value, major.value.id, major.value.course) : null))

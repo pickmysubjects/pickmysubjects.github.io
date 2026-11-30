@@ -2840,6 +2840,7 @@ export const vi: Messages = {
     copy: "Sao chép kế hoạch này",
     fresh: "Bắt đầu lại từ đầu",
     switchMajor: "Thử chuyên ngành khác",
+    switchMajorMaster: "Thử chuyên ngành hẹp khác",
     tryAsNew: "Thử ngành khác ở kế hoạch mới để so sánh",
     tryAsNewMaster: "Thử chuyên ngành hẹp khác trong kế hoạch mới",
     switchLead: "Bản sao của {name} với chuyên ngành khác. Kết quả học tập giữ nguyên. Lập xong, hai kế hoạch sẽ hiện cạnh nhau.",

@@ -2840,6 +2840,7 @@ export const zhTW: Messages = {
     copy: "複製目前計畫",
     fresh: "從頭開始",
     switchMajor: "換個主修試試",
+    switchMajorMaster: "換個專業方向試試",
     tryAsNew: "換個主修，另建一份比比看",
     tryAsNewMaster: "用另一個專業方向新建一個計畫試試",
     switchLead: "複製{name}，只換主修。成績不變，排好後兩個計畫會並排比較。",

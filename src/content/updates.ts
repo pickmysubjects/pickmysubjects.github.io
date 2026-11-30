@@ -21,6 +21,46 @@ export interface SiteRelease {
 
 export const SITE_RELEASES: SiteRelease[] = [
   {
+    version: '1.2.0',
+    date: null,
+    links: [['plan/'], ['majors/'], ['guide/']],
+    points: [
+      {
+        en: "Master's planning (beta): switch to Master's at the top, pick your course and entry program, and get a plan built from the 2027 Handbook rules.",
+        'zh-CN': '硕士选课规划（测试版）：在顶部切换到“硕士”，选好课程和入学方案，就能按 2027 Handbook 的规则生成计划。',
+        'zh-TW': '碩士選課規劃（測試版）：在頂部切換到「碩士」，選好課程和入學方案，就能依 2027 Handbook 的規則產生計畫。',
+        ja: '修士課程の計画（ベータ）：上部で「修士」に切り替え、コースと入学プログラムを選ぶと、2027年版Handbookの規則で計画を作ります。',
+        ko: "석사 과정 계획(베타): 위쪽에서 '석사'로 바꾸고 과정과 입학 프로그램을 고르면 2027 Handbook 규칙대로 계획을 만들어요.",
+        vi: "Lập kế hoạch thạc sĩ (beta): chuyển sang 'Thạc sĩ' ở trên cùng, chọn khóa và chương trình nhập học, nhận kế hoạch theo quy định Handbook 2027.",
+        ms: "Perancangan sarjana (beta): tukar ke Sarjana di bahagian atas, pilih kursus dan program kemasukan, dan dapatkan pelan ikut peraturan Handbook 2027.",
+        id: "Perencanaan magister (beta): pindah ke Magister di bagian atas, pilih program dan jalur masuk, lalu dapatkan rencana sesuai aturan Handbook 2027.",
+        hi: "मास्टर्स प्लानिंग (बीटा): ऊपर 'मास्टर्स' चुनें, अपना कोर्स और एंट्री प्रोग्राम चुनें, और 2027 हैंडबुक के नियमों से प्लान पाएँ।",
+      },
+      {
+        en: "Courses & specialisations now covers over 35 master's courses, from IT, engineering and business to education, public health and the Juris Doctor.",
+        'zh-CN': '“课程与方向”页现在收录了 35 个以上的硕士课程，从 IT、工程、商科到教育、公共卫生和 Juris Doctor。',
+        'zh-TW': '「課程與方向」頁現在收錄了 35 個以上的碩士課程，從 IT、工程、商科到教育、公共衛生和 Juris Doctor。',
+        ja: '「コースと専攻」に35以上の修士課程を掲載。IT、工学、ビジネスから教育、公衆衛生、Juris Doctorまで。',
+        ko: "'과정과 전공' 페이지에 IT, 공학, 경영부터 교육, 공중보건, Juris Doctor까지 35개 이상의 석사 과정이 있어요.",
+        vi: "Trang Khóa học & chuyên ngành nay có hơn 35 khóa thạc sĩ, từ IT, kỹ thuật, kinh doanh đến giáo dục, y tế công cộng và Juris Doctor.",
+        ms: "Kursus & pengkhususan kini meliputi lebih 35 kursus sarjana, daripada IT, kejuruteraan dan perniagaan hingga pendidikan, kesihatan awam dan Juris Doctor.",
+        id: "Halaman Program & peminatan kini mencakup lebih dari 35 program magister, dari IT, teknik, bisnis hingga pendidikan, kesehatan masyarakat dan Juris Doctor.",
+        hi: "कोर्स और स्पेशलाइज़ेशन में अब 35 से ज़्यादा मास्टर्स कोर्स हैं, IT, इंजीनियरिंग, बिज़नेस से लेकर एजुकेशन, पब्लिक हेल्थ और Juris Doctor तक।",
+      },
+      {
+        en: "The guide has master's topics: entry programs and credit, specialisations, capstones, and moving on from a UniMelb bachelor's.",
+        'zh-CN': '墨大入门新增硕士内容：入学方案与学分减免、专业方向、毕业项目，以及从墨大本科升读硕士。',
+        'zh-TW': '墨大入門新增碩士內容：入學方案與學分抵免、專業方向、畢業專題，以及從墨大大學部升讀碩士。',
+        ja: 'ガイドに修士向けの内容：入学プログラムと単位認定、専攻、キャップストーン、メルボルン大学の学部からの進学。',
+        ko: '가이드에 석사 주제가 생겼어요: 입학 프로그램과 학점 인정, 전공, 캡스톤, 멜번대 학부에서 진학하기.',
+        vi: 'Phần hướng dẫn có nội dung thạc sĩ: chương trình nhập học và miễn tín chỉ, chuyên ngành, dự án tốt nghiệp, và học tiếp từ cử nhân UniMelb.',
+        ms: 'Panduan kini ada topik sarjana: program kemasukan dan kredit, pengkhususan, projek akhir, dan sambung dari ijazah sarjana muda UniMelb.',
+        id: 'Panduan kini punya topik magister: jalur masuk dan kredit, peminatan, proyek akhir, dan lanjut dari sarjana UniMelb.',
+        hi: 'गाइड में मास्टर्स के विषय: एंट्री प्रोग्राम और क्रेडिट, स्पेशलाइज़ेशन, कैपस्टोन, और UniMelb बैचलर के बाद आगे पढ़ना।',
+      },
+    ],
+  },
+  {
     version: '1.1.0',
     date: "2026-11-25",
     links: [['this-semester/']],

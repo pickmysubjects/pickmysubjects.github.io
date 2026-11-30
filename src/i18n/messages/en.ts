@@ -2846,6 +2846,7 @@ export const en = {
     copy: "Copy this plan",
     fresh: "Start fresh",
     switchMajor: "Try another major",
+    switchMajorMaster: "Try another specialisation",
     tryAsNew: "Try another major as a new plan",
     tryAsNewMaster: "Try another specialisation as a new plan",
     switchLead: "A copy of {name} with a different major. Your results stay the same. Once it's built, you'll see the two plans side by side.",

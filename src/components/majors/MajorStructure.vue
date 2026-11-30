@@ -118,7 +118,10 @@ const columns = computed(() =>
         elsewhere: elsewhere(i),
       })),
     ].filter((p) => p.items.length > 0 || p.elsewhere.length > 0)
-    return { level: col.level, parts }
+    // Master's subjects (level 7 and up) share the last column with level 3; they aren't a year of
+    // a bachelor's, so the column says Master's instead of "Level 3" (in Chinese "3 年级").
+    const master = col.codes.some((c) => (data.value.subjects[c]?.level ?? 0) >= 7)
+    return { level: col.level, master, parts }
   }),
 )
 
@@ -199,7 +202,7 @@ const dense = computed(() => route.value.edges.length > 40)
       </svg>
       <ol class="path">
         <li v-for="(col, ci) in columns" :key="col.level" class="col">
-          <h3 class="col-title">{{ t('majors.level', { n: col.level }) }}</h3>
+          <h3 class="col-title">{{ col.master ? t('level.master') : t('majors.level', { n: col.level }) }}</h3>
           <div v-for="p in col.parts" :key="p.key" class="part">
             <p class="part-label"><span class="dot" :class="`dot-${p.kind}`" aria-hidden="true" />{{ p.label }}</p>
             <p v-for="x in p.elsewhere" :key="x" class="part-note">{{ x }}</p>
