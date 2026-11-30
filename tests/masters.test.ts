@@ -206,6 +206,19 @@ describe("a UniMelb bachelor's as prior study", () => {
     expect(checkCourse(r.plan, data).statuses.filter((s) => s.status === 'fail').map((s) => `${s.ruleId}: ${s.detail}`)).toEqual([])
     expect(r.plan.terms.flatMap((t) => t.subjects).filter((c) => priorStudy.includes(c))).toEqual([])
   })
+  it('MC-DINFENG water: Year 1 subjects passed in the bachelor\'s are noted, not failed', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const { checkCourse } = await import('../src/engine/courseRules')
+    const data = realData()
+    const r = generatePlan({ data, profile, course: 'MC-DINFENG', courseYear: 2027, specialisation: 'mc-dinfeng-water', startYear: 2027, startPeriod: 'semester-1', priorStudy: ['GEOM20013', 'CVEN20001'] } as never)
+    const codes = r.plan.terms.flatMap((t) => t.subjects)
+    expect(codes).not.toContain('GEOM20013')
+    expect(codes).not.toContain('CVEN20001')
+    expect(r.notes.find((n) => n.key === 'passedBefore')?.params.codes).toBe('CVEN20001, GEOM20013')
+    const year1 = checkCourse(r.plan, data).statuses.find((s) => s.ruleId === 'year1')
+    expect(year1?.status).not.toBe('fail')
+    expect(year1?.detailKey).toBe('passedBefore')
+  })
 })
 
 // A JD student who failed the Summer Term subject every Year 1 subject builds on (LAWS50023, run
@@ -302,5 +315,23 @@ describe('an elective whose prerequisites a compulsory subject bars is not picke
       const r = generatePlan({ data, profile: { results: [], skills: {}, interests: [], goal: 'balanced' } as never, course: 'MC-APPECON', courseYear: 2027, startYear: 2027, startPeriod: 'semester-2', load } as never)
       expect(checkTerms(r.plan, data).filter((i) => i.kind === 'non-allowed'), `load ${load}`).toEqual([])
     }
+  }, 300000)
+})
+
+// A career goal's route is undergraduate preparation for a graduate course (civil engineer: MAST10006,
+// MAST10007). A student already in a master's doesn't take it: it once filled MC-NURSC's last
+// semester and left the Year 2 core subject NURS90059 out.
+describe("a career goal adds no undergraduate route to a master's", () => {
+  it('MC-NURSC with a civil-engineer goal plans only its own subjects', async () => {
+    const { generatePlan } = await import('../src/engine/generate')
+    const { checkCourse } = await import('../src/engine/courseRules')
+    const data = realData()
+    const profile = { results: [], skills: { statistics: 4, writing: 2, lab: 5, presentation: 3 }, interests: ['urban-planning'], goal: 'challenge', career: 'civil-engineer', workHours: 25 } as never
+    const r = generatePlan({ data, profile, course: 'MC-NURSC', courseYear: 2027, startYear: 2027, startPeriod: 'semester-1', load: 50 } as never)
+    const codes = r.plan.terms.flatMap((t) => t.subjects)
+    expect(codes.filter((c) => data.subjects[c]?.categories['MC-NURSC'] === undefined)).toEqual([])
+    expect(r.unplaced.map((u) => u.code)).toEqual([])
+    const check = checkCourse({ ...r.plan, course: 'MC-NURSC', courseYear: 2027 } as never, data)
+    expect(check.statuses.filter((s) => s.status === 'fail').map((s) => s.ruleId)).toEqual([])
   }, 300000)
 })

@@ -435,6 +435,12 @@ function checkRule(rule: CourseRule, ctx: RuleCtx): RuleStatus {
   switch (rule.kind) {
     case 'compulsory': {
       const missing = rule.subjects.filter((c) => !ctx.codes.includes(c))
+      // Passed in an earlier degree: it doesn't count here, and credit is the University's call.
+      const prior = new Set(ctx.plan.priorStudy ?? [])
+      if (missing.length > 0 && missing.every((c) => prior.has(c))) {
+        const codes = missing.join(', ')
+        return { ...base, status: 'unknown', detail: `${codes} passed in your bachelor's; credit decides`, detailKey: 'passedBefore', params: { codes } }
+      }
       if (missing.length > 0) return { ...base, status: 'fail', detail: `missing ${missing.join(', ')}`, detailKey: 'missing', params: { codes: missing.join(', ') } }
       if (rule.firstSemester) {
         // The first semester, not a summer term added before it.

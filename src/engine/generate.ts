@@ -821,6 +821,14 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
     if (rule.kind !== 'compulsory') continue
     for (const c of rule.subjects) if (!barredByDone(c)) required.add(c)
   }
+  // Compulsory subjects already passed in an earlier degree can't be taken again and don't count
+  // here: credit (advanced standing) or a shorter entry program is the University's call.
+  const prior = new Set(input.priorStudy ?? [])
+  const passedBefore = [...new Set((course?.rules ?? []).flatMap((r) => (r.kind === 'compulsory' ? r.subjects : [])).filter((c) => prior.has(c)))]
+  if (passedBefore.length && !notes.some((n) => n.key === 'passedBefore')) {
+    const codes = passedBefore.join(', ')
+    notes.push(note('passedBefore', { codes }, `${codes} were passed in your bachelor's, so you can't take them again; ask the University about credit (advanced standing) or a shorter entry program.`))
+  }
 
   const groups: { title: string; req: Extract<ComponentReq, { choose: unknown }>; used: Set<string>; owner?: string; limits?: (ComponentLimit & { taken: number })[] }[] = []
   // Each component's claimed subjects, for courses where a subject counts towards one major or minor only.
@@ -927,8 +935,9 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
   // A career goal's route. The major's accreditation route comes now: its subjects are planned
   // like the major's own, often filling its choices (a "one of" list: the first still running,
   // unless one is already in). A graduate course's prerequisites come after the major's subjects
-  // are settled (addRoute below), so the major always comes first.
-  const goal = input.profile.career ? careerGoal(data, input.profile.career, goalMajors(input)) : null
+  // are settled (addRoute below), so the major always comes first. A student already in a
+  // graduate course is past that route: its undergraduate prerequisites are not for them.
+  const goal = input.profile.career && !isGraduateCourse(input.course) ? careerGoal(data, input.profile.career, goalMajors(input)) : null
   const route = goal?.route
   const graduateRoute = !!route && route !== goal?.major?.accreditation
   const running = (c: string) => !!data.subjects[c] && data.subjects[c]!.discontinuedFrom === undefined
