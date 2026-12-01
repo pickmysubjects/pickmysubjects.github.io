@@ -13,7 +13,7 @@ skills:
 topics:
   - politics
 assessment:
-  - kind: assignment
+  - kind: participation
     weight: 10
     timing:
       kind: week

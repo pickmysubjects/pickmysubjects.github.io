@@ -12,6 +12,8 @@ prerequisites:
           note: "Admission into one of the following: 200pt Program course entry point in the MC-PROP Master of Property MC-PROP2Y Master of Property 702PA Graduate Diploma in Property Valuation"
         - admission: 702PA
           note: "Admission into one of the following: 200pt Program course entry point in the MC-PROP Master of Property MC-PROP2Y Master of Property 702PA Graduate Diploma in Property Valuation"
+        - admission: MC-PROP2Y
+          note: "Admission into one of the following: 200pt Program course entry point in the MC-PROP Master of Property MC-PROP2Y Master of Property 702PA Graduate Diploma in Property Valuation"
     - ABPL90274
 corequisites: none
 non_allowed:

@@ -2,7 +2,9 @@ code: MGMT90267
 title: Artificial Intelligence in Organisations
 level: 9
 points: 12.5
-offerings: unknown
+offerings:
+  "2027":
+    - winter
 prerequisites: none
 corequisites: none
 non_allowed: []
@@ -48,5 +50,5 @@ assessment:
 breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90267
 source_year: 2027
-verified_on: 2026-11-27
+verified_on: 2026-12-01
 notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

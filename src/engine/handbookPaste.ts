@@ -55,10 +55,21 @@ const SECTION_HEADINGS: [RegExp, Section][] = [
 type Section = 'pre' | 'co' | 'non' | 'rec' | 'avail' | 'assess' | 'skip'
 
 // Inside the assessment table these headings start another term's version; we keep the first.
-const TERM_VERSION = /^(summer term|winter term|semester [12]|january|february|june|july|november|december)$/i
+// Any study period's name on its own line does ("September", "Online Term 2", "Term 3 - Online").
+const TERM_VERSION = /^(?:summer term|winter term|semester [12]|(?:online )?term \d|january|february|march|april|may|june|july|august|september|october|november|december)(?:\s*[-–]\s*online)?$/i
 
-export function parseHandbookPaste(text: string): PasteResult {
+export interface PasteOptions {
+  /**
+   * Course titles we know, to their codes ("Master of Actuarial Science and Risk Analytics" →
+   * "MC-ACTSCRA"). A page whose course link lost its code reads "Admission into the null Master of
+   * …"; with this, the title gives the code back.
+   */
+  courseCodes?: Record<string, string>
+}
+
+export function parseHandbookPaste(text: string, options: PasteOptions = {}): PasteResult {
   const warnings: string[] = []
+  text = restoreCourseCodes(text, options.courseCodes ?? {}, warnings)
   const sections = splitSections(text)
   // A discontinued subject listed in a requirement table can't be taken: leave its row out.
   for (const key of ['pre', 'co'] as const) {
@@ -89,7 +100,7 @@ export function parseHandbookPaste(text: string): PasteResult {
     nonAllowed: sections.non ? parseNonAllowed(sections.non) : 'unknown',
     // A subject not running that year has no Availability row; its "Dates & times" says so instead.
     offerings: sections.avail ? parseAvailability(sections.avail.join('\n'), text) : /^Dates & times\s*\n\s*Not available in \d{4}\s*$/im.test(text) ? [] : 'unknown',
-    assessment: sections.assess ? parseAssessment(sections.assess, warnings) : 'unknown',
+    assessment: sections.assess ? parseAssessment(sections.assess, warnings, text) : 'unknown',
     weeklyContactHours: classHours(parseContactHours(text), warnings),
     ...(/marked on a pass\s*\/\s*fail basis|pass\s*\/\s*fail grade/i.test(text) ? { passFail: true } : {}),
     ...parseHeader(text),
@@ -117,6 +128,20 @@ export function parseHandbookPaste(text: string): PasteResult {
     warnings.push('No Handbook section headings found (e.g. "Prerequisites", "Non-allowed subjects", "Availability").')
   }
   return result
+}
+
+/** "Admission into the null Master of X": the course code for that title, when exactly one is known. */
+function restoreCourseCodes(text: string, codes: Record<string, string>, warnings: string[]): string {
+  const titles = Object.keys(codes).sort((a, b) => b.length - a.length)
+  return text.replace(/\b(admission (?:in)?to (?:the )?)null (?=\S)/gi, (whole, lead: string, at: number) => {
+    const rest = text.slice(at + whole.length)
+    const title = titles.find((t) => rest.toLowerCase().startsWith(t.toLowerCase()) && !/^[A-Za-z]/.test(rest.slice(t.length)))
+    if (!title) {
+      warnings.push(`A course link lost its code ("${(lead + 'null ' + rest.split('\n')[0]).slice(0, 80)}"); kept as text.`)
+      return whole
+    }
+    return `${lead}${codes[title]} `
+  })
 }
 
 function splitSections(text: string): Partial<Record<Section, string[]>> {
@@ -354,6 +379,23 @@ function parseRequirement(lines: string[], label: string, warnings: string[]): R
   lines = lines.filter((l) => !(CODE_ONE.test(l) && /\bneither\b|\b(?:is|are|be) not accepted\b/i.test(l)))
   if (lines.length === 0 || (lines.length === 1 && /^none\.?$/i.test(lines[0] ?? ''))) return 'none'
 
+  // Two or more "… students" headings: one alternative per kind of student. A branch carries an
+  // admission only where its own text names the course.
+  const audienceAt = lines.map((l, i) => (AUDIENCE.test(l.trim()) && !/^(?:for|undergraduate|postgraduate)\b/i.test(l.trim()) ? i : -1)).filter((i) => i >= 0)
+  if (audienceAt.length >= 2) {
+    const tidy = (ls: string[]) => {
+      const out = ls.filter((l) => !/^pre-?req(?:uisite)?s?:?$/i.test(l.trim()))
+      while (out.length && /^(or|and)$/i.test(out[0]!.trim())) out.shift()
+      while (out.length && /^(or|and)$/i.test(out.at(-1)!.trim())) out.pop()
+      return out
+    }
+    warnings.push(`${label} are listed per kind of student (${audienceAt.map((i) => lines[i]!.trim()).join(' / ')}); any one of them is enough.`)
+    const branches = audienceAt.map((at, k) => parseRequirement(tidy(lines.slice(at + 1, audienceAt[k + 1] ?? lines.length)), label, warnings))
+    const byAudience = combine('any', branches)
+    const general = tidy(lines.slice(0, audienceAt[0]))
+    return general.some((l) => CODE_ONE.test(l)) ? combine('all', [parseRequirement(general, label, warnings), byAudience]) : byAudience
+  }
+
   // "Meet one of the following options:" then one option per line in words ("A total of 150 or
   // more across MAST10006 or MAST10021 and MAST10007 or MAST10022"), then a table that only lists
   // the subjects named: each line is an alternative; codes joined by "or" are a choice within it.
@@ -394,6 +436,8 @@ function parseRequirement(lines: string[], label: string, warnings: string[]): R
   for (const line of lines) {
     if (/^or$/i.test(line)) groups.push([[]])
     else if (/^and$/i.test(line)) groups[groups.length - 1]?.push([])
+    // "AND completion of 100 points …", "And completion of" over a table: the AND starts the next part.
+    else if (/^and\s+\S/i.test(line) && readQuantifier(line) === null) groups[groups.length - 1]?.push([line.replace(/^and\s+/i, '')])
     else groups[groups.length - 1]?.at(-1)?.push(line)
   }
 
@@ -429,13 +473,29 @@ function parseBlock(lines: string[], label: string, warnings: string[]): ReqExpr
   if (codes.length > 0) {
     const subjects: ReqExpr[] = codes.map((c) => ({ subject: c }))
     let expr: ReqExpr
-    if (quantifier?.kind === 'points') expr = { points: { min: quantifier.min, from: codes } }
+    const sizes = rowPoints(lines)
+    // "Two of" a table whose subjects aren't all 12.5 points (25-, 12.5- and 6.25-point ones): that
+    // many subjects, not that many points. Written out as every choice of that many, while that
+    // stays a short list.
+    if (quantifier?.kind === 'points' && quantifier.count && codes.some((c) => sizes.get(c) !== undefined && sizes.get(c) !== 12.5) && quantifier.count < codes.length && choices(codes.length, quantifier.count) <= 15) {
+      expr = { any: combinations(codes, quantifier.count).map((set) => ({ all: set.map((c) => ({ subject: c })) })) }
+    } else if (quantifier?.kind === 'points') expr = { points: { min: quantifier.min, from: codes } }
     else if (quantifier?.kind === 'one') expr = subjects.length === 1 ? (subjects[0] as ReqExpr) : { any: subjects }
     else {
       if (!quantifier && codes.length > 1) {
         warnings.push(`A ${label} table had no "All of"/"One of" label; assumed "All of" for ${codes.join(', ')}.`)
       }
       expr = subjects.length === 1 ? (subjects[0] as ReqExpr) : { all: subjects }
+    }
+    // "or another research methods subject approved by the Academic Program Director" under the
+    // table: one more way to meet it, read by a person (a bare "or equivalent" decides nothing).
+    const others = lines
+      .filter((l) => !CODE_ONE.test(l) && /^or\s+\S/i.test(l))
+      .map((l) => l.replace(/^or\s+/i, '').trim())
+      .filter((l) => !/^(?:an? )?(?:approved )?equivalent\b/i.test(l))
+    if (others.length) {
+      for (const o of others) warnings.push(`Free-text ${label} option kept for manual checking: “${o}”.`)
+      expr = { any: [expr, ...others.map((o) => structuredFromText(o) ?? { manual: o })] }
     }
     // An "Admission into …" sentence alongside a table is an extra condition.
     const admission = lines.map(readAdmission).find((a) => a !== null)
@@ -469,7 +529,8 @@ function parseBlock(lines: string[], label: string, warnings: string[]): ReqExpr
   return { manual: sentence }
 }
 
-type Quantifier = { kind: 'all' } | { kind: 'one' } | { kind: 'points'; min: number }
+// `count`: the label named a number of subjects ("Two of"), not points.
+type Quantifier = { kind: 'all' } | { kind: 'one' } | { kind: 'points'; min: number; count?: number }
 
 function readQuantifier(line: string): Quantifier | null {
   if (/^(?:and )?(?:all of|both(?: completed)?):?$/i.test(line)) return { kind: 'all' }
@@ -483,7 +544,7 @@ function readQuantifier(line: string): Quantifier | null {
     /^(?:a )?(?:minimum of |at least )(two|three|four|[2-9]) (?:level (?:one|two|three|[1-3]) )?[a-z ]*subjects?\b/i.exec(line)
   if (count) {
     const n = { two: 2, three: 3, four: 4 }[(count[1] as string).toLowerCase()] ?? Number(count[1])
-    return { kind: 'points', min: n * 12.5 }
+    return { kind: 'points', min: n * 12.5, count: n }
   }
   // "25 points from", "A minimum of 25 credit points from", "Completion of a minimum of 37.5 credit points of".
   const pts = /^(?:completion of )?(?:a )?(?:minimum of |at least )?(\d+(?:\.\d+)?) (?:credit )?points? (?:of|from)(?: the following)?:?$/i.exec(line)
@@ -491,9 +552,44 @@ function readQuantifier(line: string): Quantifier | null {
   return null
 }
 
+/** Each table row's credit points: the number on its own line after the row's code. */
+function rowPoints(lines: string[]): Map<string, number> {
+  const out = new Map<string, number>()
+  let last: string | undefined
+  for (const l of lines) {
+    const code = /^([A-Z]{4}\d{5})\b/.exec(l.trim())?.[1]
+    if (code) last = code
+    else if (last && /^\d+(?:\.\d+)?$/.test(l.trim())) {
+      out.set(last, Number(l.trim()))
+      last = undefined
+    }
+  }
+  return out
+}
+
+function choices(n: number, k: number): number {
+  let r = 1
+  for (let i = 0; i < k; i++) r = (r * (n - i)) / (i + 1)
+  return r
+}
+
+function combinations<T>(xs: T[], k: number): T[][] {
+  if (k === 0) return [[]]
+  return xs.flatMap((x, i) => combinations(xs.slice(i + 1), k - 1).map((rest) => [x, ...rest]))
+}
+
+// "pre-requisite MBA students", "pre-req cert students", "FT MBA students", "Online students":
+// one requirement per kind of student (course degrees are read by perDegree / scienceOnly first).
+const AUDIENCE = /^(?:pre-?req(?:uisite)?s?\s+(?:for\s+)?)?[A-Za-z][A-Za-z .&-]{0,40}?\s+students:?$/i
+
 function readAdmission(line: string): ReqExpr | null {
   const m = /admission (?:in)?to (?:the )?([A-Z]{1,4}-[A-Z0-9]+)/i.exec(line)
-  return m ? { admission: (m[1] as string).toUpperCase(), note: line } : null
+  if (!m) return null
+  // "Admission into the GC-IBL Graduate Certificate …, MC-IBL Master of …, 294PN Master of …": any of
+  // the courses named (old-style codes too).
+  const codes = unique([(m[1] as string).toUpperCase(), ...(line.slice(m.index).match(/\b[A-Z]{1,4}-[A-Z0-9]{2,}\b|\b\d{3}[A-Z]{2,3}(?= (?:Master|Graduate|Bachelor|Doctor)\b)/g) ?? [])])
+  const options: ReqExpr[] = codes.map((c) => ({ admission: c, note: line }))
+  return options.length === 1 ? (options[0] as ReqExpr) : { any: options }
 }
 
 function isTableNoise(line: string): boolean {
@@ -520,9 +616,12 @@ const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 
  * January–February is summer, June–August is winter, November–December is next summer.
  */
 function monthPeriod(month: string, page: string): Period {
-  const m = MONTHS.indexOf(month.toLowerCase())
   const dates = new RegExp(`^${month}\\b[\\s\\S]*?Teaching period\\s+\\d{1,2} (\\w+) \\d{4} to \\d{1,2} (\\w+) \\d{4}`, 'im').exec(page)
-  const end = dates ? MONTHS.indexOf(dates[2]!.toLowerCase()) : -1
+  return periodOf(MONTHS.indexOf(month.toLowerCase()), dates ? MONTHS.indexOf(dates[2]!.toLowerCase()) : -1)
+}
+
+/** The study period for one that starts in month `m` and ends in month `end` (0-based; -1 = not given). */
+function periodOf(m: number, end: number): Period {
   if (m <= 1) return end >= 3 ? 'semester-1' : 'summer'
   if (m >= 5 && m <= 7) return end >= 9 ? 'semester-2' : 'winter'
   if (m >= 10) return 'summer'
@@ -538,6 +637,16 @@ export function parseAvailability(text: string, page = text): Period[] | 'unknow
   if (/semester 1\b/i.test(text)) found.add('semester-1')
   if (/winter/i.test(text)) found.add('winter')
   if (/semester 2\b/i.test(text)) found.add('semester-2')
+  // "Online Term 4", "Term 2 - Online": numbered terms fall in different months each year, so
+  // they're placed by the dates the page gives for them under "Dates & times" (none: not placed).
+  for (const m of text.matchAll(/^((?:online )?term \d+\b.*)$/gim)) {
+    const line = m[1]!.trim()
+    const esc = line.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    const at = page.search(/^dates & times\s*$/im)
+    const dates = at < 0 ? null : new RegExp(`^${esc}(?:\\s*-\\s*online)?\\s*$[\\s\\S]*?^Teaching period\\s+\\d{1,2} (\\w+) \\d{4} to \\d{1,2} (\\w+) \\d{4}`, 'im').exec(page.slice(at))
+    const start = dates ? MONTHS.indexOf(dates[1]!.toLowerCase()) : -1
+    if (start >= 0) found.add(periodOf(start, MONTHS.indexOf(dates![2]!.toLowerCase())))
+  }
   if (/year long/i.test(text)) {
     found.add('semester-1')
     found.add('semester-2')
@@ -548,7 +657,7 @@ export function parseAvailability(text: string, page = text): Period[] | 'unknow
 // First match wins, so the more specific kinds come first.
 const KIND_WORDS: [RegExp, AssessmentKind][] = [
   [/presentation|\boral\b|\bseminar\b/i, 'presentation'],
-  [/participation|attendance|engagement|tutorial activit|in-class activit|design activit/i, 'participation'],
+  [/participation|attendance|engagement|tutorial activit|in-class activit|design activit|contribution to (?:class )?learning|class contribution|class preparation|case preparation|discussion leadership/i, 'participation'],
   [/quiz|\bMCQs?\b|questionnaire|online (test|assessment)/i, 'quiz'],
   [/\btests?\b|\bMSTs?\b|mid[- ]?semester\b.{0,20}\b(test|exam|assessment)|closed book timed|in-class (test|assessment)/i, 'test'],
   [/\bexam(ination)?s?\b(?! period)/i, 'exam'],
@@ -591,13 +700,15 @@ export function assessmentTimingTexts(text: string): (string | undefined)[] {
 /**
  * Rows of the "Description / Timing / Percentage" table: description lines,
  * then a line ending in the weight. Only the first (semester) version is read.
+ * `page` is the whole page, for the notes under the table (a subject split over two parts).
  */
-function parseAssessment(lines: string[], warnings: string[]): AssessmentTask[] | 'unknown' {
-  const tasks: AssessmentTask[] = []
+function parseAssessment(lines: string[], warnings: string[], page = ''): AssessmentTask[] | 'unknown' {
+  const rows: { task: AssessmentTask; description: string }[] = []
   let text: string[] = []
   // With tabs, only the last cell counts as the weight, so "Test 1 … 10%" inside a description doesn't.
   const tabbed = lines.some((l) => /\t\s*\d+(?:\.\d+)?%\s*$/.test(l))
   const WEIGHT = tabbed ? /\t\s*(\d+(?:\.\d+)?)%\s*$/ : /(\d+(?:\.\d+)?)%$/
+  const pending: { description: string; all: string; weight: number; raw: string }[] = []
   for (const raw of lines) {
     const line = raw.replace(/\s+/g, ' ').trim()
     // A row with no weight (e.g. an attendance hurdle marked N/A) ends its own description.
@@ -611,24 +722,109 @@ function parseAssessment(lines: string[], warnings: string[]): AssessmentTask[] 
       text.push(line)
       continue
     }
-    const description = text.filter((l) => !/^hurdle requirement/i.test(l)).join(' ')
-    const all = [...text, line].join(' ')
-    let kind = classify(description)
-    // An "examination" held mid-semester ("Mid semester", "Week 7") is a test, not the final exam.
-    if (kind === 'exam' && /mid[- ]?(semester|term)|\bweeks? \d|around week|week \d+ and \d+/i.test(all) && !/exam(ination)? period|end of (the )?semester|final exam/i.test(all)) kind = 'test'
-    if (!kind) warnings.push(`Couldn't tell what kind of task "${description.slice(0, 60)}" is; recorded as an assignment.`)
-    const task: AssessmentTask = { kind: kind ?? 'assignment', weight: Number(weight[1]) }
-    if (/\bgroups?\b(?! discussions?)|\bteams?\b/i.test(description)) task.group = true
-    if (/hurdle requirement/i.test(all)) task.hurdle = true
-    const timing = tabbed ? timingCell(raw) : undefined
-    if (timing) task.timing = timing
-    tasks.push(task)
+    pending.push({ description: text.filter((l) => !/^hurdle requirement/i.test(l)).join(' '), all: [...text, line].join(' '), weight: Number(weight[1]), raw })
     text = []
   }
+  // "Business Foundations: Individual assignments", "Leadership: in class assessment": a subject
+  // made of named components labels each row with its component. The label isn't the task, so the
+  // kind is read from what follows it.
+  const labelOf = (d: string) => /^([A-Z][^:.;()]{2,60}?)\s*:\s+\S/.exec(d)?.[1]?.trim()
+  const counts = new Map<string, number>()
+  for (const p of pending) {
+    const l = labelOf(p.description)
+    if (l) counts.set(l, (counts.get(l) ?? 0) + 1)
+  }
+  const component = (d: string) => {
+    const l = labelOf(d)
+    return l && (counts.get(l) ?? 0) >= 2 ? l : undefined
+  }
+  for (const p of pending) {
+    const label = component(p.description)
+    const description = label ? p.description.slice(p.description.indexOf(':') + 1).trim() : p.description
+    let kind = classify(description)
+    // An "examination" held mid-semester ("Mid semester", "Week 7") is a test, not the final exam.
+    if (kind === 'exam' && /mid[- ]?(semester|term)|\bweeks? \d|around week|week \d+ and \d+/i.test(p.all) && !/exam(ination)? period|end of (the )?semester|final exam/i.test(p.all)) kind = 'test'
+    if (!kind) warnings.push(`Couldn't tell what kind of task "${description.slice(0, 60)}" is; recorded as an assignment.`)
+    const task: AssessmentTask = { kind: kind ?? 'assignment', weight: p.weight }
+    if (/\bgroups?\b(?! discussions?)|\bteams?\b|\bsyndicate\b/i.test(description)) task.group = true
+    if (/hurdle requirement/i.test(p.all)) task.hurdle = true
+    const timing = tabbed ? timingCell(p.raw) : undefined
+    if (timing) task.timing = timing
+    rows.push({ task, description: p.description })
+  }
+  const tasks = wholeSubject(rows, warnings, page)
   const total = tasks.reduce((sum, t) => sum + t.weight, 0)
   if (tasks.length === 0 || Math.abs(total - 100) > 0.01) {
     if (tasks.length) warnings.push(`Assessment weights add up to ${total}%, not 100%; left out.`)
     return 'unknown'
+  }
+  return tasks
+}
+
+const sumOf = (tasks: AssessmentTask[]) => tasks.reduce((sum, t) => sum + t.weight, 0)
+
+/** Weights scaled by `factor`, to 2 decimals, still adding up to exactly 100 (the rounding goes on the largest). */
+function scaled(tasks: AssessmentTask[], factor: number): AssessmentTask[] {
+  const out = tasks.map((t) => ({ ...t, weight: Math.round(t.weight * factor * 100) / 100 }))
+  const largest = out.reduce((a, t) => (t.weight > a.weight ? t : a), out[0]!)
+  largest.weight = Math.round((largest.weight + 100 - sumOf(out)) * 100) / 100
+  return out
+}
+
+/**
+ * Tables whose weights don't add up to 100 because they aren't one plain list of a subject's tasks:
+ * - one version per mode of teaching ("… (F2F teaching mode)", "… (EMBA modular teaching mode)"),
+ *   each adding up to 100: the first is kept, as with one table per study period;
+ * - one part per named component ("Leadership: …", "Data Analytics: …"), each adding up to 100: the
+ *   page gives no share per component, so it is left out (returns no tasks);
+ * - a subject taught over two parts whose notes say this table is only this part's share ("Refer
+ *   to FNCE90072 … Part 2 for second semester assessment"): scaled up to this part's 100%.
+ * Anything else is returned as it was (and left out when it doesn't add up).
+ */
+function wholeSubject(rows: { task: AssessmentTask; description: string }[], warnings: string[], page: string): AssessmentTask[] {
+  const tasks = rows.map((r) => r.task)
+  const total = sumOf(tasks)
+  if (tasks.length === 0 || Math.abs(total - 100) <= 0.01) return tasks
+
+  const modeOf = (d: string) => /\(([^()]*\bmode)\)/i.exec(d)?.[1]?.replace(/\s+/g, ' ').trim().toLowerCase()
+  const modes = [...new Set(rows.map((r) => modeOf(r.description)).filter((m): m is string => !!m))]
+  if (modes.length >= 2) {
+    // Rows without a mode (an attendance hurdle) apply to every mode.
+    const first = rows.filter((r) => { const m = modeOf(r.description); return !m || m === modes[0] }).map((r) => r.task)
+    if (Math.abs(sumOf(first) - 100) <= 0.01) {
+      warnings.push(`Assessment is listed per mode of teaching; kept the first ("${modes[0]}").`)
+      return first
+    }
+  }
+
+  const labelOf = (d: string) => /^([A-Z][^:.;()]{2,60}?)\s*:\s+\S/.exec(d)?.[1]?.trim()
+  const labels = rows.map((r) => labelOf(r.description))
+  const parts = [...new Set(labels)]
+  // "For Masters students: …" / "For PhD students: …": one version per kind of student, each out of
+  // 100. The first is kept, as with modes. "Option 1: … / Option 2: …" is the student's own
+  // choice, so no one version stands for the subject: left as it is.
+  if (parts.length >= 2 && labels.every((l) => l && /^for\b/i.test(l))) {
+    const first = rows.filter((_, i) => labels[i] === parts[0]).map((r) => r.task)
+    if (Math.abs(sumOf(first) - 100) <= 0.01) {
+      warnings.push(`Assessment is listed per kind of student; kept the first ("${parts[0]}").`)
+      return first
+    }
+  }
+  if (parts.length >= 2 && labels.every((l) => l && !/^(?:for|option)\b/i.test(l))) {
+    const sums = parts.map((p) => sumOf(rows.filter((_, i) => labels[i] === p).map((r) => r.task)))
+    if (sums.every((x) => Math.abs(x - 100) <= 0.01)) {
+      // The page doesn't say what share each component has of the subject, so no weights can be given.
+      warnings.push(`Assessment is listed per component (${parts.join(', ')}), each out of 100, with no share given for each; left out.`)
+      return []
+    }
+  }
+
+  const notes = /^additional details\s*$([\s\S]*?)(?:^last updated\b|^dates & times\b|$(?![\s\S]))/im.exec(page)?.[1] ?? ''
+  const self = /\(([A-Z]{4}\d{5})\)\s*$/m.exec(page)?.[1]
+  const other = (notes.match(CODE) ?? []).some((c) => c !== self)
+  if (total < 100 && other && /\bpart [12]\b|\b(?:first|second) semester assessment\b|\b(?:previous|following) teaching period\b/i.test(notes)) {
+    warnings.push(`Assessment table is this part's share (${total}%) of a subject taught in two parts; scaled to 100%.`)
+    return scaled(tasks, 100 / total)
   }
   return tasks
 }
@@ -841,9 +1037,9 @@ export function structuredFromText(sentence: string): ReqExpr | null {
     if (inner && 'subject' in inner) return { subject: inner.subject, concurrent: true }
     return null
   }
-  // Graduate course codes: MC-/GD-/D- ones, and old-style ones the Handbook writes before a master's
+  // Graduate course codes: MC-/GD-/GC-/PR-/D- ones, and old-style ones the Handbook writes before a master's
   // or graduate diploma title ("761EM Master of Engineering Management"; 841AC is a bachelor's).
-  const graduate = [...new Set(text.match(/\b(?:MC|GD|D)-[A-Z]{2,}\b|\b\d{3}[A-Z]{2,3}(?= (?:Master|Graduate Diploma)\b)/g) ?? [])]
+  const graduate = [...new Set(text.match(/\b(?:MC|GDA|GCA|GD|GC|PC|PR|DR|D)-[A-Z][A-Z0-9]+\b|\b\d{3}[A-Z]{2,3}(?= (?:Master|Graduate Diploma)\b)/g) ?? [])]
   if (graduate.length && !/\bB-[A-Z]{2,}\b/.test(text) && /\b(?:selection|admission)\b/i.test(text)) {
     const options: ReqExpr[] = graduate.map((c) => ({ admission: c, note: text }))
     return options.length === 1 ? (options[0] as ReqExpr) : { any: options }

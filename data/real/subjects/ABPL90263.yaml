@@ -14,8 +14,11 @@ prerequisites:
     - admission: MC-LARCH2Y
       note: Admission into the MC-LARCH2Y Master of Landscape Architecture
     - all:
-        - admission: MC-LARCH
-          note: "Admission into one of the following: Admission into or selection of one of the following: 300pt Program course entry point in the MC-LARCH Master of Landscape Architecture Admission into or selection of one of the following: MC-LARCH3Y Master of Landscape Architecture"
+        - any:
+            - admission: MC-LARCH
+              note: "Admission into one of the following: Admission into or selection of one of the following: 300pt Program course entry point in the MC-LARCH Master of Landscape Architecture Admission into or selection of one of the following: MC-LARCH3Y Master of Landscape Architecture"
+            - admission: MC-LARCH3Y
+              note: "Admission into one of the following: Admission into or selection of one of the following: 300pt Program course entry point in the MC-LARCH Master of Landscape Architecture Admission into or selection of one of the following: MC-LARCH3Y Master of Landscape Architecture"
         - all:
             - ABPL90283
             - ABPL90078

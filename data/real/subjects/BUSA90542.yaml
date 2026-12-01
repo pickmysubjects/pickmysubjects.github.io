@@ -24,6 +24,7 @@ assessment:
       text: During the teaching period
   - kind: assignment
     weight: 25
+    group: true
     timing:
       kind: week
       from: 5

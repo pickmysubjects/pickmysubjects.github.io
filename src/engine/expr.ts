@@ -102,10 +102,13 @@ export function evaluate(expr: ReqExpr, ctx: EvalContext): EvalResult {
  * point in the MC-IT"), only those do: a 200-point student isn't admitted that way.
  */
 // Course codes the 2027 Handbook still uses in subject prerequisites for a course since renamed.
-const RENAMED_COURSES: Record<string, string> = { 'MC-AEMTRCS': 'MC-APPECON' }
+// An admission written with one code also admits students of the course listed here. MC-AEMTRCS
+// (150 points) and MC-APPECON (200 points) are separate 2027 courses, but MC-APPECON's subject pages
+// still name MC-AEMTRCS, so an MC-AEMTRCS admission admits both (never only MC-APPECON).
+const ALSO_ADMITS: Record<string, string> = { 'MC-AEMTRCS': 'MC-APPECON' }
 
 export function admits(admitted: string, code: string, note?: string): boolean {
-  code = RENAMED_COURSES[code] ?? code
+  if (ALSO_ADMITS[code] && admits(admitted, ALSO_ADMITS[code], note)) return true
   if (admitted === code) return true
   const program = admitted.startsWith(code + '-') ? admitted.slice(code.length + 1) : ''
   if (!/^\d+$/.test(program)) return false

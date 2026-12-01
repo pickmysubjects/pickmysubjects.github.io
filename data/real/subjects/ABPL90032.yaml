@@ -9,6 +9,10 @@ prerequisites:
   any:
     - admission: MC-CM
       note: "Admission into or selection of one of the following: MC-CONMG2Y Master of Construction Management GC-ENVDES Graduate Certificate in Environmental Design 200pt Program course entry point in the MC-CM Master of Construction Management"
+    - admission: MC-CONMG2Y
+      note: "Admission into or selection of one of the following: MC-CONMG2Y Master of Construction Management GC-ENVDES Graduate Certificate in Environmental Design 200pt Program course entry point in the MC-CM Master of Construction Management"
+    - admission: GC-ENVDES
+      note: "Admission into or selection of one of the following: MC-CONMG2Y Master of Construction Management GC-ENVDES Graduate Certificate in Environmental Design 200pt Program course entry point in the MC-CM Master of Construction Management"
     - all:
         - ABPL90086
         - any:

@@ -37,5 +37,8 @@ describe('renamed course codes', async () => {
   it('reads "admission to MC-AEMTRCS" (the old code on subject pages) as MC-APPECON', () => {
     expect(admits('MC-APPECON', 'MC-AEMTRCS')).toBe(true)
     expect(admits('MC-IT-200', 'MC-AEMTRCS')).toBe(false)
+    // MC-AEMTRCS is its own 2027 course too: its students are admitted, and an MC-APPECON admission doesn't admit them.
+    expect(admits('MC-AEMTRCS', 'MC-AEMTRCS')).toBe(true)
+    expect(admits('MC-AEMTRCS', 'MC-APPECON')).toBe(false)
   })
 })

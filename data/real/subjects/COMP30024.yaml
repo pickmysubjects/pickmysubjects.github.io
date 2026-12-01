@@ -14,6 +14,8 @@ prerequisites:
         - COMP20007
     - admission: MC-SOFTENG
       note: "Admission into or selection of one of the following: GC-CS Graduate Certificate in Computer Science MC-SOFTENG Master of Software Engineering"
+    - admission: GC-CS
+      note: "Admission into or selection of one of the following: GC-CS Graduate Certificate in Computer Science MC-SOFTENG Master of Software Engineering"
 corequisites: none
 non_allowed: []
 categories:

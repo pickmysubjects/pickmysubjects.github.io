@@ -9,7 +9,7 @@
  * are kept; points come from the page header when it has one), and its teaching periods for
  * other years are kept too. --year is required.
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { parseArgs } from 'node:util'
 import { parse, stringify } from 'yaml'
@@ -28,6 +28,23 @@ if (!values.year || !/^20\d\d$/.test(values.year)) {
   process.exit(1)
 }
 
+// Course titles to Handbook course codes, so a page whose course link lost its code ("Admission
+// into the null Master of …") still names the course. Our split entry programs
+// ("MC-ACTSCRA-150") are one Handbook course ("MC-ACTSCRA").
+const courseCodes: Record<string, string> = {}
+const coursesDir = join(ROOT, 'data', 'real', 'courses')
+for (const entry of readdirSync(coursesDir, { withFileTypes: true })) {
+  if (!entry.isDirectory()) continue
+  const dir = entry.name
+  const files = readdirSync(join(coursesDir, dir)).filter((f) => /^\d{4}\.yaml$/.test(f)).sort()
+  const latest = files.at(-1)
+  if (!latest) continue
+  const title = String((parse(readFileSync(join(coursesDir, dir, latest), 'utf8')) as { title?: string }).title ?? '')
+    .replace(/\s*\(\d+-point program\)\s*$/i, '')
+    .trim()
+  if (title) courseCodes[title] = dir.replace(/-\d{3}$/, '')
+}
+
 const KEEP = ['categories', 'skills', 'topics', 'breadth_offerings'] as const
 const REQUISITES = ['prerequisites', 'corequisites', 'non_allowed'] as const
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
@@ -40,7 +57,7 @@ for (const file of positionals) {
     const code = /^=====\s*([A-Z]{4}\d{5})\b/.exec(head)?.[1]
     if (!code) continue
     const body = lines.filter((l) => !l.startsWith('#')).join('\n')
-    const parsed = parseHandbookPaste(body)
+    const parsed = parseHandbookPaste(body, { courseCodes })
     const path = join(ROOT, 'data', 'real', 'subjects', `${code}.yaml`)
     const old = existsSync(path) ? (parse(readFileSync(path, 'utf8')) as Record<string, unknown>) : {}
     // The separator may carry only the code; the page itself has "Title (CODE)".

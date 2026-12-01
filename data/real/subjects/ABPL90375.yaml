@@ -8,8 +8,13 @@ offerings:
     - semester-2
 prerequisites:
   all:
-    - admission: MC-LARCH
-      note: "Admission into one of the following: MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture"
+    - any:
+        - admission: MC-LARCH
+          note: "Admission into one of the following: MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture"
+        - admission: MC-LARCH2Y
+          note: "Admission into one of the following: MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture"
+        - admission: MC-LARCH3Y
+          note: "Admission into one of the following: MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture"
     - any:
         - ABPL90072
         - ABPL90273

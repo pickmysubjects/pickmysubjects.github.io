@@ -6,8 +6,11 @@ offerings:
   "2027":
     - semester-1
 prerequisites:
-  admission: MC-LARCH
-  note: "Admission into one of the following: 300pt Program course entry point in the MC-LARCH Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture"
+  any:
+    - admission: MC-LARCH
+      note: "Admission into one of the following: 300pt Program course entry point in the MC-LARCH Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture"
+    - admission: MC-LARCH3Y
+      note: "Admission into one of the following: 300pt Program course entry point in the MC-LARCH Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture"
 corequisites: none
 non_allowed: []
 skills:

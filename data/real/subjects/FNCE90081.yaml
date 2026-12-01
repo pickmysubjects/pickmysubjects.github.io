@@ -7,8 +7,11 @@ offerings:
     - semester-1
 prerequisites:
   all:
-    - admission: MC-FINANCE
-      note: Admission into the MC-FINANCE Master of Finance, MC-FINENH Master of Finance (Enhanced)
+    - any:
+        - admission: MC-FINANCE
+          note: Admission into the MC-FINANCE Master of Finance, MC-FINENH Master of Finance (Enhanced)
+        - admission: MC-FINENH
+          note: Admission into the MC-FINANCE Master of Finance, MC-FINENH Master of Finance (Enhanced)
     - points:
         min: 50
     - permission: application

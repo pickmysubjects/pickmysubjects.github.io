@@ -7,6 +7,8 @@ offerings:
     - semester-2
 prerequisites:
   any:
+    - admission: GDA-PUBCOM
+      note: "Admission into one of the following: GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), MC-PUBCOM Master of Publishing and Communications, D01LF Master of Creative Writing, Publishing and Editing, 175AA Master of Arts and Cultural Management"
     - admission: MC-PUBCOM
       note: "Admission into one of the following: GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), MC-PUBCOM Master of Publishing and Communications, D01LF Master of Creative Writing, Publishing and Editing, 175AA Master of Arts and Cultural Management"
     - admission: 175AA

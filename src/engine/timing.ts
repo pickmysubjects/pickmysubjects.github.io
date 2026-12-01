@@ -30,9 +30,9 @@ const MAX_WEEK = 12 // teaching weeks; "Week 14" and the like count past the bre
 const okWeek = (n: number) => Number.isInteger(n) && n >= 1 && n <= MAX_WEEK
 
 const PHRASES: [RegExp, Exclude<TimingKind, 'week' | 'weeks' | 'afterTeaching'>][] = [
-  [/^(throughout|during) the (teaching period|semester)$|^during semester$|^throughout semester$|^weekly(,? (during|throughout) the (teaching period|semester))?$|^weekly during semester$/, 'teaching'],
-  [/^early in the teaching period$|^early semester$|^first half of (the )?teaching period$/, 'early'],
-  [/^mid[- ]?(semester|teaching period)$/, 'mid'],
+  [/^(throughout|during) the (teaching period|semester)$|^during semester$|^throughout semester$|^weekly(,? (during|throughout) the (teaching period|semester))?$|^weekly during semester$|^(?:staggered )?throughout (?:the )?subject$/, 'teaching'],
+  [/^early in the teaching period$|^early semester$|^first half of (the )?teaching period$|^start of (the )?subject$/, 'early'],
+  [/^mid[- ]?(semester|teaching period)$|^mid(?:dle)? of (?:the )?(?:subject|teaching period|term)$|^mid[- ]?way through (?:the )?subject$/, 'mid'],
   [/^second half of (the )?teaching period$|^late in the teaching period$/, 'late'],
   [/^end of (the )?(teaching period|semester)$|^end of term$|^due on the last day of (the )?teaching period$/, 'end'],
   [/^(during the )?(end of semester |end of year |mid-year )?examination period$|^during the exam period$/, 'exam'],
@@ -55,7 +55,8 @@ export function normaliseTiming(raw: string): Timing | undefined {
 
   for (const [re, kind] of PHRASES) if (re.test(s)) return { kind, text }
 
-  let m = /^week (\d+)$/.exec(s)
+  // "End of Week 4" is still that week.
+  let m = /^(?:end of )?week (\d+)$/.exec(s)
   if (m && okWeek(Number(m[1]))) return { kind: 'week', from: Number(m[1]), text }
   m = /^(?:from )?weeks? (\d+)(?: to |\s*[-–]\s*)(?:week )?(\d+)$/.exec(s)
   if (m) {
@@ -69,7 +70,7 @@ export function normaliseTiming(raw: string): Timing | undefined {
     const weeks = weekList(m[1]!)
     if (weeks) return { kind: 'weeks', weeks, text }
   }
-  m = /^(\d+) weeks? after the end of teaching$/.exec(s)
+  m = /^(\d+) weeks? after the end of (?:the )?teaching(?: period)?$/.exec(s)
   if (m && Number(m[1]) >= 1 && Number(m[1]) <= 6) return { kind: 'afterTeaching', weeks: Number(m[1]), text }
   return undefined
 }

@@ -23,6 +23,8 @@ prerequisites:
       note: "Admission into or selection of one of the following: MC-ARCH Master of Architecture MC-ARCH3Y Master of Architecture MC-ARCHENG Master of Architectural Engineering MC-ARCHCM Master of Architecture/Master of Construction Management MC-ARCLARC Master of Architecture/Master of Landscape Architecture MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage MC-ARCHUD Master of Architecture/Master of Urban Design MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCPROP Master of Architecture/Master of Property"
     - admission: MC-ARCPROP
       note: "Admission into or selection of one of the following: MC-ARCH Master of Architecture MC-ARCH3Y Master of Architecture MC-ARCHENG Master of Architectural Engineering MC-ARCHCM Master of Architecture/Master of Construction Management MC-ARCLARC Master of Architecture/Master of Landscape Architecture MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage MC-ARCHUD Master of Architecture/Master of Urban Design MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCPROP Master of Architecture/Master of Property"
+    - admission: MC-ARCH3Y
+      note: "Admission into or selection of one of the following: MC-ARCH Master of Architecture MC-ARCH3Y Master of Architecture MC-ARCHENG Master of Architectural Engineering MC-ARCHCM Master of Architecture/Master of Construction Management MC-ARCLARC Master of Architecture/Master of Landscape Architecture MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage MC-ARCHUD Master of Architecture/Master of Urban Design MC-ARCHUP Master of Architecture/Master of Urban Planning MC-ARCPROP Master of Architecture/Master of Property"
 corequisites: none
 non_allowed: []
 skills:

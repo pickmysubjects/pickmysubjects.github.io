@@ -12,6 +12,10 @@ prerequisites:
           note: "Admission into or selection of one of the following: BH-COM Bachelor of Commerce (Degree with Honours) GD-ECO Graduate Diploma in Economics MC-ECO Master of Economics Economics specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours)"
         - admission: MC-ECO
           note: "Admission into or selection of one of the following: BH-COM Bachelor of Commerce (Degree with Honours) GD-ECO Graduate Diploma in Economics MC-ECO Master of Economics Economics specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours)"
+        - admission: BH-COM
+          note: "Admission into or selection of one of the following: BH-COM Bachelor of Commerce (Degree with Honours) GD-ECO Graduate Diploma in Economics MC-ECO Master of Economics Economics specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours)"
+        - admission: BH-ARTS
+          note: "Admission into or selection of one of the following: BH-COM Bachelor of Commerce (Degree with Honours) GD-ECO Graduate Diploma in Economics MC-ECO Master of Economics Economics specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours)"
     - ECON30010
 corequisites: none
 non_allowed: []

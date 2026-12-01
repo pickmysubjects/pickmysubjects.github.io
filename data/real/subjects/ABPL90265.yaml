@@ -7,8 +7,11 @@ offerings:
     - semester-2
 prerequisites:
   any:
-    - admission: MC-LARCH
-      note: "Admission into or selection of one of the following: MC-LARCH3Y Master of Landscape Architecture 300 point Master of Landscape Architecture major in the MC-LARCH Master of Landscape Architecture"
+    - any:
+        - admission: MC-LARCH3Y
+          note: "Admission into or selection of one of the following: MC-LARCH3Y Master of Landscape Architecture 300 point Master of Landscape Architecture major in the MC-LARCH Master of Landscape Architecture"
+        - admission: MC-LARCH
+          note: "Admission into or selection of one of the following: MC-LARCH3Y Master of Landscape Architecture 300 point Master of Landscape Architecture major in the MC-LARCH Master of Landscape Architecture"
     - manual: Approval from the MC-LARCH Course coordinator.
 corequisites: none
 non_allowed:

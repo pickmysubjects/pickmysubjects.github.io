@@ -16,6 +16,14 @@ prerequisites:
           note: "Admission into or selection of one of the following: MC-ARCH Master of Architecture MC-ARCH2Y Master of Architecture MC-ARCH3Y Master of Architecture MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design"
         - admission: MC-URBDES
           note: "Admission into or selection of one of the following: MC-ARCH Master of Architecture MC-ARCH2Y Master of Architecture MC-ARCH3Y Master of Architecture MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design"
+        - admission: MC-ARCH2Y
+          note: "Admission into or selection of one of the following: MC-ARCH Master of Architecture MC-ARCH2Y Master of Architecture MC-ARCH3Y Master of Architecture MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design"
+        - admission: MC-ARCH3Y
+          note: "Admission into or selection of one of the following: MC-ARCH Master of Architecture MC-ARCH2Y Master of Architecture MC-ARCH3Y Master of Architecture MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design"
+        - admission: MC-LARCH2Y
+          note: "Admission into or selection of one of the following: MC-ARCH Master of Architecture MC-ARCH2Y Master of Architecture MC-ARCH3Y Master of Architecture MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design"
+        - admission: MC-LARCH3Y
+          note: "Admission into or selection of one of the following: MC-ARCH Master of Architecture MC-ARCH2Y Master of Architecture MC-ARCH3Y Master of Architecture MC-LARCH Master of Landscape Architecture MC-LARCH2Y Master of Landscape Architecture MC-LARCH3Y Master of Landscape Architecture MC-URPL Master of Urban Planning MC-URBDES Master of Urban Design"
     - permission: coordinator
       note: Approval from the subject coordinator.
 corequisites: none

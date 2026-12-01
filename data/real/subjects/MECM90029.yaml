@@ -7,8 +7,11 @@ offerings:
     - semester-1
     - semester-2
 prerequisites:
-  admission: MC-GMCOM
-  note: Admission into the MC-GMCOM Master of Global Media Communication, Media and Communications specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)
+  any:
+    - admission: MC-GMCOM
+      note: Admission into the MC-GMCOM Master of Global Media Communication, Media and Communications specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)
+    - admission: GDA-ARTS
+      note: Admission into the MC-GMCOM Master of Global Media Communication, Media and Communications specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)
 corequisites: MECM90042
 non_allowed:
   - MECM40017

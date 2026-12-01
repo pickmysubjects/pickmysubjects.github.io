@@ -33,10 +33,10 @@ assessment:
     timing:
       kind: exam
       text: During the examination period
-  - kind: assignment
+  - kind: project
     weight: 0
     hurdle: true
-  - kind: assignment
+  - kind: report
     weight: 0
     group: true
     timing:
@@ -48,17 +48,33 @@ assessment:
       text: Weeks 5, 10 and 12
   - kind: assignment
     weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: End of Week 5
   - kind: assignment
     weight: 20
-  - kind: assignment
+    timing:
+      kind: week
+      from: 10
+      text: End of Week 10
+  - kind: report
     weight: 20
+    timing:
+      kind: week
+      from: 12
+      text: End of Week 12
   - kind: assignment
     weight: 0
     group: true
     hurdle: true
+    timing:
+      kind: week
+      from: 12
+      text: End of Week 12
 weekly_contact_hours: 2.5
 breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/isys90038
 source_year: 2027
-verified_on: 2026-11-27
+verified_on: 2026-12-01
 notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

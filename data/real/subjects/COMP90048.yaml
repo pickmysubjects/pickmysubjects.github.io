@@ -20,6 +20,8 @@ prerequisites:
           note: "Admission into one of the following: MC-SOFTENG Master of Software Engineering MC-ENG Master of Engineering MC-SCICMP Master of Science (Computer Science) MC-CS Master of Computer Science GC-CS Graduate Certificate in Computer Science"
         - admission: MC-CS
           note: "Admission into one of the following: MC-SOFTENG Master of Software Engineering MC-ENG Master of Engineering MC-SCICMP Master of Science (Computer Science) MC-CS Master of Computer Science GC-CS Graduate Certificate in Computer Science"
+        - admission: GC-CS
+          note: "Admission into one of the following: MC-SOFTENG Master of Software Engineering MC-ENG Master of Engineering MC-SCICMP Master of Science (Computer Science) MC-CS Master of Computer Science GC-CS Graduate Certificate in Computer Science"
     - all:
         - admission: MC-IT
           note: "Admission into one of the following: 100pt Program course entry point in the MC-IT Master of Information Technology, 150pt Program course entry point in the MC-IT Master of Information Technology"

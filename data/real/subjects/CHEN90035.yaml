@@ -11,6 +11,8 @@ prerequisites:
     - manual: (Prior to 2023)
     - admission: MC-CHEMENG
       note: Admission into the MC-CHEMENG Master of Chemical Engineering, Chemical specialisation (formal) in the MC-ENG Master of Engineering
+    - admission: MC-ENG
+      note: Admission into the MC-CHEMENG Master of Chemical Engineering, Chemical specialisation (formal) in the MC-ENG Master of Engineering
 corequisites: none
 non_allowed: []
 skills:

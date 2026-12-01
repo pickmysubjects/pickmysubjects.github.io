@@ -10,11 +10,23 @@ prerequisites:
   any:
     - any:
         - any:
+            - admission: GC-CCN
+              note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
             - admission: GD-MHNP
               note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
             - admission: 244CW
               note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
             - admission: MC-ANP
+              note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
+            - admission: SC-NEOCARE
+              note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
+            - admission: SC-CCNURS
+              note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
+            - admission: SC-CNCRNUR
+              note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
+            - admission: SC-PAECCN
+              note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
+            - admission: SC-PAEN
               note: "Admission into or selection of one of the following: SC-NEOCARE Specialist Certificate in Neonatal Care SC-CCNURS Specialist Certificate in Critical Care Nursing SC-CNCRNUR Specialist Certificate in Cancer Nursing GC-CCN Graduate Certificate in Critical Care Nursing GD-MHNP Graduate Diploma in Mental Health Nursing Practice 244CW Master of Public Health MC-ANP Master of Advanced Nursing Practice SC-PAECCN Specialist Certificate in Paediatric Critical Care Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
         - manual: Any of the Graduate Certificate in Nursing Practice courses
     - all:
@@ -52,5 +64,5 @@ assessment:
 breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90076
 source_year: 2027
-verified_on: 2026-11-30
+verified_on: 2026-12-01
 notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

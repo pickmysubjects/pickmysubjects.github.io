@@ -6,8 +6,13 @@ offerings:
   "2027":
     - summer
 prerequisites:
-  admission: MC-IR
-  note: "Admission into one of the following courses or specialisations: MC-IR Master of International Relations BH-ARTS Bachelor of Arts (Degree with Honours) Politics and International Studies GDA-ARTS Graduate Diploma in Arts (Advanced) Politics and International Studies BH-ARTS Bachelor of Arts (Degree with Honours) Sociology GDA-ARTS Graduate Diploma in Arts (Advanced) Sociology"
+  any:
+    - admission: MC-IR
+      note: "Admission into one of the following courses or specialisations: MC-IR Master of International Relations BH-ARTS Bachelor of Arts (Degree with Honours) Politics and International Studies GDA-ARTS Graduate Diploma in Arts (Advanced) Politics and International Studies BH-ARTS Bachelor of Arts (Degree with Honours) Sociology GDA-ARTS Graduate Diploma in Arts (Advanced) Sociology"
+    - admission: BH-ARTS
+      note: "Admission into one of the following courses or specialisations: MC-IR Master of International Relations BH-ARTS Bachelor of Arts (Degree with Honours) Politics and International Studies GDA-ARTS Graduate Diploma in Arts (Advanced) Politics and International Studies BH-ARTS Bachelor of Arts (Degree with Honours) Sociology GDA-ARTS Graduate Diploma in Arts (Advanced) Sociology"
+    - admission: GDA-ARTS
+      note: "Admission into one of the following courses or specialisations: MC-IR Master of International Relations BH-ARTS Bachelor of Arts (Degree with Honours) Politics and International Studies GDA-ARTS Graduate Diploma in Arts (Advanced) Politics and International Studies BH-ARTS Bachelor of Arts (Degree with Honours) Sociology GDA-ARTS Graduate Diploma in Arts (Advanced) Sociology"
 corequisites: none
 non_allowed:
   - POLS40013

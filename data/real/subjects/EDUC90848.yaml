@@ -2,7 +2,10 @@ code: EDUC90848
 title: Applied Research Methodology
 level: 9
 points: 12.5
-offerings: unknown
+offerings:
+  "2027":
+    - semester-1
+    - winter
 prerequisites: none
 corequisites: none
 non_allowed:

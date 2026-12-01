@@ -10,6 +10,8 @@ prerequisites:
   any:
     - admission: 960BA
       note: "Admission into or selection of one of the following: GC-EDRES Graduate Certificate in Educational Research 960BA Master of Education"
+    - admission: GC-EDRES
+      note: "Admission into or selection of one of the following: GC-EDRES Graduate Certificate in Educational Research 960BA Master of Education"
     - all:
         - any:
             - admission: MC-TESOL

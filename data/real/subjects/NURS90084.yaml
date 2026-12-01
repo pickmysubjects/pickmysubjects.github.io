@@ -14,6 +14,10 @@ prerequisites:
           note: "Admission into or selection of one of the following: MC-ANP Master of Advanced Nursing Practice MC-ANPNP Master of Advanced Nursing Practice (Nurse Practitioner) MC-NURSC Master of Nursing Science GC-PAEN Graduate Certificate in Paediatric Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
         - admission: MC-NURSC
           note: "Admission into or selection of one of the following: MC-ANP Master of Advanced Nursing Practice MC-ANPNP Master of Advanced Nursing Practice (Nurse Practitioner) MC-NURSC Master of Nursing Science GC-PAEN Graduate Certificate in Paediatric Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
+        - admission: GC-PAEN
+          note: "Admission into or selection of one of the following: MC-ANP Master of Advanced Nursing Practice MC-ANPNP Master of Advanced Nursing Practice (Nurse Practitioner) MC-NURSC Master of Nursing Science GC-PAEN Graduate Certificate in Paediatric Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
+        - admission: SC-PAEN
+          note: "Admission into or selection of one of the following: MC-ANP Master of Advanced Nursing Practice MC-ANPNP Master of Advanced Nursing Practice (Nurse Practitioner) MC-NURSC Master of Nursing Science GC-PAEN Graduate Certificate in Paediatric Nursing SC-PAEN Specialist Certificate in Paediatric Nursing"
     - NURS90076
 corequisites: none
 non_allowed: []
@@ -40,5 +44,5 @@ assessment:
 breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90084
 source_year: 2027
-verified_on: 2026-11-30
+verified_on: 2026-12-01
 notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

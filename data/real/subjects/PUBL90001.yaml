@@ -10,8 +10,13 @@ prerequisites:
   any:
     - all:
         - PUBL90002
-        - admission: MC-PUBCOM
-          note: "Admission into one of the following: D01LF Master of Creative Writing, Publishing and Editing, MC-PUBCOM Master of Publishing and Communications, GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
+        - any:
+            - admission: MC-PUBCOM
+              note: "Admission into one of the following: D01LF Master of Creative Writing, Publishing and Editing, MC-PUBCOM Master of Publishing and Communications, GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
+            - admission: GDA-PUBCOM
+              note: "Admission into one of the following: D01LF Master of Creative Writing, Publishing and Editing, MC-PUBCOM Master of Publishing and Communications, GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
+            - admission: GCA-PUBCOM
+              note: "Admission into one of the following: D01LF Master of Creative Writing, Publishing and Editing, MC-PUBCOM Master of Publishing and Communications, GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
     - permission: coordinator
       note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
 corequisites: none

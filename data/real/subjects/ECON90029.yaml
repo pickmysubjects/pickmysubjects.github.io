@@ -10,6 +10,8 @@ prerequisites:
       note: "Admission into or selection of one of the following: PD-ARTS Public Policy and Management informal specialisation in the PD-ARTS Postgraduate Diploma in Arts 344AB Master of Public Policy and Management 706AA Master of Social Policy"
     - admission: 706AA
       note: "Admission into or selection of one of the following: PD-ARTS Public Policy and Management informal specialisation in the PD-ARTS Postgraduate Diploma in Arts 344AB Master of Public Policy and Management 706AA Master of Social Policy"
+    - admission: PD-ARTS
+      note: "Admission into or selection of one of the following: PD-ARTS Public Policy and Management informal specialisation in the PD-ARTS Postgraduate Diploma in Arts 344AB Master of Public Policy and Management 706AA Master of Social Policy"
 corequisites: none
 non_allowed: []
 skills:

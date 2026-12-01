@@ -7,8 +7,13 @@ offerings:
     - semester-1
     - semester-2
 prerequisites:
-  admission: MC-PUBCOM
-  note: "Admission into or selection of one of the following: MC-PUBCOM Master of Publishing and Communications D01LF Master of Creative Writing, Publishing and Editing GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced) GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
+  any:
+    - admission: MC-PUBCOM
+      note: "Admission into or selection of one of the following: MC-PUBCOM Master of Publishing and Communications D01LF Master of Creative Writing, Publishing and Editing GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced) GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
+    - admission: GDA-PUBCOM
+      note: "Admission into or selection of one of the following: MC-PUBCOM Master of Publishing and Communications D01LF Master of Creative Writing, Publishing and Editing GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced) GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
+    - admission: GCA-PUBCOM
+      note: "Admission into or selection of one of the following: MC-PUBCOM Master of Publishing and Communications D01LF Master of Creative Writing, Publishing and Editing GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced) GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
 corequisites: none
 non_allowed: []
 skills:

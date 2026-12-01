@@ -21,6 +21,8 @@ prerequisites:
             from: [ POLS10001, POLS10003, INTS10001 ]
     - admission: GD-ARTS
       note: Admission into the GD-ARTS Graduate Diploma in Arts, GC-ARTS Graduate Certificate in Arts
+    - admission: GC-ARTS
+      note: Admission into the GD-ARTS Graduate Diploma in Arts, GC-ARTS Graduate Certificate in Arts
 corequisites: none
 non_allowed:
   - MULT20003

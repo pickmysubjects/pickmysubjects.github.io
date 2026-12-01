@@ -25,6 +25,8 @@ prerequisites:
           note: "Admission into or selection of one of the following: MC-MGMT Master of Management MC-MGMTACT Master of Management (Accounting) MC-MGMTAFN Master of Management (Accounting and Finance) MC-MGMTFIN Master of Management (Finance) MC-MGMTHRE Master of Management (Human Resources) MC-MGMTMKT Master of Management (Marketing) GC-SUSTBUS Graduate Certificate in Sustainable Business MC-AEMTRCS Master of Applied Econometrics MC-AECOENH Master of Applied Econometrics (Enhanced) MC-IB Master of International Business"
         - admission: MC-IB
           note: "Admission into or selection of one of the following: MC-MGMT Master of Management MC-MGMTACT Master of Management (Accounting) MC-MGMTAFN Master of Management (Accounting and Finance) MC-MGMTFIN Master of Management (Finance) MC-MGMTHRE Master of Management (Human Resources) MC-MGMTMKT Master of Management (Marketing) GC-SUSTBUS Graduate Certificate in Sustainable Business MC-AEMTRCS Master of Applied Econometrics MC-AECOENH Master of Applied Econometrics (Enhanced) MC-IB Master of International Business"
+        - admission: GC-SUSTBUS
+          note: "Admission into or selection of one of the following: MC-MGMT Master of Management MC-MGMTACT Master of Management (Accounting) MC-MGMTAFN Master of Management (Accounting and Finance) MC-MGMTFIN Master of Management (Finance) MC-MGMTHRE Master of Management (Human Resources) MC-MGMTMKT Master of Management (Marketing) GC-SUSTBUS Graduate Certificate in Sustainable Business MC-AEMTRCS Master of Applied Econometrics MC-AECOENH Master of Applied Econometrics (Enhanced) MC-IB Master of International Business"
     - manual: Admission into a Graduate Program in Environmental Studies
 corequisites: none
 non_allowed: []

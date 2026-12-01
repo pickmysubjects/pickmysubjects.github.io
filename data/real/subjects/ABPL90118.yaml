@@ -10,6 +10,8 @@ prerequisites:
   any:
     - admission: MC-ARCH
       note: "Admission into or selection of one of the following: MC-ARCH2Y Master of Architecture 200pt Program course entry point in the MC-ARCH Master of Architecture"
+    - admission: MC-ARCH2Y
+      note: "Admission into or selection of one of the following: MC-ARCH2Y Master of Architecture 200pt Program course entry point in the MC-ARCH Master of Architecture"
     - all:
         - any:
             - admission: MC-ARCHENG
@@ -21,6 +23,8 @@ prerequisites:
             - admission: MC-ARCPROP
               note: "Admission into or selection of one of the following: MC-ARCHENG Master of Architectural Engineering MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-ARCPROP Master of Architecture/Master of Property MC-ARCH3Y Master of Architecture 300pt Program course entry point in the MC-ARCH Master of Architecture"
             - admission: MC-ARCH
+              note: "Admission into or selection of one of the following: MC-ARCHENG Master of Architectural Engineering MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-ARCPROP Master of Architecture/Master of Property MC-ARCH3Y Master of Architecture 300pt Program course entry point in the MC-ARCH Master of Architecture"
+            - admission: MC-ARCH3Y
               note: "Admission into or selection of one of the following: MC-ARCHENG Master of Architectural Engineering MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-ARCPROP Master of Architecture/Master of Property MC-ARCH3Y Master of Architecture 300pt Program course entry point in the MC-ARCH Master of Architecture"
         - all:
             - ABPL90286

@@ -9,6 +9,12 @@ prerequisites:
   any:
     - admission: MC-IB
       note: "Admission into one of the following: Admission into or selection of one of the following: MC-FINANCE Master of Finance Admission into or selection of one of the following: MC-FINENH Master of Finance (Enhanced) Admission into or selection of one of the following: GD-FINANCE Graduate Diploma in Finance Postgraduate Diploma in Finance Admission into the MC-IB Master of International Business"
+    - admission: MC-FINANCE
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-FINANCE Master of Finance Admission into or selection of one of the following: MC-FINENH Master of Finance (Enhanced) Admission into or selection of one of the following: GD-FINANCE Graduate Diploma in Finance Postgraduate Diploma in Finance Admission into the MC-IB Master of International Business"
+    - admission: MC-FINENH
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-FINANCE Master of Finance Admission into or selection of one of the following: MC-FINENH Master of Finance (Enhanced) Admission into or selection of one of the following: GD-FINANCE Graduate Diploma in Finance Postgraduate Diploma in Finance Admission into the MC-IB Master of International Business"
+    - admission: GD-FINANCE
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-FINANCE Master of Finance Admission into or selection of one of the following: MC-FINENH Master of Finance (Enhanced) Admission into or selection of one of the following: GD-FINANCE Graduate Diploma in Finance Postgraduate Diploma in Finance Admission into the MC-IB Master of International Business"
     - FNCE90056
 corequisites: none
 non_allowed:

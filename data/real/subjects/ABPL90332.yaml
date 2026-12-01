@@ -8,9 +8,14 @@ prerequisites:
   any:
     - admission: MC-CM
       note: "Admission into one of the following: 200pt Program course entry point in the MC-CM Master of Construction Management MC-CONMG2Y Master of Construction Management"
+    - admission: MC-CONMG2Y
+      note: "Admission into one of the following: 200pt Program course entry point in the MC-CM Master of Construction Management MC-CONMG2Y Master of Construction Management"
     - all:
-        - admission: MC-CM
-          note: "Admission into one of the following: 300pt Program course entry point in the MC-CM Master of Construction Management MC-CONMG3Y Master of Construction Management"
+        - any:
+            - admission: MC-CM
+              note: "Admission into one of the following: 300pt Program course entry point in the MC-CM Master of Construction Management MC-CONMG3Y Master of Construction Management"
+            - admission: MC-CONMG3Y
+              note: "Admission into one of the following: 300pt Program course entry point in the MC-CM Master of Construction Management MC-CONMG3Y Master of Construction Management"
         - ABPL90313
         - any:
             - ABPL90292

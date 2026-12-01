@@ -22,6 +22,8 @@ prerequisites:
             - MCEN30019
     - admission: MC-DINFENG
       note: "Admission into one of the following: GC-DIENGIN Graduate Certificate in Digital Engineering (Infrastructure), MC-DINFENG Master of Digital Infrastructure Engineering"
+    - admission: GC-DIENGIN
+      note: "Admission into one of the following: GC-DIENGIN Graduate Certificate in Digital Engineering (Infrastructure), MC-DINFENG Master of Digital Infrastructure Engineering"
 corequisites: none
 non_allowed: []
 skills:

@@ -14,6 +14,10 @@ prerequisites:
       note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-MKTCOMM Master of Marketing Communications Media and Communications specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced) Media and Communications specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)"
     - admission: MC-MKTCOMM
       note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-MKTCOMM Master of Marketing Communications Media and Communications specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced) Media and Communications specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)"
+    - admission: GCA-ARTS
+      note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-MKTCOMM Master of Marketing Communications Media and Communications specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced) Media and Communications specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)"
+    - admission: GDA-ARTS
+      note: "Admission into or selection of one of the following: MC-GMCOM Master of Global Media Communication MC-MKTCOMM Master of Marketing Communications Media and Communications specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced) Media and Communications specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)"
 corequisites: none
 non_allowed:
   - MECM40016

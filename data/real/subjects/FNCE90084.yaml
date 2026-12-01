@@ -11,6 +11,8 @@ prerequisites:
       note: "Admission into one of the following: Admission into or selection of one of the following: MC-FINANCE Master of Finance Admission into or selection of one of the following: MC-FINENH Master of Finance (Enhanced) Admission into or selection of one of the following: BH-COM Bachelor of Commerce (Degree with Honours)"
     - admission: MC-FINENH
       note: "Admission into one of the following: Admission into or selection of one of the following: MC-FINANCE Master of Finance Admission into or selection of one of the following: MC-FINENH Master of Finance (Enhanced) Admission into or selection of one of the following: BH-COM Bachelor of Commerce (Degree with Honours)"
+    - admission: BH-COM
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-FINANCE Master of Finance Admission into or selection of one of the following: MC-FINENH Master of Finance (Enhanced) Admission into or selection of one of the following: BH-COM Bachelor of Commerce (Degree with Honours)"
 corequisites:
   all:
     - ACCT90002

@@ -8,15 +8,21 @@ offerings:
 prerequisites:
   any:
     - all:
-        - MECM90044
-        - MECM90036
-        - MKTG90004
-        - MECM40006
+        - admission: MC-MKTCOMM
+          note: Admission into the 200pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
+        - all:
+            - MECM90044
+            - MECM90036
+            - MKTG90004
+            - MECM40006
     - admission: MC-MKTCOMM
       note: Admission into the 150pt Program course entry point in the MC-MKTCOMM Master of Marketing Communications
     - all:
-        - MECM90039
-        - MECM90038
+        - admission: MC-GMCOM
+          note: Admission into the 200pt Program course entry point in the MC-GMCOM Master of Global Media Communication
+        - all:
+            - MECM90039
+            - MECM90038
     - admission: MC-GMCOM
       note: Admission into the 150pt Program course entry point in the MC-GMCOM Master of Global Media Communication
     - admission: MC-GMCOM

@@ -582,3 +582,237 @@ describe('typed conditions from free text', () => {
     expect(structuredFromText('VCE Algorithmics students may take the maths requirement concurrently')).toBeNull()
   })
 })
+
+// Written for these tests in the Handbook's layout (graduate business pages, 2027); not Handbook text.
+describe('assessment tables that are not one plain list', () => {
+  const table = (...rows: string[]) => ['Assessment', 'Description\tTiming\tPercentage', ...rows, 'Last updated: 1 January 2027'].join('\n')
+
+  it('keeps the first mode of teaching when the table lists one version per mode', () => {
+    const r = parseHandbookPaste(
+      table(
+        'Class contribution (face-to-face teaching mode)',
+        '\tThroughout the teaching period\t30%',
+        'Essay (face-to-face teaching mode)',
+        '\tEnd of the teaching period\t70%',
+        'Class contribution (intensive teaching mode)',
+        '\tThroughout the teaching period\t20%',
+        'Essay (intensive teaching mode)',
+        '\tEnd of the teaching period\t80%',
+        'Attendance requirement',
+        'Hurdle requirement: attend 80% of classes\tThroughout the teaching period\t0%',
+      ),
+    )
+    expect(r.assessment).toEqual([
+      { kind: 'participation', weight: 30, timing: { kind: 'teaching', text: 'Throughout the teaching period' } },
+      { kind: 'report', weight: 70, timing: { kind: 'end', text: 'End of the teaching period' } },
+      { kind: 'participation', weight: 0, hurdle: true, timing: { kind: 'teaching', text: 'Throughout the teaching period' } },
+    ])
+  })
+
+  it('leaves named components out when the page gives no share for each, with a warning', () => {
+    const r = parseHandbookPaste(
+      table(
+        'Ethics: Contribution to class learning',
+        '\tThroughout the teaching period\t20%',
+        'Ethics: Final examination',
+        '\tDuring the examination period\t80%',
+        'Analytics: Syndicate assignment',
+        '\tMiddle of subject\t40%',
+        'Analytics: Individual project',
+        '\tEnd of the teaching period\t60%',
+      ),
+    )
+    expect(r.assessment).toBe('unknown')
+    expect(r.warnings.join(' ')).toMatch(/per component .* no share given/)
+  })
+
+  it('reads the kind after a component label shared by several rows', () => {
+    const r = parseHandbookPaste(table('Strategy Project: Contribution to class learning', '\tThroughout the teaching period\t20%', 'Strategy Project: Final report', '\tWeek 12\t80%'))
+    expect(r.assessment).toEqual([
+      { kind: 'participation', weight: 20, timing: { kind: 'teaching', text: 'Throughout the teaching period' } },
+      { kind: 'report', weight: 80, timing: { kind: 'week', from: 12, text: 'Week 12' } },
+    ])
+  })
+
+  it('leaves a component table out when one component does not add up to 100', () => {
+    const r = parseHandbookPaste(table('Ethics: Essay', '\tWeek 4\t100%', 'Strategy: Essay', '\tWeek 8\t90%'))
+    expect(r.assessment).toBe('unknown')
+  })
+
+  it("scales a two-part subject's table to 100 when its notes say it is this part's share", () => {
+    const page = [
+      'Research Project Part 1 (ABCD90001)',
+      table('Written proposal', '\tWeek 5\t10%', 'Progress presentation', '\tWeek 9\t15%'),
+    ]
+      .join('\n')
+      .replace('Last updated', 'Additional details\nRefer to ABCD90002 Research Project Part 2 for second semester assessment.\nLast updated')
+    expect(parseHandbookPaste(page).assessment).toEqual([
+      { kind: 'assignment', weight: 40, timing: { kind: 'week', from: 5, text: 'Week 5' } },
+      { kind: 'presentation', weight: 60, timing: { kind: 'week', from: 9, text: 'Week 9' } },
+    ])
+  })
+
+  it('still leaves out a table that does not add up for no stated reason', () => {
+    expect(parseHandbookPaste(table('Essay', '\tWeek 4\t30%', 'Exam', '\tDuring the examination period\t65%')).assessment).toBe('unknown')
+  })
+
+  it('reads a later table headed by any month or term as another version, not more rows', () => {
+    const r = parseHandbookPaste(table('Essay', '\tWeek 4\t100%', 'September', 'Description\tTiming\tPercentage', 'Exam', '\tWeek 4\t100%'))
+    expect(r.assessment).toEqual([{ kind: 'report', weight: 100, timing: { kind: 'week', from: 4, text: 'Week 4' } }])
+  })
+})
+
+describe('numbered online terms', () => {
+  it('places each term by the teaching dates the page gives for it', () => {
+    const page = [
+      'Availability',
+      'Online Term 2',
+      'Term 4 - Online',
+      'Fees',
+      'Dates & times',
+      'Online Term 2 - Online',
+      'Teaching period\t5 July 2027 to 15 August 2027',
+      'Online Term 2 contact information',
+      'Term 4 - Online',
+      'Teaching period\t11 October 2027 to 5 December 2027',
+    ].join('\n')
+    expect(parseHandbookPaste(page).offerings).toEqual(['winter', 'semester-2'])
+  })
+
+  it('leaves a term with no dates unplaced', () => {
+    expect(parseHandbookPaste('Availability\nOnline Term 3\nFees\n').offerings).toBe('unknown')
+  })
+})
+
+describe('graduate requirement wordings', () => {
+  it('keeps every course an admission sentence names', () => {
+    expect(parseHandbookPaste('Prerequisites\nAdmission into the GC-ABC Graduate Certificate in Things, MC-ABC Master of Things\nCorequisites\nNone\n').prerequisites).toEqual({
+      any: [
+        { admission: 'GC-ABC', note: 'Admission into the GC-ABC Graduate Certificate in Things, MC-ABC Master of Things' },
+        { admission: 'MC-ABC', note: 'Admission into the GC-ABC Graduate Certificate in Things, MC-ABC Master of Things' },
+      ],
+    })
+  })
+
+  it('keeps graduate certificate codes in an "admission into or selection of" list', () => {
+    expect(structuredFromText('Admission into or selection of one of the following: MC-ABC Master of Things GC-ABC Graduate Certificate in Things')).toMatchObject({
+      any: [{ admission: 'MC-ABC' }, { admission: 'GC-ABC' }],
+    })
+  })
+
+  it('keeps old-style course codes in an admission list too', () => {
+    const r = parseHandbookPaste('Prerequisites\nAdmission into the MC-ABC Master of Things, 294XY Master of Other Things\nCorequisites\nNone\n')
+    expect(JSON.stringify(r.prerequisites).match(/"admission":"[^"]+"/g)).toEqual(['"admission":"MC-ABC"', '"admission":"294XY"'])
+  })
+
+  it('gives a course link that lost its code ("the null Master of …") its code back from the title', () => {
+    const text = 'Prerequisites\nAdmission into the null Master of Things\nCorequisites\nNone\n'
+    expect(parseHandbookPaste(text, { courseCodes: { 'Master of Things': 'MC-THINGS' } }).prerequisites).toEqual({
+      admission: 'MC-THINGS',
+      note: 'Admission into the MC-THINGS Master of Things',
+    })
+    // A title we don't know stays free text, with a warning.
+    const unknown = parseHandbookPaste(text)
+    expect(unknown.prerequisites).toEqual({ manual: 'Admission into the null Master of Things' })
+    expect(unknown.warnings.join(' ')).toMatch(/lost its code/)
+  })
+
+  it('reads "And completion of" over a table, and an "AND …" sentence, as further parts', () => {
+    const text = [
+      'Prerequisites',
+      'Admission into or selection of one of the following:',
+      'MC-ABC Master of Things',
+      'And completion of',
+      'Code\tName\tTeaching period\tCredit Points',
+      'ABCD90001\tFirst Subject\t',
+      'Semester 1 (On Campus - Parkville)',
+      '\t12.5',
+      'Corequisites',
+      'None',
+    ].join('\n')
+    expect(parseHandbookPaste(text).prerequisites).toEqual({
+      all: [{ admission: 'MC-ABC', note: 'Admission into or selection of one of the following: MC-ABC Master of Things' }, { subject: 'ABCD90001' }],
+    })
+  })
+
+  it('keeps an "or another … approved by …" line under a table as another option', () => {
+    const text = [
+      'Prerequisites',
+      'Code\tName\tTeaching period\tCredit Points',
+      'ABCD90001\tResearch Methods\t',
+      'Term 1 (Online)',
+      '\t12.5',
+      'or another research methods subject approved by the program director.',
+      'AND completion of 100 points with a minimum Weighted Average Mark (WAM) of 75%',
+      'Corequisites',
+      'None',
+    ].join('\n')
+    expect(parseHandbookPaste(text).prerequisites).toEqual({
+      all: [
+        { any: [{ subject: 'ABCD90001' }, { manual: 'another research methods subject approved by the program director.' }] },
+        { manual: 'completion of 100 points with a minimum Weighted Average Mark (WAM) of 75%' },
+      ],
+    })
+    // A bare "or equivalent" still decides nothing.
+    expect(parseHandbookPaste('Prerequisites\nCode\tName\tTeaching period\tCredit Points\nABCD90001\tX\tSemester 1\t12.5\nor equivalent\nCorequisites\nNone\n').prerequisites).toEqual({ subject: 'ABCD90001' })
+  })
+})
+
+describe('assessment versions that are not components', () => {
+  const table = (...rows: string[]) => ['Description\tTiming\tPercentage', ...rows].join('\n')
+
+  it('keeps the first version when rows are labelled per kind of student', () => {
+    const r = parseHandbookPaste(table('For Masters students: Essay', '\tWeek 4\t40%', 'For Masters students: Exam', '\tDuring the examination period\t60%', 'For PhD students: Essay', '\tWeek 4\t100%'))
+    expect(r.assessment).toEqual([
+      { kind: 'report', weight: 40, timing: { kind: 'week', from: 4, text: 'Week 4' } },
+      { kind: 'exam', weight: 60, timing: { kind: 'exam', text: 'During the examination period' } },
+    ])
+  })
+
+  it("leaves the student's choice between options out rather than averaging them", () => {
+    expect(parseHandbookPaste(table('Option 1: Take-home examination', '\tWeek 12\t100%', 'Option 2: Research paper', '\tWeek 12\t100%')).assessment).toBe('unknown')
+  })
+})
+
+describe('requirement tables by number of subjects and by kind of student', () => {
+  const row = (code: string, points: string) => [`${code}\tA Subject\t`, 'Semester 1 (On Campus - Parkville)', `\t${points}`]
+
+  it('reads "Two of" a table of mixed-size subjects as any two subjects', () => {
+    const text = ['Prerequisites', 'Two of', 'Code\tName\tTeaching period\tCredit Points', ...row('ABCD90001', '12.5'), ...row('ABCD90002', '6.25'), ...row('ABCD90003', '25'), 'Corequisites', 'None'].join('\n')
+    expect(parseHandbookPaste(text).prerequisites).toEqual({
+      any: [
+        { all: [{ subject: 'ABCD90001' }, { subject: 'ABCD90002' }] },
+        { all: [{ subject: 'ABCD90001' }, { subject: 'ABCD90003' }] },
+        { all: [{ subject: 'ABCD90002' }, { subject: 'ABCD90003' }] },
+      ],
+    })
+  })
+
+  it('keeps "Two of" a table of 12.5-point subjects as 25 points from it', () => {
+    const text = ['Prerequisites', 'Two of', 'Code\tName\tTeaching period\tCredit Points', ...row('ABCD90001', '12.5'), ...row('ABCD90002', '12.5'), ...row('ABCD90003', '12.5'), 'Corequisites', 'None'].join('\n')
+    expect(parseHandbookPaste(text).prerequisites).toEqual({ points: { min: 25, from: ['ABCD90001', 'ABCD90002', 'ABCD90003'] } })
+  })
+
+  it('reads "… students" headings as one alternative per kind of student', () => {
+    const text = [
+      'Prerequisites',
+      'pre-requisite MBA students',
+      'One of',
+      'Code\tName\tTeaching period\tCredit Points',
+      ...row('ABCD90001', '12.5'),
+      ...row('ABCD90002', '12.5'),
+      'pre-requisite certificate students',
+      'Admission into the GC-ABC Graduate Certificate in Things',
+      'Code\tName\tTeaching period\tCredit Points',
+      ...row('ABCD90003', '12.5'),
+      'Corequisites',
+      'None',
+    ].join('\n')
+    expect(parseHandbookPaste(text).prerequisites).toEqual({
+      any: [
+        { any: [{ subject: 'ABCD90001' }, { subject: 'ABCD90002' }] },
+        { all: [{ subject: 'ABCD90003' }, { admission: 'GC-ABC', note: 'Admission into the GC-ABC Graduate Certificate in Things' }] },
+      ],
+    })
+  })
+})

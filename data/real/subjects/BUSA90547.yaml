@@ -35,6 +35,7 @@ assessment:
       text: Week 6
   - kind: report
     weight: 40
+    group: true
     hurdle: true
     timing:
       kind: week
@@ -42,6 +43,7 @@ assessment:
       text: Week 10
   - kind: presentation
     weight: 20
+    group: true
     timing:
       kind: week
       from: 10
