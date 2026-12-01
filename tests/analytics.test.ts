@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { CSP, GOATCOUNTER } from '../vite.config'
-import { countPage, countedPath, looksAutomated, referrerFallback, onFirstInput, optOutToggle, pathLocale, resetAnalytics, trackEvent, visitSource } from '@/utils/analytics'
+import { countPage, countedPath, firstVisitEver, looksAutomated, referrerFallback, onFirstInput, optOutToggle, pathLocale, resetAnalytics, trackEvent, visitSource } from '@/utils/analytics'
 
 const root = new URL('../', import.meta.url)
 
@@ -240,5 +240,34 @@ describe('telling people from crawlers', () => {
     handlers.get('wheel')!()
     expect(f).toHaveBeenCalledTimes(1)
     expect(handlers.size).toBe(0)
+  })
+})
+
+describe('first visit in this browser', () => {
+  it('sends visitor-new once, only on the first page of the first visit ever', () => {
+    const store = new Map<string, string>()
+    vi.stubGlobal('localStorage', { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => store.set(k, v), removeItem: (k: string) => store.delete(k) })
+    const count = vi.fn()
+    const handlers = new Map<string, () => void>()
+    vi.stubGlobal('window', { goatcounter: { count }, addEventListener: (t: string, h: () => void) => handlers.set(t, h), removeEventListener: (t: string) => handlers.delete(t) })
+    resetAnalytics()
+    countPage('/plan')
+    handlers.get('pointerdown')!()
+    countPage('/subjects')
+    expect(count.mock.calls.map((c) => c[0].path)).toEqual(['/plan', 'visitor-new', '/subjects'])
+    expect(count.mock.calls[1]?.[0]).toMatchObject({ event: true, referrer: 'action' })
+    // A later visit from the same browser is a returning one.
+    resetAnalytics()
+    count.mockClear()
+    countPage('/')
+    handlers.get('pointerdown')!()
+    expect(count.mock.calls.map((c) => c[0].path)).toEqual(['/'])
+    vi.unstubAllGlobals()
+  })
+
+  it('never claims a new visitor when storage is blocked', () => {
+    vi.stubGlobal('localStorage', { getItem: () => { throw new Error('blocked') }, setItem: () => { throw new Error('blocked') } })
+    expect(firstVisitEver()).toBe(false)
+    vi.unstubAllGlobals()
   })
 })

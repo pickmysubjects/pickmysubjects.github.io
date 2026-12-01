@@ -219,6 +219,24 @@ function send(path: string, title?: string): void {
   // referrer list, so they made both look about three times bigger than they were (seen
   // 2026-12-01). The source is the referrer itself; the language is in the path.
   counter()?.({ path, title, referrer: first ? referrerFallback() : 'in-site' })
+  if (first && firstVisitEver()) counter()?.({ path: 'visitor-new', title: 'first visit in this browser', event: true, referrer: 'action' })
+}
+
+const SEEN_KEY = 'pms-seen'
+
+/**
+ * True on this browser's first counted visit ever; a flag in localStorage remembers it (no
+ * cookie, nothing sent but the event). Visits minus 'visitor-new' = returning visits. Storage
+ * blocked: counted as not new, so new visitors are never overstated.
+ */
+export function firstVisitEver(): boolean {
+  try {
+    if (localStorage.getItem(SEEN_KEY)) return false
+    localStorage.setItem(SEEN_KEY, '1')
+    return true
+  } catch {
+    return false
+  }
 }
 
 /** Count a page view, with the page's own title, once the visitor has used the page. A repeat of the page just counted (same path) is skipped. */
