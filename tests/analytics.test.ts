@@ -65,7 +65,7 @@ describe('counting', () => {
     expect(count).not.toHaveBeenCalled()
     handlers.get('pointerdown')!()
     countPage('/plan')
-    expect(count.mock.calls.map((c) => c[0].path)).toEqual(['/subject/DNCE30027', 'visit-lang-en', 'visit-from-direct', '/plan'])
+    expect(count.mock.calls.map((c) => c[0].path)).toEqual(['/subject/DNCE30027', '/plan'])
   })
 
   it('sends page paths and skips a repeat of the same page', () => {
@@ -76,12 +76,12 @@ describe('counting', () => {
     handlers.get('keydown')!()
     countPage('/plan')
     countPage('/zh-CN/guide')
-    // The first page is followed once by the visit's language event.
-    expect(count.mock.calls.map((c) => c[0].path)).toEqual(['/plan', 'visit-lang-en', 'visit-from-direct', '/zh-CN/guide'])
-    expect(count.mock.calls[1]?.[0].event).toBe(true)
+    // Pages only: no per-visit events, which GoatCounter added to the visit total and referrers.
+    expect(count.mock.calls.map((c) => c[0].path)).toEqual(['/plan', '/zh-CN/guide'])
+    expect(count.mock.calls.every((c) => !c[0].event)).toBe(true)
     // Only the first page keeps the real referrer; later pages are tagged in-site.
     expect(count.mock.calls[0]?.[0].referrer).toBe('direct')
-    expect(count.mock.calls[3]?.[0].referrer).toBe('in-site')
+    expect(count.mock.calls[1]?.[0].referrer).toBe('in-site')
   })
 
   it('ignores made-up input (dispatchEvent) and a click with no pointer', () => {
@@ -124,6 +124,9 @@ describe('counting', () => {
     expect(referrerFallback('', chrome, '?utm_source=reddit&utm_medium=post')).toBe('reddit')
     expect(referrerFallback('', `${chrome} MicroMessenger/8.0.50`, '')).toBe('wechat')
     expect(referrerFallback('', chrome, '?share=abc')).toBe('direct')
+    // Opened from the home screen, before any tag or app.
+    expect(referrerFallback('', chrome, '?ref=xhs', true)).toBe('home-screen')
+    expect(referrerFallback('https://www.google.com/', chrome, '', true)).toBeUndefined()
     // Nothing but a short plain tag is ever sent.
     expect(referrerFallback('', chrome, '?ref=' + encodeURIComponent('a plan with spaces'))).toBe('direct')
   })
@@ -147,8 +150,8 @@ describe('counting', () => {
     trackEvent('plan-share')
     trackEvent('language-zh-TW')
     expect(count.mock.calls.map((c) => c[0])).toEqual([
-      { path: 'plan-share', title: 'plan-share', event: true },
-      { path: 'language-zh-TW', title: 'language-zh-TW', event: true },
+      { path: 'plan-share', title: 'plan-share', event: true, referrer: 'action' },
+      { path: 'language-zh-TW', title: 'language-zh-TW', event: true, referrer: 'action' },
     ])
   })
 

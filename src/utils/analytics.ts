@@ -199,8 +199,11 @@ export function referrerFallback(
   referrer: string = typeof document === 'undefined' ? '' : document.referrer,
   ua: string = typeof navigator === 'undefined' ? '' : navigator.userAgent,
   search: string = LANDING_SEARCH,
+  installed: boolean = runningInstalled(),
 ): string | undefined {
   if (referrer) return undefined
+  // Opened from the home screen: the visits that show the site kept a place on a phone.
+  if (installed) return 'home-screen'
   const q = new URLSearchParams(search)
   const tag = (q.get('ref') ?? q.get('utm_source') ?? '').trim().toLowerCase()
   // Only a short plain tag: never anything else from the address (it can carry a shared plan).
@@ -212,13 +215,10 @@ function send(path: string, title?: string): void {
   // The referrer only matters on the first page (where the visit came from). Later pages are tagged
   // 'in-site' so moves inside the site don't show as "(unknown)" next to real sources.
   const first = counted++ === 0
+  // No extra per-visit events: GoatCounter adds every event to the visit total and to the
+  // referrer list, so they made both look about three times bigger than they were (seen
+  // 2026-12-01). The source is the referrer itself; the language is in the path.
   counter()?.({ path, title, referrer: first ? referrerFallback() : 'in-site' })
-  // Once per visit, the site language it started in and where it came from.
-  if (first) {
-    counter()?.({ path: `visit-lang-${pathLocale(path)}`, title: 'visit language', event: true })
-    // Opened from the home screen: the visits that show the site kept a place on a phone.
-    counter()?.({ path: `visit-from-${runningInstalled() ? 'home-screen' : visitSource()}`, title: 'visit source', event: true })
-  }
 }
 
 /** Count a page view, with the page's own title, once the visitor has used the page. A repeat of the page just counted (same path) is skipped. */
@@ -246,7 +246,9 @@ export function trackEvent(name: AnalyticsEvent): void {
   // Only for a visit that has been counted (a person, see countPage): no events from crawlers.
   if (countingOff() || !real) return
   try {
-    counter()?.({ path: name, title: name, event: true })
+    // Tagged 'action' so actions sit apart from real sources in the referrer list instead of
+    // inheriting the page's referrer (Google) or showing as "(unknown)".
+    counter()?.({ path: name, title: name, event: true, referrer: 'action' })
   } catch {
     // Counting must never break the page.
   }
