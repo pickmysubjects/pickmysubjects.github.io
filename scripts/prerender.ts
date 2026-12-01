@@ -1439,7 +1439,7 @@ It covers ${listedCourseList.length} degrees (${courseNames}) with ${majorCount}
 - "Is it hard? Is it right for me?": how the subject fits this student (their weak or strong skills, interests and marks), with the points for and against.
 - Where it can lead: the accreditation routes that require it, or the careers it helps toward, each linking to that career's page.
 - What students who took it agree on (shown once 3 agree, only for things the Handbook doesn't say): open-book or closed-book exam, lectures recorded, prescribed textbook, groups assigned or chosen, extra costs, programming languages used; plus the tags students often mention.
-- A one-tap difficulty rating, and "What I wish I knew" tips from students (checked by hand, shown once a subject has 3, each can be reported).
+- A one-tap difficulty rating, and "What I wish I knew" tips from students (checked by hand, each can be reported).
 - Related subjects (what it leads to, what students often take with it, what to take before it), similar subjects, and the full prerequisite route back to first year.
 - Links to discussions about the subject in the reader's language: StudentVIP and r/unimelb in English; 小红书, 知乎, 哔哩哔哩 in Chinese; Dcard and PTT in Traditional Chinese; Naver in Korean; and others.
 - Add it to the plan in a chosen semester, share or copy its link, and open the final exam calculator with it chosen.

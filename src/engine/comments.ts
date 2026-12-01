@@ -2,8 +2,12 @@ import { z } from './zod'
 import { PERIODS } from './schema'
 import { LOCALE_CODES } from '../i18n/codes'
 
-/** Approved comments a subject needs before any of them is shown (or committed). */
-export const MIN_COMMENTS = 3
+/**
+ * Approved comments a subject needs before any of them is shown (or committed). One (2026-12-02,
+ * owner's decision): every comment is approved by hand and screened for names and contact
+ * details, and only its text and term are published, so a single tip can't be tied to a person.
+ */
+export const MIN_COMMENTS = 1
 /** Longest comment published; longer ones are dropped, not cut. */
 export const MAX_COMMENT_LENGTH = 400
 

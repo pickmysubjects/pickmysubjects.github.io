@@ -75,9 +75,9 @@ describe('buildComments', () => {
   it('an edited rating replaces its earlier tip, which waits for approval again', () => {
     const old = row({ editId: 'x9', wish: 'First version of the tip.' })
     const edit = row({ editId: 'x9', wish: 'Second version of the tip.', show: '' })
-    expect(build(row(), row(), old, edit)).toEqual({})
+    expect(build(old, edit)).toEqual({})
     const approved = row({ editId: 'x9', wish: 'Second version of the tip.' })
-    expect(build(row(), row(), old, approved).COMP30027?.map((c) => c.text)).toContain('Second version of the tip.')
+    expect(build(old, approved).COMP30027?.map((c) => c.text)).toEqual(['Second version of the tip.'])
   })
 
   it('keeps a comment with no year (the year is optional), without a term, and the file still validates', () => {
@@ -99,11 +99,12 @@ describe('buildComments', () => {
   })
 
   it('needs MIN_COMMENTS approved, filtered comments before a subject appears at all', () => {
-    expect(MIN_COMMENTS).toBe(3)
-    expect(build(row(), row())).toEqual({})
-    // An approved comment the filter drops doesn't count towards the three.
-    expect(build(row(), row(), row({ wish: 'email me a@b.co' }))).toEqual({})
-    expect(Object.keys(build(row(), row(), row()))).toEqual(['COMP30027'])
+    expect(MIN_COMMENTS).toBe(1)
+    expect(build()).toEqual({})
+    // An approved comment the filter drops doesn't count.
+    expect(build(row({ wish: 'email me a@b.co' }))).toEqual({})
+    expect(build(row({ show: 'FALSE' }))).toEqual({})
+    expect(Object.keys(build(row()))).toEqual(['COMP30027'])
   })
 
   it('keeps only text, term and language: nothing else from the row', () => {
@@ -145,15 +146,15 @@ describe('buildComments', () => {
 
   it('counts a repeated text once and skips made-up subject codes', () => {
     const same = { wish: 'Same text.' }
-    expect(build(row(same), row({ ...same, timestamp: 'x' }), row())).toEqual({})
+    expect(build(row(same), row({ ...same, timestamp: 'x' })).COMP30027).toHaveLength(1)
     expect(buildComments(rowsToObjects([header, row(), row(), row()]), now, new Set(['INFO10001']))).toEqual({})
   })
 
-  it('writes a file that matches the schema; the schema rejects extra fields and short lists', () => {
+  it('writes a file that matches the schema; the schema rejects extra fields and empty lists', () => {
     const out = build(row(), row(), row({ semester: 'Winter' }))
     expect(commentsFileSchema.safeParse(out).success).toBe(true)
     const one = out.COMP30027![0]!
-    expect(commentsFileSchema.safeParse({ COMP30027: [one, one] }).success).toBe(false)
+    expect(commentsFileSchema.safeParse({ COMP30027: [] }).success).toBe(false)
     expect(commentsFileSchema.safeParse({ COMP30027: [{ ...one, grade: 'H1' }, one, one] }).success).toBe(false)
   })
 
@@ -188,7 +189,8 @@ describe('tips on the page', () => {
   })
 
   it('prerenders nothing below MIN_COMMENTS', () => {
-    expect(tipsHtml(t, tips.slice(0, 2))).toBe('')
+    expect(tipsHtml(t, tips.slice(0, 0))).toBe('')
+    expect(tipsHtml(t, tips.slice(0, 1))).not.toBe('')
     expect(tipsHtml(t, undefined)).toBe('')
   })
 
