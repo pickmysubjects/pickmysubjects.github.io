@@ -1,0 +1,29 @@
+code: ACTL90016
+title: Actuarial Science Research Report Part 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - ACTL30009
+    - ACTL90003
+    - ACTL90004
+corequisites: none
+non_allowed:
+  - ACTL90012
+skills:
+  - writing
+topics:
+  - actuarial
+assessment:
+  - kind: report
+    weight: 100
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90016
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,50 @@
+code: MGMT90287
+title: Indigenous Business Ecosystems
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - presentation
+topics:
+  - indigenous-studies
+  - entrepreneurship
+assessment:
+  - kind: assignment
+    weight: 10
+    hurdle: true
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: presentation
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+weekly_contact_hours: 6.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90287
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

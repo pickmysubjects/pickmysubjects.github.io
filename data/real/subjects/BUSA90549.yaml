@@ -1,0 +1,69 @@
+code: BUSA90549
+title: Strategic Pricing & Business Insights
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - all:
+        - all:
+            - BUSA90482
+            - BUSA90483
+            - BUSA90026
+            - BUSA90227
+        - admission: MC-BA
+          note: Admission into the MC-BA Master of Business Administration
+    - all:
+        - all:
+            - BUSA90480
+            - BUSA90481
+            - BUSA90060
+            - BUSA90243
+            - BUSA90001
+            - BUSA90224
+            - BUSA90093
+            - BUSA90193
+            - BUSA90227
+            - BUSA90026
+        - any:
+            - admission: MC-BAPT
+              note: Admission into the MC-BAPT Master of Business Administration, MC-BA218 Master of Business Administration
+            - admission: MC-BA218
+              note: Admission into the MC-BAPT Master of Business Administration, MC-BA218 Master of Business Administration
+    - all:
+        - BUSA90532
+        - BUSA90060
+        - BUSA90243
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - marketing
+  - economics
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: project
+    weight: 45
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: exam
+    weight: 45
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90549
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

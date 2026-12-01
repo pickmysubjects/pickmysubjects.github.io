@@ -1,0 +1,55 @@
+# Master of Criminology, 200-point entry program, 2027 Handbook. Facts re-expressed in our own
+# words. The Handbook runs 274AB as entry programs by prior study (200/150/100 points); each is kept
+# as its own course here. An old-style course code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - The foundation core subject (one of two) and 37.5 points of foundation electives "must be
+#   taken in the first 50 points": the first semester full-time, so held in the first year.
+# - One capstone: the minor thesis (50 points: two parts over two consecutive semesters plus
+#   ANTH90009; needs an H1 average, an approved proposal and the final 100 points), the internship
+#   or the industry project (25 points each). The 25-point capstones carry 25 more points of
+#   electives, counted in the capstone rule, so every way totals the program.
+# - External subjects need permission: not offered. Subjects marked "Not available in 2027" stay
+#   listed.
+code: 274AB-200
+title: Master of Criminology (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcrim200
+handbook: https://handbook.unimelb.edu.au/2027/components/274ab-entry-3
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: foundation
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [CRIM10001, CRIM10002] }
+        - choose: { points: 37.5, from: [CRIM20002, CRIM20003, CRIM20004, CRIM20006, CRIM20012, CRIM30001, CRIM30002, CRIM30005, CRIM30006, CRIM30010, CRIM30012] }
+    first_year: true
+    description: "One foundation core subject and 37.5 points of foundation electives, in the first 50 points"
+  - id: compulsory
+    kind: compulsory
+    subjects: [CRIM90011, CRIM90018, CRIM90019]
+    description: "The 3 compulsory subjects (37.5 points)"
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [CRIM90028, CRIM90029, ANTH90009]
+      - - all: [CRIM90039]
+        - choose: { points: 25, from: [ASIA90001, CRIM90008, CRIM90010, CRIM90015, CRIM90017, CRIM90020, CRIM90033, CRIM90034, CRIM90035, CRIM90038, CRIM90040, CRIM90041, CRIM90042, HIST90026, LING90002, POLS90063, SOCI90005, SOCI90018, POPH90297] }
+      - - all: [CRIM90043]
+        - choose: { points: 25, from: [ASIA90001, CRIM90008, CRIM90010, CRIM90015, CRIM90017, CRIM90020, CRIM90033, CRIM90034, CRIM90035, CRIM90038, CRIM90040, CRIM90041, CRIM90042, HIST90026, LING90002, POLS90063, SOCI90005, SOCI90018, POPH90297] }
+    description: "One capstone: minor thesis, internship or industry project"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 62.5, from: [ASIA90001, CRIM90008, CRIM90010, CRIM90015, CRIM90017, CRIM90020, CRIM90033, CRIM90034, CRIM90035, CRIM90038, CRIM90040, CRIM90041, CRIM90042, HIST90026, LING90002, POLS90063, SOCI90005, SOCI90018, POPH90297] }
+    description: "62.5 points of electives"

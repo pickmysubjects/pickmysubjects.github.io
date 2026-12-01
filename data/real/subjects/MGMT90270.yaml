@@ -1,0 +1,41 @@
+code: MGMT90270
+title: Strategy at the Front Line
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - management
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 8
+      text: From Week 1 to Week 8
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 2
+      to: 8
+      text: From Week 2 to Week 8
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90270
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,45 @@
+code: FNCE90044
+title: Special Topics in Finance B
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: MC-COMFIN
+  note: Admission into the MC-COMFIN Master of Commerce (Finance)
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - finance
+assessment:
+  - kind: project
+    weight: 50
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fnce90044
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

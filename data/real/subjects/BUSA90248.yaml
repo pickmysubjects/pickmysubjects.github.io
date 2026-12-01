@@ -1,0 +1,59 @@
+code: BUSA90248
+title: Marketing Communications
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - points:
+        min: 87.5
+        from:
+          - BUSA90480
+          - BUSA90481
+          - BUSA90060
+          - BUSA90224
+          - BUSA90093
+          - BUSA90193
+          - BUSA90001
+          - BUSA90243
+          - BUSA90482
+          - BUSA90483
+    - points:
+        min: 25
+        from:
+          - BUSA90026
+          - BUSA90227
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - marketing
+  - media
+assessment:
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 35
+    group: true
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90248
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

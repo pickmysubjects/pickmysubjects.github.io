@@ -1,0 +1,45 @@
+code: FNCE90072
+title: DRFS Research Report Part 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-COMDRFS
+      note: Admission into the MC-COMDRFS Master of Commerce (Decision, Risk and Financial Sciences)
+    - FNCE90071
+corequisites: FNCE90071
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - psychology
+  - finance
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fnce90072
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+assessment:
+  - kind: report
+    weight: 12.5
+    timing:
+      kind: week
+      from: 1
+      text: Week 1
+  - kind: presentation
+    weight: 12.5
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 75
+    timing:
+      kind: week
+      from: 12
+      text: Week 12

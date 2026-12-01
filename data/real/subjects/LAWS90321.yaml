@@ -1,0 +1,31 @@
+code: LAWS90321
+title: "Regulating Green Finance: Europe & Asia"
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - finance
+  - environment
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 10
+  - kind: assignment
+    weight: 80
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90321
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,30 @@
+code: CRIM90038
+title: New Horizons in Criminology
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  admission: 274AB
+  note: Admission into the 274AB Master of Criminology Subject has a Quota of 15 students. Entry into this subject is selection based. The subject coordinator will undertake selection based on academic merit (weighted average mark) and written statement prepared by the student on why they want to take the subject.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - society
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: report
+    weight: 60
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/crim90038
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

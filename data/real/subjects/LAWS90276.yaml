@@ -1,0 +1,34 @@
+code: LAWS90276
+title: Judicial Review and Indigenous Peoples
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - indigenous-studies
+assessment:
+  - kind: participation
+    weight: 15
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+  - kind: assignment
+    weight: 70
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90276
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

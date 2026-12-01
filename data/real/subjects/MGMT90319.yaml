@@ -1,0 +1,55 @@
+code: MGMT90319
+title: HRM Research Project (Part 1)
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - admission: MC-HRMMO
+      note: Admission into the MC-HRMMO Master of Human Resource Management
+    - manual: Completion of at least 100 credit points of subjects within the MC-HRMMO Master of Human Resource Management Students must have a weighted average mark of 80 or above to enrol in this subject. Students who meet this criteria will need to complete an Enrolment Assistance form to enrol. Subject coordinator approval is required before enrolment. Enrolment Assistance form
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+  - presentation
+topics:
+  - human-resources
+  - management
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 10
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: project
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90319
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

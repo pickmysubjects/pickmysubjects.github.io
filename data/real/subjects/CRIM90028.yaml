@@ -1,0 +1,28 @@
+code: CRIM90028
+title: Criminology Thesis Part 1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: 274AB
+  note: Admission into the 274AB Master of Criminology
+corequisites: ANTH90009
+non_allowed:
+  - CRIM90005
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - society
+assessment:
+  - kind: assignment
+    weight: 100
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/crim90028
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

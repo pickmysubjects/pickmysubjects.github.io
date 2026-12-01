@@ -1,0 +1,46 @@
+code: BUSA90517
+title: Social Entrepreneur Consulting Practicum
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - entrepreneurship
+  - management
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: early
+      text: Start of subject
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    group: true
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 50
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90517
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

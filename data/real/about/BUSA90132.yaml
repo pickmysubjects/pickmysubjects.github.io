@@ -1,0 +1,22 @@
+code: BUSA90132
+year: 2027
+learn:
+  en: "A field study in an Asian market, usually China, written up as a business research report."
+  zh: "在亚洲市场（通常是中国）开展实地考察，并撰写商业研究报告。"
+  zh-TW: "在亞洲市場（通常是中國）進行實地考察，並撰寫商業研究報告。"
+  ja: "アジア市場（主に中国）での現地調査と、その調査レポート作成。"
+  ko: "아시아 시장(주로 중국) 현장 조사와 비즈니스 연구 보고서 작성."
+  vi: "Khảo sát thực địa tại thị trường châu Á, thường là Trung Quốc, và viết báo cáo nghiên cứu kinh doanh."
+  ms: "Kajian lapangan di pasaran Asia, biasanya China, ditulis sebagai laporan penyelidikan perniagaan."
+  id: "Studi lapangan di pasar Asia, biasanya Tiongkok, ditulis sebagai laporan riset bisnis."
+  hi: "एशियाई बाज़ार (अक्सर चीन) में फ़ील्ड स्टडी और उस पर व्यावसायिक शोध रिपोर्ट।"
+outcomes:
+  - en: "Analyse an industry and find business openings"
+    zh: "分析行业并发现商业机会"
+    zh-TW: "分析產業並找出商機"
+    ja: "業界を分析し事業機会を見つける"
+    ko: "산업을 분석해 사업 기회 찾기"
+    vi: "Phân tích ngành và tìm cơ hội kinh doanh"
+    ms: "Menganalisis industri dan mencari peluang perniagaan"
+    id: "Menganalisis industri dan menemukan peluang bisnis"
+    hi: "उद्योग का विश्लेषण कर व्यावसायिक अवसर खोजना"

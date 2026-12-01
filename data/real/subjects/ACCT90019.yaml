@@ -1,0 +1,43 @@
+code: ACCT90019
+title: Financial Accounting Research
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-COMACT
+      note: "Admission into one of the following: MC-COMACT Master of Commerce (Accounting), DR-PHILBE Doctor of Philosophy - Business and Economics"
+    - admission: DR-PHILBE
+      note: "Admission into one of the following: MC-COMACT Master of Commerce (Accounting), DR-PHILBE Doctor of Philosophy - Business and Economics"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - accounting
+  - finance
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/acct90019
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

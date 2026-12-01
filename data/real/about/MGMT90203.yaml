@@ -1,0 +1,22 @@
+code: MGMT90203
+year: 2027
+learn:
+  en: "Foundations of quantitative research: descriptive and inferential statistics, ANOVA, MANOVA and regression."
+  zh: "定量研究基础：描述统计与推断统计、方差分析、多元方差分析和回归。"
+  zh-TW: "量化研究基礎：敘述統計與推論統計、變異數分析、多變量變異數分析與迴歸。"
+  ja: "量的研究の基礎：記述・推測統計、分散分析、多変量分散分析、回帰。"
+  ko: "양적 연구의 기초: 기술·추론 통계, 분산분석, 다변량분산분석, 회귀."
+  vi: "Nền tảng nghiên cứu định lượng: thống kê mô tả và suy luận, ANOVA, MANOVA và hồi quy."
+  ms: "Asas penyelidikan kuantitatif: statistik deskriptif dan inferens, ANOVA, MANOVA dan regresi."
+  id: "Dasar riset kuantitatif: statistik deskriptif dan inferensial, ANOVA, MANOVA, dan regresi."
+  hi: "मात्रात्मक शोध की बुनियाद: वर्णनात्मक और अनुमानात्मक सांख्यिकी, ANOVA, MANOVA और रिग्रेशन।"
+outcomes:
+  - en: "Run ANOVA and regression on research data"
+    zh: "对研究数据做方差分析和回归"
+    zh-TW: "對研究資料做變異數分析與迴歸"
+    ja: "研究データで分散分析と回帰を行う"
+    ko: "연구 데이터로 분산분석과 회귀 수행하기"
+    vi: "Chạy ANOVA và hồi quy trên dữ liệu nghiên cứu"
+    ms: "Menjalankan ANOVA dan regresi pada data kajian"
+    id: "Menjalankan ANOVA dan regresi pada data riset"
+    hi: "शोध डेटा पर ANOVA और रिग्रेशन चलाना"

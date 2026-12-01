@@ -1,0 +1,36 @@
+code: LAWS90167
+title: "Tax Litigation: Admin Law Remedies"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - manual: Admission into a Melbourne Law Masters program
+        - any:
+            - LAWS70323
+            - LAWS70002
+        - manual: Either undergraduate study of Constitutional and Administrative Law or experience in Administrative Law processes will be minimum requirements for study in this subject. The subject is best suited to those with a law degree. This subject complements the other MLM subjects Tax Litigation and Tax Administration.
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - all:
+            - LAWS50023
+            - LAWS50046
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - accounting
+  - politics
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90167
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

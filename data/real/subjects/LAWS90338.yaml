@@ -1,0 +1,39 @@
+code: LAWS90338
+title: Executive Branch in Theory and Practice
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - any:
+        - admission: 502CW
+          note: "Admission into or selection of one of the following: 502CW Master of Laws GD-LAWS Graduate Diploma in Laws 178AA Graduate Diploma in Government Law 511AA Master of Public and International Law"
+        - admission: GD-LAWS
+          note: "Admission into or selection of one of the following: 502CW Master of Laws GD-LAWS Graduate Diploma in Laws 178AA Graduate Diploma in Government Law 511AA Master of Public and International Law"
+        - admission: 178AA
+          note: "Admission into or selection of one of the following: 502CW Master of Laws GD-LAWS Graduate Diploma in Laws 178AA Graduate Diploma in Government Law 511AA Master of Public and International Law"
+        - admission: 511AA
+          note: "Admission into or selection of one of the following: 502CW Master of Laws GD-LAWS Graduate Diploma in Laws 178AA Graduate Diploma in Government Law 511AA Master of Public and International Law"
+    - admission: MC-JURISD
+      note: "Admission into or selection of one of the following: MC-JURISD Juris Doctor"
+corequisites: LAWS50032
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - politics
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: report
+    weight: 80
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90338
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

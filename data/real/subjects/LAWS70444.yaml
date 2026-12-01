@@ -1,0 +1,34 @@
+code: LAWS70444
+title: Contract Termination
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - manual: Admission into a relevant Melbourne Law Masters program
+    - manual: An undergraduate or JD degree in law.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - business
+topics:
+  - law
+  - business
+assessment:
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 80
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70444
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

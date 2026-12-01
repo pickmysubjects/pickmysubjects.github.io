@@ -1,0 +1,60 @@
+code: ECON90077
+title: Economics of Markets and Organisations
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites:
+  any:
+    - admission: MC-PROFMGT
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership"
+    - admission: MC-SCM150
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership"
+    - admission: GC-BUS
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership"
+    - admission: MC-IBL
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership"
+    - admission: MC-BUS
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership"
+    - admission: GC-IBL
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership"
+corequisites: none
+non_allowed:
+  - ECON90015
+skills:
+  - business
+topics:
+  - economics
+  - business
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 4
+      text: End of Week 4
+  - kind: assignment
+    weight: 15
+    group: true
+    timing:
+      kind: week
+      from: 7
+      text: End of Week 7
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90077
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

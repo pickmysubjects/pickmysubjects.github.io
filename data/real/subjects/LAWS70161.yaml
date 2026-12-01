@@ -1,0 +1,35 @@
+code: LAWS70161
+title: International Petroleum Transactions
+level: 7
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - manual: Admission into a relevant Melbourne Law Masters program
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - LAWS50029
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - environment
+  - business
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 90
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70161
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,35 @@
+code: LAWS90326
+title: Law and Development in Asia
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - economics
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 20
+    timing:
+      kind: end
+      text: Due on the last day of the teaching period.
+  - kind: exam
+    weight: 70
+breadth_for: []
+recommended:
+  - LAWS70173
+  - LAWS70093
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90326
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

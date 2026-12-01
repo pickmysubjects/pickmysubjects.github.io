@@ -1,0 +1,39 @@
+# Master of Employment and Labour Relations Law, 2027 Handbook. Facts re-expressed in our own words.
+# A Melbourne Law Masters course of 100 points; an old-style course code is flagged `graduate`
+# (graduateCourses.ts).
+# Our readings:
+# - Without a law degree from a common-law jurisdiction: LAWS70217 Fundamentals of the Common Law
+#   and LAWS70371 Principles of Employment Law, at least 37.5 more points of employment and labour
+#   relations subjects, the rest from those or the further subjects. With one: at least 50 points
+#   of employment and labour relations subjects, the rest from those or the further subjects
+#   (not LAWS70217). A plan can't tell which degree a student holds, so both are ways through one
+#   requirement (see entry_note). LAWS70371 is kept out of the first way's 37.5 points, since it is
+#   counted separately there.
+# - Subjects marked "Not available in 2027" stay listed.
+code: 510AA
+title: Master of Employment and Labour Relations Law
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: melrlaw
+handbook: https://handbook.unimelb.edu.au/2027/courses/510aa/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: course
+    kind: requirement
+    paths:
+      - - all: [LAWS70217, LAWS70371]
+        - choose: { points: 37.5, from: [LAWS70135, LAWS90086, LAWS90205, LAWS70200, LAWS70025, LAWS70391, LAWS90246, LAWS70197, LAWS90206, LAWS70053, LAWS90273, LAWS90280] }
+        - choose: { points: 37.5, from: [LAWS70135, LAWS90086, LAWS90205, LAWS70200, LAWS70025, LAWS70391, LAWS90246, LAWS70197, LAWS90206, LAWS70053, LAWS90273, LAWS90280, LAWS90248, LAWS90331, LAWS90062, LAWS70190, LAWS70264, LAWS70093, LAWS70067, LAWS90226, LAWS90048, LAWS90113, LAWS90295, LAWS70460, LAWS70036, LAWS90346] }
+      - - choose: { points: 50, from: [LAWS70135, LAWS90086, LAWS90205, LAWS70200, LAWS70025, LAWS70391, LAWS90246, LAWS70197, LAWS70371, LAWS90206, LAWS70053, LAWS90273, LAWS90280] }
+        - choose: { points: 50, from: [LAWS70135, LAWS90086, LAWS90205, LAWS70200, LAWS70025, LAWS70391, LAWS90246, LAWS70197, LAWS70371, LAWS90206, LAWS70053, LAWS90273, LAWS90280, LAWS90248, LAWS90331, LAWS90062, LAWS70190, LAWS70264, LAWS70093, LAWS70067, LAWS90226, LAWS90048, LAWS90113, LAWS90295, LAWS70460, LAWS70036, LAWS90346] }
+    description: "LAWS70217, LAWS70371 and 37.5 points of employment law subjects, or (with a common-law law degree) 50 points of them; the rest from those or the further subjects"

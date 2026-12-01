@@ -1,0 +1,52 @@
+code: MGMT90301
+title: Indigenous Markets and Marketing
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - MGMT90254
+    - MGMT90287
+    - MGMT90288
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - indigenous-studies
+  - marketing
+assessment:
+  - kind: quiz
+    weight: 10
+    hurdle: true
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 10
+    hurdle: true
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90301
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

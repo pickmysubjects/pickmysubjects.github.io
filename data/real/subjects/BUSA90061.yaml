@@ -1,0 +1,48 @@
+code: BUSA90061
+title: Data Analysis
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - any:
+        - BUSA90480
+        - BUSA90481
+    - manual: This subject is only available to students enrolled in the EMBA course at Melbourne Business School.
+    - all:
+        - BUSA90480
+        - BUSA90481
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+topics:
+  - statistics
+  - business
+assessment:
+  - kind: quiz
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90061
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

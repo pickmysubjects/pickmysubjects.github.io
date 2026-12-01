@@ -1,0 +1,46 @@
+code: MGMT90300
+title: Indigenous Commercialisation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - MGMT90254
+    - MGMT90287
+    - MGMT90288
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - presentation
+  - writing
+topics:
+  - indigenous-studies
+  - entrepreneurship
+assessment:
+  - kind: project
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 50
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90300
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

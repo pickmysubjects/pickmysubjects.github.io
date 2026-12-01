@@ -1,0 +1,47 @@
+code: LAWS90367
+title: The Use of Force by States
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - manual: All students must have completed an introductory course in international law OR have an educational or professional background in public international law.
+    - any:
+        - LAWS90295
+        - LAWS70173
+        - LAWS50041
+corequisites: none
+non_allowed:
+  - LAWS70078
+skills:
+  - writing
+topics:
+  - law
+  - politics
+  - security
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: report
+    weight: 30
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 50
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90367
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

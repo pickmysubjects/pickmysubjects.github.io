@@ -1,0 +1,35 @@
+code: LAWS70042
+title: Company Takeovers
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - LAWS70107
+    - manual: Previous study of Corporations Law (in a Common Law jurisdiction)
+corequisites: none
+non_allowed:
+  - LAWS50108
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - finance
+  - business
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 90
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70042
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

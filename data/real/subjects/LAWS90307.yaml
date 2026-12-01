@@ -1,0 +1,31 @@
+code: LAWS90307
+title: The Politics and Process of Legal Reform
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - politics
+  - economics
+assessment:
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 80
+breadth_for: []
+recommended:
+  - LAWS70173
+  - LAWS70093
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90307
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

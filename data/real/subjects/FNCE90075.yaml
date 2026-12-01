@@ -1,0 +1,69 @@
+code: FNCE90075
+title: Managerial Finance
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-PROFMGT
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business"
+    - admission: MC-SCM150
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business"
+    - admission: GC-IBL
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business"
+    - admission: GC-BUS
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business"
+    - admission: MC-IBL
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business"
+    - admission: MC-BUS
+      note: "Admission into one of the following: Admission into or selection of one of the following: MC-PROFMGT Master of Professional Management Admission into or selection of one of the following: MC-SCM150 Master of Supply Chain Management Admission into or selection of one of the following: GC-IBL Graduate Certificate in Indigenous Business Leadership Admission into or selection of one of the following: GC-BUS Graduate Certificate in Business Admission into or selection of one of the following: MC-IBL Master of Indigenous Business Leadership Admission into or selection of one of the following: MC-BUS Master of Business"
+corequisites: none
+non_allowed:
+  - FNCE90060
+skills:
+  - maths
+  - business
+topics:
+  - finance
+assessment:
+  - kind: quiz
+    weight: 30
+    timing:
+      kind: week
+      from: 1
+      to: 8
+      text: From Week 1 to Week 8
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      to: 4
+      text: From Week 2 to Week 4
+  - kind: assignment
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 4
+      to: 7
+      text: From Week 4 to Week 7
+  - kind: project
+    weight: 10
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: presentation
+    weight: 40
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fnce90075
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

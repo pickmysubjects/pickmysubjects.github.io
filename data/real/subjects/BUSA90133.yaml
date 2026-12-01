@@ -1,0 +1,41 @@
+code: BUSA90133
+title: Industry Studies in Asia
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - fieldwork
+  - writing
+topics:
+  - business
+assessment:
+  - kind: report
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: report
+    weight: 60
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90133
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

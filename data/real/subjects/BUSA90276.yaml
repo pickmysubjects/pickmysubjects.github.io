@@ -1,0 +1,66 @@
+code: BUSA90276
+title: Negotiations
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  points:
+    min: 100
+    from:
+      - BUSA90552
+      - BUSA90556
+      - BUSA90557
+      - BUSA90480
+      - BUSA90558
+      - BUSA90481
+      - BUSA90059
+      - BUSA90003
+      - BUSA90246
+      - BUSA90195
+      - BUSA90229
+      - BUSA90095
+      - BUSA90225
+      - BUSA90224
+      - BUSA90060
+      - BUSA90001
+      - BUSA90243
+      - BUSA90193
+      - BUSA90227
+      - BUSA90093
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - management
+  - psychology
+assessment:
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 35
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90276
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook asks for 'Completion of 10 subjects from the list'; a subject count can't be expressed, so recorded as the fewest points 10 listed subjects can add up to (never stricter than the Handbook)."

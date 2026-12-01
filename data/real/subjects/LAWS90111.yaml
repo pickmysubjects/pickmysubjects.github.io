@@ -1,0 +1,36 @@
+code: LAWS90111
+title: Chinese Competition Law and Policy
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - manual: Admission into a relevant Melbourne Law Masters program (See courses listed under Further Information > Related Handbook entries)
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - LAWS50063
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - economics
+  - business
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+  - kind: assignment
+    weight: 70
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90111
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

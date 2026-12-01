@@ -1,0 +1,42 @@
+code: MKTG90047
+title: Thought Leadership in Digital Marketing
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - admission: MC-DMKTG
+      note: Admission into the MC-DMKTG Master of Digital Marketing
+    - points:
+        min: 50
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - marketing
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: project
+    weight: 45
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mktg90047
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

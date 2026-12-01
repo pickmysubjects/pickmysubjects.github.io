@@ -1,0 +1,62 @@
+code: BUSA90531
+title: Analytics for Strategic Management
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - points:
+        min: 100
+        from:
+          - BUSA90480
+          - BUSA90481
+          - BUSA90243
+          - BUSA90060
+          - BUSA90093
+          - BUSA90193
+          - BUSA90224
+          - BUSA90026
+          - BUSA90001
+          - BUSA90482
+          - BUSA90483
+    - points:
+        min: 12.5
+        from:
+          - BUSA90227
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - data-science
+  - management
+assessment:
+  - kind: participation
+    weight: 10
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 35
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: exam
+    weight: 30
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90531
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

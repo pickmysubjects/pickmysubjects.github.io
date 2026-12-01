@@ -1,0 +1,35 @@
+code: MGMT90322
+title: Indigenous Industry Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - MGMT90300
+    - MGMT90301
+    - MGMT90302
+    - MGMT90303
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+  - presentation
+topics:
+  - indigenous-studies
+  - business
+assessment:
+  - kind: participation
+    weight: 0
+  - kind: presentation
+    weight: 25
+  - kind: report
+    weight: 75
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90322
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page lists MGMT90027 International Human Resource Management with the MC-IBL compulsory subjects; every sibling option subject (MGMT90304, MGMT90305, MGMT90306) and the course page name MGMT90302 Indigenising Human Resource Management there, so read as MGMT90302."

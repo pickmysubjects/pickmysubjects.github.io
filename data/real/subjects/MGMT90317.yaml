@@ -1,0 +1,53 @@
+code: MGMT90317
+title: HRM Industry Project (Part 1)
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  admission: MC-HRMMO
+  note: Admission into the MC-HRMMO Master of Human Resource Management Students must have successfully completed 100 credit points of subjects in the MC-HRMMO Master of Human Resource Management to gain entry into this subject.
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+  - presentation
+topics:
+  - human-resources
+  - management
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: project
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90317
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

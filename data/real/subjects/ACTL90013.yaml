@@ -1,0 +1,38 @@
+code: ACTL90013
+title: Actuarial Studies Projects - Part 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - admission: MC-ACTSCRA
+          note: Admission into MC-ACTSCRA Master of Actuarial Science and Risk Analytics (200-point entry)
+        - points:
+            min: 100
+    - admission: MC-ACTSCRA
+      note: Admission into the MC-ACTSCRA Master of Actuarial Science and Risk Analytics (150-point entry)
+corequisites: none
+non_allowed:
+  - ACTL40005
+skills:
+  - writing
+  - maths
+topics:
+  - actuarial
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90013
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+assessment:
+  - kind: report
+    weight: 100
+    timing:
+      kind: week
+      from: 8
+      to: 10
+      text: From Week 8 to Week 10

@@ -1,0 +1,37 @@
+code: LAWS90023
+title: International Law and Geopolitics
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - LAWS90295
+    - LAWS70173
+    - LAWS50041
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - politics
+  - history
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 60
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90023
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,31 @@
+code: ACTL90024
+title: Actuarial Studies Projects - Part 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: ACTL90013
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - maths
+topics:
+  - actuarial
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90024
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+assessment:
+  - kind: report
+    weight: 46.67
+    timing:
+      kind: week
+      from: 4
+      to: 6
+      text: From Week 4 to Week 6
+  - kind: report
+    weight: 53.33

@@ -1,0 +1,37 @@
+code: FNCE90007
+title: Studies in Empirical Finance
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  admission: MC-COMFIN
+  note: Admission into the MC-COMFIN Master of Commerce (Finance)
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - statistics
+topics:
+  - finance
+  - statistics
+assessment:
+  - kind: test
+    weight: 40
+    timing:
+      kind: week
+      from: 6
+      to: 8
+      text: From Week 6 to Week 8
+  - kind: exam
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fnce90007
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

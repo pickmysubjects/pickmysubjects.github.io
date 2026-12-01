@@ -1,0 +1,54 @@
+code: ACTL90006
+title: Life Insurance Models I
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - MAST20004
+        - MAST20005
+    - ACTL90025
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - statistics
+topics:
+  - actuarial
+  - probability
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: test
+    weight: 10
+    timing:
+      kind: week
+      from: 7
+      to: 8
+      text: From Week 7 to Week 8
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: exam
+    weight: 70
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90006
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page reads 'All of MAST20004, MAST20005, ACTL90025 OR Equivalent', but ACTL90025 replaces MAST20004/MAST20005 (they are its non-allowed subjects), so all three can't be taken; read as both MAST subjects or ACTL90025, as ACTL90020's page sets it out."

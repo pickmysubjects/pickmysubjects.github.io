@@ -1,0 +1,69 @@
+code: ACTL90025
+title: Probability and Statistics for Actuaries
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: MC-ACTSCRA
+  note: Admission into the MC-ACTSCRA Master of Actuarial Science and Risk Analytics
+corequisites: none
+non_allowed:
+  - MAST20004
+  - MAST20005
+skills:
+  - maths
+  - statistics
+  - programming
+topics:
+  - probability
+  - statistics
+  - actuarial
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      to: 6
+      text: From Week 5 to Week 6
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 11
+      to: 12
+      text: From Week 11 to Week 12
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 3
+      to: 11
+      text: From Week 3 to Week 11
+  - kind: test
+    weight: 10
+    timing:
+      kind: week
+      from: 7
+      to: 8
+      text: From Week 7 to Week 8
+  - kind: test
+    weight: 10
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90025
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

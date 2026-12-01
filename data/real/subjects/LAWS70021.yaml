@@ -1,0 +1,39 @@
+code: LAWS70021
+title: Patent Law
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - LAWS90125
+    - manual: Successful completion of another degree-level subject in a Common Law jurisdiction containing substantive instruction on patent law
+    - manual: Have at least one year work experience in the area of patent law in a Common Law jurisdiction;
+    - manual: Be currently working in the field of patent law in an attorney firm or law firm in a Common Law jurisdiction
+corequisites: none
+non_allowed:
+  - LAWS90075
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - engineering
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 10
+  - kind: assignment
+    weight: 40
+  - kind: presentation
+    weight: 40
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70021
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

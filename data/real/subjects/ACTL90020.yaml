@@ -1,0 +1,44 @@
+code: ACTL90020
+title: General Insurance Modelling
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - MAST20004
+        - MAST20005
+    - ACTL90025
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - statistics
+topics:
+  - actuarial
+  - probability
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: test
+    weight: 15
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 60
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90020
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

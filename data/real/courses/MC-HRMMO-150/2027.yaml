@@ -1,0 +1,38 @@
+# Master of Human Resource Management (online), 150-point entry program, 2027 Handbook. Facts
+# re-expressed in our own words. Two entry programs (150/100 points); each kept as its own course.
+# 125 points of compulsory subjects (six in Year 1, four in Year 2) and a 25-point capstone.
+# Subjects run in online terms. MGMT90315, MGMT90316 and all four capstone subjects are marked
+# "Not available in 2027"; kept, as the Handbook lists them.
+code: MC-HRMMO-150
+title: Master of Human Resource Management (150-point program)
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mchrmmo150
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-hrmmo-entry-1
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [MGMT90307, MGMT90308, MGMT90309, MGMT90310, MGMT90311, MGMT90312]
+    year: 1
+    description: The six Year 1 compulsory subjects
+  - id: year2
+    kind: compulsory
+    subjects: [MGMT90313, MGMT90314, MGMT90315, MGMT90316]
+    year: 2
+    description: The four Year 2 compulsory subjects
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [MGMT90317, MGMT90318]
+      - - all: [MGMT90319, MGMT90320]
+    description: "Capstone (25 points): the industry project or the research project, each in two parts"

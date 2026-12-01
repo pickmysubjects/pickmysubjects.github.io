@@ -1,0 +1,52 @@
+code: ACTL90001
+title: Mathematics of Finance I
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-ACTSC
+      note: "Admission into one of: MC-ACTSC Master of Actuarial Science MC-ACTSCEX Master of Actuarial Science (Extended) MC-ACTSCEN Master of Actuarial Science (Enhanced) GD-ACTSC Graduate Diploma in Actuarial Science"
+    - admission: MC-ACTSCEX
+      note: "Admission into one of: MC-ACTSC Master of Actuarial Science MC-ACTSCEX Master of Actuarial Science (Extended) MC-ACTSCEN Master of Actuarial Science (Enhanced) GD-ACTSC Graduate Diploma in Actuarial Science"
+    - admission: MC-ACTSCEN
+      note: "Admission into one of: MC-ACTSC Master of Actuarial Science MC-ACTSCEX Master of Actuarial Science (Extended) MC-ACTSCEN Master of Actuarial Science (Enhanced) GD-ACTSC Graduate Diploma in Actuarial Science"
+    - admission: GD-ACTSC
+      note: "Admission into one of: MC-ACTSC Master of Actuarial Science MC-ACTSCEX Master of Actuarial Science (Extended) MC-ACTSCEN Master of Actuarial Science (Enhanced) GD-ACTSC Graduate Diploma in Actuarial Science"
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+topics:
+  - actuarial
+  - finance
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: test
+    weight: 10
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 70
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90001
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

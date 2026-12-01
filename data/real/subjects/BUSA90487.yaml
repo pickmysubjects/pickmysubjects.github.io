@@ -1,0 +1,22 @@
+code: BUSA90487
+title: General Management 3
+level: 9
+points: 37.5
+offerings:
+  "2027":
+    - summer
+prerequisites: BUSA90480
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - accounting
+  - finance
+  - economics
+weekly_contact_hours: 10.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90487
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

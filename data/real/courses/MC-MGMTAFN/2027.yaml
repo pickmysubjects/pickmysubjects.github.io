@@ -1,0 +1,53 @@
+# Master of Management (Accounting and Finance), 2027 Handbook. Facts re-expressed in our own
+# words. 200 points, sixteen subjects: three core finance and seven core accounting subjects, a
+# capstone in the final semester, three finance electives and two general electives. Only for
+# applicants with an accounting degree (or minors in both accounting and finance).
+# Our readings:
+# - General electives: two from the accounting, economics, finance, management or marketing lists
+#   (a fourth finance elective goes here too). ACCT90015 and ACCT90016 are needed for CA ANZ/CPA
+#   entry; advice, not a rule.
+# - Subjects marked "Not available in 2027" stay listed.
+code: MC-MGMTAFN
+title: Master of Management (Accounting and Finance)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcmgmtafn
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-mgmtafn/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: finance-core
+    kind: compulsory
+    subjects: [FNCE90056, FNCE90018, FNCE90011]
+    description: The three core finance subjects
+  - id: accounting-core
+    kind: compulsory
+    subjects: [ACCT90002, ACCT90012, ACCT90009, ACCT90010, ACCT90013, ACCT90014, ACCT90030]
+    description: The seven core accounting subjects
+  - id: capstone
+    kind: requirement
+    paths:
+      # Handbook: "one of the following capstone subjects in their final semester of the program"
+      - - all: [ACCT90033]
+          last: true
+      - - all: [FNCE90062]
+          last: true
+    description: "Capstone: ACCT90033 or FNCE90062, in the final semester"
+  - id: finance-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [FNCE90016, FNCE90045, FNCE90046, FNCE90048, FNCE90049, FNCE90051, FNCE90057, FNCE90086, FNCE90087] }
+    description: Three finance electives
+  - id: general-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [ACCT90015, BISY90009, ACCT90031, ACCT90016, ACCT90026, MULT90014, ACCT90005, ACCT90006, ACCT90007, ACCT90008, BUSA90520, ECON90025, ECON90016, ECON90032, ECON90047, ECON90045, FNCE90057, FNCE90045, FNCE90051, FNCE90016, FNCE90048, FNCE90049, FNCE90046, FNCE90086, FNCE90087, IBUS90002, MGMT90141, MGMT90037, MGMT90148, MGMT90201, MGMT90038, MGMT90017, MGMT90027, IBUS90003, MGMT90013, MGMT90140, MGMT90018, MGMT90012, MGMT90030, MGMT90015, MGMT90011, MGMT90032, MGMT90176, MGMT90025, MGMT90016, MGMT90031, MGMT90165, MGMT90026, MGMT90208, MGMT90014, MGMT90146, IBUS90008, BUSA90529, MGMT90261, BUSA90485, BUSA90525, BUSA90473, MKTG90009, MKTG90006, MKTG90008, MKTG90017, MKTG90004, MKTG90033, MKTG90002, MKTG90003, MKTG90001, MKTG90007, MKTG90040, MKTG90049, MKTG90048, MKTG90037, MKTG90026] }
+    description: Two general electives

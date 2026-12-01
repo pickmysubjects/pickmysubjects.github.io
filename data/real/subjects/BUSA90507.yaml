@@ -1,0 +1,88 @@
+code: BUSA90507
+title: Creating Value in Organisations 1
+level: 9
+points: 25
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - admission: MC-BAEV
+      note: Admission into the MC-BAEV Master of Business Administration
+    - BUSA90506
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - supply-chain
+  - marketing
+  - accounting
+assessment:
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: quiz
+    weight: 5
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: exam
+    weight: 15
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 10
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: exam
+    weight: 15
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 15
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 10
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 10
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90507
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

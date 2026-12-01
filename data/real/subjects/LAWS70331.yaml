@@ -1,0 +1,43 @@
+code: LAWS70331
+title: Taxation of Mergers and Acquisitions
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - manual: Admission into a Melbourne Law Masters program
+        - any:
+            - LAWS70008
+            - LAWS70024
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - LAWS50046
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - finance
+  - business
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 20
+  - kind: exam
+    weight: 70
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70331
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

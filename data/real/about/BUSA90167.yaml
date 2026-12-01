@@ -1,0 +1,22 @@
+code: BUSA90167
+year: 2027
+learn:
+  en: "Building and judging investment portfolios: asset pricing, options, futures and hedging."
+  zh: "构建和评估投资组合：资产定价、期权、期货与对冲。"
+  zh-TW: "建構與評估投資組合：資產定價、選擇權、期貨與避險。"
+  ja: "ポートフォリオの構築と評価：資産価格、オプション、先物、ヘッジ。"
+  ko: "투자 포트폴리오 구성·평가: 자산 가격, 옵션, 선물, 헤지."
+  vi: "Xây dựng và đánh giá danh mục đầu tư: định giá tài sản, quyền chọn, tương lai và phòng ngừa."
+  ms: "Membina dan menilai portfolio pelaburan: harga aset, opsyen, niaga hadapan dan lindung nilai."
+  id: "Menyusun dan menilai portofolio investasi: harga aset, opsi, kontrak berjangka, dan lindung nilai."
+  hi: "निवेश पोर्टफ़ोलियो बनाना और परखना: एसेट प्राइसिंग, ऑप्शन, फ़्यूचर्स और हेजिंग।"
+outcomes:
+  - en: "Price options and futures and use them to hedge"
+    zh: "为期权和期货定价并用于对冲"
+    zh-TW: "為選擇權與期貨定價並用於避險"
+    ja: "オプションと先物を評価しヘッジに使う"
+    ko: "옵션·선물 가격을 매기고 헤지에 쓰기"
+    vi: "Định giá quyền chọn, hợp đồng tương lai và dùng để phòng ngừa"
+    ms: "Menentukan harga opsyen dan niaga hadapan untuk lindung nilai"
+    id: "Menentukan harga opsi dan berjangka untuk lindung nilai"
+    hi: "ऑप्शन व फ़्यूचर्स का मूल्य निकालना और हेजिंग करना"

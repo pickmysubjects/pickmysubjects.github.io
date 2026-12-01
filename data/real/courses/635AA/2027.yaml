@@ -1,0 +1,40 @@
+# Master of Law and Development, 2027 Handbook. Facts re-expressed in our own words.
+# A Melbourne Law Masters course of 100 points; an old-style course code is flagged `graduate`
+# (graduateCourses.ts).
+# Our readings:
+# - LAWS70093 International Law and Development is compulsory. Students without a law degree must
+#   take LAWS70173 International Law; a plan can't tell which degree a student holds, so both are
+#   ways through one requirement (see entry_note). LAWS70173 is kept out of the list choice so the
+#   ways stay apart.
+# - The rest from all the listed subjects. The page says nothing about Fundamentals of the Common
+#   Law, so it is not asked for.
+# - Subjects marked "Not available in 2027" stay listed.
+code: 635AA
+title: Master of Law and Development
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mlawdev
+handbook: https://handbook.unimelb.edu.au/2027/courses/635aa/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [LAWS70093]
+    description: "LAWS70093 International Law and Development"
+  - id: course
+    kind: requirement
+    paths:
+      - - all: [LAWS70173]
+        - choose: { points: 75, from: [LAWS70230, LAWS90142, LAWS90302, LAWS90347, LAWS90355, LAWS90169, LAWS70420, LAWS70110, LAWS90143, LAWS90144, LAWS90021, LAWS90250, LAWS90051, LAWS70423, LAWS70161, LAWS70293, LAWS90088, LAWS70100, LAWS70219, LAWS90114, LAWS70349, LAWS70269, LAWS90255, LAWS90149, LAWS90360, LAWS90057, LAWS70151, LAWS90092, LAWS70451, LAWS70421, LAWS70382, LAWS90124, LAWS70422, LAWS70452, LAWS70091, LAWS90122, LAWS90175, LAWS70264, LAWS70120, LAWS70365, LAWS70366, LAWS90058, LAWS90283, LAWS90368, LAWS70169, LAWS70013, LAWS70392, LAWS70121, LAWS70308, LAWS70304, LAWS70028, LAWS90052, LAWS70322, LAWS90181, LAWS90361, LAWS90127, LAWS70033, LAWS70303, LAWS70234, LAWS70455, LAWS70078, LAWS70313, LAWS90063, LAWS90249, LAWS90315, LAWS90316, LAWS90295, LAWS90349, LAWS90367, LAWS90042, LAWS90179, LAWS90155, LAWS90253, LAWS90272, LAWS90326, LAWS90307, LAWS90369, LAWS70009, LAWS70353, LAWS90365, LAWS90111, LAWS90112, LAWS70389, LAWS70242, LAWS70067, LAWS90343, LAWS90341] }
+      - - choose: { points: 87.5, from: [LAWS70230, LAWS90142, LAWS90302, LAWS90347, LAWS90355, LAWS90169, LAWS70420, LAWS70110, LAWS90143, LAWS90144, LAWS90021, LAWS90250, LAWS90051, LAWS70423, LAWS70161, LAWS70293, LAWS90088, LAWS70100, LAWS70219, LAWS90114, LAWS70349, LAWS70269, LAWS90255, LAWS90149, LAWS90360, LAWS90057, LAWS70151, LAWS90092, LAWS70451, LAWS70421, LAWS70382, LAWS90124, LAWS70422, LAWS70452, LAWS70091, LAWS90122, LAWS90175, LAWS70264, LAWS70120, LAWS70365, LAWS70366, LAWS90058, LAWS90283, LAWS90368, LAWS70169, LAWS70013, LAWS70392, LAWS70121, LAWS70308, LAWS70304, LAWS70028, LAWS90052, LAWS70322, LAWS90181, LAWS90361, LAWS90127, LAWS70033, LAWS70303, LAWS70234, LAWS70455, LAWS70078, LAWS70313, LAWS90063, LAWS90249, LAWS90315, LAWS90316, LAWS90295, LAWS90349, LAWS90367, LAWS90042, LAWS90179, LAWS90155, LAWS90253, LAWS90272, LAWS90326, LAWS90307, LAWS90369, LAWS70009, LAWS70353, LAWS90365, LAWS90111, LAWS90112, LAWS70389, LAWS70242, LAWS70067, LAWS90343, LAWS90341] }
+    description: "LAWS70173 and 75 points from the course lists, or (with a law degree) 87.5 points from them"

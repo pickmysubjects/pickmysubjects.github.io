@@ -1,0 +1,40 @@
+code: LAWS70314
+title: Principles of Construction Law
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites:
+  manual: Admission into a related program (See course listed under Further Information > Related Handbook entries)
+corequisites: none
+non_allowed:
+  - LAWS50084
+  - LAWS70176
+  - LAWS70469
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - construction
+assessment:
+  - kind: participation
+    weight: 25
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 25
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 50
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70314
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

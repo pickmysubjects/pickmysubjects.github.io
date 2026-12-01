@@ -1,0 +1,29 @@
+code: LAWS90309
+title: Comparative EU and US Antitrust Law
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - economics
+  - business
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 90
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90309
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,63 @@
+code: MGMT90244
+title: Leading Data and AI Transformation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - any:
+        - admission: 212PN
+          note: "Admission into or selection of one of the following: 212PN Master of Business Administration MC-BA Master of Business Administration MC-BA218 Master of Business Administration MC-BAEV Master of Business Administration MC-BAMKTG Master of Business Administration/Master of Marketing MC-BAPROF Master of Business Administration (Professional) MC-BAOL Master of Business Administration MC-BAPT Master of Business Administration MC-BAPTME Master of Business Administration 794NF Juris Doctor/Master of Business Administration MC-BUSAIS Master of Business Administration/Master of Information Systems"
+        - admission: MC-BA
+          note: "Admission into or selection of one of the following: 212PN Master of Business Administration MC-BA Master of Business Administration MC-BA218 Master of Business Administration MC-BAEV Master of Business Administration MC-BAMKTG Master of Business Administration/Master of Marketing MC-BAPROF Master of Business Administration (Professional) MC-BAOL Master of Business Administration MC-BAPT Master of Business Administration MC-BAPTME Master of Business Administration 794NF Juris Doctor/Master of Business Administration MC-BUSAIS Master of Business Administration/Master of Information Systems"
+        - admission: MC-BA218
+          note: "Admission into or selection of one of the following: 212PN Master of Business Administration MC-BA Master of Business Administration MC-BA218 Master of Business Administration MC-BAEV Master of Business Administration MC-BAMKTG Master of Business Administration/Master of Marketing MC-BAPROF Master of Business Administration (Professional) MC-BAOL Master of Business Administration MC-BAPT Master of Business Administration MC-BAPTME Master of Business Administration 794NF Juris Doctor/Master of Business Administration MC-BUSAIS Master of Business Administration/Master of Information Systems"
+        - admission: MC-BAEV
+          note: "Admission into or selection of one of the following: 212PN Master of Business Administration MC-BA Master of Business Administration MC-BA218 Master of Business Administration MC-BAEV Master of Business Administration MC-BAMKTG Master of Business Administration/Master of Marketing MC-BAPROF Master of Business Administration (Professional) MC-BAOL Master of Business Administration MC-BAPT Master of Business Administration MC-BAPTME Master of Business Administration 794NF Juris Doctor/Master of Business Administration MC-BUSAIS Master of Business Administration/Master of Information Systems"
+        - admission: MC-BAMKTG
+          note: "Admission into or selection of one of the following: 212PN Master of Business Administration MC-BA Master of Business Administration MC-BA218 Master of Business Administration MC-BAEV Master of Business Administration MC-BAMKTG Master of Business Administration/Master of Marketing MC-BAPROF Master of Business Administration (Professional) MC-BAOL Master of Business Administration MC-BAPT Master of Business Administration MC-BAPTME Master of Business Administration 794NF Juris Doctor/Master of Business Administration MC-BUSAIS Master of Business Administration/Master of Information Systems"
+        - admission: MC-BAPROF
+          note: "Admission into or selection of one of the following: 212PN Master of Business Administration MC-BA Master of Business Administration MC-BA218 Master of Business Administration MC-BAEV Master of Business Administration MC-BAMKTG Master of Business Administration/Master of Marketing MC-BAPROF Master of Business Administration (Professional) MC-BAOL Master of Business Administration MC-BAPT Master of Business Administration MC-BAPTME Master of Business Administration 794NF Juris Doctor/Master of Business Administration MC-BUSAIS Master of Business Administration/Master of Information Systems"
+        - admission: MC-BAOL
+          note: "Admission into or selection of one of the following: 212PN Master of Business Administration MC-BA Master of Business Administration MC-BA218 Master of Business Administration MC-BAEV Master of Business Administration MC-BAMKTG Master of Business Administration/Master of Marketing MC-BAPROF Master of Business Administration (Professional) MC-BAOL Master of Business Administration MC-BAPT Master of Business Administration MC-BAPTME Master of Business Administration 794NF Juris Doctor/Master of Business Administration MC-BUSAIS Master of Business Administration/Master of Information Systems"
+        - admission: MC-BAPT
+          note: "Admission into or selection of one of the following: 212PN Master of Business Administration MC-BA Master of Business Administration MC-BA218 Master of Business Administration MC-BAEV Master of Business Administration MC-BAMKTG Master of Business Administration/Master of Marketing MC-BAPROF Master of Business Administration (Professional) MC-BAOL Master of Business Administration MC-BAPT Master of Business Administration MC-BAPTME Master of Business Administration 794NF Juris Doctor/Master of Business Administration MC-BUSAIS Master of Business Administration/Master of Information Systems"
+        - admission: MC-BAPTME
+          note: "Admission into or selection of one of the following: 212PN Master of Business Administration MC-BA Master of Business Administration MC-BA218 Master of Business Administration MC-BAEV Master of Business Administration MC-BAMKTG Master of Business Administration/Master of Marketing MC-BAPROF Master of Business Administration (Professional) MC-BAOL Master of Business Administration MC-BAPT Master of Business Administration MC-BAPTME Master of Business Administration 794NF Juris Doctor/Master of Business Administration MC-BUSAIS Master of Business Administration/Master of Information Systems"
+        - admission: MC-BUSAIS
+          note: "Admission into or selection of one of the following: 212PN Master of Business Administration MC-BA Master of Business Administration MC-BA218 Master of Business Administration MC-BAEV Master of Business Administration MC-BAMKTG Master of Business Administration/Master of Marketing MC-BAPROF Master of Business Administration (Professional) MC-BAOL Master of Business Administration MC-BAPT Master of Business Administration MC-BAPTME Master of Business Administration 794NF Juris Doctor/Master of Business Administration MC-BUSAIS Master of Business Administration/Master of Information Systems"
+    - manual: Completion of 112.5 credit points of core subjects
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - management
+  - data-science
+  - ai
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 30
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90244
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

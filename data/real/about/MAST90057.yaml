@@ -1,0 +1,22 @@
+code: MAST90057
+year: 2027
+learn:
+  en: "Probability theory behind the statistical models used in bioinformatics and biostatistics."
+  zh: "生物信息学和生物统计所用统计模型背后的概率论。"
+  zh-TW: "生物資訊學與生物統計所用統計模型背後的機率論。"
+  ja: "バイオインフォマティクスと生物統計のモデルを支える確率論。"
+  ko: "생물정보학과 생물통계 모형의 바탕이 되는 확률론."
+  vi: "Lý thuyết xác suất làm nền cho các mô hình thống kê trong tin sinh học và thống kê sinh học."
+  ms: "Teori kebarangkalian di sebalik model statistik dalam bioinformatik dan biostatistik."
+  id: "Teori probabilitas di balik model statistik dalam bioinformatika dan biostatistika."
+  hi: "बायोइन्फॉर्मेटिक्स और बायोस्टैटिस्टिक्स के मॉडलों के पीछे का प्रायिकता सिद्धांत।"
+outcomes:
+  - en: "Work with random variables and their distributions"
+    zh: "运用随机变量及其分布"
+    zh-TW: "運用隨機變數及其分布"
+    ja: "確率変数と分布を扱う"
+    ko: "확률변수와 분포 다루기"
+    vi: "Làm việc với biến ngẫu nhiên và phân phối"
+    ms: "Menggunakan pemboleh ubah rawak dan taburannya"
+    id: "Bekerja dengan variabel acak dan distribusinya"
+    hi: "यादृच्छिक चर और उनके वितरण पर काम करना"

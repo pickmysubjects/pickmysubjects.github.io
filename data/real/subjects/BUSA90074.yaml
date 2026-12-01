@@ -1,0 +1,55 @@
+code: BUSA90074
+title: Global Business Economics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - all:
+        - BUSA90480
+        - BUSA90481
+        - BUSA90060
+    - BUSA90193
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - economics
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: project
+    weight: 25
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90074
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

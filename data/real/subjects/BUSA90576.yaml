@@ -1,0 +1,77 @@
+code: BUSA90576
+title: Applied Business Modelling
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  points:
+    min: 100
+    from:
+      - BUSA90059
+      - BUSA90559
+      - BUSA90060
+      - BUSA90553
+      - BUSA90552
+      - BUSA90480
+      - BUSA90481
+      - BUSA90001
+      - BUSA90224
+      - BUSA90243
+      - BUSA90093
+      - BUSA90193
+      - BUSA90227
+      - BUSA90556
+      - BUSA90557
+      - BUSA90558
+      - BUSA90225
+      - BUSA90246
+      - BUSA90095
+      - BUSA90195
+      - BUSA90003
+      - BUSA90229
+corequisites: none
+non_allowed:
+  - BUSA90567
+skills:
+  - maths
+  - business
+topics:
+  - modelling
+  - optimisation
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 40
+    hurdle: true
+    timing:
+      kind: week
+      from: 1
+      to: 5
+      text: From Week 1 to Week 5
+  - kind: assignment
+    weight: 15
+    group: true
+    timing:
+      kind: week
+      from: 3
+      to: 4
+      text: From Week 3 to Week 4
+  - kind: assignment
+    weight: 35
+    group: true
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90576
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook asks for 'Completion of 10 subjects from the list'; a subject count can't be expressed, so recorded as the fewest points 10 listed subjects can add up to (never stricter than the Handbook)."

@@ -1,0 +1,28 @@
+code: LAWS70433
+title: "Regional Integration: The Case of the EU"
+level: 7
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - politics
+  - economics
+assessment:
+  - kind: test
+    weight: 40
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 60
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70433
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,25 @@
+code: LAWS70024
+title: Corporate Tax A
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  manual: Admission into a relevant Melbourne Law Masters program
+corequisites: none
+non_allowed:
+  - LAWS90005
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - accounting
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70024
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

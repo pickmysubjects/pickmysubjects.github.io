@@ -1,0 +1,46 @@
+code: ACCT90039
+title: Behavioural Research in Accounting
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  admission: MC-COMACT
+  note: Admission into the MC-COMACT Master of Commerce (Accounting)
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - writing
+topics:
+  - accounting
+  - psychology
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 35
+    timing:
+      kind: end
+      text: End of semester
+  - kind: exam
+    weight: 35
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/acct90039
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

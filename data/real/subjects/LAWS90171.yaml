@@ -1,0 +1,30 @@
+code: LAWS90171
+title: Competition in Digital Markets
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: Admission into a relevant Melbourne Law Masters program
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - economics
+  - business
+assessment:
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 80
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90171
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

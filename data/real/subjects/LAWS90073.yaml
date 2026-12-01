@@ -1,0 +1,55 @@
+code: LAWS90073
+title: Research in Competition & Consumer Law
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - any:
+        - admission: MC-GCCLAW
+          note: "Admission into or selection of one of the following: MC-GCCLAW Master of Global Competition and Consumer Law 502CW Master of Laws 504AA Master of Commercial Law"
+        - admission: 502CW
+          note: "Admission into or selection of one of the following: MC-GCCLAW Master of Global Competition and Consumer Law 502CW Master of Laws 504AA Master of Commercial Law"
+        - admission: 504AA
+          note: "Admission into or selection of one of the following: MC-GCCLAW Master of Global Competition and Consumer Law 502CW Master of Laws 504AA Master of Commercial Law"
+    - points:
+        min: 37.5
+        from:
+          - LAWS70380
+          - LAWS90095
+          - LAWS90165
+          - LAWS70046
+          - LAWS70385
+          - LAWS70082
+          - LAWS90064
+          - LAWS90069
+          - LAWS90070
+          - LAWS90072
+          - LAWS90066
+          - LAWS90065
+          - LAWS90287
+          - LAWS90111
+          - LAWS90171
+          - LAWS90279
+          - LAWS90289
+          - LAWS90309
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - economics
+assessment:
+  - kind: presentation
+    weight: 20
+  - kind: assignment
+    weight: 80
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90073
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

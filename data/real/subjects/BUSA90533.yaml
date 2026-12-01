@@ -1,0 +1,48 @@
+code: BUSA90533
+title: MBA Capstone
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  manual: Completion of 212.5 credit points in the Master of Business Administration course. This subject must be completed as the very last subject in the course
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - management
+  - business
+assessment:
+  - kind: assignment
+    weight: 25
+    hurdle: true
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 25
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90533
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

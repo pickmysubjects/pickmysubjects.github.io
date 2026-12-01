@@ -1,0 +1,39 @@
+code: ACTL90002
+title: Mathematics of Finance II
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: ACTL90001
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+topics:
+  - actuarial
+  - finance
+assessment:
+  - kind: test
+    weight: 15
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: exam
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90002
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

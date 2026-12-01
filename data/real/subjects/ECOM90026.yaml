@@ -1,0 +1,34 @@
+code: ECOM90026
+title: Econometrics Research Report Part 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - manual: Completion of 100 points in either the Master of Applied Econometrics or the Master of Applied Econometrics (Enhanced).
+    - manual: A minimum weighted average mark of at least 70% in the first 100 points of either the Master of Applied Econometrics or the Master of Applied Econometrics (Enhanced) programs.
+    - permission: coordinator
+      note: Approval from the Program Director.
+corequisites: ECOM90013
+non_allowed: []
+skills:
+  - writing
+  - statistics
+topics:
+  - statistics
+  - economics
+assessment:
+  - kind: report
+    weight: 100
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ecom90026
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

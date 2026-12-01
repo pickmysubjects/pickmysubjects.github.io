@@ -1,0 +1,27 @@
+code: LAWS90226
+title: Legal Leadership Essentials
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - management
+assessment:
+  - kind: assignment
+    weight: 35
+  - kind: assignment
+    weight: 15
+  - kind: report
+    weight: 50
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90226
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

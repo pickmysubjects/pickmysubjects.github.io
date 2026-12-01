@@ -1,0 +1,40 @@
+code: LAWS90315
+title: International Law and the World Order
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - LAWS90295
+    - LAWS70173
+    - LAWS50041
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - politics
+  - history
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 20
+  - kind: exam
+    weight: 50
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90315
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

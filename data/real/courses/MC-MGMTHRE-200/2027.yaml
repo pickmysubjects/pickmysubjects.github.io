@@ -1,0 +1,57 @@
+# Master of Management (Human Resources), 200-point entry program, 2027 Handbook. Facts
+# re-expressed in our own words. Two entry programs (200/150 points); each kept as its own course,
+# as for MC-MGMT.
+# Any bachelor's. 50 points of foundation subjects (first semester), 87.5 of core, a 25-point
+# capstone and 37.5 of electives.
+# Our readings: the capstone is the coursework option (MGMT90010 in the final semester plus a
+# capstone selective) or the research option (MGMT90206 plus an advanced subject; only after 100
+# points with a WAM of 80, limited places, Program Director approval), as in MC-MGMT-150.
+# Subjects marked "Not available in 2027" stay listed.
+code: MC-MGMTHRE-200
+title: Master of Management (Human Resources) (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcmgmthre200
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-mgmthre-entry-2
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: foundation
+    kind: compulsory
+    subjects: [MGMT90140, MGMT90141, MKTG90037]
+    first_year: true
+    description: The three foundation subjects, in the first semester
+  - id: foundation-selective
+    kind: requirement
+    first_year: true
+    paths:
+      - - choose: { points: 12.5, from: [ACCT90041, ECON90015, FNCE90065] }
+    description: One foundation selective, in the first semester
+  - id: core
+    kind: compulsory
+    subjects: [MGMT90176, MGMT90027, MGMT90016, MGMT90014, MGMT90015, MGMT90018, MGMT90280]
+    description: The seven core subjects (87.5 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [MGMT90010]
+          year: 2
+          # Handbook: "Students must complete the following subject in their final semester"
+          last: true
+        - choose: { points: 12.5, from: [BUSA90473, BUSA90485, BUSA90525, MGMT90017, MGMT90261, ENGR90034] }
+      - - all: [MGMT90206]
+        - choose: { points: 12.5, from: [MGMT90195, MKTG90024, IBUS90006, MGMT90193, MGMT90196, MGMT90197, MGMT90200, MKTG90023] }
+    description: "Capstone: MGMT90010 in the final semester plus one capstone selective, or the research option"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [ACCT90041, ECON90015, FNCE90065, BUSA90473, BUSA90485, BUSA90525, ENGR90039, IBUS90008, MGMT90011, MGMT90012, MGMT90013, MGMT90025, MGMT90026, MGMT90031, MGMT90037, MGMT90165, MGMT90201, MGMT90208, MGMT90261, IBUS90002, IBUS90004, MGMT90148, MGMT90267, MKTG90004, MKTG90011, MGMT90146, MGMT90017] }
+    description: Three electives

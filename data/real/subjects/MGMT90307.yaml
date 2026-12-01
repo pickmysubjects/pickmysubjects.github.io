@@ -1,0 +1,47 @@
+code: MGMT90307
+title: Human Resource Management Fundamentals
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-HRMMO
+      note: "Admission into or selection of one of the following: MC-HRMMO Master of Human Resource Management GC-HRMMO Graduate Certificate in Human Resource Management"
+    - admission: GC-HRMMO
+      note: "Admission into or selection of one of the following: MC-HRMMO Master of Human Resource Management GC-HRMMO Graduate Certificate in Human Resource Management"
+corequisites: none
+non_allowed:
+  - MGMT90015
+skills:
+  - business
+  - presentation
+topics:
+  - human-resources
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 50
+    hurdle: true
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90307
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

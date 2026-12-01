@@ -1,0 +1,33 @@
+code: ECON90062
+title: Behavioural Economics:Accounting&Finance
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed:
+  - ECON30019
+skills:
+  - writing
+topics:
+  - economics
+  - accounting
+  - psychology
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: exam
+    weight: 70
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/econ90062
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

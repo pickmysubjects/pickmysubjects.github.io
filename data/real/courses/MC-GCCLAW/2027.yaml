@@ -1,0 +1,39 @@
+# Master of Global Competition and Consumer Law, 2027 Handbook. Facts re-expressed in our own words.
+# A Melbourne Law Masters course of 100 points.
+# Our readings:
+# - 100 points from the course list, 25 of them a capstone: LAWS90073 Research in Competition &
+#   Consumer Law plus one other subject with a research paper option. The page doesn't say which
+#   subjects have that option, so the second capstone subject is any listed one.
+# - Contradiction: students without a law degree from a common-law jurisdiction must take LAWS70217
+#   Fundamentals of the Common Law, which is not on the list "all 100 points" come from. Our
+#   reading: it takes 12.5 of the 100 points. A plan can't tell which degree a student holds, so
+#   both are ways through one requirement (see entry_note).
+# - Subjects marked "Not available in 2027" stay listed.
+code: MC-GCCLAW
+title: Master of Global Competition and Consumer Law
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcgcclaw
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-gcclaw/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: capstone
+    kind: compulsory
+    subjects: [LAWS90073]
+    description: "LAWS90073 Research in Competition & Consumer Law (capstone)"
+  - id: course
+    kind: requirement
+    paths:
+      - - all: [LAWS70217]
+        - choose: { points: 75, from: [LAWS90289, LAWS70380, LAWS90095, LAWS90165, LAWS70046, LAWS70385, LAWS90111, LAWS90171, LAWS70208, LAWS70082, LAWS90279, LAWS90309, LAWS90070, LAWS90372, LAWS90287, LAWS90064, LAWS90069, LAWS90065, LAWS90072, LAWS90066] }
+      - - choose: { points: 87.5, from: [LAWS90289, LAWS70380, LAWS90095, LAWS90165, LAWS70046, LAWS70385, LAWS90111, LAWS90171, LAWS70208, LAWS70082, LAWS90279, LAWS90309, LAWS90070, LAWS90372, LAWS90287, LAWS90064, LAWS90069, LAWS90065, LAWS90072, LAWS90066] }
+    description: "LAWS70217 and 75 points from the course list, or (with a common-law law degree) 87.5 points from it"

@@ -1,0 +1,23 @@
+code: LAWS70003
+title: "Minor Thesis (LLM) # P/T"
+level: 7
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - manual: Completion of a minimum of 37.5 credit points of Master of Laws (LLM) subjects with a minimum grade of 75% in each subject; at least one subject being assessed by a research paper of 5,000 words or more.
+    - manual: The submission of a thesis proposal. The proposal should be approximately 1,000 words in length and provide (1) a statement clearly indicating your intentions to embark on a PhD or other related research; (2) information on the proposed title; (3) a summary of the proposed research; (4) the proposed direction or aim of the thesis; (5) the proposed research sources and methodology; (6) a proposed schedule for research and completion.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70003
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

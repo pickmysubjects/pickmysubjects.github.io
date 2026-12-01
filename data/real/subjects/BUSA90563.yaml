@@ -1,0 +1,46 @@
+code: BUSA90563
+title: Programming for Analytics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed:
+  - BUSA90537
+skills:
+  - programming
+  - data
+topics:
+  - programming
+  - data-science
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      to: 3
+      text: From Week 2 to Week 3
+  - kind: project
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 5
+      to: 6
+      text: From Week 5 to Week 6
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90563
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,22 @@
+code: FNCE90042
+year: 2027
+learn:
+  en: "Theory and evidence on raising capital, capital structure, dividends, mergers, contracts and security design."
+  zh: "关于融资、资本结构、股利、并购、契约和证券设计的理论与证据。"
+  zh-TW: "關於籌資、資本結構、股利、併購、契約與證券設計的理論與證據。"
+  ja: "資金調達、資本構成、配当、M&A、契約、証券設計の理論と実証。"
+  ko: "자금조달, 자본구조, 배당, 인수합병, 계약, 증권 설계의 이론과 실증."
+  vi: "Lý thuyết và bằng chứng về huy động vốn, cấu trúc vốn, cổ tức, sáp nhập, hợp đồng và thiết kế chứng khoán."
+  ms: "Teori dan bukti tentang pengumpulan modal, struktur modal, dividen, penggabungan, kontrak dan reka bentuk sekuriti."
+  id: "Teori dan bukti tentang penghimpunan modal, struktur modal, dividen, merger, kontrak, dan desain sekuritas."
+  hi: "पूंजी जुटाना, पूंजी संरचना, लाभांश, विलय, अनुबंध और सिक्योरिटी डिज़ाइन पर सिद्धांत और साक्ष्य।"
+outcomes:
+  - en: "Analyse how moral hazard and hidden information shape financing"
+    zh: "分析道德风险和信息不对称如何影响融资"
+    zh-TW: "分析道德風險與資訊不對稱如何影響融資"
+    ja: "モラルハザードと情報の非対称性が資金調達に与える影響を分析する"
+    ko: "도덕적 해이와 정보 비대칭이 자금조달에 미치는 영향 분석"
+    vi: "Phân tích rủi ro đạo đức và thông tin bất cân xứng ảnh hưởng đến tài trợ vốn"
+    ms: "Menganalisis kesan bahaya moral dan maklumat tersembunyi terhadap pembiayaan"
+    id: "Menganalisis pengaruh moral hazard dan informasi tersembunyi pada pendanaan"
+    hi: "नैतिक जोखिम और छिपी जानकारी का वित्तपोषण पर असर विश्लेषित करना"

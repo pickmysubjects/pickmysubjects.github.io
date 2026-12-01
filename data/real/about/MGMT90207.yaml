@@ -1,0 +1,22 @@
+code: MGMT90207
+year: 2027
+learn:
+  en: "Seminars or a guided reading course on a theory topic tied to your management or marketing thesis."
+  zh: "围绕你的管理或营销论文方向的理论研讨课或指导阅读课。"
+  zh-TW: "圍繞你的管理或行銷論文方向的理論研討課或指導閱讀課。"
+  ja: "管理・マーケティングの学位論文に関わる理論テーマのセミナーまたは指導付き講読。"
+  ko: "경영·마케팅 학위논문과 관련된 이론 주제 세미나 또는 지도 독서 과정."
+  vi: "Seminar hoặc khóa đọc có hướng dẫn về chủ đề lý thuyết gắn với luận văn quản trị/marketing."
+  ms: "Seminar atau kursus bacaan berpandu tentang topik teori berkaitan tesis pengurusan atau pemasaran."
+  id: "Seminar atau kursus bacaan terbimbing tentang topik teori terkait tesis manajemen atau pemasaran."
+  hi: "आपकी प्रबंधन या मार्केटिंग थीसिस से जुड़े सिद्धांत विषय पर सेमिनार या निर्देशित पठन।"
+outcomes:
+  - en: "Explain the key issues in the special topic"
+    zh: "解释专题的关键问题"
+    zh-TW: "解釋專題的關鍵問題"
+    ja: "特別トピックの主要論点を説明する"
+    ko: "특별 주제의 핵심 쟁점 설명하기"
+    vi: "Giải thích các vấn đề chính của chủ đề"
+    ms: "Menerangkan isu utama topik khas"
+    id: "Menjelaskan isu utama topik khusus"
+    hi: "विशेष विषय के मुख्य मुद्दे समझाना"

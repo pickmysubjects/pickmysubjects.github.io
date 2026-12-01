@@ -1,0 +1,48 @@
+code: ACTL90022
+title: Economics for Actuaries
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-ACTSC
+      note: "Admission into one of the following: MC-ACTSC Master of Actuarial Science, MC-ACTSCEN Master of Actuarial Science (Enhanced), MC-ACTSCEX Master of Actuarial Science (Extended), MC-ACTSCRA Master of Actuarial Science and Risk Analytics"
+    - admission: MC-ACTSCEN
+      note: "Admission into one of the following: MC-ACTSC Master of Actuarial Science, MC-ACTSCEN Master of Actuarial Science (Enhanced), MC-ACTSCEX Master of Actuarial Science (Extended), MC-ACTSCRA Master of Actuarial Science and Risk Analytics"
+    - admission: MC-ACTSCEX
+      note: "Admission into one of the following: MC-ACTSC Master of Actuarial Science, MC-ACTSCEN Master of Actuarial Science (Enhanced), MC-ACTSCEX Master of Actuarial Science (Extended), MC-ACTSCRA Master of Actuarial Science and Risk Analytics"
+    - admission: MC-ACTSCRA
+      note: "Admission into one of the following: MC-ACTSC Master of Actuarial Science, MC-ACTSCEN Master of Actuarial Science (Enhanced), MC-ACTSCEX Master of Actuarial Science (Extended), MC-ACTSCRA Master of Actuarial Science and Risk Analytics"
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - economics
+  - actuarial
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: test
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 70
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90022
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

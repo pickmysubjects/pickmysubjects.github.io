@@ -1,0 +1,37 @@
+code: BUSA90479
+title: MBA Internship
+level: 9
+points: 25
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - semester-2
+prerequisites: BUSA90487
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+  - presentation
+topics:
+  - management
+assessment:
+  - kind: assignment
+    weight: 60
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: participation
+    weight: 20
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90479
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

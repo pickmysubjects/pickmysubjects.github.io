@@ -1,0 +1,51 @@
+code: BUSA90494
+title: Performance Metrics
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - BUSA90480
+    - BUSA90481
+    - BUSA90060
+    - BUSA90193
+    - BUSA90224
+    - BUSA90227
+    - BUSA90243
+    - BUSA90001
+    - BUSA90093
+    - BUSA90074
+    - BUSA90026
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - accounting
+  - management
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 30
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90494
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

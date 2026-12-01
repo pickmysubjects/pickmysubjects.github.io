@@ -1,0 +1,58 @@
+# Master of Commerce (Management), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points over two years, a research-track program (a pathway to the PhD): set core subjects
+# by semester, one advanced methods subject plus one more methods subject, two core discipline subjects,
+# two special topics subjects, three electives and a two-part research report.
+# Our readings:
+# - The page names the semester of study for each core group. Its "first semester" subjects run
+#   only in Semester 2 and its "second semester" ones only in Semester 1, so they are kept to
+#   Year 1 rather than pinned to a semester.
+# - The additional methods subject "can be" the advanced methods subject not already taken
+#   (MGMT90198 or MGMT90199); a methods-heavy subject from another faculty needs approval, not
+#   offered.
+# - The three electives need the Program Director's approval and have no list (37.5 points), so
+#   they are covered by the points total only.
+# - Progression averages (75 overall, 80 in MKTG/MGMT/IBUS subjects) are marks, which a plan
+#   can't check.
+code: MC-COMMGMT
+title: Master of Commerce (Management)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mccommgmt
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-commgmt/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1-core
+    kind: compulsory
+    subjects: [MGMT90195, MGMT90202, MGMT90203, MGMT90249, MGMT90205]
+    year: 1
+    description: The Year 1 core subjects
+  - id: advanced-methods
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [MGMT90198, MGMT90199] }
+          year: 1
+    description: One advanced methods subject (Year 1)
+  - id: additional-methods
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [MGMT90198, MGMT90199] }
+    description: One additional methods subject
+  - id: year2-core
+    kind: compulsory
+    subjects: [MGMT90237, MGMT90206, MGMT90238, MGMT90207]
+    year: 2
+    description: The research report (two parts) and the two special topics subjects (Year 2)
+  - id: discipline
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [IBUS90006, MGMT90193, MGMT90196, MGMT90197, MGMT90200, MKTG90023, MKTG90024] }
+    description: Two core discipline subjects

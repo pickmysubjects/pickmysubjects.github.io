@@ -1,0 +1,53 @@
+code: MKTG90044
+title: Digital Marketing Analytics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - admission: MC-DMKTG
+      note: "Admission into or selection of one of the following: MC-DMKTG Master of Digital Marketing"
+    - MKTG90011
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - data
+topics:
+  - marketing
+  - data-science
+assessment:
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      to: 11
+      text: From Week 2 to Week 11
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mktg90044
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

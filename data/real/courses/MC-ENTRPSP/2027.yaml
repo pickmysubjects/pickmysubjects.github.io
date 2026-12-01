@@ -1,0 +1,41 @@
+# Master of Entrepreneurship, 2027 Handbook. Facts re-expressed in our own words.
+# 100 points (one year full-time): four core subjects, one constrained elective, a two-subject
+# capstone (final year) and one elective.
+# Our reading: the page's summary says 25 points of electives, which would make 112.5 points; its
+# elective section says "Electives (12.5 points)... one of the following", which adds up to 100.
+# We follow the section: one elective.
+code: MC-ENTRPSP
+title: Master of Entrepreneurship
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcentrpsp
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-entrpsp/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: core
+    kind: compulsory
+    subjects: [MGMT90225, FNCE90089, MGMT90228, MGMT90229]
+    description: The four core subjects (50 points)
+  - id: constrained
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [MKTG90002, MKTG90025] }
+    description: MKTG90002 or MKTG90025
+  - id: capstone
+    kind: compulsory
+    subjects: [MGMT90230, MGMT90286]
+    description: "Capstone: New Venture Creation, Initiation then Validation (25 points)"
+  - id: elective
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [BUSA90525, MGMT90165, MGMT90032, MGMT90037, MGMT90146, MGMT90025, MGMT90267, BUSA90485, BUSA90473, MGMT90148] }
+    description: One elective

@@ -1,0 +1,43 @@
+code: ACTL90004
+title: Insurance Risk Models
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - ACTL90020
+    - ACTL30007
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+topics:
+  - actuarial
+  - probability
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: test
+    weight: 10
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: exam
+    weight: 70
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90004
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

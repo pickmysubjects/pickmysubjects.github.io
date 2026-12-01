@@ -1,0 +1,47 @@
+code: CRIM90039
+title: Criminology Internship
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: 274AB
+      note: "Admission into one of the following: 274AB Master of Criminology, Criminology specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours), Criminology specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) All Internship students need to have a GPA of 70, and be in the second half points of the degree in the semester they intend to enrol (e.g. final 100 points of the 200 program). Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: Link More application information please refer to Subject Notes."
+    - admission: GDA-ARTS
+      note: "Admission into one of the following: 274AB Master of Criminology, Criminology specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours), Criminology specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) All Internship students need to have a GPA of 70, and be in the second half points of the degree in the semester they intend to enrol (e.g. final 100 points of the 200 program). Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: Link More application information please refer to Subject Notes."
+corequisites: none
+non_allowed:
+  - CRIM90030
+  - CRIM90031
+skills:
+  - writing
+  - data
+topics:
+  - law
+  - society
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: presentation
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 17
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/crim90039
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,31 @@
+code: LAWS90323
+title: Banking and Financial Regulation in Asia
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - finance
+assessment:
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 85
+breadth_for: []
+recommended:
+  - LAWS70107
+  - LAWS70206
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90323
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

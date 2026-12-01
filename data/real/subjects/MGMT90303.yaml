@@ -1,0 +1,48 @@
+code: MGMT90303
+title: Indigenous Business Practicum
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites:
+  all:
+    - MGMT90300
+    - MGMT90301
+    - MGMT90302
+non_allowed: []
+skills:
+  - business
+  - presentation
+topics:
+  - indigenous-studies
+  - management
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: presentation
+    weight: 50
+    group: true
+    timing:
+      kind: week
+      from: 5
+      to: 6
+      text: From Week 5 to Week 6
+  - kind: presentation
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+weekly_contact_hours: 8.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90303
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. The requirement tables are blank; the overview says students must have completed, or be enrolled at the same time in, Indigenous Commercialisation, Indigenising Human Resource Management and Indigenous Markets and Marketing (MGMT90300-90302): recorded as corequisites."

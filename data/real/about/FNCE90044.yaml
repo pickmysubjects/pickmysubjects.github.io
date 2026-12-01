@@ -1,0 +1,22 @@
+code: FNCE90044
+year: 2027
+learn:
+  en: "Changing special topic in finance set by staff, linked back to core ideas like asset pricing and corporate finance."
+  zh: "教师开设的金融专题（内容不定），并联系资产定价、公司金融等核心概念。"
+  zh-TW: "教師開設的財務專題（內容不定），並連結資產定價、公司理財等核心概念。"
+  ja: "教員が設定する金融の特別トピック。資産価格や企業金融などの基本と結びつける。"
+  ko: "교수진이 정하는 금융 특별 주제로, 자산가격·기업재무 등 핵심 개념과 연결."
+  vi: "Chủ đề tài chính đặc biệt do giảng viên chọn, gắn với định giá tài sản và tài chính doanh nghiệp."
+  ms: "Topik khas kewangan yang ditetapkan pensyarah, dikaitkan dengan harga aset dan kewangan korporat."
+  id: "Topik khusus keuangan yang ditentukan dosen, dikaitkan dengan harga aset dan keuangan korporat."
+  hi: "स्टाफ द्वारा तय विशेष वित्त विषय, एसेट प्राइसिंग और कॉर्पोरेट फाइनेंस से जुड़ा।"
+outcomes:
+  - en: "Explain the key issues in the special topic"
+    zh: "解释专题的关键问题"
+    zh-TW: "解釋專題的關鍵問題"
+    ja: "特別トピックの主要論点を説明する"
+    ko: "특별 주제의 핵심 쟁점 설명하기"
+    vi: "Giải thích các vấn đề chính của chủ đề"
+    ms: "Menerangkan isu utama topik khas"
+    id: "Menjelaskan isu utama topik khusus"
+    hi: "विशेष विषय के मुख्य मुद्दे समझाना"

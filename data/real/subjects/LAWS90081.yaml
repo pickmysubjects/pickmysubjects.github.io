@@ -1,0 +1,25 @@
+code: LAWS90081
+title: Advanced Payment Devices and Fintech
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: Admission into a related program (See course listed under Further Information > Related Handbook entries)
+corequisites: none
+non_allowed:
+  - LAWS70443
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - finance
+assessment:
+  - kind: exam
+    weight: 100
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90081
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

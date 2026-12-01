@@ -1,0 +1,36 @@
+code: FNCE90073
+title: Laboratory Rotation 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+    - semester-2
+prerequisites: COMP90049
+corequisites: none
+non_allowed: []
+skills:
+  - lab
+  - writing
+topics:
+  - psychology
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 60
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fnce90073
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

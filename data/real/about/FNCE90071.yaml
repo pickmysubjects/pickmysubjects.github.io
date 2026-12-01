@@ -1,0 +1,22 @@
+code: FNCE90071
+year: 2027
+learn:
+  en: "Year-long supervised research project on decision-making under risk, using experiments with people."
+  zh: "为期两学期的指导研究项目，用人类实验研究风险下的决策。"
+  zh-TW: "為期兩學期的指導研究專案，以人類實驗研究風險下的決策。"
+  ja: "2学期にわたる指導付き研究。人を対象とした実験でリスク下の意思決定を調べる。"
+  ko: "두 학기 지도 연구 프로젝트로, 사람 대상 실험으로 위험 속 의사결정을 연구."
+  vi: "Dự án nghiên cứu có hướng dẫn kéo dài hai học kỳ về ra quyết định khi có rủi ro, qua thí nghiệm với người."
+  ms: "Projek penyelidikan diselia dua semester tentang keputusan di bawah risiko, melalui eksperimen dengan manusia."
+  id: "Proyek riset terbimbing dua semester tentang keputusan di bawah risiko, lewat eksperimen dengan manusia."
+  hi: "दो सेमेस्टर का पर्यवेक्षित शोध प्रोजेक्ट, लोगों पर प्रयोगों से जोखिम में निर्णय का अध्ययन।"
+outcomes:
+  - en: "Design and run an experiment with human participants"
+    zh: "设计并开展有人参与的实验"
+    zh-TW: "設計並執行有人參與的實驗"
+    ja: "人を対象とする実験を設計・実施する"
+    ko: "사람 참여 실험 설계 및 수행하기"
+    vi: "Thiết kế và tiến hành thí nghiệm với người tham gia"
+    ms: "Mereka bentuk dan menjalankan eksperimen dengan peserta"
+    id: "Merancang dan menjalankan eksperimen dengan partisipan"
+    hi: "मानव प्रतिभागियों के साथ प्रयोग डिज़ाइन और संचालित करना"

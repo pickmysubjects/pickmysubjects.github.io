@@ -1,0 +1,51 @@
+code: BUSA90002
+title: Financial Accounting
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - BUSA90480
+    - BUSA90481
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - accounting
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 15
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: test
+    weight: 15
+    timing:
+      kind: mid
+      text: Middle of subject
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90002
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,49 @@
+# Master of Digital Marketing, 2027 Handbook. Facts re-expressed in our own words.
+# 150 points: 37.5 of foundation subjects (first semester or year), 50 of core, 25 of capstone
+# (final year) and 37.5 of electives. Only for applicants with a marketing major.
+# Our readings:
+# - Capstone: MKTG90047 plus one of BUSA90525 or MKTG90009, "in their final year of study"; with
+#   150 points that is Year 2 here.
+# - Electives: three listed subjects, or others the Program Director approves (not offered).
+#   Subjects marked "Not available in 2027" stay listed.
+code: MC-DMKTG
+title: Master of Digital Marketing
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcdmktg
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-dmktg/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: foundation
+    kind: compulsory
+    subjects: [MKTG90011, MKTG90041, MKTG90042]
+    # Handbook: "in their first semester or year of study". Not pinned: MKTG90041 and MKTG90042
+    # run only in Semester 2, so a part-time student starting mid-year can't fit all three into
+    # the first year; the planner still places them early.
+    description: The three foundation subjects, early in the course (first semester or year)
+  - id: core
+    kind: compulsory
+    subjects: [MKTG90043, MKTG90044, MKTG90045, MKTG90046]
+    description: The four core subjects (50 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [MKTG90047]
+          year: 2
+        - choose: { points: 12.5, from: [BUSA90525, MKTG90009] }
+          year: 2
+    description: "Capstone (final year): MKTG90047 and one of BUSA90525 or MKTG90009"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [MKTG90002, MKTG90006, MKTG90007, MKTG90009, MGMT90030, MKTG90033, MKTG90040, MKTG90048, MKTG90049, BUSA90529, IBUS90004, MGMT90037, MKTG90025, BUSA90473, BUSA90485, BUSA90525] }
+    description: Three electives

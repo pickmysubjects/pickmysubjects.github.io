@@ -1,0 +1,48 @@
+# Master of Criminology, 150-point entry program, 2027 Handbook. Facts re-expressed in our own
+# words. The Handbook runs 274AB as entry programs by prior study (200/150/100 points); each is kept
+# as its own course here. An old-style course code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - Entry with 50 points of credit (see entry_note); not tied to set subjects, so nothing is
+#   assumed done.
+# - One capstone: the minor thesis (50 points: two parts over two consecutive semesters plus
+#   ANTH90009; needs an H1 average and an approved proposal), the internship
+#   or the industry project (25 points each). The 25-point capstones carry 25 more points of
+#   electives, counted in the capstone rule, so every way totals the program.
+# - External subjects need permission: not offered. Subjects marked "Not available in 2027" stay
+#   listed.
+code: 274AB-150
+title: Master of Criminology (150-point program)
+year: 2027
+total_points: 150
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcrim150
+handbook: https://handbook.unimelb.edu.au/2027/components/274ab-entry-2
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [CRIM90011, CRIM90018, CRIM90019]
+    description: "The 3 compulsory subjects (37.5 points)"
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [CRIM90028, CRIM90029, ANTH90009]
+      - - all: [CRIM90039]
+        - choose: { points: 25, from: [ASIA90001, CRIM90008, CRIM90010, CRIM90015, CRIM90017, CRIM90020, CRIM90033, CRIM90034, CRIM90035, CRIM90038, CRIM90040, CRIM90041, CRIM90042, HIST90026, LING90002, POLS90063, POPH90297, SOCI90005, SOCI90018] }
+      - - all: [CRIM90043]
+        - choose: { points: 25, from: [ASIA90001, CRIM90008, CRIM90010, CRIM90015, CRIM90017, CRIM90020, CRIM90033, CRIM90034, CRIM90035, CRIM90038, CRIM90040, CRIM90041, CRIM90042, HIST90026, LING90002, POLS90063, POPH90297, SOCI90005, SOCI90018] }
+    description: "One capstone: minor thesis, internship or industry project"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 62.5, from: [ASIA90001, CRIM90008, CRIM90010, CRIM90015, CRIM90017, CRIM90020, CRIM90033, CRIM90034, CRIM90035, CRIM90038, CRIM90040, CRIM90041, CRIM90042, HIST90026, LING90002, POLS90063, POPH90297, SOCI90005, SOCI90018] }
+    description: "62.5 points of electives"

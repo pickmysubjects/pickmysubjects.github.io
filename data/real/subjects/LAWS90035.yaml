@@ -1,0 +1,29 @@
+code: LAWS90035
+title: Trade Mark Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - manual: Admission into a relevant Melbourne Law Masters program
+    - LAWS70046
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - business
+assessment:
+  - kind: test
+    weight: 10
+  - kind: exam
+    weight: 90
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90035
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

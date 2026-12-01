@@ -1,0 +1,72 @@
+code: BUSA90505
+title: Foundations of Decision-Making
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: MC-BAEV
+  note: Admission into the MC-BAEV Master of Business Administration
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - data
+  - presentation
+topics:
+  - management
+  - statistics
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 10
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 20
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 20
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: presentation
+    weight: 15
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90505
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

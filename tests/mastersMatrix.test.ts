@@ -4,6 +4,17 @@ import { realData } from './realData'
 // Every coursework master's specialisation, from Semester 1 and Semester 2, full-time and
 // part-time: only the course's own subjects, nothing left out, every rule met, and no more than
 // one semester past the fewest the points need.
+// Plans the data genuinely can't finish within the bound, checked by hand: id → [start, load,
+// semesters the shortest valid plan needs, why]. Each still has to carry the planner's
+// extra-semester note.
+const LONGER: Record<string, [string, number, number, string]> = {
+  // 2026-12-01: ACTL90025 runs Semester 1 only, ACTL90020 and then ACTL90004 (Semester 1 only)
+  // chain from it, so ACTL90004 can't come before the sixth semester from a mid-year start. The
+  // other option, ACTL90008, needs MAST20004 and MAST20005, which this course doesn't assume
+  // (ACTL90025 even excludes them).
+  'mc-actscra-200-risk-analytics': ['semester-2', 50, 6, 'Semester 1-only chain ACTL90025 → ACTL90020 → ACTL90004'],
+}
+
 describe("master's plans across every specialisation, start and load", async () => {
   const { generatePlan } = await import('../src/engine/generate')
   const { checkCourse } = await import('../src/engine/courseRules')
@@ -26,7 +37,11 @@ describe("master's plans across every specialisation, start and load", async () 
             const check = checkCourse({ ...r.plan, course: course.code, courseYear: 2027, specialisation: spec.id } as never, data)
             expect(check.statuses.filter((s) => s.status === 'fail').map((s) => `${s.ruleId}: ${s.detail}`)).toEqual([])
             const semesters = r.plan.terms.filter((t) => t.subjects.length && t.period.startsWith('semester')).length
-            expect(semesters, 'semesters').toBeLessThanOrEqual(Math.ceil(course.totalPoints / load) + 1)
+            const longer = LONGER[spec.id ?? course.code]
+            if (longer && longer[0] === startPeriod && longer[1] === load) {
+              expect(semesters, `semesters (${longer[3]})`).toBe(longer[2])
+              expect(r.notes.map((n) => n.key), 'extra-semester note').toContain('extraTerms')
+            } else expect(semesters, 'semesters').toBeLessThanOrEqual(Math.ceil(course.totalPoints / load) + 1)
           })
         }
       }

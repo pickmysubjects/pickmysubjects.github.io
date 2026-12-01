@@ -1,0 +1,30 @@
+code: PSYC90097
+title: Mind, Brain & Behaviour 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed:
+  - PSYC10003
+  - PSYC10006
+skills:
+  - statistics
+  - writing
+topics:
+  - psychology
+  - biology
+  - statistics
+assessment:
+  - kind: assignment
+    weight: 25
+  - kind: test
+    weight: 75
+weekly_contact_hours: 14
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90097
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,50 @@
+code: ACTL90021
+title: Topics in Insurance and Finance
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - any:
+        - admission: MC-ACTSC
+          note: "Admission into one of the following: MC-ACTSC Master of Actuarial Science MC-ACTSCEN Master of Actuarial Science (Enhanced) MC-ACTSCEX Master of Actuarial Science (Extended)"
+        - admission: MC-ACTSCEN
+          note: "Admission into one of the following: MC-ACTSC Master of Actuarial Science MC-ACTSCEN Master of Actuarial Science (Enhanced) MC-ACTSCEX Master of Actuarial Science (Extended)"
+        - admission: MC-ACTSCEX
+          note: "Admission into one of the following: MC-ACTSC Master of Actuarial Science MC-ACTSCEN Master of Actuarial Science (Enhanced) MC-ACTSCEX Master of Actuarial Science (Extended)"
+    - all:
+        - ACTL90001
+        - MAST20004
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+topics:
+  - actuarial
+  - probability
+  - finance
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: test
+    weight: 15
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: exam
+    weight: 60
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90021
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

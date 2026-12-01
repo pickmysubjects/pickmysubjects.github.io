@@ -1,0 +1,49 @@
+code: BUSA90512
+title: Industry Studies in Asia
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  manual: This subject is only available to students enrolled in the MBA course at Melbourne Business School
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - fieldwork
+  - writing
+topics:
+  - business
+  - management
+assessment:
+  - kind: project
+    weight: 20
+    group: true
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: report
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 40
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90512
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

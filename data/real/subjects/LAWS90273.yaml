@@ -1,0 +1,29 @@
+code: LAWS90273
+title: Labour Law, Climate Change and Trade
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: LAWS70371
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - environment
+  - human-resources
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: assignment
+    weight: 80
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90273
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

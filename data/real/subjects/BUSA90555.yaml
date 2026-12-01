@@ -1,0 +1,68 @@
+code: BUSA90555
+title: Managing in a Global Economy
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - all:
+        - BUSA90552
+        - BUSA90532
+        - BUSA90480
+        - BUSA90553
+        - BUSA90481
+        - BUSA90001
+        - BUSA90060
+        - BUSA90243
+        - BUSA90224
+        - BUSA90093
+        - BUSA90193
+        - BUSA90026
+        - BUSA90227
+    - all:
+        - BUSA90482
+        - BUSA90483
+        - BUSA90026
+        - BUSA90227
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - business
+  - economics
+  - management
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 10
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: project
+    weight: 25
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90555
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

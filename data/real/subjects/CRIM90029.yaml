@@ -1,0 +1,22 @@
+code: CRIM90029
+title: Criminology Thesis Part 2
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: CRIM90028
+corequisites: none
+non_allowed:
+  - CRIM90005
+skills:
+  - writing
+topics:
+  - law
+  - society
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/crim90029
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

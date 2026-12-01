@@ -1,0 +1,48 @@
+code: MGMT90254
+title: Indigenous Business Leadership
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: GC-IBL
+      note: Admission into the GC-IBL Graduate Certificate in Indigenous Business Leadership, MC-IBL Master of Indigenous Business Leadership
+    - admission: MC-IBL
+      note: Admission into the GC-IBL Graduate Certificate in Indigenous Business Leadership, MC-IBL Master of Indigenous Business Leadership
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - indigenous-studies
+  - management
+assessment:
+  - kind: assignment
+    weight: 25
+    hurdle: true
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: presentation
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+weekly_contact_hours: 6.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90254
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

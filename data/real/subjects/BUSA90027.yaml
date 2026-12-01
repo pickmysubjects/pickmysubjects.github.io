@@ -1,0 +1,49 @@
+code: BUSA90027
+title: Business Strategy
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - BUSA90002
+    - BUSA90245
+    - BUSA90194
+    - BUSA90226
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - business
+  - management
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: mid
+      text: Midway through the subject
+  - kind: project
+    weight: 30
+    group: true
+    timing:
+      kind: mid
+      text: Midway through the subject
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90027
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

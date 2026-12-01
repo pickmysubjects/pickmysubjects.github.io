@@ -1,0 +1,61 @@
+code: BUSA90511
+title: Consolidation and Future Focus
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites: BUSA90508
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - management
+  - law
+assessment:
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 10
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 25
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90511
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

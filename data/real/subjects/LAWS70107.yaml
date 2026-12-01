@@ -1,0 +1,34 @@
+code: LAWS70107
+title: Principles of Corporate Law
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites:
+  permission: coordinator
+  note: Admission into a related program (See course listed under Further Information > Related Handbook entries) Students who have a degree in law from, or are admitted to practise in, Australia are not permitted to enrol in this subject except with the permission of the Associate Dean (Melbourne Law Masters).
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - business
+topics:
+  - law
+  - business
+assessment:
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 80
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70107
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

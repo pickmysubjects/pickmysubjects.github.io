@@ -1,0 +1,28 @@
+code: LAWS70390
+title: Freedom of Speech
+level: 7
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - manual: Admission into a relevant Melbourne Law Masters program
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - all:
+            - LAWS50024
+            - LAWS50028
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - politics
+  - media
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70390
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

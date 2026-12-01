@@ -1,0 +1,69 @@
+code: BUSA90246
+title: Marketing
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites:
+  any:
+    - points:
+        min: 50
+        from:
+          - BUSA90552
+          - BUSA90556
+          - BUSA90557
+          - BUSA90558
+          - BUSA90480
+          - BUSA90481
+          - BUSA90059
+          - BUSA90003
+          - BUSA90225
+          - BUSA90224
+          - BUSA90001
+          - BUSA90060
+    - all:
+        - any:
+            - admission: PR-BAOL
+            - admission: GC-BAOL
+        - any:
+            - BUSA90552
+            - BUSA90556
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - presentation
+topics:
+  - marketing
+assessment:
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: project
+    weight: 30
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: presentation
+    weight: 5
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90246
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook asks for 'Completion of 6 subjects from the list'; a subject count can't be expressed, so recorded as the fewest points 6 listed subjects can add up to (never stricter than the Handbook). Or certificate admission plus one of BUSA90552/BUSA90556."

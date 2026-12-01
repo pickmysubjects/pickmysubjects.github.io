@@ -1,0 +1,66 @@
+code: ECOM90025
+title: Advanced Data Analysis
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - any:
+        - ECOM30001
+        - ECOM90001
+    - ECOM90013
+    - ECOM40006
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+  - presentation
+topics:
+  - statistics
+  - machine-learning
+  - economics
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Weekly
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: weeks
+      weeks:
+        - 2
+        - 4
+        - 6
+        - 8
+        - 10
+        - 12
+      text: Weeks 2, 4, 6, 8, 10, 12
+  - kind: project
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: exam
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ecom90025
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,37 @@
+code: CRIM90041
+title: Carcerality
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - CRIM40005
+skills:
+  - writing
+topics:
+  - law
+  - society
+  - politics
+assessment:
+  - kind: quiz
+    weight: 15
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: presentation
+    weight: 45
+  - kind: report
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/crim90041
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

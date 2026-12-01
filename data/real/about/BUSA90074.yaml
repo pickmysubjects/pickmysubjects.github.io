@@ -1,0 +1,22 @@
+code: BUSA90074
+year: 2027
+learn:
+  en: "Macroeconomics for managers: growth, inflation, jobs, interest rates and exchange rates."
+  zh: "面向管理者的宏观经济学：增长、通胀、就业、利率和汇率。"
+  zh-TW: "給管理者的總體經濟學：成長、通膨、就業、利率與匯率。"
+  ja: "経営者のためのマクロ経済学：成長、インフレ、雇用、金利、為替。"
+  ko: "경영자를 위한 거시경제학: 성장, 물가, 고용, 금리, 환율."
+  vi: "Kinh tế vĩ mô cho nhà quản lý: tăng trưởng, lạm phát, việc làm, lãi suất và tỷ giá."
+  ms: "Makroekonomi untuk pengurus: pertumbuhan, inflasi, pekerjaan, kadar faedah dan kadar pertukaran."
+  id: "Makroekonomi untuk manajer: pertumbuhan, inflasi, lapangan kerja, suku bunga, dan nilai tukar."
+  hi: "प्रबंधकों के लिए मैक्रोइकोनॉमिक्स: वृद्धि, महँगाई, रोज़गार, ब्याज दर और विनिमय दर।"
+outcomes:
+  - en: "Read economic news and judge its effect on a firm"
+    zh: "解读经济动态并判断其对企业的影响"
+    zh-TW: "解讀經濟動態並判斷其對企業的影響"
+    ja: "経済の動きが企業に与える影響を判断する"
+    ko: "경제 동향이 기업에 주는 영향 판단하기"
+    vi: "Đọc tin kinh tế và đánh giá tác động lên doanh nghiệp"
+    ms: "Membaca berita ekonomi dan menilai kesannya pada firma"
+    id: "Membaca berita ekonomi dan menilai dampaknya pada perusahaan"
+    hi: "आर्थिक ख़बरें पढ़कर कंपनी पर असर आँकना"

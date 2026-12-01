@@ -1,0 +1,53 @@
+# Master of Finance (Enhanced), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points (four semesters full-time): MC-FINANCE plus 50 more points (exchange or electives).
+# Four compulsory subjects in the first semester, at least four core finance subjects, a
+# two-subject capstone, and up to six electives.
+# Our readings:
+# - Electives: up to six (75 points) from the list, including the four recommended for the
+#   research pathway; any other subject the Program Director approves may also count, plans take
+#   the listed ones. Further core subjects fill the rest. FNCE90064 is marked "Not available in
+#   2027" and stays listed.
+# - The capstones are "usually" in the second and third semesters, so not pinned.
+code: MC-FINENH
+title: Master of Finance (Enhanced)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course, course-extra]
+extra_subjects: [FNCE90016, FNCE90046, FNCE90048, FNCE90049, FNCE90064, BUSA90473, BUSA90485, MGMT90146, ECON90010, BUSA90525, FNCE90086, FNCE90087, FNCE90002, ECON90063, FNCE90042, FNCE90041]
+# Entry needs Corporate Finance, Investments and Derivative Securities (or equivalents), named on
+# the entry page, so they count as met.
+assumed_done: [FNCE20005, FNCE30001, FNCE30007]
+entry_note: mcfinenh
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-finenh/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [ECON90033, ECON90034, ACCT90002, FNCE90047]
+    first_year: true
+    description: The four compulsory subjects, in the first semester (50 points)
+  - id: core
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [FNCE90012, FNCE90084, FNCE90080, FNCE90083, FNCE90082, FNCE90057, FNCE90081] }
+    description: At least four core finance subjects
+  - id: capstone
+    kind: requirement
+    # The research pathway needs the Program Director's approval; FNCE90094 needs FNCE90081 first.
+    paths:
+      - - all: [FNCE90085, FNCE90013]
+      - - all: [FNCE90081, FNCE90094]
+    description: A two-subject capstone (industry project, or the research pathway)
+  - id: electives-cap
+    kind: points
+    category: course-extra
+    max: 75
+    description: No more than six elective subjects

@@ -1,0 +1,47 @@
+code: BUSA90094
+title: Foundations of Finance
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - BUSA90480
+    - BUSA90481
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - maths
+topics:
+  - finance
+assessment:
+  - kind: assignment
+    weight: 20
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: quiz
+    weight: 25
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 25
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: exam
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90094
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,36 @@
+code: LAWS90286
+title: "Legal AI: Design and Development"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - programming
+  - writing
+topics:
+  - law
+  - ai
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+  - kind: report
+    weight: 30
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90286
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

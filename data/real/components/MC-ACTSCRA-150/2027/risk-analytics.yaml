@@ -1,0 +1,14 @@
+# Risk Analytics, Master of Actuarial Science and Risk Analytics (150-point program), 2027 Handbook.
+# Facts re-expressed in our own words. Optional; 25 points. Its subjects may also count towards
+# the core requirements, but each subject counts once towards the course's points.
+id: mc-actscra-150-risk-analytics
+course: MC-ACTSCRA-150
+year: 2027
+kind: specialisation
+title: Risk Analytics
+points: 25
+requirements:
+  - all: [ACTL90019]
+  - choose: { points: 12.5, from: [ACTL90004, ACTL90008] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-actscra-spec-1
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

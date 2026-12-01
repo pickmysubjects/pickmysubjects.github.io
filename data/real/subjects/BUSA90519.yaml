@@ -1,0 +1,76 @@
+code: BUSA90519
+title: Internet Marketing & Electronic Commerce
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - all:
+        - all:
+            - BUSA90001
+            - BUSA90224
+            - BUSA90060
+            - BUSA90243
+            - BUSA90093
+            - BUSA90193
+            - BUSA90480
+            - BUSA90481
+        - all:
+            - BUSA90228
+            - BUSA90027
+    - all:
+        - all:
+            - BUSA90482
+            - BUSA90483
+        - all:
+            - BUSA90026
+            - BUSA90227
+    - any:
+        - admission: MC-ENTRPSP
+          note: "Admission into one of the following: MC-ENTRPSP Master of Entrepreneurship, MC-ETRENH Master of Entrepreneurship (Enhanced)"
+        - admission: MC-ETRENH
+          note: "Admission into one of the following: MC-ENTRPSP Master of Entrepreneurship, MC-ETRENH Master of Entrepreneurship (Enhanced)"
+corequisites:
+  all:
+    - all:
+        - BUSA90227
+        - BUSA90026
+    - all:
+        - BUSA90002
+        - BUSA90226
+        - BUSA90061
+        - BUSA90245
+        - BUSA90094
+        - BUSA90194
+        - BUSA90480
+        - BUSA90481
+non_allowed: []
+skills:
+  - business
+topics:
+  - marketing
+  - business
+assessment:
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 35
+    group: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90519
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

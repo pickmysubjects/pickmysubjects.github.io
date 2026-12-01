@@ -1,0 +1,59 @@
+code: MULT90022
+title: Indigenous Research
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - any:
+        - admission: GC-IRPRO
+          note: "Admission into or selection of one of the following: GC-IRPRO Professional Certificate in Indigenous Research GC-IRL Graduate Certificate in Indigenous Research and Leadership"
+        - admission: GC-IRL
+          note: "Admission into or selection of one of the following: GC-IRPRO Professional Certificate in Indigenous Research GC-IRL Graduate Certificate in Indigenous Research and Leadership"
+    - all:
+        - admission: MC-IBL
+          note: Admission into the MC-IBL Master of Indigenous Business Leadership
+        - MGMT90306
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - indigenous-studies
+  - ethics
+assessment:
+  - kind: assignment
+    weight: 7.5
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 7.5
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: presentation
+    weight: 20
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+weekly_contact_hours: 4.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mult90022
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

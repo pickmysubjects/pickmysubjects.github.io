@@ -1,0 +1,57 @@
+code: BUSA90558
+title: Ethics for Managers
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - BUSA90552
+    - BUSA90556
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - ethics
+  - management
+assessment:
+  - kind: participation
+    weight: 21
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: project
+    weight: 25
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 24
+    timing:
+      kind: week
+      from: 1
+      to: 4
+      text: From Week 1 to Week 4
+  - kind: assignment
+    weight: 15
+    hurdle: true
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 15
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90558
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook's unlabelled requisite table lists the campus (BUSA90552) and online (BUSA90556) versions of Business Essentials; read as either one."

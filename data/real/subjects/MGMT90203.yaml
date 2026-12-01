@@ -1,0 +1,27 @@
+code: MGMT90203
+title: Foundations in Quantitative Methods
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-COMMGMT
+      note: "Admission into or selection of one of the following: MC-COMMGMT Master of Commerce (Management) MC-COMMKTG Master of Commerce (Marketing)"
+    - admission: MC-COMMKTG
+      note: "Admission into or selection of one of the following: MC-COMMGMT Master of Commerce (Management) MC-COMMKTG Master of Commerce (Marketing)"
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+topics:
+  - statistics
+  - management
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90203
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

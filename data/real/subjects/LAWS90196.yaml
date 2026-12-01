@@ -1,0 +1,28 @@
+code: LAWS90196
+title: Private and Commercial Trusts Law
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  admission: MC-JURISD
+  note: "Students must meet one of the following prerequisite options: Admission into a course in the Melbourne Law Masters program Admission into the MC-JURISD Juris Doctor"
+corequisites: none
+non_allowed:
+  - LAWS90096
+  - LAWS90186
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - finance
+  - business
+assessment:
+  - kind: exam
+    weight: 100
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90196
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

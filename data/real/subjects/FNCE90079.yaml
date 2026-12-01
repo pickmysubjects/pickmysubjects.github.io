@@ -1,0 +1,44 @@
+code: FNCE90079
+title: Finance and Accounting Analytics
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - BUSA90060
+    - BUSA90093
+    - BUSA90001
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+topics:
+  - finance
+  - accounting
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: exam
+    weight: 60
+    hurdle: true
+    timing:
+      kind: end
+      text: End of term
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fnce90079
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

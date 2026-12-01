@@ -1,0 +1,93 @@
+code: BUSA90527
+title: Digital Product Management
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - points:
+            min: 87.5
+            from:
+              - BUSA90480
+              - BUSA90481
+              - BUSA90060
+              - BUSA90224
+              - BUSA90243
+              - BUSA90001
+              - BUSA90193
+              - BUSA90093
+        - points:
+            min: 25
+            from:
+              - BUSA90026
+              - BUSA90227
+    - all:
+        - points:
+            min: 106.25
+            from:
+              - BUSA90482
+              - BUSA90483
+        - points:
+            min: 25
+            from:
+              - BUSA90227
+              - BUSA90026
+    - any:
+        - admission: MC-ENTRPSP
+          note: "Admission into one of the following: MC-ENTRPSP Master of Entrepreneurship, MC-ETRENH Master of Entrepreneurship (Enhanced)"
+        - admission: MC-ETRENH
+          note: "Admission into one of the following: MC-ENTRPSP Master of Entrepreneurship, MC-ETRENH Master of Entrepreneurship (Enhanced)"
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+  - presentation
+topics:
+  - management
+  - software-engineering
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 35
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: presentation
+    weight: 10
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 5
+    group: true
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: participation
+    weight: 0
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90527
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

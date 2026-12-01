@@ -1,0 +1,50 @@
+code: FNCE40003
+title: Numerical Techniques in Finance
+level: 4
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - admission: BH-COM
+          note: Admission into the BH-COM Bachelor of Commerce (Degree with Honours)
+        - FNCE30001
+    - admission: MC-COMACTS
+      note: Admission into the MC-COMACTS Master of Commerce (Actuarial Science)
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - programming
+topics:
+  - finance
+  - mathematics
+  - programming
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 6
+      to: 7
+      text: From Week 6 to Week 7
+  - kind: assignment
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fnce40003
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,56 @@
+code: BUSA90574
+title: Supply Chain Analytics Project
+level: 9
+points: 25
+offerings:
+  "2027": []
+prerequisites: BUSA90227
+corequisites:
+  all:
+    - BUSA90571
+    - BUSA90504
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - maths
+topics:
+  - supply-chain
+  - optimisation
+assessment:
+  - kind: assignment
+    weight: 20
+    group: true
+    hurdle: true
+    timing:
+      kind: week
+      from: 1
+      to: 3
+      text: From Week 1 to Week 3
+  - kind: report
+    weight: 50
+    group: true
+    hurdle: true
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: presentation
+    weight: 10
+    group: true
+    hurdle: true
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90574
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

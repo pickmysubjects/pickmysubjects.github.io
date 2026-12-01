@@ -1,0 +1,43 @@
+code: BUSA90564
+title: Data Platforms for Analytics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed:
+  - BUSA90539
+skills:
+  - data
+  - systems
+topics:
+  - databases
+  - data-science
+assessment:
+  - kind: project
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: project
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90564
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

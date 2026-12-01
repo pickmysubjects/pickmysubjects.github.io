@@ -1,0 +1,23 @@
+code: LAWS90249
+title: UN Law and Practice
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - LAWS90295
+    - LAWS70173
+    - LAWS50041
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - politics
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90249
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

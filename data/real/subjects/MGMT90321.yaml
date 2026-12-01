@@ -1,0 +1,55 @@
+code: MGMT90321
+title: Murra Indigenous Business Masterclass
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - admission: MC-IBL
+      note: "Admission into one of the following: MC-IBL Master of Indigenous Business Leadership, GC-IBL Graduate Certificate in Indigenous Business Leadership"
+    - admission: GC-IBL
+      note: "Admission into one of the following: MC-IBL Master of Indigenous Business Leadership, GC-IBL Graduate Certificate in Indigenous Business Leadership"
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - presentation
+topics:
+  - indigenous-studies
+  - business
+  - management
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: presentation
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: presentation
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 week after the end of the teaching period
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90321
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

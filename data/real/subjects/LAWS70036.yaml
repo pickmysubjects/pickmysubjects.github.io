@@ -1,0 +1,40 @@
+code: LAWS70036
+title: Superannuation Law
+level: 7
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - manual: Admission into a relevant Melbourne Law Masters program
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - LAWS50035
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - business
+topics:
+  - law
+  - finance
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 80
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70036
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

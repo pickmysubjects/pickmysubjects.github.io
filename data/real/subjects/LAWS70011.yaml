@@ -1,0 +1,30 @@
+code: LAWS70011
+title: Commercial Applications of Equity
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed:
+  - LAWS90314
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - business
+assessment:
+  - kind: test
+    weight: 50
+  - kind: exam
+    weight: 50
+weekly_contact_hours: 2.5
+breadth_for: []
+recommended:
+  - LAWS90314
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70011
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

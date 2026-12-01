@@ -1,0 +1,54 @@
+code: BUSA90488
+title: Business in Complex Environments
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - BUSA90482
+    - BUSA90483
+    - BUSA90487
+    - IBUS90005
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - data
+topics:
+  - management
+  - business
+assessment:
+  - kind: assignment
+    weight: 5
+    hurdle: true
+  - kind: assignment
+    weight: 10
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: project
+    weight: 25
+    group: true
+    timing:
+      kind: mid
+      text: Mid-way through the subject
+  - kind: report
+    weight: 25
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 35
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90488
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

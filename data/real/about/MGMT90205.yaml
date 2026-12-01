@@ -1,0 +1,22 @@
+code: MGMT90205
+year: 2027
+learn:
+  en: "Planning a management or marketing research project: questions, study design, ethics and writing up methods."
+  zh: "规划管理或营销研究项目：研究问题、研究设计、伦理和方法部分写作。"
+  zh-TW: "規劃管理或行銷研究專案：研究問題、研究設計、倫理與方法章節寫作。"
+  ja: "経営・マーケティング研究の計画：問い、研究デザイン、倫理、方法の書き方。"
+  ko: "경영·마케팅 연구 계획: 연구 질문, 설계, 윤리, 방법론 작성."
+  vi: "Lập kế hoạch nghiên cứu quản trị hoặc marketing: câu hỏi, thiết kế, đạo đức và viết phần phương pháp."
+  ms: "Merancang projek penyelidikan pengurusan atau pemasaran: soalan, reka bentuk, etika dan penulisan kaedah."
+  id: "Merencanakan riset manajemen atau pemasaran: pertanyaan, desain studi, etika, dan penulisan metode."
+  hi: "प्रबंधन या मार्केटिंग शोध की योजना: प्रश्न, अध्ययन डिज़ाइन, नैतिकता और विधि लेखन।"
+outcomes:
+  - en: "Turn published findings into a research question"
+    zh: "从已有文献中提炼研究问题"
+    zh-TW: "從既有文獻中提煉研究問題"
+    ja: "先行研究から研究課題を立てる"
+    ko: "기존 연구에서 연구 질문 도출하기"
+    vi: "Rút ra câu hỏi nghiên cứu từ tài liệu đã công bố"
+    ms: "Membina soalan kajian daripada dapatan terbitan"
+    id: "Menyusun pertanyaan riset dari temuan terbitan"
+    hi: "प्रकाशित निष्कर्षों से शोध प्रश्न बनाना"

@@ -1,0 +1,30 @@
+code: LAWS70460
+title: Regulatory Design,Compliance&Enforcement
+level: 7
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: Admission into a relevant Melbourne Law Masters program
+corequisites: none
+non_allowed:
+  - LAWS70419
+skills:
+  - writing
+topics:
+  - law
+  - politics
+  - business
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 90
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70460
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

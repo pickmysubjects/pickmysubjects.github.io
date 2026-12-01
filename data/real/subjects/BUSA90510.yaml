@@ -1,0 +1,99 @@
+code: BUSA90510
+title: The Greater Context
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - admission: MC-BAEV
+      note: Admission into the MC-BAEV Master of Business Administration (Senior Executive)
+    - BUSA90508
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - economics
+  - finance
+  - environment
+assessment:
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 5
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: exam
+    weight: 15
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 15
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 5
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 5
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 15
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 10
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 5
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90510
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,69 @@
+code: BUSA90481
+title: Managerial Ethics & Business Environment
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  any:
+    - any:
+        - BUSA90552
+        - BUSA90532
+        - BUSA90480
+    - all:
+        - BUSA90552
+        - any:
+            - admission: MC-BAOL
+              note: Admission into the MC-BAOL Master of Business Administration, GD-BAOL Graduate Diploma in Business Administration, GC-BAOL Graduate Certificate in Business Administration, PR-BAOL Professional Certificate in Business Administration, MC-BAPTME Master of Business Administration (Executive)
+            - admission: GD-BAOL
+              note: Admission into the MC-BAOL Master of Business Administration, GD-BAOL Graduate Diploma in Business Administration, GC-BAOL Graduate Certificate in Business Administration, PR-BAOL Professional Certificate in Business Administration, MC-BAPTME Master of Business Administration (Executive)
+            - admission: GC-BAOL
+              note: Admission into the MC-BAOL Master of Business Administration, GD-BAOL Graduate Diploma in Business Administration, GC-BAOL Graduate Certificate in Business Administration, PR-BAOL Professional Certificate in Business Administration, MC-BAPTME Master of Business Administration (Executive)
+            - admission: PR-BAOL
+              note: Admission into the MC-BAOL Master of Business Administration, GD-BAOL Graduate Diploma in Business Administration, GC-BAOL Graduate Certificate in Business Administration, PR-BAOL Professional Certificate in Business Administration, MC-BAPTME Master of Business Administration (Executive)
+            - admission: MC-BAPTME
+              note: Admission into the MC-BAOL Master of Business Administration, GD-BAOL Graduate Diploma in Business Administration, GC-BAOL Graduate Certificate in Business Administration, PR-BAOL Professional Certificate in Business Administration, MC-BAPTME Master of Business Administration (Executive)
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - presentation
+  - writing
+topics:
+  - ethics
+  - management
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90481
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+assessment:
+  - kind: participation
+    weight: 20
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 60
+    hurdle: true
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+  - kind: participation
+    weight: 0
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period

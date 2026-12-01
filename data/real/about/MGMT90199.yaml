@@ -1,0 +1,22 @@
+code: MGMT90199
+year: 2027
+learn:
+  en: "Advanced regression for management research: mediation, panel data, endogeneity and instrumental variables in Stata."
+  zh: "管理研究中的高级回归：中介、面板数据、内生性与工具变量（使用 Stata）。"
+  zh-TW: "管理研究中的進階迴歸：中介、追蹤資料、內生性與工具變數（使用 Stata）。"
+  ja: "経営研究の発展的回帰分析：媒介、パネルデータ、内生性、操作変数（Stata使用）。"
+  ko: "경영 연구를 위한 고급 회귀분석: 매개, 패널데이터, 내생성, 도구변수 (Stata 사용)."
+  vi: "Hồi quy nâng cao cho nghiên cứu quản trị: trung gian, dữ liệu bảng, nội sinh và biến công cụ trên Stata."
+  ms: "Regresi lanjutan untuk penyelidikan pengurusan: pengantaraan, data panel, endogeniti dan pemboleh ubah instrumen dalam Stata."
+  id: "Regresi lanjutan untuk riset manajemen: mediasi, data panel, endogenitas, dan variabel instrumen di Stata."
+  hi: "प्रबंधन शोध के लिए उन्नत रिग्रेशन: मध्यस्थता, पैनल डेटा, एंडोजेनिटी और इंस्ट्रूमेंटल वेरिएबल (Stata में)।"
+outcomes:
+  - en: "Apply advanced regression methods in a research project"
+    zh: "在研究项目中运用高级回归方法"
+    zh-TW: "在研究專案中運用進階迴歸方法"
+    ja: "研究プロジェクトで発展的回帰を使う"
+    ko: "연구 프로젝트에 고급 회귀 방법 적용하기"
+    vi: "Áp dụng hồi quy nâng cao trong dự án nghiên cứu"
+    ms: "Menggunakan kaedah regresi lanjutan dalam projek penyelidikan"
+    id: "Menerapkan regresi lanjutan dalam proyek riset"
+    hi: "शोध प्रोजेक्ट में उन्नत रिग्रेशन लागू करना"

@@ -1,0 +1,36 @@
+code: MGMT90293
+title: Management & Marketing Applied Research
+level: 9
+points: 25
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - any:
+        - ECON90076
+        - manual: another substantial research methods training subject approved by the Academic Program Director.
+    - manual: completion of 100 points with a minimum Weighted Average Mark (WAM) of 75%
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+  - presentation
+topics:
+  - management
+  - marketing
+assessment:
+  - kind: report
+    weight: 25
+  - kind: presentation
+    weight: 5
+  - kind: project
+    weight: 60
+    hurdle: true
+  - kind: presentation
+    weight: 10
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90293
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

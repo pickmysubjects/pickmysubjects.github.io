@@ -1,0 +1,54 @@
+code: MGMT90286
+title: "New Venture Creation: Validation"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-ENTRPSP
+      note: Admission into the MC-ENTRPSP Master of Entrepreneurship
+    - MGMT90230
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - presentation
+topics:
+  - entrepreneurship
+assessment:
+  - kind: assignment
+    weight: 10
+    group: true
+    hurdle: true
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: project
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90286
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

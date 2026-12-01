@@ -1,0 +1,34 @@
+code: LAWS90113
+title: "Mediation: Principles and Practice"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  manual: Admission into a relevant Melbourne Law Masters program
+corequisites: none
+non_allowed:
+  - LAWS90039
+  - LAWS90048
+skills:
+  - writing
+topics:
+  - law
+  - psychology
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 30
+  - kind: assignment
+    weight: 60
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90113
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

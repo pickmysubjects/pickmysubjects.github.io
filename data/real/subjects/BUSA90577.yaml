@@ -1,0 +1,48 @@
+code: BUSA90577
+title: AI and Ethics in Analytics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - data
+  - business
+topics:
+  - ai
+  - ethics
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 6
+      text: From Week 1 to Week 6
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 2
+      to: 3
+      text: From Week 2 to Week 3
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90577
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

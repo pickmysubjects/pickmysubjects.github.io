@@ -1,0 +1,51 @@
+code: BUSA90271
+title: Mergers and Acquisitions
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - all:
+        - BUSA90480
+        - BUSA90481
+        - BUSA90093
+        - BUSA90094
+        - BUSA90095
+        - BUSA90026
+        - BUSA90027
+        - BUSA90025
+    - admission: MC-BAPTME
+      note: Admission into the MC-BAPTME Master of Business Administration
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - finance
+  - business
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid of teaching period
+  - kind: assignment
+    weight: 30
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90271
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

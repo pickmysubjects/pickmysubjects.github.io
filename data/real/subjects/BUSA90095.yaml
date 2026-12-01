@@ -1,0 +1,74 @@
+code: BUSA90095
+title: Finance
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - all:
+        - any:
+            - admission: PR-BAOL
+            - admission: GC-BAOL
+        - points:
+            min: 25
+            from:
+              - BUSA90059
+              - BUSA90060
+              - BUSA90552
+              - BUSA90556
+    - points:
+        min: 50
+        from:
+          - BUSA90480
+          - BUSA90481
+          - BUSA90552
+          - BUSA90556
+          - BUSA90557
+          - BUSA90558
+          - BUSA90003
+          - BUSA90001
+          - BUSA90059
+          - BUSA90060
+          - BUSA90225
+          - BUSA90224
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - maths
+topics:
+  - finance
+assessment:
+  - kind: assignment
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 1
+      to: 5
+      text: From Week 1 to Week 5
+  - kind: assignment
+    weight: 30
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90095
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook lists an admissions rule (certificate students: two subjects from a short list) and 'Completion of 6 subjects from the list'; read as either way in. the Handbook asks for 'Completion of 6 subjects from the list'; a subject count can't be expressed, so recorded as the fewest points 6 listed subjects can add up to (never stricter than the Handbook)."

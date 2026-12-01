@@ -1,0 +1,54 @@
+# Master of Actuarial Science, 2027 Handbook. Facts re-expressed in our own words.
+# 150 points (three semesters full-time): six core subjects, two capstone subjects and four
+# electives. A Graduate Diploma in Actuarial Science earns 100 points of credit (see entry_note);
+# not tied to set subjects, so no separate program.
+# Our readings:
+# - ACTL90021 is a core subject but marked "Not available in 2027"; kept, as the Handbook lists it.
+# - Electives: "approved by the Program Director"; the page recommends ACCT90042, ACTL90023,
+#   ACTL90008 and ACTL90022 (for professional exemptions) and BUSA90525 (with approval). Plans
+#   take these.
+code: MC-ACTSC
+title: Master of Actuarial Science
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+# Entry needs Probability and Statistics (or equivalents), named on the entry page, so they count
+# as met.
+assumed_done: [MAST20004, MAST20005]
+entry_note: mcactsc
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-actsc/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: year1-core
+    kind: compulsory
+    subjects: [ACTL90001, ACTL90006, ACTL90002, ACTL90007, ACTL90021]
+    year: 1
+    description: The five Year 1 core subjects
+  - id: year2-core
+    kind: compulsory
+    subjects: [ACTL90003]
+    year: 2
+    description: ACTL90003, the Year 2 core subject
+  - id: capstone-1
+    kind: compulsory
+    subjects: [ACTL90005]
+    year: 1
+    description: "Capstone: ACTL90005 Life Contingencies (Year 1)"
+  - id: capstone-2
+    kind: compulsory
+    subjects: [ACTL90020]
+    year: 2
+    description: "Capstone: ACTL90020 General Insurance Modelling (Year 2)"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [ACCT90042, ACTL90023, ACTL90008, ACTL90022, BUSA90525] }
+    description: Four electives (50 points)

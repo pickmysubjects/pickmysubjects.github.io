@@ -1,0 +1,46 @@
+code: LAWS70217
+title: Fundamentals of the Common Law
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  manual: Admission into a relevant Melbourne Law Masters program Students who are required to undertake this subject must do so as close to the beginning of their degree as possible.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - history
+assessment:
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: assignment
+    weight: 20
+    hurdle: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70217
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,80 @@
+code: BUSA90060
+title: Data Analysis
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - BUSA90532
+        - BUSA90552
+    - all:
+        - BUSA90532
+        - BUSA90480
+    - all:
+        - BUSA90532
+        - BUSA90556
+    - all:
+        - BUSA90532
+        - BUSA90557
+    - all:
+        - BUSA90552
+        - BUSA90480
+    - all:
+        - BUSA90552
+        - BUSA90556
+    - all:
+        - BUSA90552
+        - BUSA90557
+    - all:
+        - BUSA90480
+        - BUSA90556
+    - all:
+        - BUSA90480
+        - BUSA90557
+    - all:
+        - BUSA90556
+        - BUSA90557
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+topics:
+  - statistics
+  - business
+assessment:
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90060
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

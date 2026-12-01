@@ -1,0 +1,71 @@
+# Master of Commerce (Finance), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points, a research-track program (a pathway to the PhD): nine compulsory finance subjects,
+# one economics, one econometrics and one mathematics subject, and three or four electives.
+# Our readings:
+# - The Year 1 elective is "any Level 3, 4 or 9 subject in a related discipline" with written
+#   approval: no list, so it is covered by the points total only.
+# - Year 2's last elective: one more subject from the Year 1 economics, econometrics or maths lists
+#   or the Year 2 elective list, or both FNCE90043 and FNCE90044 (6.25 points each).
+# - Any requirement may be swapped for an approved subject; not offered. Subjects marked "Not
+#   available in 2027" stay listed. Progression averages are marks, which a plan can't check.
+code: MC-COMFIN
+title: Master of Commerce (Finance)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+# Entry needs a four-year degree in finance or a quantitative field with university maths.
+# ECON90063 (on the economics lists) needs ECON30010 Microeconomics; our reading is that the entry
+# background covers intermediate micro, so it counts as met. The page names no subject.
+assumed_done: [ECON30010]
+entry_note: mccomfin
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-comfin/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1-finance
+    kind: compulsory
+    subjects: [FNCE90002, FNCE90009, FNCE90041, FNCE90042]
+    year: 1
+    description: The four Year 1 finance subjects (50 points)
+  - id: economics
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ECON90063, ECON90002, ECON90062, ECON30024, ECON90022, ECON30022] }
+          year: 1
+    description: One economics subject (Year 1)
+  - id: econometrics
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ECOM90002, ECOM90013] }
+          year: 1
+    description: One econometrics subject (Year 1)
+  - id: mathematics
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ECON90053, MAST20026, MAST90057, MAST90058, MAST90059, MAST90027, MAST90051, ECON30020] }
+          year: 1
+    description: One mathematics subject (Year 1)
+  - id: year2-finance
+    kind: compulsory
+    subjects: [FNCE90076, FNCE90077, FNCE90007, FNCE90090, FNCE90091]
+    year: 2
+    description: The five Year 2 finance subjects (62.5 points)
+  - id: year2-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [ECON90063, ECON90002, ECON90012, ECON90062, ECON90022, ECON90003, ECOM90013, ECOM90005, ECOM90003, ECOM90014, ECOM90011] }
+          year: 2
+    description: Two Year 2 electives
+  - id: year2-last-elective
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ECON90063, ECON90002, ECON90062, ECON30024, ECON90022, ECON30022, ECOM90002, ECOM90013, ECON90053, MAST20026, MAST90057, MAST90058, MAST90059, MAST90027, MAST90051, ECON30020, ECON90012, ECON90003, ECOM90005, ECOM90003, ECOM90014, ECOM90011] }
+      - - all: [FNCE90043, FNCE90044]
+    description: One more elective, or both Special Topics in Finance A and B

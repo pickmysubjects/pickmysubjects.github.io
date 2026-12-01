@@ -1,0 +1,53 @@
+code: BUSA90548
+title: Individual Research Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - all:
+            - BUSA90532
+            - BUSA90480
+            - BUSA90481
+            - BUSA90060
+            - BUSA90224
+            - BUSA90243
+            - BUSA90093
+            - BUSA90001
+            - BUSA90193
+            - BUSA90227
+            - BUSA90026
+        - permission: coordinator
+          note: Students are required to receive approval from the Associate Dean prior to enrolling in the subject.
+    - all:
+        - all:
+            - BUSA90482
+            - BUSA90483
+            - BUSA90227
+            - BUSA90026
+        - permission: coordinator
+          note: Students are required to receive approval from the Associate Dean prior to enrolling in this subject
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - business
+  - management
+assessment:
+  - kind: report
+    weight: 100
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90548
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

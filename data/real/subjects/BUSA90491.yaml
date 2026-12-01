@@ -1,0 +1,60 @@
+code: BUSA90491
+title: Game Theory for Business Strategy
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - all:
+            - BUSA90480
+            - BUSA90481
+            - BUSA90060
+            - BUSA90224
+            - BUSA90243
+            - BUSA90093
+            - BUSA90193
+            - BUSA90001
+        - all:
+            - BUSA90227
+            - BUSA90026
+    - all:
+        - all:
+            - BUSA90482
+            - BUSA90483
+        - all:
+            - BUSA90026
+            - BUSA90227
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - maths
+topics:
+  - economics
+  - business
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 30
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90491
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

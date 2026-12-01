@@ -1,0 +1,39 @@
+code: MKTG90050
+title: Customer Experience Leadership
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - marketing
+  - management
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 1
+      to: 8
+      text: From Week 1 to Week 8
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 40
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mktg90050
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

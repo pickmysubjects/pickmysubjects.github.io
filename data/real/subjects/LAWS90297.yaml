@@ -1,0 +1,40 @@
+code: LAWS90297
+title: AI, Emerging Tech & International Law
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - LAWS90295
+    - LAWS70173
+    - LAWS50041
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - ai
+  - politics
+assessment:
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 25
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: assignment
+    weight: 50
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90297
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

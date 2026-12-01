@@ -1,0 +1,22 @@
+code: MGMT90239
+year: 2027
+learn:
+  en: "Descriptive, predictive and prescriptive analytics for making business decisions across finance, HR, marketing and operations."
+  zh: "用描述性、预测性和规范性分析支持财务、人资、营销和运营决策。"
+  zh-TW: "以描述性、預測性與規範性分析支援財務、人資、行銷與營運決策。"
+  ja: "記述・予測・処方的分析で、財務・人事・マーケティング・業務の意思決定を行う。"
+  ko: "기술·예측·처방 분석으로 재무, 인사, 마케팅, 운영 의사결정하기."
+  vi: "Phân tích mô tả, dự báo và đề xuất để ra quyết định trong tài chính, nhân sự, marketing và vận hành."
+  ms: "Analitik deskriptif, ramalan dan preskriptif untuk keputusan kewangan, HR, pemasaran dan operasi."
+  id: "Analitik deskriptif, prediktif, dan preskriptif untuk keputusan keuangan, SDM, pemasaran, dan operasi."
+  hi: "वित्त, HR, मार्केटिंग और संचालन के निर्णयों के लिए वर्णनात्मक, पूर्वानुमानात्मक और निर्देशात्मक एनालिटिक्स।"
+outcomes:
+  - en: "Analyse business data to support a decision"
+    zh: "分析商业数据以支持决策"
+    zh-TW: "分析商業資料以支援決策"
+    ja: "ビジネスデータを分析して判断を支える"
+    ko: "비즈니스 데이터를 분석해 의사결정 지원하기"
+    vi: "Phân tích dữ liệu kinh doanh để hỗ trợ quyết định"
+    ms: "Menganalisis data perniagaan untuk menyokong keputusan"
+    id: "Menganalisis data bisnis untuk mendukung keputusan"
+    hi: "निर्णय के लिए व्यावसायिक डेटा का विश्लेषण"

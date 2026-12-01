@@ -1,0 +1,74 @@
+code: BUSA90458
+title: Managerial Judgement
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - points:
+            min: 87.5
+            from:
+              - BUSA90480
+              - BUSA90481
+              - BUSA90060
+              - BUSA90243
+              - BUSA90001
+              - BUSA90224
+              - BUSA90193
+              - BUSA90093
+        - points:
+            min: 25
+            from:
+              - BUSA90026
+              - BUSA90227
+    - all:
+        - all:
+            - BUSA90482
+            - BUSA90483
+        - all:
+            - BUSA90227
+            - BUSA90026
+    - any:
+        - admission: MC-ENTRPSP
+          note: "Admission into one of the following: MC-ENTRPSP Master of Entrepreneurship, MC-ETRENH Master of Entrepreneurship (Enhanced)"
+        - admission: MC-ETRENH
+          note: "Admission into one of the following: MC-ENTRPSP Master of Entrepreneurship, MC-ETRENH Master of Entrepreneurship (Enhanced)"
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - psychology
+  - management
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: mid
+      text: Mid of term
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90458
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

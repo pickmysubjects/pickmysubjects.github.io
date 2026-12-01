@@ -1,0 +1,46 @@
+code: LAWS90043
+title: Mineral and Petroleum Law
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - manual: Admission into a Melbourne Law Masters program
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - all:
+            - LAWS50024
+            - LAWS50026
+            - LAWS50028
+            - LAWS50029
+            - LAWS50025
+            - LAWS50032
+            - LAWS50030
+            - LAWS50033
+            - LAWS50036
+            - LAWS50034
+            - LAWS50035
+        - LAWS90140
+corequisites: none
+non_allowed:
+  - LAWS70268
+  - LAWS70041
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - environment
+  - business
+assessment:
+  - kind: exam
+    weight: 100
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90043
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

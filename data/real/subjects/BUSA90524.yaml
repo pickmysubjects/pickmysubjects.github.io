@@ -1,0 +1,79 @@
+code: BUSA90524
+title: "Fintech: Blockchain in the New Economy"
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - all:
+        - points:
+            min: 87.5
+            from:
+              - BUSA90480
+              - BUSA90481
+              - BUSA90060
+              - BUSA90224
+              - BUSA90243
+              - BUSA90001
+              - BUSA90093
+              - BUSA90193
+        - points:
+            min: 25
+            from:
+              - BUSA90026
+              - BUSA90227
+    - all:
+        - points:
+            min: 106.25
+            from:
+              - BUSA90482
+              - BUSA90483
+        - points:
+            min: 25
+            from:
+              - BUSA90227
+              - BUSA90026
+    - any:
+        - admission: MC-ENTRPSP
+          note: "Admission into one of the following: MC-ENTRPSP Master of Entrepreneurship, MC-ETRENH Master of Entrepreneurship (Enhanced)"
+        - admission: MC-ETRENH
+          note: "Admission into one of the following: MC-ENTRPSP Master of Entrepreneurship, MC-ETRENH Master of Entrepreneurship (Enhanced)"
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - finance
+  - economics
+assessment:
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: project
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: exam
+    weight: 30
+    hurdle: true
+    timing:
+      kind: end
+      text: End of term
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90524
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,52 @@
+code: BUSA90480
+title: Leadership
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  any:
+    - any:
+        - admission: MC-BA218
+          note: Admission into the MC-BA218 Master of Business Administration, GD-BA Graduate Diploma in Business Administration, MC-BAPTME Master of Business Administration, GC-BA Graduate Certificate in Business Administration, PR-BA Professional Certificate in Business Administration, 294PN Master of Marketing, GD-MKTG Graduate Diploma in Marketing
+        - admission: GD-BA
+          note: Admission into the MC-BA218 Master of Business Administration, GD-BA Graduate Diploma in Business Administration, MC-BAPTME Master of Business Administration, GC-BA Graduate Certificate in Business Administration, PR-BA Professional Certificate in Business Administration, 294PN Master of Marketing, GD-MKTG Graduate Diploma in Marketing
+        - admission: MC-BAPTME
+          note: Admission into the MC-BA218 Master of Business Administration, GD-BA Graduate Diploma in Business Administration, MC-BAPTME Master of Business Administration, GC-BA Graduate Certificate in Business Administration, PR-BA Professional Certificate in Business Administration, 294PN Master of Marketing, GD-MKTG Graduate Diploma in Marketing
+        - admission: GC-BA
+          note: Admission into the MC-BA218 Master of Business Administration, GD-BA Graduate Diploma in Business Administration, MC-BAPTME Master of Business Administration, GC-BA Graduate Certificate in Business Administration, PR-BA Professional Certificate in Business Administration, 294PN Master of Marketing, GD-MKTG Graduate Diploma in Marketing
+        - admission: PR-BA
+          note: Admission into the MC-BA218 Master of Business Administration, GD-BA Graduate Diploma in Business Administration, MC-BAPTME Master of Business Administration, GC-BA Graduate Certificate in Business Administration, PR-BA Professional Certificate in Business Administration, 294PN Master of Marketing, GD-MKTG Graduate Diploma in Marketing
+        - admission: 294PN
+          note: Admission into the MC-BA218 Master of Business Administration, GD-BA Graduate Diploma in Business Administration, MC-BAPTME Master of Business Administration, GC-BA Graduate Certificate in Business Administration, PR-BA Professional Certificate in Business Administration, 294PN Master of Marketing, GD-MKTG Graduate Diploma in Marketing
+        - admission: GD-MKTG
+          note: Admission into the MC-BA218 Master of Business Administration, GD-BA Graduate Diploma in Business Administration, MC-BAPTME Master of Business Administration, GC-BA Graduate Certificate in Business Administration, PR-BA Professional Certificate in Business Administration, 294PN Master of Marketing, GD-MKTG Graduate Diploma in Marketing
+    - BUSA90552
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - management
+  - psychology
+assessment:
+  - kind: test
+    weight: 50
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: assignment
+    weight: 50
+    group: true
+    hurdle: true
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90480
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,33 @@
+code: LAWS70385
+title: White Collar Crime
+level: 7
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - LAWS70107
+    - LAWS50035
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - business
+assessment:
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 20
+  - kind: exam
+    weight: 60
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70385
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

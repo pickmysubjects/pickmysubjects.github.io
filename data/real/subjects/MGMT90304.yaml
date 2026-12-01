@@ -1,0 +1,52 @@
+code: MGMT90304
+title: Indigenous Management and Organisations
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - MGMT90300
+    - MGMT90301
+    - MGMT90302
+    - MGMT90303
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - indigenous-studies
+  - management
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: presentation
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90304
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

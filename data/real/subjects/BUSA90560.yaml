@@ -1,0 +1,48 @@
+code: BUSA90560
+title: MBA Capstone
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  manual: Students are required to complete 212.5 in total of subjects in the MC-BAOL course successfully, before they can enrol in this Capstone subject.
+corequisites: none
+non_allowed: []
+skills:
+  - data
+  - business
+topics:
+  - management
+  - business
+assessment:
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: report
+    weight: 60
+    group: true
+    timing:
+      kind: week
+      from: 2
+      to: 6
+      text: From Week 2 to Week 6
+  - kind: assignment
+    weight: 20
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 9
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90560
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

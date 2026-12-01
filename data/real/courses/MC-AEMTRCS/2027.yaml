@@ -1,0 +1,60 @@
+# Master of Applied Econometrics, 2027 Handbook. Facts re-expressed in our own words.
+# 150 points: five core subjects, five electives and two capstone subjects, each group from its
+# own list.
+# Our readings:
+# - The page lists ECOM90002 under "the following capstone subject" but also counts it among the
+#   core subjects; whichever it is, it is compulsory, so it sits with the set subjects here. The
+#   second capstone is one of ECOM90007, ECOM90023, ECON90010.
+# - Students with an ECOM90002 equivalent take two of ECOM90003, ECOM90004, ECON90033 instead
+#   (contact the Program Director); not modelled.
+# - Each elective list ends "or any other elective approved by the Program Director"; plans take
+#   the listed ones. BUSA90473/BUSA90485 need Program Director approval. Subjects marked "Not
+#   available in 2027" stay listed.
+code: MC-AEMTRCS
+title: Master of Applied Econometrics
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+# Entry needs Quantitative Methods 1 (or equivalent), named on the entry page, so it counts as met.
+assumed_done: [ECON10005]
+entry_note: mcaemtrcs
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-aemtrcs/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: core
+    kind: compulsory
+    subjects: [BUSA90520, ECOM90001, ECOM90024, ECOM90002, ECOM90025]
+    description: The five set subjects (62.5 points)
+  - id: core-choice
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ECOM90003, ECOM90004, ECON90033] }
+    description: One core subject from ECOM90003, ECOM90004 or ECON90033
+  - id: capstone
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ECOM90007, ECOM90023, ECON90010] }
+    description: One capstone from ECOM90007, ECOM90023 or ECON90010
+  - id: elective-1
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ECON90016, ECON90034, ECON90047, ECON90075, ECON30001, ECON30005, ECON30010, ECON30020, ECON30024] }
+    description: One economics elective from the first list
+  - id: elective-2
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ECON90034, ECON90045, ECON90080] }
+    description: One of ECON90034, ECON90045 or ECON90080
+  - id: electives-3
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [ECOM90007, ECOM90013, ECOM90023, ECON90010, BISY90017, BUSA90521, ECOM90020, BUSA90525, BUSA90473, BUSA90485] }
+    description: Three electives from the last list

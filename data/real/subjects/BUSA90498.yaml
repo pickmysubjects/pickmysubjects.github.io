@@ -1,0 +1,63 @@
+code: BUSA90498
+title: Leading in Transformational Times
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - points:
+        min: 100
+        from:
+          - BUSA90060
+          - BUSA90480
+          - BUSA90481
+          - BUSA90224
+          - BUSA90243
+          - BUSA90093
+          - BUSA90193
+          - BUSA90552
+          - BUSA90532
+          - BUSA90001
+    - all:
+        - BUSA90227
+        - BUSA90026
+        - BUSA90553
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - management
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90498
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

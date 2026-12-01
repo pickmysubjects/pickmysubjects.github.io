@@ -1,0 +1,59 @@
+code: BUSA90556
+title: Business Essentials for Managers
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-BAOL
+      note: "Admission into or selection of one of the following: MC-BAOL Master of Business Administration PR-BAOL Professional Certificate in Business Administration GC-BAOL Graduate Certificate in Business Administration GD-BAOL Graduate Diploma in Business Administration Students who are not enrolled in the Business Administration or Marketing courses at MBS must seek approval from their home faculty and the Academic Director of the MBA course before enrolling in this subject."
+    - admission: PR-BAOL
+      note: "Admission into or selection of one of the following: MC-BAOL Master of Business Administration PR-BAOL Professional Certificate in Business Administration GC-BAOL Graduate Certificate in Business Administration GD-BAOL Graduate Diploma in Business Administration Students who are not enrolled in the Business Administration or Marketing courses at MBS must seek approval from their home faculty and the Academic Director of the MBA course before enrolling in this subject."
+    - admission: GC-BAOL
+      note: "Admission into or selection of one of the following: MC-BAOL Master of Business Administration PR-BAOL Professional Certificate in Business Administration GC-BAOL Graduate Certificate in Business Administration GD-BAOL Graduate Diploma in Business Administration Students who are not enrolled in the Business Administration or Marketing courses at MBS must seek approval from their home faculty and the Academic Director of the MBA course before enrolling in this subject."
+    - admission: GD-BAOL
+      note: "Admission into or selection of one of the following: MC-BAOL Master of Business Administration PR-BAOL Professional Certificate in Business Administration GC-BAOL Graduate Certificate in Business Administration GD-BAOL Graduate Diploma in Business Administration Students who are not enrolled in the Business Administration or Marketing courses at MBS must seek approval from their home faculty and the Academic Director of the MBA course before enrolling in this subject."
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - management
+  - business
+assessment:
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: quiz
+    weight: 15
+    timing:
+      kind: weeks
+      weeks:
+        - 1
+        - 5
+      text: Week 1 & Week 5
+  - kind: project
+    weight: 30
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 40
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90556
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

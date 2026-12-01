@@ -1,0 +1,22 @@
+code: MAST90058
+year: 2027
+learn:
+  en: "Statistical modelling basics: fitting models, estimating parameters and testing hypotheses, classical and Bayesian."
+  zh: "统计建模基础：拟合模型、估计参数、假设检验，涵盖经典与贝叶斯方法。"
+  zh-TW: "統計建模基礎：配適模型、估計參數、假設檢定，涵蓋古典與貝氏方法。"
+  ja: "統計モデリングの基礎：モデル当てはめ、推定、検定。古典的手法とベイズ両方。"
+  ko: "통계 모형의 기초: 모형 적합, 모수 추정, 가설 검정 (고전적·베이즈 방법)."
+  vi: "Cơ bản về mô hình thống kê: khớp mô hình, ước lượng tham số, kiểm định giả thuyết, cổ điển và Bayes."
+  ms: "Asas pemodelan statistik: memadankan model, menganggar parameter, menguji hipotesis, klasik dan Bayes."
+  id: "Dasar pemodelan statistik: mencocokkan model, estimasi parameter, uji hipotesis, klasik dan Bayes."
+  hi: "सांख्यिकीय मॉडलिंग की बुनियाद: मॉडल फिट करना, पैरामीटर अनुमान, परिकल्पना परीक्षण, क्लासिकल और बेयसियन।"
+outcomes:
+  - en: "Fit statistical models to data with software"
+    zh: "用软件对数据拟合统计模型"
+    zh-TW: "用軟體對資料配適統計模型"
+    ja: "ソフトでデータに統計モデルを当てはめる"
+    ko: "소프트웨어로 데이터에 통계 모형 적합하기"
+    vi: "Dùng phần mềm khớp mô hình thống kê với dữ liệu"
+    ms: "Memadankan model statistik pada data dengan perisian"
+    id: "Mencocokkan model statistik ke data dengan perangkat lunak"
+    hi: "सॉफ्टवेयर से डेटा पर सांख्यिकीय मॉडल फिट करना"

@@ -1,0 +1,48 @@
+code: MKTG90039
+title: Marketing Analytics
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - BUSA90060
+    - BUSA90243
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - data
+  - presentation
+topics:
+  - marketing
+  - data-science
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: end
+      text: End of term
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mktg90039
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

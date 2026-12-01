@@ -1,0 +1,22 @@
+code: BUSA90090
+year: 2027
+learn:
+  en: "Managing banks and financial services firms: risks, regulation and tools for running them."
+  zh: "银行和金融服务机构的管理：风险、监管与经营工具。"
+  zh-TW: "銀行與金融服務機構的管理：風險、監理與經營工具。"
+  ja: "銀行・金融機関の経営：リスク、規制、管理手法。"
+  ko: "은행과 금융기관 경영: 위험, 규제, 관리 도구."
+  vi: "Quản lý ngân hàng và tổ chức tài chính: rủi ro, quy định và công cụ vận hành."
+  ms: "Mengurus bank dan firma perkhidmatan kewangan: risiko, peraturan dan alat pengurusan."
+  id: "Mengelola bank dan lembaga jasa keuangan: risiko, regulasi, dan alat pengelolaan."
+  hi: "बैंक और वित्तीय सेवा संस्थानों का प्रबंधन: जोखिम, नियमन और संचालन के उपकरण।"
+outcomes:
+  - en: "Measure and manage risk in a bank"
+    zh: "衡量和管理银行风险"
+    zh-TW: "衡量與管理銀行風險"
+    ja: "銀行のリスクを測り管理する"
+    ko: "은행의 위험 측정·관리하기"
+    vi: "Đo lường và quản lý rủi ro ngân hàng"
+    ms: "Mengukur dan mengurus risiko bank"
+    id: "Mengukur dan mengelola risiko bank"
+    hi: "बैंक के जोखिम को मापना और संभालना"

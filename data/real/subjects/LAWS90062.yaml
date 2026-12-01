@@ -1,0 +1,40 @@
+code: LAWS90062
+title: Business Negotiations
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  manual: Admission into a relevant Melbourne Law Masters program
+corequisites: none
+non_allowed:
+  - LAWS50131
+  - LAWS90080
+skills:
+  - writing
+  - presentation
+  - business
+topics:
+  - business
+  - law
+  - psychology
+assessment:
+  - kind: participation
+    weight: 25
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 35
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 40
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90062
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

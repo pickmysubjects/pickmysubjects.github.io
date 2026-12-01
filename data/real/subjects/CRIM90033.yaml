@@ -1,0 +1,33 @@
+code: CRIM90033
+title: "Criminal Justice: Australia and Japan"
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: "An application process applies for this subject, the bulk of which is delivered as an overseas intensive for one week in Japan, with two on-campus sessions held before and after travel. Preference will be given to those students who have completed at least 6 months’ prior study in graduate-level Criminology, with an overall average of H2A. For further information, please visit: Link"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - society
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: report
+    weight: 70
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/crim90033
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

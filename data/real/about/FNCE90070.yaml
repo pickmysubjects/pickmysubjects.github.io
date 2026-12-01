@@ -1,0 +1,22 @@
+code: FNCE90070
+year: 2027
+learn:
+  en: "Designing experiments on human decision-making, analysing the data, and good research practice."
+  zh: "设计人类决策实验、分析数据，以及良好的科研规范。"
+  zh-TW: "設計人類決策實驗、分析資料，以及良好的研究規範。"
+  ja: "人の意思決定に関する実験の設計、データ分析、研究倫理と良い研究慣行。"
+  ko: "인간 의사결정 실험 설계, 데이터 분석, 바람직한 연구 관행."
+  vi: "Thiết kế thí nghiệm về ra quyết định của con người, phân tích dữ liệu và thực hành nghiên cứu tốt."
+  ms: "Mereka bentuk eksperimen tentang pembuatan keputusan manusia, menganalisis data dan amalan penyelidikan yang baik."
+  id: "Merancang eksperimen pengambilan keputusan manusia, menganalisis data, dan praktik riset yang baik."
+  hi: "मानव निर्णय-निर्माण पर प्रयोग डिज़ाइन करना, डेटा विश्लेषण और अच्छी शोध पद्धति।"
+outcomes:
+  - en: "Write a research proposal for a decision experiment"
+    zh: "撰写决策实验的研究计划书"
+    zh-TW: "撰寫決策實驗的研究計畫書"
+    ja: "意思決定実験の研究計画書を書く"
+    ko: "의사결정 실험 연구계획서 작성하기"
+    vi: "Viết đề xuất nghiên cứu cho một thí nghiệm ra quyết định"
+    ms: "Menulis cadangan penyelidikan untuk eksperimen keputusan"
+    id: "Menulis proposal riset untuk eksperimen keputusan"
+    hi: "निर्णय प्रयोग के लिए शोध प्रस्ताव लिखना"

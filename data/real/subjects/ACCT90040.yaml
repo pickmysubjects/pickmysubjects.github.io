@@ -1,0 +1,57 @@
+code: ACCT90040
+title: Accounting Analysis and Decisions
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: GC-BUS
+      note: Admission into the GC-BUS Graduate Certificate in Business, MC-BUS Master of Business, MC-IBL Master of Indigenous Business Leadership
+    - admission: MC-BUS
+      note: Admission into the GC-BUS Graduate Certificate in Business, MC-BUS Master of Business, MC-IBL Master of Indigenous Business Leadership
+    - admission: MC-IBL
+      note: Admission into the GC-BUS Graduate Certificate in Business, MC-BUS Master of Business, MC-IBL Master of Indigenous Business Leadership
+corequisites: none
+non_allowed:
+  - ACCT90004
+skills:
+  - business
+topics:
+  - accounting
+assessment:
+  - kind: quiz
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: exam
+    weight: 50
+    timing:
+      kind: end
+      text: End of term
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/acct90040
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

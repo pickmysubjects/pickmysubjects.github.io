@@ -1,0 +1,53 @@
+code: ACTL90008
+title: Statistical Techniques in Insurance
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - MAST20004
+        - MAST20005
+    - admission: MC-ACTSCEN
+      note: Admission into the MC-ACTSCEN Master of Actuarial Science (Enhanced)
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - statistics
+  - programming
+topics:
+  - actuarial
+  - statistics
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: test
+    weight: 10
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: exam
+    weight: 70
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 14
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90008
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

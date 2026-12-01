@@ -1,0 +1,50 @@
+code: BUSA90490
+title: Integrative Business Capstone
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - BUSA90480
+    - BUSA90481
+    - BUSA90002
+    - BUSA90061
+    - BUSA90245
+    - BUSA90226
+    - BUSA90094
+    - BUSA90194
+    - BUSA90228
+    - BUSA90072
+corequisites: BUSA90027
+non_allowed: []
+skills:
+  - business
+topics:
+  - management
+  - business
+assessment:
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 35
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90490
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

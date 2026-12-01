@@ -1,0 +1,27 @@
+code: LAWS70269
+title: Constitution Making
+level: 7
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - manual: Admission into a Melbourne Law Masters program
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - all:
+            - LAWS50028
+            - LAWS50041
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - politics
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70269
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

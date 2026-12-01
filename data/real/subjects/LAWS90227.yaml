@@ -1,0 +1,35 @@
+code: LAWS90227
+title: Digital Human Rights
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - admission: MC-JURISD
+      note: "Students must meet one of the following prerequisite options: Option 1 for Melbourne Law Masters students Admission into a related program (See course listed under Further Information > Related Handbook entries) Option 2 for Juris Doctor students Admission into the MC-JURISD Juris Doctor"
+    - any:
+        - LAWS50049
+        - LAWS50041
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - law
+  - media
+  - security
+assessment:
+  - kind: participation
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 70
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90227
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

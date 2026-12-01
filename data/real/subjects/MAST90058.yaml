@@ -1,0 +1,40 @@
+code: MAST90058
+title: Elements of Statistics
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - MAST20004
+    - MAST20006
+    - MAST90057
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - statistics
+  - data
+topics:
+  - statistics
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: test
+    weight: 10
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: exam
+    weight: 70
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mast90058
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

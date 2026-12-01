@@ -1,0 +1,14 @@
+# Professional Actuarial Practice, Master of Actuarial Science and Risk Analytics (150-point
+# program), 2027 Handbook. Facts re-expressed in our own words. Optional; 25 points. Its subjects
+# may also count towards the core requirements, but each subject counts once towards the
+# course's points.
+id: mc-actscra-150-professional-actuarial-practice
+course: MC-ACTSCRA-150
+year: 2027
+kind: specialisation
+title: Professional Actuarial Practice
+points: 25
+requirements:
+  - all: [ACTL90011, ACTL90018]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-actscra-spec-2
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

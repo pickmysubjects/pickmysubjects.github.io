@@ -1,0 +1,61 @@
+code: BUSA90581
+title: Human Resources Analytics for Leaders
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - points:
+        min: 100
+        from:
+          - BUSA90060
+          - BUSA90480
+          - BUSA90481
+          - BUSA90224
+          - BUSA90243
+          - BUSA90093
+          - BUSA90193
+          - BUSA90552
+          - BUSA90532
+          - BUSA90001
+    - all:
+        - BUSA90227
+        - BUSA90026
+        - BUSA90053
+corequisites: none
+non_allowed: []
+skills:
+  - data
+  - presentation
+topics:
+  - human-resources
+  - data-science
+assessment:
+  - kind: quiz
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      to: 7
+      text: From Week 3 to Week 7
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90581
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

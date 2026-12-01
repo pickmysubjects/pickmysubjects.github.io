@@ -1,0 +1,47 @@
+code: MGMT90314
+title: Change and Transformation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-HRMMO
+      note: Admission into the MC-HRMMO Master of Human Resource Management
+    - MGMT90307
+    - manual: Completion of at least 37.5 credit points of subjects within the MC-HRMMO Master of Human Resource Management
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - presentation
+topics:
+  - management
+  - human-resources
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 50
+    hurdle: true
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90314
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

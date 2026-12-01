@@ -1,0 +1,22 @@
+code: FNCE90075
+year: 2027
+learn:
+  en: "Finance basics for managers: discounted cash flows, financial maths, risk and return, and investment decisions."
+  zh: "面向管理者的金融基础：现金流折现、金融数学、风险与收益、投资决策。"
+  zh-TW: "給管理者的財務基礎：現金流量折現、財務數學、風險與報酬、投資決策。"
+  ja: "管理職向けファイナンス基礎：DCF、金融数学、リスクとリターン、投資判断。"
+  ko: "관리자를 위한 재무 기초: 현금흐름할인, 재무수학, 위험과 수익, 투자 결정."
+  vi: "Tài chính cơ bản cho nhà quản lý: chiết khấu dòng tiền, toán tài chính, rủi ro và lợi nhuận, quyết định đầu tư."
+  ms: "Asas kewangan untuk pengurus: aliran tunai terdiskaun, matematik kewangan, risiko dan pulangan, keputusan pelaburan."
+  id: "Dasar keuangan untuk manajer: arus kas terdiskonto, matematika keuangan, risiko dan imbal hasil, keputusan investasi."
+  hi: "प्रबंधकों के लिए वित्त की बुनियाद: डिस्काउंटेड कैश फ्लो, वित्तीय गणित, जोखिम-प्रतिफल, निवेश निर्णय।"
+outcomes:
+  - en: "Use discounted cash flows to judge investments"
+    zh: "用现金流折现评估投资"
+    zh-TW: "用現金流量折現評估投資"
+    ja: "DCFで投資を評価する"
+    ko: "현금흐름할인으로 투자 판단하기"
+    vi: "Dùng chiết khấu dòng tiền để đánh giá đầu tư"
+    ms: "Menggunakan aliran tunai terdiskaun untuk menilai pelaburan"
+    id: "Memakai arus kas terdiskonto untuk menilai investasi"
+    hi: "डिस्काउंटेड कैश फ्लो से निवेश परखना"

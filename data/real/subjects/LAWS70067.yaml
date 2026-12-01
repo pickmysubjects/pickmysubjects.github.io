@@ -1,0 +1,26 @@
+code: LAWS70067
+title: International Legal Internship
+level: 7
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - manual: Admission into a relevant Melbourne Law Masters program AND completion of a minimum of four subjects from the Melbourne Law Masters, at least two of which must have involved writing an 5,000 to 6,000 word research paper.
+    - permission: coordinator
+      note: A subject coordinator and the potential academic supervisor of the student’s research paper must approve the institution or organisation at which the student intends to undertake the internship.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - politics
+assessment:
+  - kind: assignment
+    weight: 100
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70067
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

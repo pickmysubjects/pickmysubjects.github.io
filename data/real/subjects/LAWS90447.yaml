@@ -1,0 +1,37 @@
+code: LAWS90447
+title: Executive Power
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - any:
+        - admission: 502CW
+          note: "Admission into one of the following: 502CW Master of Laws, 511AA Master of Public and International Law, GD-LAWS Graduate Diploma in Laws, 178AA Graduate Diploma in Government Law"
+        - admission: 511AA
+          note: "Admission into one of the following: 502CW Master of Laws, 511AA Master of Public and International Law, GD-LAWS Graduate Diploma in Laws, 178AA Graduate Diploma in Government Law"
+        - admission: GD-LAWS
+          note: "Admission into one of the following: 502CW Master of Laws, 511AA Master of Public and International Law, GD-LAWS Graduate Diploma in Laws, 178AA Graduate Diploma in Government Law"
+        - admission: 178AA
+          note: "Admission into one of the following: 502CW Master of Laws, 511AA Master of Public and International Law, GD-LAWS Graduate Diploma in Laws, 178AA Graduate Diploma in Government Law"
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - all:
+            - LAWS50024
+            - LAWS50028
+            - LAWS50032
+corequisites: none
+non_allowed:
+  - LAWS70447
+skills:
+  - writing
+topics:
+  - law
+  - politics
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws90447
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

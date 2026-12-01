@@ -1,0 +1,44 @@
+code: BUSA90568
+title: "Adv Bus Analytics: Machine Learning"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - BUSA90578
+    - BUSA90563
+corequisites: none
+non_allowed:
+  - BUSA90542
+skills:
+  - statistics
+  - data
+topics:
+  - machine-learning
+  - data-science
+assessment:
+  - kind: quiz
+    weight: 25
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90568
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

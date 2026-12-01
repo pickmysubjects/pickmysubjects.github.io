@@ -1,0 +1,56 @@
+code: BUSA90132
+title: Industry Studies in Asia
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - BUSA90001
+    - BUSA90026
+    - BUSA90060
+    - BUSA90074
+    - BUSA90093
+    - BUSA90193
+    - BUSA90224
+    - BUSA90227
+    - BUSA90243
+    - BUSA90480
+    - BUSA90481
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - fieldwork
+  - writing
+topics:
+  - business
+assessment:
+  - kind: project
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: project
+    weight: 20
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: report
+    weight: 50
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90132
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

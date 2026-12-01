@@ -1,0 +1,51 @@
+code: BISY90016
+title: Predictive Analytics
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - BUSA90480
+    - BUSA90481
+    - BUSA90060
+    - BUSA90224
+    - BUSA90243
+    - BUSA90093
+    - BUSA90193
+    - BUSA90001
+    - BUSA90026
+    - BUSA90227
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+topics:
+  - data-science
+  - business
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/bisy90016
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

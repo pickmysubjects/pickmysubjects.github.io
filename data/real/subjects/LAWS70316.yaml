@@ -1,0 +1,43 @@
+code: LAWS70316
+title: "Public M&A: Schemes of Arrangement"
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - all:
+        - manual: Admission into a relevant Melbourne Law Masters program
+        - manual: Successful completion of a Corporations Law component of an Australian law degree (or equivalent).
+    - all:
+        - admission: MC-JURISD
+          note: Admission into the MC-JURISD Juris Doctor
+        - LAWS50035
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - law
+  - business
+  - finance
+assessment:
+  - kind: participation
+    weight: 25
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 50
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70316
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

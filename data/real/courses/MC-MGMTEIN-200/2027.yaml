@@ -1,0 +1,45 @@
+# Master of Management (Entrepreneurship and Innovation), 200-point entry program, 2027 Handbook.
+# Facts re-expressed in our own words. Two entry programs (200/150 points); each kept as its own
+# course, as for MC-MGMT.
+# Any bachelor's. 50 points of foundation subjects (first semester), 75 of core, a 25-point
+# capstone (final year) and 50 of electives.
+# Our readings: the capstone is "two of the following subjects in their final year of study" (Year
+# 2 here). Its subjects are also on the elective list; one subject counts once. MGMT90011 is
+# marked "Not available in 2027" and stays listed.
+code: MC-MGMTEIN-200
+title: Master of Management (Entrepreneurship and Innovation) (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcmgmtein200
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-mgmtein-entry-1
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: foundation
+    kind: compulsory
+    subjects: [MKTG90037, MGMT90140, MGMT90141, ECON90015]
+    first_year: true
+    description: The four foundation subjects, in the first semester
+  - id: core
+    kind: compulsory
+    subjects: [MGMT90227, MGMT90201, MGMT90030, FNCE90089, BUSA90529, MGMT90280]
+    description: The six core subjects (75 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [MGMT90225, MGMT90228, MGMT90165, MKTG90002, MGMT90148] }
+          year: 2
+    description: Two capstone subjects, in the final year
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [MGMT90228, MKTG90007, MKTG90002, MGMT90165, MGMT90208, MGMT90146, MGMT90037, MGMT90013, MGMT90011, MGMT90025, MGMT90032, MKTG90049, BUSA90525, BUSA90473, BUSA90485, MGMT90148, MGMT90031, MGMT90267, MKTG90025, MKTG90011, MKTG90017, MKTG90006, ACCT90041, FNCE90065] }
+    description: Four electives

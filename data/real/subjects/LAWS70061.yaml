@@ -1,0 +1,29 @@
+code: LAWS70061
+title: Interpretation and Validity of Patents
+level: 7
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - manual: Admission into a relevant Melbourne Law Masters program
+    - LAWS70021
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - law
+  - engineering
+assessment:
+  - kind: exam
+    weight: 100
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70061
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

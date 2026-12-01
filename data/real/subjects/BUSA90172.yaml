@@ -1,0 +1,53 @@
+code: BUSA90172
+title: Leadership and Change
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - BUSA90026
+    - BUSA90074
+    - BUSA90093
+    - BUSA90243
+    - BUSA90227
+    - BUSA90224
+    - BUSA90193
+    - BUSA90060
+    - BUSA90481
+    - BUSA90480
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - management
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: mid
+      text: Midway through subject
+  - kind: report
+    weight: 40
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90172
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

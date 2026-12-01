@@ -1,0 +1,57 @@
+code: BUSA90227
+title: Operations
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - semester-2
+prerequisites:
+  points:
+    min: 25
+    from:
+      - BUSA90480
+      - BUSA90481
+      - BUSA90060
+      - BUSA90482
+      - BUSA90059
+      - BUSA90557
+      - BUSA90558
+corequisites:
+  points:
+    min: 12.5
+    from:
+      - BUSA90193
+      - BUSA90483
+      - BUSA90195
+non_allowed: []
+skills:
+  - business
+topics:
+  - supply-chain
+  - management
+assessment:
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 40
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90227
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

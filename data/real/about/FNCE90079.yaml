@@ -1,0 +1,22 @@
+code: FNCE90079
+year: 2027
+learn:
+  en: "Using statistical models on financial statement and market data to explain firm value and spot manipulated reports."
+  zh: "用统计模型分析财报和市场数据，解释公司价值并识别财报操纵。"
+  zh-TW: "以統計模型分析財報與市場資料，解釋公司價值並識別財報操縱。"
+  ja: "財務諸表と市場データに統計モデルを使い、企業価値を説明し不正な報告を見抜く。"
+  ko: "재무제표와 시장 데이터에 통계 모형을 적용해 기업가치를 설명하고 조작된 보고를 찾는다."
+  vi: "Dùng mô hình thống kê trên báo cáo tài chính và dữ liệu thị trường để giải thích giá trị doanh nghiệp, phát hiện gian lận."
+  ms: "Menggunakan model statistik pada data penyata kewangan dan pasaran untuk menerangkan nilai firma dan mengesan manipulasi."
+  id: "Memakai model statistik pada data laporan keuangan dan pasar untuk menjelaskan nilai perusahaan dan mendeteksi manipulasi."
+  hi: "वित्तीय विवरण और बाज़ार डेटा पर सांख्यिकीय मॉडल से फर्म मूल्य समझना और हेरफेर पकड़ना।"
+outcomes:
+  - en: "Model the drivers of firm value and performance"
+    zh: "建模分析公司价值与业绩的驱动因素"
+    zh-TW: "建模分析公司價值與績效的驅動因素"
+    ja: "企業価値と業績の要因をモデル化する"
+    ko: "기업가치와 성과의 요인 모형화하기"
+    vi: "Mô hình hóa các yếu tố quyết định giá trị doanh nghiệp"
+    ms: "Memodelkan pemacu nilai dan prestasi firma"
+    id: "Memodelkan pendorong nilai dan kinerja perusahaan"
+    hi: "फर्म मूल्य और प्रदर्शन के कारकों का मॉडल बनाना"

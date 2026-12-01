@@ -1,0 +1,54 @@
+# Master of Actuarial Science and Risk Analytics, 150-point entry program, 2027 Handbook. Facts
+# re-expressed in our own words. For a bachelor's with an actuarial studies major (or an
+# equivalent actuarial program). 50 points of core, 25 of capstone, 75 of electives; one optional
+# specialisation (see the component files).
+# Our readings:
+# - The entry needs an actuarial major, so the 200-point program's compulsory subject and its
+#   Mathematics of Finance and Life Insurance Models subjects (not on the 150-point lists) count as
+#   met (assumed_done), so the subjects that build on them can be planned. Our reading; the page
+#   names none.
+# - Electives: the listed ones, or further core and capstone subjects once those requirements are
+#   met (both allowed by the page); others need Course Coordinator approval, not offered.
+# - The Handbook allows one or two specialisations; a plan holds one, so max is 1 here.
+code: MC-ACTSCRA-150
+title: Master of Actuarial Science and Risk Analytics (150-point program)
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+# Entry needs an actuarial studies major (or degree). Our reading: it covers the maths and
+# statistics prerequisites (MAST10006, MAST10007, MAST20004, MAST20005) and the major's actuarial
+# statistics and modelling subjects (ACTL30004, ACTL30007), which later subjects name as
+# alternatives; they count as met. The page names no subject.
+assumed_done: [ACTL90025, ACTL90001, ACTL90002, ACTL90003, ACTL90006, ACTL90007, MAST10006, MAST10007, MAST20004, MAST20005, ACTL30004, ACTL30007]
+entry_note: mcactscra150
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-actscra-entry-1
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: core
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [ACTL90004, ACTL90010, ACTL90011, ACTL90018, ACTL90019] }
+    description: 50 points of core subjects
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [ACTL90013, ACTL90024]
+      - - all: [ACTL90016, ACTL90017]
+    description: "Capstone (25 points): the actuarial studies projects, or the research report"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 75, from: [ACTL90023, ECOM90004, ECOM90010, FNCE40003, MAST90014, MAST90082, MULT90014, MAST90083, BUSA90473, BUSA90485, BUSA90525, ACTL90004, ACTL90010, ACTL90011, ACTL90018, ACTL90019, ACTL90013, ACTL90024] }
+    description: 75 points of electives
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    description: Optionally, a specialisation (Risk Analytics or Professional Actuarial Practice)

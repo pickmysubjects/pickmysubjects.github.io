@@ -1,0 +1,57 @@
+code: BUSA90093
+title: Finance
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - BUSA90480
+        - BUSA90557
+    - any:
+        - BUSA90481
+        - BUSA90558
+    - any:
+        - subject: BUSA90060
+          concurrent: true
+        - BUSA90059
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - maths
+topics:
+  - finance
+assessment:
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 45
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90093
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook's requisite table has no 'All of'/'One of' label and lists campus, online and older versions of the same core subject (Business Essentials BUSA90532/BUSA90552/BUSA90556, Leadership BUSA90480/BUSA90557, Ethics BUSA90481/BUSA90558, Data Analysis BUSA90060/BUSA90059); read as one version of each. BUSA90060 may be taken at the same time (Handbook note)."

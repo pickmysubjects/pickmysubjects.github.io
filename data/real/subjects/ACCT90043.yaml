@@ -1,0 +1,30 @@
+code: ACCT90043
+title: Accounting Research Report 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-COMACT
+      note: Admission into the MC-COMACT Master of Commerce (Accounting)
+    - points:
+        min: 100
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+topics:
+  - accounting
+assessment:
+  - kind: report
+    weight: 100
+    hurdle: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/acct90043
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

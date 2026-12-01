@@ -1,0 +1,66 @@
+code: ACTL90011
+title: Actuarial Practice and Control II
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - any:
+            - admission: MC-ACTSC
+              note: "Admission into one of the following: MC-ACTSC Master of Actuarial Science, MC-ACTSCEN Master of Actuarial Science (Enhanced), 200pt Program course entry point in the MC-ACTSCRA Master of Actuarial Science and Risk Analytics"
+            - admission: MC-ACTSCEN
+              note: "Admission into one of the following: MC-ACTSC Master of Actuarial Science, MC-ACTSCEN Master of Actuarial Science (Enhanced), 200pt Program course entry point in the MC-ACTSCRA Master of Actuarial Science and Risk Analytics"
+            - admission: MC-ACTSCRA
+              note: "Admission into one of the following: MC-ACTSC Master of Actuarial Science, MC-ACTSCEN Master of Actuarial Science (Enhanced), 200pt Program course entry point in the MC-ACTSCRA Master of Actuarial Science and Risk Analytics"
+        - points:
+            min: 100
+    - admission: MC-ACTSCRA
+      note: Admission into the 150pt Program course entry point in the MC-ACTSCRA Master of Actuarial Science and Risk Analytics
+corequisites: none
+non_allowed:
+  - ACTL40007
+skills:
+  - business
+  - writing
+  - presentation
+topics:
+  - actuarial
+  - business
+assessment:
+  - kind: presentation
+    weight: 5
+    group: true
+    timing:
+      kind: week
+      from: 9
+      to: 11
+      text: From Week 9 to Week 11
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 8
+      to: 10
+      text: From Week 8 to Week 10
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 70
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+recommended:
+  - ACTL90010
+handbook: https://handbook.unimelb.edu.au/2027/subjects/actl90011
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,30 @@
+code: LAWS70025
+title: Equality and Discrimination at Work
+level: 7
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: Admission into a relevant Melbourne Law Masters program
+corequisites: none
+non_allowed:
+  - LAWS50068
+skills:
+  - writing
+topics:
+  - law
+  - human-resources
+  - society
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 70
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/laws70025
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
