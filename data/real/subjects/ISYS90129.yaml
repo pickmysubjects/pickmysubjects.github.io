@@ -1,0 +1,25 @@
+code: ISYS90129
+title: Cyber Security Research Project B
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-CYBSCMO
+      note: Admission into the MC-CYBSCMO Master of Cyber Security
+    - ISYS90128
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - security
+weekly_contact_hours: 36.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/isys90129
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

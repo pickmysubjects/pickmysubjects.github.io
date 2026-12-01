@@ -1,0 +1,42 @@
+code: ELEN90069
+title: Electrical Power Systems
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-ENGYSYS
+      note: Admission into the MC-ENGYSYS Master of Energy Systems
+    - admission: MC-ENG
+      note: Admission into a postgraduate course offered by the Melbourne School of Engineering except MC-ENG Master of Engineering (Electrical) and MC-ENG Master of Engineering (Electrical with Business), subject to course coordinator approval.
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+topics:
+  - engineering
+  - physics
+assessment:
+  - kind: exam
+    weight: 60
+    timing:
+      kind: end
+      text: End of semester
+  - kind: project
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 10
+    timing:
+      kind: mid
+      text: Mid semester
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/elen90069
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

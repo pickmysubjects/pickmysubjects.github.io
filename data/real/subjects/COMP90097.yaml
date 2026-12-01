@@ -1,0 +1,49 @@
+code: COMP90097
+title: Web Security
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-CYBSCMO
+      note: Admission into the MC-CYBSCMO Master of Cyber Security
+    - all:
+        - COMP90095
+        - ISYS90123
+corequisites: none
+non_allowed:
+  - COMP90074
+skills:
+  - programming
+  - systems
+topics:
+  - security
+  - software-engineering
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/comp90097
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

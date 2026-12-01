@@ -1,0 +1,44 @@
+code: ENGR90032
+title: Energy Supply and Value Chains
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - admission: MC-ENGYSYS
+          note: Admission into the MC-ENGYSYS Master of Energy Systems
+        - all:
+            - ENGR90029
+            - ENGR90028
+            - FNCE90060
+    - manual: Students enrolled in Master of Electrical Engineering (Low Carbon Power and Energy Systems) need to have a Weighted Average Mark of 70 or more, and complete an enrolment variation form.
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - economics
+  - finance
+  - environment
+  - engineering
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 50
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/engr90032
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

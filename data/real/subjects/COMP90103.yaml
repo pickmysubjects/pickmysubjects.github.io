@@ -1,0 +1,50 @@
+code: COMP90103
+title: Foundations of AI
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - admission: MC-AIMO
+          note: "Admission into or selection of one of the following: MC-AIMO Master of Artificial Intelligence GC-AIMO Graduate Certificate in Artificial Intelligence"
+        - admission: GC-AIMO
+          note: "Admission into or selection of one of the following: MC-AIMO Master of Artificial Intelligence GC-AIMO Graduate Certificate in Artificial Intelligence"
+    - all:
+        - COMP90100
+        - COMP90101
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - ai
+  - optimisation
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/comp90103
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

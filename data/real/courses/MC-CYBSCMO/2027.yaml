@@ -1,0 +1,44 @@
+# Master of Cyber Security (online), 2027 Handbook. Facts re-expressed in our own words.
+# 150 points: 125 points of compulsory subjects (six in Year 1, four in Year 2) and one 25-point
+# pathway, either the capstone or the research pathway.
+# Subjects run in online terms (one subject per term is the usual load).
+# Our readings:
+# - The Handbook rule says 125 points of compulsory subjects, but it lists ten (125 points would
+#   be ten subjects of 12.5); that matches, so all ten are compulsory.
+# - The entry notes allow up to 50 points of advanced standing for a related degree, but the
+#   Handbook lists no separate entry program, so only the 150-point course is kept.
+# - Nothing on the page says the pathway is taken in the final semester, so `last` is not set.
+code: MC-CYBSCMO
+title: Master of Cyber Security
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mccybscmo
+# Entry names no prerequisite subjects, so nothing is assumed done.
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-cybscmo/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [ISYS90121, COMP90095, ISYS90122, ISYS90123, ISYS90124, ISYS90125]
+    year: 1
+    description: The six Year 1 compulsory subjects
+  - id: year2
+    kind: compulsory
+    subjects: [COMP90096, COMP90097, COMP90098, COMP90114]
+    year: 2
+    description: The four Year 2 compulsory subjects
+  - id: pathway
+    kind: requirement
+    paths:
+      - - all: [ISYS90126, ISYS90127]
+      - - all: [ISYS90128, ISYS90129]
+    description: "One 25-point pathway: the capstone or the research pathway, each two subjects"

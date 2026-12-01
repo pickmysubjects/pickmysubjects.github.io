@@ -1,0 +1,22 @@
+code: COMP90113
+year: 2027
+learn:
+  en: "Second half of the AI research project begun in Part A, building on its proposal; the result is given once both parts are done."
+  zh: "接续 A 部分的 AI 研究项目后半部分，在其研究计划基础上推进；两部分完成后给出总成绩。"
+  zh-TW: "接續 A 部分的 AI 研究專題後半部分，在其研究計畫基礎上推進；兩部分完成後給出總成績。"
+  ja: "Part A で始めた AI 研究プロジェクトの後半。計画をもとに進め、両方を終えると成績が出る。"
+  ko: "Part A에서 시작한 AI 연구 프로젝트의 후반부로, 제안서를 바탕으로 진행하며 두 부분을 마치면 성적이 나온다."
+  vi: "Nửa sau dự án nghiên cứu AI bắt đầu ở Phần A, dựa trên đề cương đó; điểm được cho khi xong cả hai phần."
+  ms: "Separuh kedua projek penyelidikan AI yang dimulakan dalam Bahagian A; keputusan diberi selepas kedua-dua bahagian selesai."
+  id: "Paruh kedua proyek riset AI yang dimulai di Bagian A; nilai diberikan setelah kedua bagian selesai."
+  hi: "भाग A में शुरू हुए AI शोध प्रोजेक्ट का दूसरा हिस्सा; दोनों भाग पूरे होने पर अंतिम परिणाम मिलता है।"
+outcomes:
+  - en: "Carry an AI research project through to results"
+    zh: "把 AI 研究项目推进到出成果"
+    zh-TW: "把 AI 研究專題推進到產出成果"
+    ja: "AI 研究プロジェクトを成果まで進める"
+    ko: "AI 연구 프로젝트를 결과까지 이끌기"
+    vi: "Thực hiện dự án nghiên cứu AI đến khi có kết quả"
+    ms: "Laksanakan projek penyelidikan AI hingga mendapat hasil"
+    id: "Menjalankan proyek riset AI hingga mendapat hasil"
+    hi: "AI शोध प्रोजेक्ट को नतीजों तक ले जाना"

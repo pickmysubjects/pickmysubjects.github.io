@@ -1,0 +1,47 @@
+code: COMP90112
+title: AI Research Project Part A
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+    - semester-2
+prerequisites:
+  manual: A minimum of 125 credit points of subjects within the Master of Artificial Intelligence (MC-AIMO). A weighted average mark of 75 or above is required to enrol in this subject. Students who meet this criteria will need to complete an Enrolment Assistance form to enrol. Subject coordinator approval is required before enrolment. Enrolment assistance form
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - ai
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: report
+    weight: 0
+    hurdle: true
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: project
+    weight: 70
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 36.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/comp90112
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

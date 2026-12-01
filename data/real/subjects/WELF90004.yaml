@@ -1,0 +1,44 @@
+code: WELF90004
+title: Foundational Counselling Practice
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - writing
+topics:
+  - health
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      to: 6
+      text: From Week 4 to Week 6
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 6
+      to: 8
+      text: From Week 6 to Week 8
+  - kind: presentation
+    weight: 40
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/welf90004
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

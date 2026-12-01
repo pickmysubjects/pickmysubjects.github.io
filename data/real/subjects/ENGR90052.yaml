@@ -1,0 +1,64 @@
+code: ENGR90052
+title: Energy System Models and Decision Making
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-ENGYSYS
+      note: Admission into the MC-ENGYSYS Master of Energy Systems
+    - all:
+        - ENGR90028
+        - ENGR90029
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - programming
+  - data
+topics:
+  - optimisation
+  - modelling
+  - engineering
+  - finance
+assessment:
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 5
+      to: 6
+      text: From Week 5 to Week 6
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: week
+      from: 9
+      to: 10
+      text: From Week 9 to Week 10
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: presentation
+    weight: 5
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: participation
+    weight: 5
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/engr90052
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

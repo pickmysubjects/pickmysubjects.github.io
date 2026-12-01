@@ -1,0 +1,43 @@
+# Master of Genomics and Health, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 125 points of compulsory subjects (Year 1 and Year 2, including the year-long
+# HLTH90012 internship) and 75 points that depend on the stream: the Health Research stream adds
+# HLTH90011 (Year 1) and HLTH90013 (Year 2, year-long) plus three electives; the Non-Research
+# stream takes six electives.
+# Prerequisite notes (70% in GENE90002 for GENE90027, in HLTH90014 for HLTH90011, in HLTH90011
+# for HLTH90013) are marks, which a plan can't check.
+# The semester each elective falls in per stream is guidance: not checked. SCIE90005 ("Not
+# available in 2027") stays listed.
+code: MC-GENOHLT
+title: Master of Genomics and Health
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcgenohlt
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-genohlt/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core-year1
+    kind: compulsory
+    subjects: [GENE90026, GENE90001, POPH90226, WELF90004, HLTH90014, GENE90002, WELF90005, GENE90025]
+    year: 1
+    description: Year 1 compulsory subjects (75 points)
+  - id: core-year2
+    kind: compulsory
+    subjects: [GENE90027, GENE90024, HLTH90012]
+    year: 2
+    description: Year 2 compulsory subjects, including the year-long internship (50 points)
+  - id: stream
+    kind: requirement
+    paths:
+      - - all: [HLTH90011, HLTH90013]
+        - choose: { points: 37.5, from: [POPH90093, POPH90209, POPH90231, SCIE90012, SCIE90006, COMP90014, BINF90002, POPH90111, POPH90090, COMP90016, ISYS90069, POPH90013, POPH90014, POPH90058, POPH90217, POPH90020, POPH90206, POPH90095, POPH90270, POPH90201, SCIE90005, SCIE90013, POPH90205, MGMT90031] }
+      - - choose: { points: 75, from: [POPH90093, POPH90209, POPH90231, SCIE90012, SCIE90006, COMP90014, BINF90002, POPH90111, POPH90090, COMP90016, ISYS90069, POPH90013, POPH90014, POPH90058, POPH90217, POPH90020, POPH90206, POPH90095, POPH90270, POPH90201, SCIE90005, SCIE90013, POPH90205, MGMT90031] }
+    description: Health Research stream (research project and three electives) or Non-Research stream (six electives)

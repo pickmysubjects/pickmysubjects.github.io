@@ -1,0 +1,54 @@
+code: COMP90108
+title: Multi-agent Systems
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-AIMO
+      note: Admission into the MC-AIMO Master of Artificial Intelligence
+    - all:
+        - COMP90100
+        - COMP90101
+        - COMP90102
+        - COMP90103
+        - COMP90104
+        - COMP90105
+        - INFO90015
+        - COMP90106
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - modelling
+  - ai
+assessment:
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 40
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/comp90108
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

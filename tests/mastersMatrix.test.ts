@@ -13,6 +13,11 @@ const LONGER: Record<string, [string, number, number, string]> = {
   // other option, ACTL90008, needs MAST20004 and MAST20005, which this course doesn't assume
   // (ACTL90025 even excludes them).
   'mc-actscra-200-risk-analytics': ['semester-2', 50, 6, 'Semester 1-only chain ACTL90025 → ACTL90020 → ACTL90004'],
+  // 2026-12-02: COMP90095 and COMP90096 each run only in Online Term 4 (stored as winter), and
+  // COMP90096 needs COMP90095, so they sit a year apart; COMP90098 needs COMP90096. From a
+  // semester-2 start the first winter is after Semester 1 of year 2, so COMP90096 falls in the
+  // winter of year 3 and COMP90098 in the fifth semester.
+  'MC-CYBSCMO': ['semester-2', 50, 5, 'Term 4-only chain COMP90095 → COMP90096 → COMP90098'],
 }
 
 describe("master's plans across every specialisation, start and load", async () => {

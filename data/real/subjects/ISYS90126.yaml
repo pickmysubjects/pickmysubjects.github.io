@@ -1,0 +1,47 @@
+code: ISYS90126
+title: Case Studies in Cyber Security
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-CYBSCMO
+      note: Admission into the MC-CYBSCMO Master of Cyber Security
+    - ISYS90121
+    - manual: A minimum of 75 credit points of study completed within the MC-CYBSCMO
+corequisites: none
+non_allowed:
+  - ISYS90120
+skills:
+  - writing
+  - business
+topics:
+  - security
+  - management
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 50
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/isys90126
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

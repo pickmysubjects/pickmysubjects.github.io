@@ -1,0 +1,42 @@
+# Master of Energy Systems, 2027 Handbook. Facts re-expressed in our own words.
+# 150 points: 100 points of core subjects (eight) and 50 points of electives. The 25-point Energy
+# Systems Project (ENGR90031) counts as electives.
+# Our readings:
+# - Electrical engineering graduates may take ELEN90074 instead of ELEN90069 with the subject
+#   coordinator's approval; ELEN90074 needs admission to electrical engineering courses, so the
+#   swap is left out and ELEN90069 stays core.
+# - ENGR90031 is open only to students averaging 75% in their earlier subjects; that is a mark
+#   condition we can't check, so it is simply listed among the electives.
+# - The page notes enrolment in "Energy Regulation and the Law" needs Faculty of Law approval, but
+#   that subject is not in the elective table, so it is left out. "Other relevant subjects" with
+#   the coordinator's approval are not listed, so they are left out too.
+# - LAWS90268 is marked "Not available in 2027"; kept, as the Handbook lists it.
+# - Nothing says a subject is taken in the final semester, so `last` is not set.
+code: MC-ENGYSYS
+title: Master of Energy Systems
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcengysys
+# Entry needs Calculus 1 (MAST10005) or equivalent, named on the entry page, so it counts as met.
+assumed_done: [MAST10005]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-engysys/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: core
+    kind: compulsory
+    subjects: [ENGR90028, ENGR90029, ELEN90069, FNCE90060, SCIE90014, ENGR90032, ENGR90052, ENGR90053]
+    description: Core subjects (100 points)
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [ENGR90031, ACCT90031, CHEN90027, COMP90059, CVEN90048, ELEN90077, ENEN90014, ENEN90033, ENGM90006, ERTH90026, LAWS90268, MAST90014, MGMT90141] }
+    description: Electives (50 points), which may include the 25-point Energy Systems Project

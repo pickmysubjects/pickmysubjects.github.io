@@ -1,0 +1,53 @@
+code: COMP90098
+title: Machine Learning and Security
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-CYBSCMO
+      note: Admission into the MC-CYBSCMO Master of Cyber Security
+    - all:
+        - ISYS90124
+        - ISYS90125
+        - COMP90096
+        - COMP90097
+corequisites: none
+non_allowed: []
+skills:
+  - programming
+  - maths
+  - data
+topics:
+  - machine-learning
+  - security
+  - data-science
+assessment:
+  - kind: project
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: project
+    weight: 40
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: project
+    weight: 40
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/comp90098
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

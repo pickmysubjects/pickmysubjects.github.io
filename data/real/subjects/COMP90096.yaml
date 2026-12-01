@@ -1,0 +1,49 @@
+code: COMP90096
+title: Introduction to Digital Forensics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - admission: MC-CYBSCMO
+      note: Admission into the MC-CYBSCMO Master of Cyber Security
+    - all:
+        - ISYS90123
+        - ISYS90121
+        - COMP90095
+        - ISYS90122
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - security
+  - law
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/comp90096
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,38 @@
+code: ENGR90031
+title: Energy Systems Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - FNCE90060
+    - SCIE90014
+    - ENGR90053
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - engineering
+  - economics
+  - environment
+assessment:
+  - kind: presentation
+    weight: 20
+  - kind: presentation
+    weight: 20
+  - kind: project
+    weight: 60
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/engr90031
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

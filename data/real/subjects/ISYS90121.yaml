@@ -1,0 +1,49 @@
+code: ISYS90121
+title: Cyber Security Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-CYBSCMO
+      note: "Admission into or selection of one of the following: MC-CYBSCMO Master of Cyber Security GC-CYBSCMO Graduate Certificate in Cyber Security"
+    - admission: GC-CYBSCMO
+      note: "Admission into or selection of one of the following: MC-CYBSCMO Master of Cyber Security GC-CYBSCMO Graduate Certificate in Cyber Security"
+corequisites: none
+non_allowed:
+  - ISYS90090
+skills:
+  - writing
+  - business
+topics:
+  - security
+  - management
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 50
+    group: true
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/isys90121
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
