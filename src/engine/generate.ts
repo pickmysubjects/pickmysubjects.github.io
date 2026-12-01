@@ -165,13 +165,18 @@ function generateFrom(raw: GenerateInput): GenerateResult {
   // (or a course rule still fails, for at most two full-time semesters' points more): a student
   // takes longer rather than drop part of the degree.
   const base = semesters(result)
+  // A subject that runs only in summer or winter is placed after the semesters are filled, so in a
+  // plan without short terms whatever needs it (with it or after it) never finds a semester, however
+  // long the plan runs. When short terms already did better, the longer plans keep them.
+  const roomInput = shortfall(viaShort) < shortfall(result) ? { ...input, useShortTerms: true } : input
+  if (roomInput !== input) result = viaShort
   // "Two extra" is two full-time semesters' worth of points: a part-timer needs more semesters for
   // the same points (B-DES at 37.5 a semester: a major's chains plus 50 breadth points need a third).
   const course0Load = findCourse(input.data, input.course, input.courseYear)
   const extraForRules = Math.ceil((2 * (course0Load?.standardLoad ?? FULL_LOAD)) / loadOf(input, course0Load))
   for (let terms = base + 1; terms <= Math.max(maxTerms(input), base + extraForRules) && shortfall(result) > 0; terms++) {
     if (terms > base + extraForRules && result.unplaced.length === 0) break
-    const longer = buildPlan({ ...input, maxTerms: terms })
+    const longer = buildPlan({ ...roomInput, maxTerms: terms })
     if (shortfall(longer) >= shortfall(result)) continue
     const extra = terms - base
     longer.notes.push(note('extraTerms', { n: extra }, `Planned ${extra} extra semester(s) so every required subject fits.`))

@@ -4,7 +4,8 @@ import { generatePlan } from '../src/engine/generate'
 import { checkTerms } from '../src/engine/planCheck'
 import type { Profile } from '../src/engine/recommend'
 import { realData } from './realData'
-import { demo } from './helpers'
+import { dataset, demo, subject } from './helpers'
+import { courseFileSchema } from '../src/engine/schema'
 import { farCampusPlanned, majorsByFarCampusDistance, scienceCombos, wholeDegreeProblems } from './sciencePlans'
 
 const data = demo()
@@ -197,6 +198,46 @@ describe('generatePlan with summer- or winter-only compulsory subjects', () => {
       expect(short.length, major).toBeGreaterThan(0)
       expect(checkTerms(plan, real).filter((i) => i.severity === 'error'), major).toEqual([])
     }
+  })
+})
+
+describe('a winter-only subject that later semester subjects build on', () => {
+  // A coursework master's from a mid-year start: W runs only in winter, C (Semester 2 only) is
+  // taken with or after W, D runs only in Semester 2, and the two-part project needs W and D done.
+  // The shortest valid plan runs one semester over the usual four.
+  const C = 'MC-XWIN'
+  const sub = (code: string, offerings: string[], more: Record<string, unknown> = {}) =>
+    subject({ code, level: 9, source_year: 2027, offerings: Object.fromEntries([2027, 2028, 2029, 2030, 2031].map((y) => [String(y), offerings])), categories: { [C]: 'course' }, ...more })
+  const both = ['semester-1', 'semester-2']
+  const subjects = [
+    sub('XXXX90001', both), sub('XXXX90002', both), sub('XXXX90003', both),
+    sub('XXXX90004', both), sub('XXXX90005', both), sub('XXXX90006', both),
+    sub('XXXX90007', both), sub('XXXX90008', both), sub('XXXX90009', both), sub('XXXX90010', both),
+    sub('XXXX90011', ['winter'], { prerequisites: { all: ['XXXX90001', 'XXXX90002'] } }),
+    sub('XXXX90012', ['semester-2'], { prerequisites: { all: ['XXXX90001', 'XXXX90002'] }, corequisites: 'XXXX90011' }),
+    sub('XXXX90013', ['semester-2'], { prerequisites: { all: ['XXXX90002'] } }),
+    sub('XXXX90014', both, { prerequisites: { all: ['XXXX90011', 'XXXX90013'] } }),
+    sub('XXXX90015', both, { prerequisites: { all: ['XXXX90014', 'XXXX90011', 'XXXX90013'] } }),
+    sub('XXXX90016', both),
+  ]
+  const course = courseFileSchema.parse({
+    code: C, title: 'Test master', year: 2027, total_points: 200, standard_load: 50, listed_only: true, categories: ['course'],
+    rules: [
+      { id: 'total', kind: 'points', min: 200, description: '200 points' },
+      { id: 'all', kind: 'requirement', paths: [[{ all: subjects.map((s) => s.code) }]], description: 'Everything' },
+    ],
+  })
+  const data = dataset(subjects, { courses: [course] })
+
+  it('plans the extra semester instead of leaving out the subjects that need it', () => {
+    const r = generatePlan({ data, profile: { results: [], skills: {}, interests: [], goal: 'balanced' }, course: C, courseYear: 2027, startYear: 2027, startPeriod: 'semester-2', load: 50 })
+    expect(r.unplaced.map((u) => u.code)).toEqual([])
+    const at = (c: string) => r.plan.terms.findIndex((t) => t.subjects.includes(c))
+    expect(r.plan.terms[at('XXXX90011')]?.period).toBe('winter')
+    expect(at('XXXX90012')).toBeGreaterThan(at('XXXX90011'))
+    expect(at('XXXX90015')).toBeGreaterThan(at('XXXX90014'))
+    expect(r.plan.terms.filter((t) => t.subjects.length && t.period.startsWith('semester')).length).toBe(5)
+    expect(r.notes.map((n) => n.key)).toContain('extraTerms')
   })
 })
 
