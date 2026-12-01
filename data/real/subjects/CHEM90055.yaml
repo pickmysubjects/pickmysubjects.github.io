@@ -1,0 +1,51 @@
+code: CHEM90055
+title: Chemical Regulations and Safety
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - chemistry
+  - law
+  - health
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: weeks
+      weeks:
+        - 2
+        - 6
+      text: Weeks 2 and 6
+  - kind: quiz
+    weight: 30
+    timing:
+      kind: weeks
+      weeks:
+        - 4
+        - 8
+      text: Weeks 4 and 8
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 11
+      to: 12
+      text: From Week 11 to Week 12
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90055
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

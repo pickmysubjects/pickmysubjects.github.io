@@ -1,0 +1,41 @@
+# Master of Food and Packaging Innovation, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: seven core subjects (87.5), a 25-point internship or minor project, and 87.5 points
+# of electives.
+# Our readings:
+# - Minor project: AGRI90070 in one semester, or AGRI90079 + AGRI90081 over a year.
+# - The elective list names MKTG90022, MGMT90140 and MKTG90037 twice; MKTG90037 is also core, so
+#   it is left out of the electives. Other electives need the coordinator's approval: not planned.
+# - Subjects marked "Not available in 2027" stay listed.
+code: MC-FOODPI
+title: Master of Food and Packaging Innovation
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcfoodpi
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-foodpi/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: compulsory
+    subjects: [FOOD90007, FOOD90008, MGMT90030, MKTG90008, FOOD90031, MKTG90037, FOOD90032]
+    description: Seven core subjects (87.5 points)
+  - id: internship-or-project
+    kind: requirement
+    paths:
+      - - all: [SCIE90040]
+      - - all: [AGRI90070]
+      - - all: [AGRI90079, AGRI90081]
+    description: A 25-point internship or minor research project
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 87.5, from: [FOOD90028, MGMT90123, MGMT90140, FOOD90022, FOOD90040, MKTG90022, MGMT90121, FOOD90023, FOOD90033, FOOD90012, FOOD90010, AGRI90077, MKTG90002, FOOD90035, CHEM90055, ENST90047] }
+    description: 87.5 points of electives

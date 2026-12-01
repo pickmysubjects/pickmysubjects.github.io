@@ -1,0 +1,51 @@
+# Master of Science (Physics), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: seven discipline subjects (87.5), one professional skills subject (12.5) and a
+# 100-point research project in consecutive semesters, as stream A (four semesters), B or C
+# (three). Entry needs a physics-type major and quantum mechanics at second and third year, and
+# a supervisor. Entry needs quantum mechanics at second and third year: our reading is the UniMelb
+# subjects PHYC20012 Quantum and Thermal Physics and PHYC30018 Quantum Physics, plus what
+# PHYC30018 itself needs (PHYC20015, and MAST20009 and MAST20026 as one way through its maths
+# options), so those count as done.
+# The Handbook makes 300-level Statistical Physics (PHYC30017) or Electrodynamics (PHYC30016)
+# compulsory for anyone who didn't take it before, within the "at most two" 300-level
+# substitutes; entry only recommends them, so they are on the discipline list here (most
+# discipline subjects need one of them). Other approved substitutes are not modelled.
+# PHYC90009 and PHYC90006 (and some professional skills subjects) are "Not available in 2027" but
+# stay listed (MC-ENV convention).
+code: MC-SCIPHY
+title: Master of Science (Physics)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+assumed_done: [PHYC20012, PHYC20015, PHYC30018, MAST20009, MAST20026]
+entry_note: mcsciphy
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-sciphy/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: discipline
+    kind: requirement
+    paths:
+      - - choose: { points: 87.5, from: [PHYC30016, PHYC30017, PHYC90007, PHYC90008, PHYC90012, PHYC90010, PHYC90009, PHYC90011, PHYC90013, PHYC90006, PHYC90056, PHYC90057] }
+    description: Seven discipline subjects (87.5 points)
+  - id: professional-skills
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [MAST90044, SCIE90005, BUSA90403, MAST90007, SCIE90013, SCIE90012, MULT90063, LAWS90203, SCIE90026, COMP90072, HPSC40016] }
+    description: One professional skills subject
+  - id: research-project
+    kind: requirement
+    # Stream A: 12.5 + 12.5 + 25 + 50; stream B: 12.5 + 37.5 + 50; stream C: 25 + 25 + 50.
+    # Each part follows the one before in the next semester.
+    paths:
+      - - all: [PHYC90029, PHYC90033, PHYC90038, PHYC90044]
+      - - all: [PHYC90029, PHYC90035, PHYC90040]
+      - - all: [PHYC90030, PHYC90034, PHYC90040]
+    description: A 100-point physics research project (stream A, B or C)

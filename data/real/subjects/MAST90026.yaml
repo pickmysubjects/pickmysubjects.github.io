@@ -1,0 +1,68 @@
+code: MAST90026
+title: Computational Differential Equations
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - any:
+        - MAST20030
+        - MAST20029
+        - MAST20009
+    - admission: MC-SCIMAT
+      note: "Admission into one of the following: Applied Mathematics and Mathematical Biology informal specialisation in the MC-SCIMAT Master of Science (Mathematics and Statistics), Pure Mathematics informal specialisation in the MC-SCIMAT Master of Science (Mathematics and Statistics), Mathematical Physics and Physical Combinatorics informal specialisation in the MC-SCIMAT Master of Science (Mathematics and Statistics) Students are required to write programs, so previous experience in writing and debugging procedural computer programs is expected."
+corequisites: none
+non_allowed: []
+skills:
+  - programming
+  - maths
+topics:
+  - mathematics
+  - calculus
+  - modelling
+assessment:
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: test
+    weight: 30
+    hurdle: true
+    timing:
+      kind: week
+      from: 6
+      to: 10
+      text: From Week 6 to Week 10
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: exam
+    weight: 30
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mast90026
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

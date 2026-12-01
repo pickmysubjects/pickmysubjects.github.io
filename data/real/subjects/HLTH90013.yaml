@@ -1,0 +1,73 @@
+code: HLTH90013
+title: Research Project in Human Genomics 2
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - HLTH90014
+        - PAED90027
+    - HLTH90011
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+  - presentation
+topics:
+  - health
+  - biology
+assessment:
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: end
+      text: End of semester
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: presentation
+    weight: 5
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: presentation
+    weight: 5
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: end
+      text: End of semester
+  - kind: report
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the semester
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hlth90013
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

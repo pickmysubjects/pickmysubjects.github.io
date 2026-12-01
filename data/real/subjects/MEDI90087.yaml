@@ -1,0 +1,47 @@
+code: MEDI90087
+title: Cancer in Society
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  manual: Students enrolling in this subject under CAP must meet the course entry requirements for the Graduate Certificate in Cancer Sciences
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - health
+  - society
+  - politics
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/medi90087
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

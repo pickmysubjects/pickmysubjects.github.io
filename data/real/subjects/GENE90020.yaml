@@ -1,0 +1,50 @@
+code: GENE90020
+title: "Current Genetics: Cells and Development"
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - GENE20001
+    - BIOL20001
+    - BIOM20001
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - writing
+topics:
+  - biology
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      to: 12
+      text: From Week 3 to Week 12
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: week
+      from: 3
+      to: 12
+      text: From Week 3 to Week 12
+  - kind: report
+    weight: 40
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      to: 12
+      text: From Week 3 to Week 12
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/gene90020
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,30 @@
+code: BIOL90012
+title: BioSciences Research Project Part 3
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - BIOL90008
+    - BIOL90009
+    - BIOL90010
+    - BIOL90011
+corequisites: none
+non_allowed: []
+skills:
+  - lab
+  - fieldwork
+  - writing
+  - presentation
+topics:
+  - biology
+  - ecology
+weekly_contact_hours: 10
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/biol90012
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

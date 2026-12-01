@@ -1,0 +1,14 @@
+# Crop and Soil Sciences, Master of Agricultural Sciences (100-point (B) program), 2027 Handbook. Facts re-expressed in our own
+# words.
+# In the 100-point (B) program: 37.5 points from the specialisation's subjects (12.5 of its 50
+# are taken as done in the Graduate Diploma).
+id: mc-agsc-100b-crop-and-soil-sciences
+course: MC-AGSC-100B
+year: 2027
+kind: specialisation
+title: Crop and Soil Sciences
+points: 37.5
+requirements:
+  - choose: { points: 37.5, from: [AGRI90066, FOOD90034, AGRI90096, AGRI90091] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-agsc-spec-3-100b
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

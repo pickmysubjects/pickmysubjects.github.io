@@ -1,0 +1,53 @@
+code: BMSC90019
+title: "Defence & Disease: Frontier Technologies"
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - lab
+  - writing
+  - presentation
+topics:
+  - biology
+  - health
+assessment:
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: week
+      from: 5
+      to: 7
+      text: From Week 5 to Week 7
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: week
+      from: 9
+      to: 11
+      text: From Week 9 to Week 11
+  - kind: assignment
+    weight: 15
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: assignment
+    weight: 15
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: report
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/bmsc90019
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

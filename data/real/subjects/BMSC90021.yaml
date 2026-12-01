@@ -1,0 +1,37 @@
+code: BMSC90021
+title: Laboratory Models of Human Disease
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - data
+  - writing
+  - presentation
+topics:
+  - biology
+  - health
+  - ethics
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: week
+      from: 6
+      to: 8
+      text: From Week 6 to Week 8
+  - kind: presentation
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/bmsc90021
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

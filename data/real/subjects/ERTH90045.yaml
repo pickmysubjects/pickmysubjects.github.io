@@ -1,0 +1,22 @@
+code: ERTH90045
+title: Earth Sciences Research Project Pt3
+level: 9
+points: 37.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+  - presentation
+topics:
+  - earth-science
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/erth90045
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

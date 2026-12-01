@@ -1,0 +1,12 @@
+# Crop and Soil Sciences, Master of Agricultural Sciences (dual degree), 2027 Handbook. Facts re-expressed in
+# our own words.
+id: mc-agscda-crop-and-soil-sciences
+course: MC-AGSCDA
+year: 2027
+kind: specialisation
+title: Crop and Soil Sciences
+points: 50
+requirements:
+  - all: [AGRI90066, FOOD90034, AGRI90096, AGRI90091]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-agscda-spec-4
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

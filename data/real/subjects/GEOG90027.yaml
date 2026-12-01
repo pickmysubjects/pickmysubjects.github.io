@@ -1,0 +1,56 @@
+code: GEOG90027
+title: Biogeography and Ecology of Fire
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed:
+  - GEOG30025
+skills:
+  - fieldwork
+  - lab
+  - writing
+topics:
+  - ecology
+  - geography
+  - environment
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      to: 4
+      text: From Week 2 to Week 4
+  - kind: assignment
+    weight: 20
+  - kind: report
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: presentation
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 10
+    hurdle: true
+    timing:
+      kind: week
+      from: 1
+      to: 4
+      text: From Week 1 to Week 4
+weekly_contact_hours: 7
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/geog90027
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

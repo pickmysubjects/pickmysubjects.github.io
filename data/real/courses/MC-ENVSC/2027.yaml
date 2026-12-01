@@ -1,0 +1,71 @@
+# Master of Environmental Science, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: core (62.5: EVSC90017 and EVSC90014 in year 1; EVSC90019 and a two-part 25-point
+# project in year 2), 87.5 to 112.5 points of discipline subjects, up to 25 points of broadening
+# environmental studies and 25 to 37.5 points of professional skills.
+# Our readings:
+# - The Industry Project (EVSC90036 + EVSC90037) is the standard project. Outstanding students
+#   "may replace" it with the Research Project (EVSC90034 + EVSC90035) if a project and supervisor
+#   are available; both are offered, as the Handbook lists both under the year 2 core.
+# - The 137.5 elective points: 25 of professional skills, 87.5 of discipline subjects, 12.5 from
+#   any of the three lists and 12.5 from discipline or broadening; this keeps every minimum and
+#   maximum (professional skills at most 37.5, broadening at most 25).
+# - Students with EVSC30003 get a non-credit exemption from EVSC90014 and take another discipline
+#   subject instead: not modelled.
+# - Up to 25 points of the discipline subjects may be undergraduate ones; the list already names
+#   the level-3 subjects it allows.
+# - Left out as "No longer available": ENST90047, SCIE90017, BINF90018. "Not available in 2027"
+#   subjects stay listed (MC-ENV convention).
+code: MC-ENVSC
+title: Master of Environmental Science
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcenvsc
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-envsc/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core-year1
+    kind: compulsory
+    subjects: [EVSC90017, EVSC90014]
+    year: 1
+    description: EVSC90017 Global Environmental Change and EVSC90014 Environmental Risk Assessment in year 1
+  - id: core-year2
+    kind: compulsory
+    subjects: [EVSC90019]
+    year: 2
+    description: EVSC90019 Graduate Seminar in year 2
+  - id: project
+    kind: requirement
+    # Taken in year 2 (requirement paths carry no year; noted only).
+    paths:
+      - - all: [EVSC90036, EVSC90037]
+      - - all: [EVSC90034, EVSC90035]
+    description: The Industry Project, or (for outstanding students with a supervisor) the Research Project, in two parts (25 points)
+  - id: professional-skills
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [ACTL90004, AGRI90075, BUSA90403, CHEN90031, CHEN90040, COMP90038, COMP90059, COMP90072, EDUC90839, ENEN90032, ENGR90029, GEOM30009, GEOM90005, GEOM90006, LAWS70068, LING90002, MAST90007, MAST90044, SCIE90012, SCIE90034, HPSC90013] }
+    description: At least 25 points of professional skills
+  - id: discipline
+    kind: requirement
+    paths:
+      - - choose: { points: 87.5, from: [ABPL90086, AGRI90057, AGRI90066, ANSC90001, ATOC30003, ATOC30004, ATOC30008, ATOC90010, ATOC90011, ATOC90013, ATOC90016, ATOC90017, BCMB30002, BIOL90002, BOTA30004, BOTA90005, BTCH90009, CHEM30012, CHEM90007, CHEM90043, CHEM90047, CHEM90048, CHEM90051, CHEM90064, CHEM90065, CHEN90011, ECOL30005, ENEN90006, ENEN90011, ENEN90027, ENEN90029, ENEN90031, ENEN90033, ENEN90038, ENST30004, ENST90034, ENST90044, ENST90045, ERTH90028, ERTH90026, ERTH90062, EVSC30006, EVSC90015, EVSC90020, EVSC90025, EVSC90033, FOOD90034, FRST90015, FRST90022, FRST90025, FRST90032, FRST90034, FRST90078, GEOG30001, GEOG30019, GEOG30021, GEOG90003, GEOG90026, GEOG90027, GEOL30002, GEOL30003, GEOL30004, GEOL30007, GEOL90005, GEOL90046, HORT90038, NRMT90002, NRMT90007, POPH90014, SCIE90014, SCIE90037, COMP90016, GEOL90022, GEOL90054] }
+    description: At least 87.5 points of environmental science discipline subjects
+  - id: any-list
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ABPL90086, AGRI90057, AGRI90066, ANSC90001, ATOC30003, ATOC30004, ATOC30008, ATOC90010, ATOC90011, ATOC90013, ATOC90016, ATOC90017, BCMB30002, BIOL90002, BOTA30004, BOTA90005, BTCH90009, CHEM30012, CHEM90007, CHEM90043, CHEM90047, CHEM90048, CHEM90051, CHEM90064, CHEM90065, CHEN90011, ECOL30005, ENEN90006, ENEN90011, ENEN90027, ENEN90029, ENEN90031, ENEN90033, ENEN90038, ENST30004, ENST90034, ENST90044, ENST90045, ERTH90028, ERTH90026, ERTH90062, EVSC30006, EVSC90015, EVSC90020, EVSC90025, EVSC90033, FOOD90034, FRST90015, FRST90022, FRST90025, FRST90032, FRST90034, FRST90078, GEOG30001, GEOG30019, GEOG30021, GEOG90003, GEOG90026, GEOG90027, GEOL30002, GEOL30003, GEOL30004, GEOL30007, GEOL90005, GEOL90046, HORT90038, NRMT90002, NRMT90007, POPH90014, SCIE90014, SCIE90037, COMP90016, GEOL90022, GEOL90054, ABPL90022, ABPL90064, ABPL90337, ABPL90341, ATOC90002, CHEN90041, ECON90016, ENEN90028, ENST90002, ENST90004, ENST90005, ENST90032, ENST90033, ENST90043, ENST90048, FRST90017, FRST90030, GEOG90007, GEOG90021, GEOG90025, MGMT90165, MULT90004, ACTL90004, AGRI90075, BUSA90403, CHEN90031, CHEN90040, COMP90038, COMP90059, COMP90072, EDUC90839, ENEN90032, ENGR90029, GEOM30009, GEOM90005, GEOM90006, LAWS70068, LING90002, MAST90007, MAST90044, SCIE90012, SCIE90034, HPSC90013] }
+    description: 12.5 more points of discipline, broadening or professional skills subjects
+  - id: discipline-or-broadening
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ABPL90086, AGRI90057, AGRI90066, ANSC90001, ATOC30003, ATOC30004, ATOC30008, ATOC90010, ATOC90011, ATOC90013, ATOC90016, ATOC90017, BCMB30002, BIOL90002, BOTA30004, BOTA90005, BTCH90009, CHEM30012, CHEM90007, CHEM90043, CHEM90047, CHEM90048, CHEM90051, CHEM90064, CHEM90065, CHEN90011, ECOL30005, ENEN90006, ENEN90011, ENEN90027, ENEN90029, ENEN90031, ENEN90033, ENEN90038, ENST30004, ENST90034, ENST90044, ENST90045, ERTH90028, ERTH90026, ERTH90062, EVSC30006, EVSC90015, EVSC90020, EVSC90025, EVSC90033, FOOD90034, FRST90015, FRST90022, FRST90025, FRST90032, FRST90034, FRST90078, GEOG30001, GEOG30019, GEOG30021, GEOG90003, GEOG90026, GEOG90027, GEOL30002, GEOL30003, GEOL30004, GEOL30007, GEOL90005, GEOL90046, HORT90038, NRMT90002, NRMT90007, POPH90014, SCIE90014, SCIE90037, COMP90016, GEOL90022, GEOL90054, ABPL90022, ABPL90064, ABPL90337, ABPL90341, ATOC90002, CHEN90041, ECON90016, ENEN90028, ENST90002, ENST90004, ENST90005, ENST90032, ENST90033, ENST90043, ENST90048, FRST90017, FRST90030, GEOG90007, GEOG90021, GEOG90025, MGMT90165, MULT90004] }
+    description: 12.5 more points of discipline or broadening subjects

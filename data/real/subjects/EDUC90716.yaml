@@ -1,0 +1,34 @@
+code: EDUC90716
+title: Qualitative Methods for Evaluation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - EDUC90795
+skills:
+  - writing
+  - data
+topics:
+  - society
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+recommended:
+  - EDUC90848
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90716
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

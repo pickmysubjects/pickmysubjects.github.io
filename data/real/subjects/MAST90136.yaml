@@ -1,0 +1,31 @@
+code: MAST90136
+title: Algebraic Number Theory
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: MAST30005
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+topics:
+  - pure-maths
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+recommended:
+  - MAST30026
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mast90136
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

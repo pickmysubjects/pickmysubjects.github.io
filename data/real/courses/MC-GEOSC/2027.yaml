@@ -1,0 +1,62 @@
+# Master of Geoscience, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: core foundation 50 (year 1), one core advanced subject 12.5 and the capstone
+# GEOL90024 (25) in year 2, discipline electives 62.5-87.5, professional skills 25-50.
+# Our readings:
+# - Electives plus skills make 112.5: 62.5 of discipline electives, 25 of skills, and 25 more
+#   from either list. The core subjects also on the elective list count as core.
+# - Only one level-3 subject may come from the discipline elective list: not checked.
+# - SCIE90013 is only for students doing a research project: not checked.
+# - Semester load advice (37.5 points in each semester plus the summer and winter core) is not
+#   checked.
+code: MC-GEOSC
+title: Master of Geoscience
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcgeosc
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-geosc/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core-foundation
+    kind: compulsory
+    subjects: [GEOL90022, GEOL90023, GEOL90054]
+    year: 1
+    description: Core foundation subjects (37.5 points)
+  - id: core-foundation-choice
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [GEOL30003, GEOL30004] }
+    description: One of GEOL30003 or GEOL30004
+  - id: core-advanced
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [GEOL90005, GEOL90052] }
+    description: One core advanced subject (12.5 points)
+  - id: capstone
+    kind: compulsory
+    subjects: [GEOL90024]
+    year: 2
+    description: GEOL90024 Project in Geoscience (25 points)
+  - id: discipline-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 62.5, from: [GEOL30003, GEOL30004, ERTH30002, GEOG30001, GEOG90003, GEOL90046, EVSC90017, ERTH90028, EVSC90015, GEOL90005, GEOL90052, GEOL90032, GEOL90028, GEOL90048, GEOL90053, GEOL90027, GEOL90045, ERTH90033, ERTH90066, GEOM90005, GEOM90008, GEOM90044, GEOL90025, ERTH90062] }
+    description: At least 62.5 points of discipline electives
+  - id: professional-skills
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [BUSA90403, MKTG90022, SCIE90012, MAST90007, MAST90072, SKIL90004, MGMT90171, COMP90059, LAWS90203, SCIE90013, HPSC90013, SCIE90034, BINF90018, SCIE90039] }
+    description: At least 25 points of professional skills
+  - id: electives-or-skills
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [GEOL30003, GEOL30004, ERTH30002, GEOG30001, GEOG90003, GEOL90046, EVSC90017, ERTH90028, EVSC90015, GEOL90005, GEOL90052, GEOL90032, GEOL90028, GEOL90048, GEOL90053, GEOL90027, GEOL90045, ERTH90033, ERTH90066, GEOM90005, GEOM90008, GEOM90044, GEOL90025, ERTH90062, BUSA90403, MKTG90022, SCIE90012, MAST90007, MAST90072, SKIL90004, MGMT90171, COMP90059, LAWS90203, SCIE90013, HPSC90013, SCIE90034, BINF90018, SCIE90039] }
+    description: 25 more points of discipline electives or professional skills

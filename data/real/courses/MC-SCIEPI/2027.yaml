@@ -1,0 +1,50 @@
+# Master of Science (Epidemiology), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 75 points of discipline core, 25 to 75 of discipline electives, 25 to 50 (two to
+# four subjects) of professional skills, and a 25- or 50-point research project in two
+# consecutive parts towards the end of the degree.
+# Our readings:
+# - Core: the standard six subjects, or (with a mathematical background and the prerequisites)
+#   the alternative six with MAST90100, MAST90102 and MAST90099.
+# - With the 50-point project, 25 points come from either list; with the 25-point project the
+#   professional skills cap (50) leaves at least 50 points of discipline electives.
+# - MAST90045 and SCIE90017 are marked "No longer available", so left out; subjects marked
+#   "Not available in 2027" stay listed.
+# - Entry depends on a supervisor being available (see entry_note).
+code: MC-SCIEPI
+title: Master of Science (Epidemiology)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcsciepi
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-sciepi/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: requirement
+    paths:
+      - - all: [POPH90014, POPH90242, POPH90243, POPH90013, POPH90144, POPH90145]
+      - - all: [POPH90014, POPH90242, POPH90243, MAST90100, MAST90102, MAST90099]
+    description: Discipline core (75 points), standard or the mathematical alternative
+  - id: professional-skills
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [BUSA90403, MGMT90140, SCIE90012, SCIE90013, COMP90072, MULT90063, SCIE90005, COMP90059, MAST90101, SKIL90004] }
+    description: At least two professional skills subjects (25 points)
+  - id: project-and-electives
+    kind: requirement
+    paths:
+      - - all: [POPH90278, POPH90279]
+        - choose: { points: 25, from: [POPH90093, COMP90089, GEOM90006, GEOM90008, MAST90083, MAST90125, MAST90144, POPH90020, POPH90058, POPH90094, POPH90111, POPH90112, POPH90199, POPH90206, POPH90217, POPH90231, POPH90270, POPH90271] }
+        - choose: { points: 25, from: [POPH90093, COMP90089, GEOM90006, GEOM90008, MAST90083, MAST90125, MAST90144, POPH90020, POPH90058, POPH90094, POPH90111, POPH90112, POPH90199, POPH90206, POPH90217, POPH90231, POPH90270, POPH90271, BUSA90403, MGMT90140, SCIE90012, SCIE90013, COMP90072, MULT90063, SCIE90005, COMP90059, MAST90101, SKIL90004] }
+      - - all: [POPH90280, POPH90283]
+        - choose: { points: 50, from: [POPH90093, COMP90089, GEOM90006, GEOM90008, MAST90083, MAST90125, MAST90144, POPH90020, POPH90058, POPH90094, POPH90111, POPH90112, POPH90199, POPH90206, POPH90217, POPH90231, POPH90270, POPH90271] }
+        - choose: { points: 25, from: [POPH90093, COMP90089, GEOM90006, GEOM90008, MAST90083, MAST90125, MAST90144, POPH90020, POPH90058, POPH90094, POPH90111, POPH90112, POPH90199, POPH90206, POPH90217, POPH90231, POPH90270, POPH90271, BUSA90403, MGMT90140, SCIE90012, SCIE90013, COMP90072, MULT90063, SCIE90005, COMP90059, MAST90101, SKIL90004] }
+    description: A 50- or 25-point research project (two parts), with discipline electives to make 200 points

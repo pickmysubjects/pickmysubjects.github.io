@@ -1,0 +1,49 @@
+# Master of Science (Earth Sciences), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 50 points of stream core (Atmospheric Science or Geology), 0 to 12.5 of discipline
+# electives, 12.5 to 25 of professional skills and a 125-point research project started in the
+# first semester. Entry needs a relevant bachelor's (H3 in the best 50 final-year points) and a
+# supervisor's endorsement. No UniMelb equivalents are named, so nothing is assumed done.
+# Our readings:
+# - The overview gives electives as 0 to 12.5 points while each stream's text says "a further
+#   12.5 points"; the totals only add up with electives plus professional skills = 25, so we follow
+#   the overview: 25 points of professional skills, or 12.5 of them and one elective.
+# - Atmospheric Science electives: "level 9 Earth Sciences subjects" are offered as that stream's
+#   core list; 300-level science subjects and other-stream subjects need approval: not offered.
+# - Geology: 25 of the core points must match the thesis topic (not checked). Third-year
+#   substitutes need permission: not offered.
+# - Subjects marked "Not available in 2027" stay listed; MAST90045 (no longer available) left out.
+code: MC-SCIEAR
+title: Master of Science (Earth Sciences)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcsciear
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-sciear/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: stream
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [ATOC90002, ATOC90010, ATOC90011, ATOC90012, ATOC90014, ATOC90015, ATOC90016, ATOC90017, ERTH90026, ATOC90004] }
+        - choose: { points: 12.5, from: [BUSA90403, MAST90044, MAST90007, SCIE90013, SCIE90012, COMP90059, COMP90072, MULT90063, LAWS90203, SCIE90005, HPSC40016, SCIE90039] }
+        - choose: { points: 12.5, from: [BUSA90403, MAST90044, MAST90007, SCIE90013, SCIE90012, COMP90059, COMP90072, MULT90063, LAWS90203, SCIE90005, HPSC40016, SCIE90039, ATOC90002, ATOC90010, ATOC90011, ATOC90012, ATOC90014, ATOC90015, ATOC90016, ATOC90017, ERTH90026, ATOC90004] }
+      - - choose: { points: 50, from: [ERTH90033, GEOL90005, GEOL90027, GEOL90028, GEOL90032, GEOL90045, GEOL90046, GEOL90048, GEOL90052, GEOM90005, GEOM90008, GEOM90044, GEOL90022, GEOL90054, GEOL90053, ERTH90066] }
+        - choose: { points: 12.5, from: [BUSA90403, MAST90044, MAST90007, SCIE90013, SCIE90012, COMP90059, COMP90072, MULT90063, LAWS90203, SCIE90005, HPSC40016, SCIE90039] }
+        - choose: { points: 12.5, from: [BUSA90403, MAST90044, MAST90007, SCIE90013, SCIE90012, COMP90059, COMP90072, MULT90063, LAWS90203, SCIE90005, HPSC40016, SCIE90039, ERTH90062, ERTH90063, ERTH90033, GEOL90005, GEOL90027, GEOL90028, GEOL90032, GEOL90045, GEOL90046, GEOL90048, GEOL90052, GEOM90005, GEOM90008, GEOM90044, GEOL90022, GEOL90054, GEOL90053, ERTH90066] }
+    description: One stream's 50-point core (Atmospheric Science or Geology), professional skills and an elective (75 points)
+  - id: research-project
+    kind: requirement
+    # 125 points from the first semester, over consecutive semesters, each part needing the one
+    # before passed. Each part comes in 12.5, 25, 37.5 and 50-point versions; we plan
+    # 25 + 37.5 + 37.5 + 25. Part-time Pt4 Cnt. and Pt 5 not planned.
+    paths:
+      - - all: [ERTH90036, ERTH90041, ERTH90045, ERTH90048]
+    description: Earth Sciences research project (125 points)

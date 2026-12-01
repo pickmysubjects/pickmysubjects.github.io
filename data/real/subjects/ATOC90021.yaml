@@ -1,0 +1,23 @@
+code: ATOC90021
+title: Climate Science Research Project Pt.2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: ATOC90020
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - earth-science
+  - environment
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/atoc90021
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

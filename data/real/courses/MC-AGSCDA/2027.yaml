@@ -1,0 +1,34 @@
+# Master of Agricultural Sciences (dual degree), 2027 Handbook. Facts re-expressed in our own words.
+# A 200-point course run with approved partner universities: Year 1 (100 points) is studied at
+# the partner and counted as 100 points of specified credit, so only Year 2 at Melbourne is
+# planned here (100 points), the way MC-ENV-100 is.
+# Year 1 includes the partner's equivalents of AGRI90075, AGRI90086 and AGRI90097; our reading:
+# they count as done (assumed_done).
+# Year 2: the 50-point major research project over two semesters and one 50-point specialisation.
+code: MC-AGSCDA
+title: Master of Agricultural Sciences (dual degree)
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+assumed_done: [AGRI90075, AGRI90086, AGRI90097]
+entry_note: mcagscda
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-agscda/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and specialisation pages
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: research-project
+    kind: compulsory
+    subjects: [AGRI90080, AGRI90082]
+    description: Major Research Project over two semesters (50 points)
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation (50 points)

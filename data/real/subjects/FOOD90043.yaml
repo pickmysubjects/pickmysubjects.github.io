@@ -1,0 +1,63 @@
+code: FOOD90043
+title: Food Innovation Research Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: AGRI90075
+corequisites: none
+non_allowed:
+  - AGRI90080
+  - AGRI90082
+  - AGRI90072
+skills:
+  - writing
+  - presentation
+  - lab
+topics:
+  - agriculture
+  - chemistry
+  - science-communication
+assessment:
+  - kind: project
+    weight: 15
+    group: true
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 10
+    group: true
+    hurdle: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 55
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: presentation
+    weight: 10
+    group: true
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: report
+    weight: 10
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/food90043
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

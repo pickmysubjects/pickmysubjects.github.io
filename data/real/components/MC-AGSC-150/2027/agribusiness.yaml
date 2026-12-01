@@ -1,0 +1,14 @@
+# Agribusiness, Master of Agricultural Sciences (150-point program), 2027 Handbook. Facts re-expressed in our own
+# words.
+# Marked "No longer available", so left out: AGRI90088 (Leadership and Strategy for Agribusiness).
+id: mc-agsc-150-agribusiness
+course: MC-AGSC-150
+year: 2027
+kind: specialisation
+title: Agribusiness
+points: 50
+requirements:
+  - all: [AGRI90012]
+  - choose: { points: 37.5, from: [AGRI90014, AGRI90094, AGRI90077, AGRI90089] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-agsc-spec-1-150
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

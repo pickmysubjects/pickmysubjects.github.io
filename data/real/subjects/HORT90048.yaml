@@ -1,0 +1,47 @@
+code: HORT90048
+title: Urban Horticulture Issues & Perspectives
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  manual: Must be completed in final 100 points of program
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - fieldwork
+  - design
+topics:
+  - environment
+  - urban-planning
+  - agriculture
+assessment:
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 4
+      to: 8
+      text: From Week 4 to Week 8
+  - kind: project
+    weight: 60
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hort90048
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

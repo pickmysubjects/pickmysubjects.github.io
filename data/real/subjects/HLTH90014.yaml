@@ -1,0 +1,45 @@
+code: HLTH90014
+title: Healthcare Research-Principles & Designs
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - ethics
+  - statistics
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      text: Week 1
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: project
+    weight: 20
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hlth90014
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

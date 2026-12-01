@@ -1,0 +1,44 @@
+code: CHEM90064
+title: Advanced Environmental Analysis
+level: 9
+points: 6.25
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - any:
+        - CHEM30012
+        - CHEM30016
+    - any:
+        - admission: MC-SCICHE
+          note: "Admission into one of: • Master of Science (Chemistry) (MC-SCICHE) • Master of Industrial Research (Chemistry) (MR-IRCHEM) • Master of Environmental Science (MC-ENVSC) • Bachelor of Science (Degree with Honours) - Chemistry Specialisation (BH-SCI) • Graduate Diploma in Science (Advanced) - Chemistry Specialisation (GDA-SCI)"
+        - admission: MC-ENVSC
+          note: "Admission into one of: • Master of Science (Chemistry) (MC-SCICHE) • Master of Industrial Research (Chemistry) (MR-IRCHEM) • Master of Environmental Science (MC-ENVSC) • Bachelor of Science (Degree with Honours) - Chemistry Specialisation (BH-SCI) • Graduate Diploma in Science (Advanced) - Chemistry Specialisation (GDA-SCI)"
+        - admission: GDA-SCI
+          note: "Admission into one of: • Master of Science (Chemistry) (MC-SCICHE) • Master of Industrial Research (Chemistry) (MR-IRCHEM) • Master of Environmental Science (MC-ENVSC) • Bachelor of Science (Degree with Honours) - Chemistry Specialisation (BH-SCI) • Graduate Diploma in Science (Advanced) - Chemistry Specialisation (GDA-SCI)"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - chemistry
+  - environment
+assessment:
+  - kind: assignment
+    weight: 25
+  - kind: report
+    weight: 50
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90064
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

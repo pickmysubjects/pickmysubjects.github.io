@@ -1,0 +1,40 @@
+code: CHEM90067
+title: Nucleic Acids Chemistry
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - any:
+        - admission: MC-SCICHE
+          note: "Admission into one of the following: MC-SCICHE Master of Science (Chemistry), MC-SCIBIF Master of Science (Bioinformatics), MC-BMEDSC Master of Biomedical Science, MC-SCIBIT Master of Biotechnology, Honours Program - Chemistry major in the BH-SCI Bachelor of Science (Degree with Honours)"
+        - admission: MC-SCIBIF
+          note: "Admission into one of the following: MC-SCICHE Master of Science (Chemistry), MC-SCIBIF Master of Science (Bioinformatics), MC-BMEDSC Master of Biomedical Science, MC-SCIBIT Master of Biotechnology, Honours Program - Chemistry major in the BH-SCI Bachelor of Science (Degree with Honours)"
+        - admission: MC-BMEDSC
+          note: "Admission into one of the following: MC-SCICHE Master of Science (Chemistry), MC-SCIBIF Master of Science (Bioinformatics), MC-BMEDSC Master of Biomedical Science, MC-SCIBIT Master of Biotechnology, Honours Program - Chemistry major in the BH-SCI Bachelor of Science (Degree with Honours)"
+        - admission: MC-SCIBIT
+          note: "Admission into one of the following: MC-SCICHE Master of Science (Chemistry), MC-SCIBIF Master of Science (Bioinformatics), MC-BMEDSC Master of Biomedical Science, MC-SCIBIT Master of Biotechnology, Honours Program - Chemistry major in the BH-SCI Bachelor of Science (Degree with Honours)"
+    - CHEM30016
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - chemistry
+  - biology
+assessment:
+  - kind: assignment
+    weight: 40
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90067
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

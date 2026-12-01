@@ -1,0 +1,34 @@
+code: CHEM90046
+title: Magnetism in Chemistry
+level: 9
+points: 6.25
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - CHEM30016
+    - manual: "Admission into or selection of one of the following: MC-SCICHE Master of Science (Chemistry) MR-IRCHEM Master of Industrial Research (Chemistry) BH-SCI Bachelor of Science (Degree with Honours) GDA-SCI Graduate Diploma in Science (Advanced) Chemistry specialisation informal specialisation in the B-SCI Bachelor of Science Chemistry informal specialisation in the GD-SC Graduate Diploma in Science"
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - maths
+topics:
+  - chemistry
+  - physics
+assessment:
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 75
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90046
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

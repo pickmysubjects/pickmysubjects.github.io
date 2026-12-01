@@ -1,0 +1,13 @@
+# Animal Science, Master of Agricultural Sciences (100-point (A) program), 2027 Handbook. Facts re-expressed in our own
+# words.
+# ANSC90005 is not available in 2027 but stays listed; the other four make the 50 points.
+id: mc-agsc-100a-animal-science
+course: MC-AGSC-100A
+year: 2027
+kind: specialisation
+title: Animal Science
+points: 50
+requirements:
+  - choose: { points: 50, from: [ANSC90002, ANSC90004, ANSC90006, ANSC90005, ANSC90007] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-agsc-spec-2-100a
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

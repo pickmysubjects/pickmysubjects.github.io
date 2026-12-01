@@ -1,0 +1,37 @@
+code: MGMT90123
+title: Procurement and Logistics
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - admission: MC-SCM150
+      note: "Admission into one of the following: MC-SCM150 Master of Supply Chain Management MC-FOODPI Master of Food and Packaging Innovation"
+    - admission: MC-FOODPI
+      note: "Admission into one of the following: MC-SCM150 Master of Supply Chain Management MC-FOODPI Master of Food and Packaging Innovation"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - supply-chain
+  - management
+  - business
+assessment:
+  - kind: exam
+    weight: 20
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+  - kind: project
+    weight: 50
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90123
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,47 @@
+# Master of Urban Horticulture, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: eight core subjects (100), 12.5 to 25 points of professional skills electives and
+# 75 to 87.5 points of discipline electives. Taught mostly at Burnley.
+# Our readings:
+# - Professional skills: only SCIE90012 and ENST90045 are still offered (SCIE90017 and SCIE90027
+#   are "No longer available"). One is required; the last 12.5 points come from either list.
+# - Left out as "No longer available": HORT90046, FRST90076, FRST90077. ENST30003 is "Not
+#   available in 2027" but stays listed (MC-ENV convention).
+# - Not checked: level-3 subjects (FRST30003, ENST30003, EVSC30003) only in the first 100 points,
+#   at most two of them.
+# - Graduate Certificate / Diploma in Urban Horticulture credit (50 / 100 points): see entry_note.
+code: MC-URBHORT
+title: Master of Urban Horticulture
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcurbhort
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-urbhort/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: compulsory
+    subjects: [HORT90033, HORT90008, HORT90004, ERTH90028, ENST90048, HORT90044, ABPL90337, HORT90048]
+    description: The eight core subjects (100 points)
+  - id: professional-skills
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [SCIE90012, ENST90045] }
+    description: At least 12.5 points of professional skills electives
+  - id: discipline
+    kind: requirement
+    paths:
+      - - choose: { points: 75, from: [FRST30003, ENST30003, AGRI90075, HORT90034, HORT90035, HORT90011, HORT90038, HORT90041, HORT90042, EVSC90025, FRST90034, BOTA90005, ENST90043, NRMT90007, FRST90032, FRST90033, ABPL90341] }
+    description: At least 75 points of discipline electives
+  - id: either
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [SCIE90012, ENST90045, FRST30003, ENST30003, AGRI90075, HORT90034, HORT90035, HORT90011, HORT90038, HORT90041, HORT90042, EVSC90025, FRST90034, BOTA90005, ENST90043, NRMT90007, FRST90032, FRST90033, ABPL90341] }
+    description: 12.5 more points of professional skills or discipline electives

@@ -1,0 +1,72 @@
+# Master of Biosecurity, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: three compulsory subjects and a 25-point project (62.5 core), 12.5 points from each
+# of three professional skills lists, and 100 points of electives.
+# Our readings:
+# - SCIE90037 must be taken in the student's first Semester 1 and NRMT90002 in their first
+#   Semester 2 (start-year or mid-year intake): both are planned in year 1.
+# - Electives: the science discipline, policy and management, and analysis lists (the analysis
+#   list's heading is missing from the subject table; BINF90002 to POPH90013 sit under it), plus
+#   at most 12.5 points of internship and at most 12.5 of seminar subjects. Each mix is a path.
+# - Other subjects need the coordinator's approval, and up to 25 points of undergraduate subjects
+#   may be approved for the first 50 points: neither is planned.
+# - SCIE90017 is marked "No longer available", so left out; SCIE90005 ("Not available in 2027")
+#   stays listed.
+code: MC-BIOSEC
+title: Master of Biosecurity
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcbiosec
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-biosec/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+# POPH90274 is on the elective list, but it needs POPH90217 taken alongside or before, and
+# POPH90217 is on none of this course's lists, so it is left out (our reading).
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: compulsory
+    subjects: [SCIE90037, NRMT90002]
+    year: 1
+    description: SCIE90037 (first Semester 1) and NRMT90002 (first Semester 2)
+  - id: one-health
+    kind: compulsory
+    subjects: [POPH90310]
+    description: POPH90310 Putting One Health into Practice
+  - id: project
+    kind: requirement
+    paths:
+      - - all: [BIOL90046, BIOL90045]
+      - - all: [BIOL90043, BIOL90044]
+    description: The Industry Project or the Research Project in Biosecurity (25 points, two parts)
+  - id: skills-business-law
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ACCT90041, BUSA90403, FNCE90065, LAWS90003, MGMT90018, MGMT90031, MGMT90037, MGMT90140, MGMT90171, MKTG90022, MKTG90037, SCIE90005, SKIL90004] }
+    description: 12.5 points of business and law professional skills
+  - id: skills-communication
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [EDUC90929, EDUC91190, LING90002, SCIE90012, SCIE90013] }
+    description: 12.5 points of communication and education professional skills
+  - id: skills-science
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [AGRI90075, CHEM90055, COMP90059, MAST90007, MAST90044, MAST90072, NRMT90003, SCIE90011, SCIE90038] }
+    description: 12.5 points of science professional skills
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 100, from: [BOTA90005, BTCH90005, ENEN90028, ENST90034, ENST90043, ENST90045, EVSC90017, FOOD90008, FRST90015, FRST90032, FRST90033, GEOG90003, HORT90042, MULT90004, ABPL90341, ANSC90001, ATOC90002, EVSC90014, EVSC90015, POPH90093, POPH90206, POPH90301, BINF90002, BIOL90041, EVSC90020, GEOM90006, INFO90002, MAST90101, POPH90013] }
+      - - choose: { points: 87.5, from: [BOTA90005, BTCH90005, ENEN90028, ENST90034, ENST90043, ENST90045, EVSC90017, FOOD90008, FRST90015, FRST90032, FRST90033, GEOG90003, HORT90042, MULT90004, ABPL90341, ANSC90001, ATOC90002, EVSC90014, EVSC90015, POPH90093, POPH90206, POPH90301, BINF90002, BIOL90041, EVSC90020, GEOM90006, INFO90002, MAST90101, POPH90013] }
+        - choose: { points: 12.5, from: [SCIE90036, BIOL90040, EVSC90019] }
+      - - choose: { points: 75, from: [BOTA90005, BTCH90005, ENEN90028, ENST90034, ENST90043, ENST90045, EVSC90017, FOOD90008, FRST90015, FRST90032, FRST90033, GEOG90003, HORT90042, MULT90004, ABPL90341, ANSC90001, ATOC90002, EVSC90014, EVSC90015, POPH90093, POPH90206, POPH90301, BINF90002, BIOL90041, EVSC90020, GEOM90006, INFO90002, MAST90101, POPH90013] }
+        - all: [SCIE90036]
+        - choose: { points: 12.5, from: [BIOL90040, EVSC90019] }
+    description: 100 points of electives (at most 12.5 of internship and 12.5 of seminar subjects)

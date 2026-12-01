@@ -1,0 +1,44 @@
+code: FOOD90031
+title: Food Packaging Materials and Processes
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - design
+topics:
+  - engineering
+  - environment
+  - agriculture
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+  - kind: exam
+    weight: 40
+    timing:
+      kind: afterTeaching
+      weeks: 6
+      text: 6 Weeks after the end of teaching
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/food90031
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

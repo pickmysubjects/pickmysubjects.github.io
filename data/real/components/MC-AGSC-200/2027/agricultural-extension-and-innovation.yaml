@@ -1,0 +1,14 @@
+# Agricultural Extension & Innovation, Master of Agricultural Sciences (200-point program), 2027 Handbook. Facts re-expressed in our own
+# words.
+# Marked "No longer available", so left out: AGRI90088 (Leadership and Strategy for Agribusiness).
+id: mc-agsc-200-agricultural-extension-and-innovation
+course: MC-AGSC-200
+year: 2027
+kind: specialisation
+title: Agricultural Extension & Innovation
+points: 50
+requirements:
+  - all: [AGRI90092, AGRI90093]
+  - choose: { points: 25, from: [AGRI90089, AGRI90094] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-agsc-spec-5-200
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

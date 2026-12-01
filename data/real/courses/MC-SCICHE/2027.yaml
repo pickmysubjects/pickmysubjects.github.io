@@ -1,0 +1,52 @@
+# Master of Science (Chemistry), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 75 points of coursework (37.5 to 62.5 of discipline subjects, 12.5 to 25 of
+# professional skills, and 25 of optional electives with at most 12.5 at level 3) and a 125-point
+# research project over four consecutive semesters from the semester of entry. Entry needs a
+# chemistry degree (H3 in the best 50 final-year points) with two third-year chemistry subjects,
+# one practical-based, and depends on a supervisor being available. No UniMelb equivalents are
+# named, so nothing is assumed done.
+# Our readings:
+# - The optional elective points may also go to more discipline or professional skills subjects
+#   (the page says students "may select up to 25 points" of optional electives); the three ways
+#   below keep every cap. Other electives need the coordinator's approval: not offered.
+# - Discipline subjects are 6.25-point month-block subjects; they are only chosen, never chained.
+# - Subjects marked "Not available in 2027" stay listed.
+code: MC-SCICHE
+title: Master of Science (Chemistry)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcsciche
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-sciche/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: coursework
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [CHEM90039, CHEM90040, CHEM90041, CHEM90043, CHEM90045, CHEM90046, CHEM90047, CHEM90048, CHEM90049, CHEM90051, CHEM90052, CHEM90054, CHEM90064, CHEM90065, CHEM90066, CHEM90067, CHEM90068, CHEM90069] }
+        - choose: { points: 12.5, from: [LAWS90203, BUSA90403, MKTG90022, MGMT90171, SKIL90004, FNCE90065, ACCT90041, MGMT90018, MGMT90037, MGMT90140, MKTG90037, MGMT90031, COMP90059, COMP90072, MAST90007, MAST90044, MULT90063, SCIE90005, SCIE90026, MAST90072, SCIE90038, SCIE90011, CHEM90055, ENST90034, ENST90045, AGRI90075, NRMT90003, BINF90018, SCIE90039, SCIE90012, SCIE90013, LING90002, HPSC90012, HPSC90013, HPSC40016, LAWS90003, LAWS70068, EDUC91190, EDUC90929] }
+        - choose: { points: 25, from: [CHEM90039, CHEM90040, CHEM90041, CHEM90043, CHEM90045, CHEM90046, CHEM90047, CHEM90048, CHEM90049, CHEM90051, CHEM90052, CHEM90054, CHEM90064, CHEM90065, CHEM90066, CHEM90067, CHEM90068, CHEM90069, CHEM90055, FOOD90022, CHEN90041, CHEN90010] }
+      - - choose: { points: 37.5, from: [CHEM90039, CHEM90040, CHEM90041, CHEM90043, CHEM90045, CHEM90046, CHEM90047, CHEM90048, CHEM90049, CHEM90051, CHEM90052, CHEM90054, CHEM90064, CHEM90065, CHEM90066, CHEM90067, CHEM90068, CHEM90069] }
+        - choose: { points: 12.5, from: [LAWS90203, BUSA90403, MKTG90022, MGMT90171, SKIL90004, FNCE90065, ACCT90041, MGMT90018, MGMT90037, MGMT90140, MKTG90037, MGMT90031, COMP90059, COMP90072, MAST90007, MAST90044, MULT90063, SCIE90005, SCIE90026, MAST90072, SCIE90038, SCIE90011, CHEM90055, ENST90034, ENST90045, AGRI90075, NRMT90003, BINF90018, SCIE90039, SCIE90012, SCIE90013, LING90002, HPSC90012, HPSC90013, HPSC40016, LAWS90003, LAWS70068, EDUC91190, EDUC90929] }
+        - choose: { points: 12.5, from: [CHEM30012, CHEM30014, CHEM30017] }
+        - choose: { points: 12.5, from: [CHEM90039, CHEM90040, CHEM90041, CHEM90043, CHEM90045, CHEM90046, CHEM90047, CHEM90048, CHEM90049, CHEM90051, CHEM90052, CHEM90054, CHEM90064, CHEM90065, CHEM90066, CHEM90067, CHEM90068, CHEM90069, CHEM90055, FOOD90022, CHEN90041, CHEN90010] }
+      - - choose: { points: 37.5, from: [CHEM90039, CHEM90040, CHEM90041, CHEM90043, CHEM90045, CHEM90046, CHEM90047, CHEM90048, CHEM90049, CHEM90051, CHEM90052, CHEM90054, CHEM90064, CHEM90065, CHEM90066, CHEM90067, CHEM90068, CHEM90069] }
+        - choose: { points: 25, from: [LAWS90203, BUSA90403, MKTG90022, MGMT90171, SKIL90004, FNCE90065, ACCT90041, MGMT90018, MGMT90037, MGMT90140, MKTG90037, MGMT90031, COMP90059, COMP90072, MAST90007, MAST90044, MULT90063, SCIE90005, SCIE90026, MAST90072, SCIE90038, SCIE90011, CHEM90055, ENST90034, ENST90045, AGRI90075, NRMT90003, BINF90018, SCIE90039, SCIE90012, SCIE90013, LING90002, HPSC90012, HPSC90013, HPSC40016, LAWS90003, LAWS70068, EDUC91190, EDUC90929] }
+        - choose: { points: 12.5, from: [CHEM90039, CHEM90040, CHEM90041, CHEM90043, CHEM90045, CHEM90046, CHEM90047, CHEM90048, CHEM90049, CHEM90051, CHEM90052, CHEM90054, CHEM90064, CHEM90065, CHEM90066, CHEM90067, CHEM90068, CHEM90069, CHEM90055, FOOD90022, CHEN90041, CHEN90010, CHEM30012, CHEM30014, CHEM30017] }
+    description: 75 points of discipline, professional skills and optional elective subjects
+  - id: research-project
+    kind: requirement
+    # 125 points over four consecutive semesters, each part needing the one before passed. Each
+    # part comes in 12.5, 25, 37.5 and 50-point versions and the split is agreed with the
+    # supervisor; we plan 25 + 37.5 + 37.5 + 25. Part-time Pt 4 (Cont.) and Pt 5 not planned.
+    paths:
+      - - all: [CHEM90024, CHEM90029, CHEM90033, CHEM90036]
+    description: Chemistry research project (125 points)

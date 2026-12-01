@@ -1,0 +1,43 @@
+code: ATOC90011
+title: Convective Clouds and Storms
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: ATOC30004
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+topics:
+  - earth-science
+  - physics
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 1
+      text: Week 1
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: report
+    weight: 25
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/atoc90011
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

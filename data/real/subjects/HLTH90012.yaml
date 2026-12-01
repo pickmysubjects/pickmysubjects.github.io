@@ -1,0 +1,44 @@
+code: HLTH90012
+title: Genomics and Health Internship
+level: 9
+points: 37.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-GENOHLT
+      note: Admission into the MC-GENOHLT Master of Genomics and Health
+    - manual: Completion of a minimum of 100 credit points of study with an overall Weighted Average Mark of at least H3 (65%) in first year core subjects.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+  - biology
+assessment:
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: week
+      from: 5
+      to: 6
+      text: Week 5-6
+  - kind: report
+    weight: 30
+  - kind: report
+    weight: 30
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 8
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hlth90012
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

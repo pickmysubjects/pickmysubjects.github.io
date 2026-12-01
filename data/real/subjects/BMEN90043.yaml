@@ -1,0 +1,42 @@
+code: BMEN90043
+title: Introduction to Medical Technology
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+  - engineering
+  - management
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: project
+    weight: 30
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/bmen90043
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

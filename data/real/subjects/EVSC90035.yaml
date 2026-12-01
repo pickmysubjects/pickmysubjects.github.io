@@ -1,0 +1,35 @@
+code: EVSC90035
+title: Environmental Sci. Research Project Pt 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  manual: Students must have obtained an H1 average for all subjects completed in their first year of Masters study. Students should contact the subject coordinator for permission to enrol.
+corequisites: none
+non_allowed:
+  - EVSC90032
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - environment
+assessment:
+  - kind: assignment
+    weight: 90
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/evsc90035
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,45 @@
+# Master of Biostatistics, 2027 Handbook. Facts re-expressed in our own words.
+# 150 points: five core subjects, five electives and a 25-point capstone (option one: a 25-point
+# research project, POPH90288 then POPH90289 in consecutive semesters; option two: the 12.5-point
+# POPH90149 plus POPH90123 Longitudinal and Correlated Data). An old-style course code, so
+# flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - The capstone "should" come in the final year or final semester: advice, so not enforced.
+# - Option two takes POPH90123 as its capstone subject, so its five electives come from the rest
+#   of the list.
+# - The year-long project's single-semester version (POPH90151) is "No longer available": left out.
+#   MAST90027 is "Not available in 2027" but stays listed (MC-ENV convention).
+# - Entry needs a maths subject with multivariable calculus and linear algebra at 70; the Handbook
+#   gives several UniMelb subjects as examples (any one will do), so nothing is assumed done.
+# - Only a Semester 1 intake.
+code: 991AA
+title: Master of Biostatistics
+year: 2027
+total_points: 150
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mbiostat
+entry_periods: [semester-1]
+handbook: https://handbook.unimelb.edu.au/2027/courses/991aa/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course and entry pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: core
+    kind: compulsory
+    subjects: [POPH90014, MAST90101, MAST90102, MAST90100, MAST90099]
+    description: The five core subjects (62.5 points)
+  - id: capstone-electives
+    kind: requirement
+    paths:
+      - - all: [POPH90288, POPH90289]
+        - choose: { points: 62.5, from: [POPH90118, POPH90117, POPH90123, ISYS90069, MAST90083, MAST90140, POPH90119, POPH90271, MAST90027, POPH90242, INFO90002, COMP90041, POPH90139, POPH90094, POPH90112, SCIE90013, POPH90308, COMP90016, MAST90141] }
+      - - all: [POPH90149, POPH90123]
+        - choose: { points: 62.5, from: [POPH90118, POPH90117, ISYS90069, MAST90083, MAST90140, POPH90119, POPH90271, MAST90027, POPH90242, INFO90002, COMP90041, POPH90139, POPH90094, POPH90112, SCIE90013, POPH90308, COMP90016, MAST90141] }
+    description: Five electives and a capstone (the 25-point research project, or POPH90149 with POPH90123)

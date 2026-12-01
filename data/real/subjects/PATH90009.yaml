@@ -1,0 +1,53 @@
+code: PATH90009
+title: Exploring Research in Clinical Path -Adv
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  manual: B-BMED & B-SCI, majoring in pathology, cell and developmental biology, biochemistry and molecular biology, biotechnology, biomedical engineering systems, computational biology, genetics, immunology, infection and immunity, microbiology, neuroscience, pharmacology, physiology or related disciplines.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+  - biology
+  - science-communication
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: presentation
+    weight: 25
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: exam
+    weight: 40
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the semester
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/path90009
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

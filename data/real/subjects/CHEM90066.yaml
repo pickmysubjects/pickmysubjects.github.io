@@ -1,0 +1,39 @@
+code: CHEM90066
+title: Chemical Structure Determination
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - CHEM30016
+    - any:
+        - admission: MC-SCICHE
+          note: "Admission into or selection of one of the following: MC-SCICHE Master of Science (Chemistry) MR-IRCHEM Master of Industrial Research (Chemistry) Chemistry informal specialisation in the BH-SCI Bachelor of Science (Degree with Honours) Chemistry informal specialisation in the GDA-SCI Graduate Diploma in Science (Advanced)"
+        - admission: GDA-SCI
+          note: "Admission into or selection of one of the following: MC-SCICHE Master of Science (Chemistry) MR-IRCHEM Master of Industrial Research (Chemistry) Chemistry informal specialisation in the BH-SCI Bachelor of Science (Degree with Honours) Chemistry informal specialisation in the GDA-SCI Graduate Diploma in Science (Advanced)"
+corequisites: none
+non_allowed: []
+skills:
+  - data
+  - writing
+topics:
+  - chemistry
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90066
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

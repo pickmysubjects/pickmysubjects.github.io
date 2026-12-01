@@ -1,0 +1,16 @@
+# Food Sustainability, Master of Agricultural Sciences (100-point (B) program), 2027 Handbook. Facts re-expressed in our own
+# words.
+# In the 100-point (B) program: 37.5 points from the specialisation's subjects (12.5 of its 50
+# are taken as done in the Graduate Diploma).
+# The page still says 37.5 points of compulsory subjects plus a 12.5-point specialisation elective
+# (50 points) but the program needs only 37.5; our reading: any 37.5 points of the list.
+id: mc-agsc-100b-food-sustainability
+course: MC-AGSC-100B
+year: 2027
+kind: specialisation
+title: Food Sustainability
+points: 37.5
+requirements:
+  - choose: { points: 37.5, from: [FOOD90033, FOOD90034, AGRI90057, FOOD90041, AGRI90012, AGRI90094] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-agsc-spec-4-100b
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

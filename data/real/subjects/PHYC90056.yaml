@@ -1,0 +1,35 @@
+code: PHYC90056
+title: High Energy Astrophysics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - PHYC30016
+    - PHYC30018
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - writing
+topics:
+  - physics
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: exam
+    weight: 70
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/phyc90056
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -23,6 +23,8 @@ prerequisites:
       note: "Admission into or selection of one of the following: MC-ENV Master of Environment MC-AGSC Master of Agricultural Sciences MC-ENVSC Master of Environmental Science MC-SCIBIO Master of Science (BioSciences) MC-SCIECO Master of Science (Ecosystem Science) GD-URBHORT Graduate Diploma in Urban Horticulture GD-AGSC Graduate Diploma in Agricultural Sciences GC-AGSC Graduate Certificate in Agricultural Sciences"
     - admission: GC-AGSC
       note: "Admission into or selection of one of the following: MC-ENV Master of Environment MC-AGSC Master of Agricultural Sciences MC-ENVSC Master of Environmental Science MC-SCIBIO Master of Science (BioSciences) MC-SCIECO Master of Science (Ecosystem Science) GD-URBHORT Graduate Diploma in Urban Horticulture GD-AGSC Graduate Diploma in Agricultural Sciences GC-AGSC Graduate Certificate in Agricultural Sciences"
+    - admission: MC-BIOSEC
+      note: "Hand fix (2027): the Master of Biosecurity's course page makes this subject core, though its admission list leaves the course out"
 corequisites: none
 non_allowed: []
 skills:
@@ -52,4 +54,4 @@ breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/nrmt90002
 source_year: 2027
 verified_on: 2026-12-01
-notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): MC-BIOSEC added to the admission list; the Master of Biosecurity course page makes NRMT90002 core (taken in the first Semester 2), so its students can enroll."

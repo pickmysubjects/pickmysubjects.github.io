@@ -1,0 +1,40 @@
+code: GEOL90032
+title: Introduction to Mineralogy
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - lab
+  - presentation
+  - writing
+topics:
+  - earth-science
+  - chemistry
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: report
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/geol90032
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,36 @@
+code: POPH90288
+title: Biostatistics Research Project Part 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - MAST90102
+    - MAST90101
+    - POPH90014
+    - MAST90100
+    - MAST90099
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - writing
+  - presentation
+topics:
+  - statistics
+  - health
+assessment:
+  - kind: presentation
+    weight: 10
+  - kind: presentation
+    weight: 10
+  - kind: assignment
+    weight: 80
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90288
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

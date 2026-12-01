@@ -1,0 +1,60 @@
+code: BMEN90044
+title: BioDesign Innovation Concept Development
+level: 9
+points: 37.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - any:
+        - admission: MC-BMEDSC
+          note: "Admission into or selection of one of the following: MC-BMEDSC Master of Biomedical Science MC-MTI Master of Medical Technology Innovation"
+        - admission: MC-MTI
+          note: "Admission into or selection of one of the following: MC-BMEDSC Master of Biomedical Science MC-MTI Master of Medical Technology Innovation"
+    - BMEN90042
+corequisites: none
+non_allowed:
+  - BMEN90030
+  - MGMT90231
+skills:
+  - design
+  - business
+  - presentation
+  - writing
+topics:
+  - health
+  - engineering
+  - entrepreneurship
+assessment:
+  - kind: assignment
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: presentation
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: presentation
+    weight: 20
+    group: true
+  - kind: presentation
+    weight: 10
+    group: true
+  - kind: project
+    weight: 50
+    group: true
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/bmen90044
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

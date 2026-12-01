@@ -1,0 +1,54 @@
+code: BIOL90042
+title: Coding and Data Analysis in Biomedicine
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - programming
+  - statistics
+  - data
+  - presentation
+topics:
+  - data-science
+  - health
+  - machine-learning
+  - statistics
+assessment:
+  - kind: project
+    weight: 20
+    timing:
+      kind: week
+      from: 2
+      to: 4
+      text: From Week 2 to Week 4
+  - kind: test
+    weight: 20
+    hurdle: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: project
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 8
+      to: 12
+      text: From Week 8 to Week 12
+  - kind: project
+    weight: 20
+    group: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/biol90042
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

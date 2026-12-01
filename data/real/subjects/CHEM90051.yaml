@@ -1,0 +1,39 @@
+code: CHEM90051
+title: Advanced Mass Spectrometry
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - CHEM30016
+    - manual: Equivalent subject
+    - any:
+        - admission: MC-SCICHE
+          note: "Admission into or selection of one of the following: MC-SCICHE Master of Science (Chemistry) Chemistry informal specialisation in the BH-SCI Bachelor of Science (Degree with Honours) Chemistry informal specialisation in the GDA-SCI Graduate Diploma in Science (Advanced)"
+        - admission: GDA-SCI
+          note: "Admission into or selection of one of the following: MC-SCICHE Master of Science (Chemistry) Chemistry informal specialisation in the BH-SCI Bachelor of Science (Degree with Honours) Chemistry informal specialisation in the GDA-SCI Graduate Diploma in Science (Advanced)"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - chemistry
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 75
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90051
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

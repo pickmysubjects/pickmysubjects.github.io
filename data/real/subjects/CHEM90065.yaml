@@ -1,0 +1,37 @@
+code: CHEM90065
+title: Advanced NMR Spectroscopy
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - CHEM30016
+    - any:
+        - admission: MC-SCICHE
+          note: "Admission into one of: • Master of Science (Chemistry) (MC-SCICHE) • Master of Industrial Research (Chemistry) (MR-IRCHEM) • Bachelor of Science (Degree with Honours) - Chemistry Specialisation (BH-SCI) • Graduate Diploma in Science (Advanced) - Chemistry Specialisation (GDA-SCI)"
+        - admission: GDA-SCI
+          note: "Admission into one of: • Master of Science (Chemistry) (MC-SCICHE) • Master of Industrial Research (Chemistry) (MR-IRCHEM) • Bachelor of Science (Degree with Honours) - Chemistry Specialisation (BH-SCI) • Graduate Diploma in Science (Advanced) - Chemistry Specialisation (GDA-SCI)"
+corequisites: none
+non_allowed:
+  - CHEM90044
+skills:
+  - data
+  - writing
+topics:
+  - chemistry
+assessment:
+  - kind: assignment
+    weight: 25
+  - kind: exam
+    weight: 75
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90065
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

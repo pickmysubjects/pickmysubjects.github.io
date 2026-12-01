@@ -1,0 +1,44 @@
+# Master of Agricultural Sciences, 100-point (A) program, 2027 Handbook. Facts re-expressed in our own words.
+# The Handbook runs MC-AGSC as four entry point programs (200, 150, 100 (A) and 100 (B) points),
+# each with its own structure and specialisation pages; each is kept as its own course here, the
+# way MC-ENV is. Five specialisations, one required.
+# Honours entry pathway: a cognate honours degree (or cognate graduate subjects), up to 100
+# points of credit. 25 points of capstone, 25 of electives and a 50-point specialisation.
+# Course electives: the course page's list. Not all are offered every year; "No longer available"
+# ones are left out (AGRI90088, AGRI90076, ANSC90003); "Not available in 2027" ones stay listed.
+code: MC-AGSC-100A
+title: Master of Agricultural Sciences (100-point (A) program)
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+# Every capstone needs AGRI90075 or NRMT90003, and the 100 points of credit stand in for the
+# 200-point program's first-year core, which includes that statistics subject; this program has
+# no statistics subject of its own. Our reading: the statistics subject is done on entry.
+assumed_done: [AGRI90075]
+entry_note: mcagsc100a
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-agsc-entry-2
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course, entry program and specialisation pages
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: capstone-and-electives
+    kind: requirement
+    # One capstone: a minor (25) or major (50) research project, whole or in two consecutive parts.
+    # The internship subjects are no longer available. Electives make up the rest of the points.
+    paths:
+      - - all: [AGRI90070]
+        - choose: { points: 25, from: [FOOD90028, AGRI90091, FOOD90041, FOOD90012, AGRI90066, AGRI90077, ENST90032, ANSC90004, ANSC90007, AGRI90057, ANSC90006, AGRI90012, NRMT90002, AGRI90094, AGRI90014, FOOD90010, FOOD90040, FOOD90034, FOOD90033, FOOD90035, ANSC90009, ANSC90002, FRST90033, ANSC90005, AGRI90092, AGRI90093, AGRI90096, AGRI90089, MGMT90018, SCIE90037, LING90002] }
+      - - all: [AGRI90079, AGRI90081]
+        - choose: { points: 25, from: [FOOD90028, AGRI90091, FOOD90041, FOOD90012, AGRI90066, AGRI90077, ENST90032, ANSC90004, ANSC90007, AGRI90057, ANSC90006, AGRI90012, NRMT90002, AGRI90094, AGRI90014, FOOD90010, FOOD90040, FOOD90034, FOOD90033, FOOD90035, ANSC90009, ANSC90002, FRST90033, ANSC90005, AGRI90092, AGRI90093, AGRI90096, AGRI90089, MGMT90018, SCIE90037, LING90002] }
+    description: A 25-point research project capstone, and course electives for the rest
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation (50 points)

@@ -1,0 +1,12 @@
+# Crop and Soil Sciences, Master of Agricultural Sciences (150-point program), 2027 Handbook. Facts re-expressed in our own
+# words.
+id: mc-agsc-150-crop-and-soil-sciences
+course: MC-AGSC-150
+year: 2027
+kind: specialisation
+title: Crop and Soil Sciences
+points: 50
+requirements:
+  - all: [AGRI90066, FOOD90034, AGRI90096, AGRI90091]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-agsc-spec-3-150
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

@@ -1,0 +1,47 @@
+code: EVSC90036
+title: Industry Project in EnvironmentalSci Pt1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-ENVSC
+  note: Admission into the MC-ENVSC Master of Environmental Science As a second year core subject, it is expected that at least 87.5 credit points of subjects from the first year of enrolment in the Master of Environmental Science have been completed before enrolling in this subject.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - business
+topics:
+  - environment
+  - management
+assessment:
+  - kind: project
+    weight: 5
+  - kind: project
+    weight: 10
+    group: true
+  - kind: project
+    weight: 10
+    group: true
+  - kind: presentation
+    weight: 10
+    group: true
+  - kind: report
+    weight: 15
+    group: true
+  - kind: report
+    weight: 35
+  - kind: presentation
+    weight: 15
+    group: true
+    hurdle: true
+weekly_contact_hours: 5.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/evsc90036
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

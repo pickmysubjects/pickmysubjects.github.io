@@ -1,0 +1,44 @@
+code: HORT90035
+title: Landscape Documentation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - HORT90033
+    - HORT90034
+corequisites: none
+non_allowed: []
+skills:
+  - design
+  - presentation
+topics:
+  - design
+  - architecture
+  - construction
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hort90035
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

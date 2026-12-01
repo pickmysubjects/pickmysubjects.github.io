@@ -1,0 +1,54 @@
+code: GEOL90027
+title: Advanced Structural Mapping
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - all:
+        - GEOL90022
+        - GEOL90023
+    - any:
+        - all:
+            - GEOL30009
+            - GEOL90053
+        - permission: coordinator
+          note: By agreement with the subject coordinator.
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+  - writing
+topics:
+  - earth-science
+assessment:
+  - kind: report
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: presentation
+    weight: 10
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: report
+    weight: 30
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: report
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/geol90027
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

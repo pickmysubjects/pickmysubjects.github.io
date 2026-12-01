@@ -1,0 +1,34 @@
+code: ERTH90035
+title: Earth Sciences Research Project Pt1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+  - presentation
+topics:
+  - earth-science
+assessment:
+  - kind: report
+    weight: 10
+  - kind: presentation
+    weight: 5
+  - kind: project
+    weight: 5
+  - kind: assignment
+    weight: 65
+  - kind: presentation
+    weight: 15
+    hurdle: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/erth90035
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

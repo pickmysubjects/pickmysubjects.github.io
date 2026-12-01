@@ -1,0 +1,45 @@
+code: BIOL90043
+title: Research Project in Biosecurity Part 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - NRMT90002
+    - SCIE90037
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - biology
+  - environment
+  - agriculture
+assessment:
+  - kind: presentation
+    weight: 10
+  - kind: report
+    weight: 10
+  - kind: project
+    weight: 5
+    hurdle: true
+  - kind: project
+    weight: 10
+    hurdle: true
+  - kind: presentation
+    weight: 10
+  - kind: presentation
+    weight: 10
+    hurdle: true
+  - kind: assignment
+    weight: 45
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/biol90043
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,46 @@
+# Master of Science (Mathematics and Statistics), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: a 75-point specialisation, a 25-point minor specialisation, 37.5 points of discipline
+# subjects (all three in the specialisation components, since the minor depends on the
+# specialisation), 12.5 points of professional skills and a 50-point research project. Entry needs a
+# maths, statistics or mathematical physics major (H3 in the best 50 third-year points) and depends
+# on a supervisor being available. No UniMelb equivalents are named, so nothing is assumed done.
+code: MC-SCIMAT
+title: Master of Science (Mathematics and Statistics)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcscimat
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-scimat/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation, with a minor specialisation from another one and discipline subjects (137.5 points)
+  - id: professional-skills
+    kind: requirement
+    # One of COMP90072, COMP90059 or MAST90007; students with credit for a programming subject
+    # (MAST30028, COMP10001 and others the page names) may instead take one of the rest. A plan
+    # can't tell who has that credit, so every option is offered.
+    # SCIE90005 and LAWS90203 are marked "Not available in 2027" and stay listed.
+    paths:
+      - - choose: { points: 12.5, from: [COMP90072, COMP90059, MAST90007, SCIE90005, SCIE90012, SCIE90013, MULT90063, LAWS90203, SCIE90039, BINF90018] }
+    description: One professional skills subject (12.5 points)
+  - id: research-project
+    kind: requirement
+    # 50 points; the typical full-time plan is Part 1 (12.5) in semester 2, Part 2 (12.5) in
+    # semester 3 and Part 3 (25) in semester 4, which is the version planned here. Parts also come
+    # in other sizes (MAST90119, MAST90120, MAST90121). The 25-point minor project (MAST90114/5)
+    # and two 25-point projects need the MSc coordinator's approval in special cases: not planned.
+    paths:
+      - - all: [MAST90116, MAST90117, MAST90118]
+    description: Mathematics and Statistics research project (50 points)

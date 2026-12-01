@@ -1,0 +1,45 @@
+code: MAST90068
+title: Homological Algebra
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: MAST30005
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+topics:
+  - pure-maths
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 4
+      text: From Week 1 to Week 4
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      to: 8
+      text: From Week 5 to Week 8
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 5
+      to: 12
+      text: From Week 5 to Week 12
+  - kind: exam
+    weight: 70
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mast90068
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

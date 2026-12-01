@@ -1,0 +1,16 @@
+# Food Sustainability, Master of Agricultural Sciences (150-point program), 2027 Handbook. Facts re-expressed in our own
+# words.
+# The page's "up to 150 credit points of elective subjects" are the course electives (course
+# rules). Replacing the specialisation elective with a course elective needs the coordinator's
+# approval: not offered.
+id: mc-agsc-150-food-sustainability
+course: MC-AGSC-150
+year: 2027
+kind: specialisation
+title: Food Sustainability
+points: 50
+requirements:
+  - all: [FOOD90033, FOOD90034, AGRI90057]
+  - choose: { points: 12.5, from: [FOOD90041, AGRI90012, AGRI90094] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-agsc-spec-4-150
+verified_on: 2026-12-01 # structure; source: 2027 Handbook

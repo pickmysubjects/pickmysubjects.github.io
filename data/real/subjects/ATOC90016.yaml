@@ -1,0 +1,57 @@
+code: ATOC90016
+title: Weather and Climate Extremes
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: MAST10005
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - programming
+  - writing
+  - presentation
+topics:
+  - earth-science
+  - statistics
+  - environment
+assessment:
+  - kind: report
+    weight: 10
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: exam
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+recommended:
+  - MAST10010
+  - MAST90044
+  - ATOC20001
+  - ATOC30004
+  - ATOC30006
+  - ATOC30008
+  - COMP90059
+handbook: https://handbook.unimelb.edu.au/2027/subjects/atoc90016
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

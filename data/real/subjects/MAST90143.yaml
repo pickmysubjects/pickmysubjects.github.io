@@ -1,0 +1,45 @@
+code: MAST90143
+title: Differential Geometry
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - MAST30026
+    - any:
+        - MAST20009
+        - MAST20032
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+topics:
+  - pure-maths
+  - calculus
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: exam
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mast90143
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

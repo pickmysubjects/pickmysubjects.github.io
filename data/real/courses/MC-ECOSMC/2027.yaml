@@ -1,0 +1,53 @@
+# Master of Ecosystem Management and Conservation, 2027 Handbook. Facts re-expressed in our own
+# words. 200 points: foundational core 25 (first year), discipline core 100, electives 50-62.5,
+# professional skills 12.5-25.
+# Our readings:
+# - Electives plus professional skills always make 75: 50 of electives, 12.5 of skills, and 12.5
+#   more from either list.
+# - ENST90046 and NRMT90007 belong in the final 100 points (capstone experience): not checked.
+# - The 150-point cognate stream (up to 50 points of credit, by arrangement with the coordinator)
+#   and electives from other lists or universities with approval are not modelled.
+# - "No longer available" subjects (HORT90039, GEOG90022) are left out; "Not available in 2027"
+#   ones stay listed.
+code: MC-ECOSMC
+title: Master of Ecosystem Management and Conservation
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcecosmc
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-ecosmc/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: foundational-core
+    kind: requirement
+    first_year: true
+    paths:
+      - - choose: { points: 25, from: [FRST30001, FRST20015, BOTA30004, EVSC30007, BOTA90005, HORT90041, EVSC30003, ECOL30005, FRST30003, ECOL20003, ENST20001, GEOG30025, ENST30004] }
+    description: 25 points of foundational core in the first year
+  - id: discipline-core
+    kind: compulsory
+    subjects: [FRST90015, ENST90044, FRST90025, FRST90022, ENST90045, ENST90046, NRMT90007, ENST90043]
+    description: Discipline core (100 points)
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [AGRI90075, EVSC90014, EVSC90020, FRST90017, FRST90030, FRST90032, FRST90033, FRST90034, FRST90078, NRMT90003, FRST90081, ABPL90341, ENST90047, ENST90035, ENST90036] }
+    description: At least 50 points of discipline electives
+  - id: professional-skills
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [AGRI90089, BUSA90403, MGMT90171, SCIE90005, SCIE90012, SCIE90013, SKIL90004, SCIE90039, SCIE90040, HPSC90012, HPSC90013] }
+    description: At least 12.5 points of professional skills
+  - id: electives-or-skills
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [AGRI90075, EVSC90014, EVSC90020, FRST90017, FRST90030, FRST90032, FRST90033, FRST90034, FRST90078, NRMT90003, FRST90081, ABPL90341, ENST90047, ENST90035, ENST90036, AGRI90089, BUSA90403, MGMT90171, SCIE90005, SCIE90012, SCIE90013, SKIL90004, SCIE90039, SCIE90040, HPSC90012, HPSC90013] }
+    description: 12.5 more points of discipline electives or professional skills

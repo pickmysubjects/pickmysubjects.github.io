@@ -1,0 +1,42 @@
+code: SCIE90006
+title: Scientists,Communication & the Workplace
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - design
+topics:
+  - science-communication
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      to: 8
+      text: From Week 5 to Week 8
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/scie90006
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

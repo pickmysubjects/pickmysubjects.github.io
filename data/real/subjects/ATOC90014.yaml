@@ -1,0 +1,53 @@
+code: ATOC90014
+title: General Circulation of the Atmosphere
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - writing
+  - presentation
+topics:
+  - earth-science
+  - physics
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: presentation
+    weight: 5
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: report
+    weight: 15
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+recommended:
+  - ATOC30004
+handbook: https://handbook.unimelb.edu.au/2027/subjects/atoc90014
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

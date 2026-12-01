@@ -1,0 +1,44 @@
+# Master of Food Science, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: eight compulsory subjects (100), 25 to 50 points of capstone subjects and 50 to 75
+# points of electives. An old-style course code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - Capstone: one way per route: the 25-point Food Innovation Research Project, the 50-point
+#   Major Research Project in one semester (AGRI90072), or in two (AGRI90080 then AGRI90082).
+#   The electives make up the rest so every route totals 200.
+# - AGRI90075 is both compulsory and on the elective list; it counts as compulsory, so it is left
+#   off the elective list here.
+# - Credit (cognate bachelor's: up to 50 points of electives; cognate honours or graduate subjects:
+#   up to 100; the Graduate Certificate/Diploma in Food Science: 50/100) has no structure of its
+#   own in the Handbook; see entry_note.
+code: 439FS
+title: Master of Food Science
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mfoodsc
+handbook: https://handbook.unimelb.edu.au/2027/courses/439fs/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: compulsory
+    subjects: [FOOD90022, FOOD90007, FOOD90010, FOOD90023, FOOD90008, FOOD90035, AGRI90075, FOOD90012]
+    description: The eight compulsory subjects (100 points)
+  - id: capstone-electives
+    kind: requirement
+    paths:
+      - - all: [FOOD90043]
+        - choose: { points: 75, from: [FOOD90034, FOOD90028, FOOD90031, FOOD90032, FOOD90040, FOOD90033, AGRI90057, AGRI90089, AGRI90012, AGRI90014, CHEM90055, SCIE90039, SCIE90040, ENST90047] }
+      - - all: [AGRI90072]
+        - choose: { points: 50, from: [FOOD90034, FOOD90028, FOOD90031, FOOD90032, FOOD90040, FOOD90033, AGRI90057, AGRI90089, AGRI90012, AGRI90014, CHEM90055, SCIE90039, SCIE90040, ENST90047] }
+      - - all: [AGRI90080, AGRI90082]
+        - choose: { points: 50, from: [FOOD90034, FOOD90028, FOOD90031, FOOD90032, FOOD90040, FOOD90033, AGRI90057, AGRI90089, AGRI90012, AGRI90014, CHEM90055, SCIE90039, SCIE90040, ENST90047] }
+    description: A capstone (25 or 50 points) and electives to make up 100 points

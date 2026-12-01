@@ -1,0 +1,40 @@
+code: MAST90050
+title: Scheduling and Optimisation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: MAST90014
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - writing
+topics:
+  - optimisation
+  - modelling
+  - supply-chain
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: project
+    weight: 25
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mast90050
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

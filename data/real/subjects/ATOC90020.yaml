@@ -1,0 +1,36 @@
+code: ATOC90020
+title: Climate Science Research Project Pt.1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  manual: Only available to students enrolled in the Master of Climate Science. Approval by the subject coordinator is required and is dependent on having an approved project and supervisor.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - earth-science
+  - environment
+assessment:
+  - kind: report
+    weight: 10
+    hurdle: true
+  - kind: presentation
+    weight: 5
+    hurdle: true
+  - kind: presentation
+    weight: 10
+    hurdle: true
+  - kind: report
+    weight: 75
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/atoc90020
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

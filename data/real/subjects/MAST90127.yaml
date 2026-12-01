@@ -1,0 +1,56 @@
+code: MAST90127
+title: Advanced Biological Modelling
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - admission: MC-SCIMAT
+      note: "Students must meet one of the following prerequisite options: Admission into the MC-SCIMAT Master of Science (Mathematics and Statistics)"
+    - permission: coordinator
+      note: Approval from subject coordinator.
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+  - programming
+topics:
+  - modelling
+  - biology
+  - mathematics
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: exam
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mast90127
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

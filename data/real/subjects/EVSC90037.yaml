@@ -1,0 +1,68 @@
+code: EVSC90037
+title: Industry Project in EnvironmentalSci Pt2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: EVSC90036
+corequisites: none
+non_allowed:
+  - EVSC90031
+skills:
+  - writing
+  - presentation
+  - business
+topics:
+  - environment
+  - management
+assessment:
+  - kind: project
+    weight: 5
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: project
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: project
+    weight: 10
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: project
+    weight: 5
+    group: true
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: report
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: report
+    weight: 35
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 15
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/evsc90037
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

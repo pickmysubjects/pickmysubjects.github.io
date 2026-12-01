@@ -1,0 +1,39 @@
+code: CHEM90069
+title: Molecular Fluorescence Spectroscopy
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-SCICHE
+      note: "Admission into one of the following: MC-SCICHE Master of Science (Chemistry), Honours Program - Chemistry major in the BH-SCI Bachelor of Science (Degree with Honours)"
+    - CHEM30016
+corequisites: none
+non_allowed: []
+skills:
+  - data
+  - statistics
+  - writing
+topics:
+  - chemistry
+  - physics
+  - biology
+assessment:
+  - kind: report
+    weight: 50
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: exam
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90069
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

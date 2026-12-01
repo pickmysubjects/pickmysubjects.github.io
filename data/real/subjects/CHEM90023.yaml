@@ -1,0 +1,43 @@
+code: CHEM90023
+title: Chemistry Research Project Pt 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - lab
+  - writing
+  - presentation
+topics:
+  - chemistry
+assessment:
+  - kind: participation
+    weight: 0
+    hurdle: true
+  - kind: assignment
+    weight: 0
+    hurdle: true
+  - kind: project
+    weight: 0
+    hurdle: true
+  - kind: project
+    weight: 10
+    hurdle: true
+  - kind: assignment
+    weight: 35
+    hurdle: true
+  - kind: presentation
+    weight: 35
+    hurdle: true
+  - kind: participation
+    weight: 20
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90023
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

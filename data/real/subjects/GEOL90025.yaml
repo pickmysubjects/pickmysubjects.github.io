@@ -1,0 +1,53 @@
+code: GEOL90025
+title: Research Project In Geoscience
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - GEOL90022
+    - GEOL90023
+    - GEOL90024
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - earth-science
+assessment:
+  - kind: presentation
+    weight: 15
+  - kind: project
+    weight: 0
+    hurdle: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 50
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: presentation
+    weight: 20
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/geol90025
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

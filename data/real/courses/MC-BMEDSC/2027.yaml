@@ -1,0 +1,55 @@
+# Master of Biomedical Science, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 25 points of Year 1 compulsory subjects, 50 points of electives (at least 25 of
+# discipline and at least 12.5 of industry and professional electives) and a 125-point research
+# project (A: 37.5 points in the first two semesters; B: 87.5 points in the third and final
+# semesters), all parts in the supervisor's department.
+# Our readings:
+# - One path per department (SBS, MMS, MDS, Psych, Vision Sciences), Project A and B together.
+# - Electives are 37.5 points in Year 1 and 12.5 in Year 2: not checked.
+# - Subjects marked "Not available in 2027" stay listed.
+code: MC-BMEDSC
+title: Master of Biomedical Science
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcbmedsc
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-bmedsc/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: compulsory
+    subjects: [BIOM40001, HLTH90021]
+    year: 1
+    description: Year 1 compulsory subjects (25 points)
+  - id: discipline-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [BMSC90020, BMSC90015, BMSC90019, BMSC90018, BMSC90021, BMSC90016, BMSC90022, BMSC90017, SCIE90026, GENE90020, PATH90009] }
+    description: At least 25 points of discipline electives
+  - id: industry-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [SCIE90002, MAST90007, MKTG90022, BUSA90403, BINF90002, BIOL90042, BIOL90001, BMEN90042, SCIE90013] }
+    description: At least 12.5 points of industry and professional electives
+  - id: more-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [BMSC90020, BMSC90015, BMSC90019, BMSC90018, BMSC90021, BMSC90016, BMSC90022, BMSC90017, SCIE90026, GENE90020, PATH90009, SCIE90002, MAST90007, MKTG90022, BUSA90403, BINF90002, BIOL90042, BIOL90001, BMEN90042, SCIE90013] }
+    description: 12.5 more points from either elective list
+  - id: research-project
+    kind: requirement
+    paths:
+      - - all: [BMSC90035, BMSC90036, BMSC90037, BMSC90038]
+      - - all: [BMSC90027, BMSC90028, BMSC90029, BMSC90030]
+      - - all: [BMSC90023, BMSC90024, BMSC90025, BMSC90026]
+      - - all: [BMSC90031, BMSC90032, BMSC90033, BMSC90034]
+      - - all: [OPTO90032, OPTO90033, OPTO90034, OPTO90035]
+    description: Research Project A and B (125 points) in the supervisor's department

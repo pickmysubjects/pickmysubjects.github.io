@@ -1,0 +1,26 @@
+code: POPH90279
+title: Epidemiology Research Project Part 2
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: POPH90278
+corequisites: POPH90278
+non_allowed:
+  - POPH90278
+skills:
+  - statistics
+  - writing
+  - presentation
+  - data
+topics:
+  - health
+  - statistics
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90279
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

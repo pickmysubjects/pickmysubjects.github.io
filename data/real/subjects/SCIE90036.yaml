@@ -1,0 +1,33 @@
+code: SCIE90036
+title: Science Research Internship
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: DR-PHILSCI
+  note: "Enrolment in this subject requires: Subject coordinator approval, following endorsement of the student’s application Completion of a PhD in Science, or equivalent, or admission to the DR-PHILSCI Doctor of Philosophy – Science with a candidature status set to Under Examination (having submitted thesis)"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - science-communication
+  - management
+assessment:
+  - kind: assignment
+    weight: 30
+  - kind: assignment
+    weight: 15
+  - kind: presentation
+    weight: 20
+  - kind: report
+    weight: 35
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/scie90036
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

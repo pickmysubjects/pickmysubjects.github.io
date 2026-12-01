@@ -1,0 +1,51 @@
+code: MAST90098
+title: Approximation Algorithms and Heuristics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: MAST30013
+corequisites: none
+non_allowed: []
+skills:
+  - algorithms
+  - programming
+  - maths
+topics:
+  - optimisation
+  - algorithms
+assessment:
+  - kind: test
+    weight: 10
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: test
+    weight: 10
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: project
+    weight: 15
+    group: true
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: exam
+    weight: 65
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+recommended:
+  - MAST30011
+  - MAST20018
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mast90098
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

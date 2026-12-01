@@ -1,0 +1,23 @@
+code: CHEM90061
+title: Chemistry Research Project Pt 5
+level: 9
+points: 25
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - lab
+  - data
+  - writing
+topics:
+  - chemistry
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chem90061
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

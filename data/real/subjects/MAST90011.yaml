@@ -1,0 +1,47 @@
+code: MAST90011
+title: Mathematical Biology
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - MAST20030
+    - all:
+        - MAST30030
+        - MAST30029
+    - admission: MC-SCIMAT
+      note: Admission into the Applied Mathematics and Mathematical Biology informal specialisation in the MC-SCIMAT Master of Science (Mathematics and Statistics)
+corequisites: none
+non_allowed: []
+skills:
+  - maths
+topics:
+  - mathematics
+  - modelling
+  - biology
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 5
+      to: 8
+      text: From Week 5 to Week 8
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 9
+      to: 12
+      text: From Week 9 to Week 12
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mast90011
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

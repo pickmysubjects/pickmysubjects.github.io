@@ -1,0 +1,52 @@
+# Master of Science (Biosciences), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 25 points of core, 25 to 37.5 of discipline electives, 12.5 to 25 of professional
+# skills (SCIE90013 plus at most one more) and a 125-point research project over four consecutive
+# semesters from the first one. Entry needs a relevant bachelor's (H3 in the best 50 final-year
+# points) and a supervisor's endorsement. No UniMelb equivalents are named, so nothing is assumed
+# done.
+# Our readings: electives and professional skills always make 50 points together, so either 37.5 of
+# electives or 25 of electives and one more professional skills subject. Other graduate subjects or
+# a third-year subject need approval: not offered. GENE90020 ("Not available in 2027") stays
+# listed; EVSC90026 (no longer available) is left out.
+code: MC-SCIBIO
+title: Master of Science (Biosciences)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcscibio
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-scibio/course-structure
+verified_on: 2026-12-01 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: requirement
+    paths:
+      - - all: [BIOL90040]
+        - choose: { points: 12.5, from: [BIOL90002, MAST90044] }
+    description: BIOL90040 Graduate Seminar and one statistics subject (BIOL90002 or MAST90044)
+  - id: professional-skills
+    kind: compulsory
+    subjects: [SCIE90013]
+    description: SCIE90013 Communication for Research Scientists
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [ATOC90002, BIOL90001, BMEN90011, BOTA90005, BTCH90005, BTCH90009, BTCH90010, EVSC90017, EVSC90014, EVSC90015, EVSC90020, ENEN90028, ERTH90028, FRST90015, FRST90032, GENE90018, GENE90020, GEOG90003, GEOM90006, NRMT90002, NRMT90007, SCIE90002, SCIE90011, ANSC90001, BIOL90041, SCIE90037, ENST90047, COMP90016] }
+      - - choose: { points: 25, from: [ATOC90002, BIOL90001, BMEN90011, BOTA90005, BTCH90005, BTCH90009, BTCH90010, EVSC90017, EVSC90014, EVSC90015, EVSC90020, ENEN90028, ERTH90028, FRST90015, FRST90032, GENE90018, GENE90020, GEOG90003, GEOM90006, NRMT90002, NRMT90007, SCIE90002, SCIE90011, ANSC90001, BIOL90041, SCIE90037, ENST90047, COMP90016] }
+        - choose: { points: 12.5, from: [SCIE90012, BUSA90403, COMP90072, MAST90044, MAST90072, SCIE90011, ENST90034, ENST90045, AGRI90075, MKTG90022, SKIL90004, LING90002, HPSC40016, LAWS90003, EDUC91190, ENST90046, HPSC90013, SCIE90034, SCIE90039] }
+    description: 37.5 points of discipline electives, or 25 points and one more professional skills subject
+  - id: research-project
+    kind: requirement
+    # 125 points over four consecutive semesters, each part needing the one before passed. Each
+    # part comes in 12.5, 25, 37.5 and 50-point versions; we plan 25 + 37.5 + 37.5 + 25.
+    # Part-time Pt 4 (Cont.) and Pt 5 not planned.
+    paths:
+      - - all: [BIOL90005, BIOL90010, BIOL90014, BIOL90017]
+    description: BioSciences research project (125 points)

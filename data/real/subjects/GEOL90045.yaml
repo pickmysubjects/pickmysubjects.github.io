@@ -1,0 +1,67 @@
+code: GEOL90045
+title: Exploration Field Skills
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - all:
+        - GEOL90022
+        - GEOL90023
+        - GEOL90054
+    - any:
+        - all:
+            - GEOL30009
+            - GEOL90053
+        - permission: coordinator
+          note: By agreement with the subject coordinator.
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+topics:
+  - earth-science
+assessment:
+  - kind: assignment
+    weight: 45
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 4.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/geol90045
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

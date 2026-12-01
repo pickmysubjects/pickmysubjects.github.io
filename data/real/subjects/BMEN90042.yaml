@@ -1,0 +1,44 @@
+code: BMEN90042
+title: BioDesign Innovation Needs Discovery
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  admission: MC-BMEDSC
+  note: "Admission into or selection of one of the following: MC-BMEDSC Master of Biomedical Science null Master of Medical Technology Innovation"
+corequisites: none
+non_allowed:
+  - BMEN90030
+  - MGMT90231
+skills:
+  - writing
+  - presentation
+  - business
+topics:
+  - health
+  - engineering
+  - entrepreneurship
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: weeks
+      weeks:
+        - 3
+        - 6
+        - 9
+      text: Weeks 3, 6, 9
+  - kind: project
+    weight: 70
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/bmen90042
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

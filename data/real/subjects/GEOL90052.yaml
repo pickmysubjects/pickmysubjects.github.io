@@ -1,0 +1,46 @@
+code: GEOL90052
+title: Geology of Precious & Critical Minerals
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-SCIEAR
+      note: Admission into the MC-SCIEAR Master of Science (Earth Sciences)
+    - any:
+        - GEOL20003
+        - ERTH30002
+        - GEOL90022
+        - GEOL90032
+    - permission: coordinator
+      note: By agreement with the Subject Coordinator.
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+  - presentation
+  - lab
+topics:
+  - earth-science
+assessment:
+  - kind: assignment
+    weight: 10
+  - kind: presentation
+    weight: 20
+  - kind: quiz
+    weight: 20
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: test
+    weight: 30
+weekly_contact_hours: 6.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/geol90052
+source_year: 2027
+verified_on: 2026-12-01
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
