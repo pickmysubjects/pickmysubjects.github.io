@@ -45,7 +45,9 @@ const PATTERNS: RegExp[] = [
   /\d{6,}/, // student number or any long id
   /(?:\+?\d[\d\s().-]{6,}\d)/, // phone number written with spaces or dashes
   // A named member of staff: "Dr Smith", "Prof. Jane Lee", "tutor John Smith", "王老师".
-  /\b(?:dr|prof|professor|tutor|lecturer|coordinator|mr|mrs|ms|miss)\.?\s+[A-Z][a-z]+/i,
+  // The title in any case, the name capitalised: a case-insensitive pattern also caught ordinary
+  // words ("my lecturer was helpful", "your tutor matters most") and dropped harmless tips.
+  /\b(?:[Dd]r|DR|[Pp]rof|PROF|[Pp]rofessor|[Tt]utor|[Ll]ecturer|[Cc]oordinator|[Mm]r|[Mm]rs|[Mm]s|[Mm]iss|MR|MRS|MS|MISS|TUTOR|LECTURER)\.?\s+(?:[A-Z][a-z]+|[A-Z]{2,}\b)/,
   /[一-鿿]{1,3}(?:老师|教授|老師)/,
   /(?:老师|教授|老師|導師|导师)\s*[A-Z][a-z]+/,
 ]

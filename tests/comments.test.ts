@@ -43,6 +43,9 @@ describe('screenComment (automatic filter)', () => {
     expect(screenComment('  Do the  weekly quizzes.\n They add up.  ')).toBe('Do the weekly quizzes. They add up.')
     expect(screenComment('第 3 周开始难度上来了，早点做作业。')).toBe('第 3 周开始难度上来了，早点做作业。')
     expect(screenComment('Week 10 has a 30% exam, revise from week 6.')).not.toBeNull()
+    // A title followed by an ordinary word isn't a name (real tips that the old filter dropped).
+    expect(screenComment('My lecturer was helpful in 2023 Sem 1, and final is fair.')).not.toBeNull()
+    expect(screenComment('Your tutor matters most, then your teammates. Tutors won\'t share their slides unless you ask.')).not.toBeNull()
   })
 
   it.each([
@@ -58,6 +61,8 @@ describe('screenComment (automatic filter)', () => {
     ['Prof.', 'Prof. Jane is great'],
     ['tutor', 'tutor John was helpful'],
     ['lecturer', 'The lecturer Alice reads slides'],
+    ['capitalised title', 'Tutor John was helpful'],
+    ['upper-case title', 'DR SMITH marks hard'],
     ['老师', '王老师讲得很好'],
     ['教授', '张教授很严格'],
   ])('drops a comment with %s', (_, text) => {
