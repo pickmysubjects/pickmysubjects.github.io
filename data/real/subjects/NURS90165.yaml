@@ -1,0 +1,23 @@
+code: NURS90165
+title: Independent Study Project Part 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: NURS90164
+corequisites: none
+non_allowed: []
+skills:
+  - data
+  - writing
+  - presentation
+topics:
+  - health
+weekly_contact_hours: 15.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90165
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

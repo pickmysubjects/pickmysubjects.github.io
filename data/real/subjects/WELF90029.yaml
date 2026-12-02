@@ -1,0 +1,31 @@
+code: WELF90029
+title: Counselling Research Capstone Part A
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: Students are required to complete 125 credit points of subjects from the Master of Counselling (MC-COUNSMO).
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - psychology
+assessment:
+  - kind: presentation
+    weight: 30
+  - kind: report
+    weight: 0
+    hurdle: true
+  - kind: report
+    weight: 40
+  - kind: presentation
+    weight: 30
+    hurdle: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/welf90029
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

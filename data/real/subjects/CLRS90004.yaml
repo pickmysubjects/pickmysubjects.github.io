@@ -1,0 +1,54 @@
+code: CLRS90004
+title: Clinical Research Thesis
+level: 9
+points: 50
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - manual: Admission into the N01AA Master of Clinical Research This subject is not available for students admitted in any other courses.
+    - all:
+        - CLRS90010
+        - CLRS90011
+        - CLRS90013
+        - CLRS90027
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - statistics
+  - data
+topics:
+  - health
+  - statistics
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: mid
+      text: Middle of the teaching period
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: mid
+      text: Middle of the teaching period
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/clrs90004
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

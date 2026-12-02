@@ -1,0 +1,41 @@
+code: NURS90164
+title: Independent Study Project Part 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - all:
+        - NURS90070
+        - NURS90120
+    - any:
+        - NURS90059
+        - HLTH90002
+        - POPH90302
+corequisites: none
+non_allowed: []
+skills:
+  - data
+  - writing
+  - presentation
+topics:
+  - health
+assessment:
+  - kind: presentation
+    weight: 25
+  - kind: presentation
+    weight: 25
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 15.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90164
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

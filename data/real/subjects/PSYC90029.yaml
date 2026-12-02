@@ -1,0 +1,37 @@
+code: PSYC90029
+title: Graduate Research Methods
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: PSYC90003
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - writing
+topics:
+  - psychology
+  - statistics
+assessment:
+  - kind: presentation
+    weight: 40
+    hurdle: true
+    timing:
+      kind: week
+      from: 6
+      to: 12
+      text: From Week 6 to Week 12
+  - kind: report
+    weight: 60
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90029
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

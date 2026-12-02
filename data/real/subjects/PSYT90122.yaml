@@ -1,0 +1,43 @@
+code: PSYT90122
+title: Mental Ill-health in Young People 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-YMHMO
+      note: "Admission into or selection of one of the following: MC-YMHMO Master of Youth Mental Health GD-YMHMO Graduate Diploma in Youth Mental Health GC-YMHMO Graduate Certificate in Youth Mental Health"
+    - admission: GD-YMHMO
+      note: "Admission into or selection of one of the following: MC-YMHMO Master of Youth Mental Health GD-YMHMO Graduate Diploma in Youth Mental Health GC-YMHMO Graduate Certificate in Youth Mental Health"
+    - admission: GC-YMHMO
+      note: "Admission into or selection of one of the following: MC-YMHMO Master of Youth Mental Health GD-YMHMO Graduate Diploma in Youth Mental Health GC-YMHMO Graduate Certificate in Youth Mental Health"
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 1
+      to: 3
+      text: From Week 1 to Week 3
+  - kind: quiz
+    weight: 20
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyt90122
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

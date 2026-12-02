@@ -1,0 +1,37 @@
+code: PSYC90078
+title: Clinical Placement 3
+level: 9
+points: 18.75
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - PSYC90003
+    - PSYC90006
+    - PSYC90007
+    - PSYC90008
+    - PSYC90009
+    - PSYC90011
+    - PSYC90012
+    - PSYC90015
+    - PSYC90023
+    - PSYC90029
+    - PSYC90030
+    - PSYC90031
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - psychology
+  - health
+weekly_contact_hours: 31
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90078
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

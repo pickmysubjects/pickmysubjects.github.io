@@ -1,0 +1,53 @@
+code: EDUC91375
+title: Theory & Practice in Education Research
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - any:
+        - admission: GD-CLINED
+          note: "Admission into or selection of one of the following: GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education"
+        - admission: MC-CLINED
+          note: "Admission into or selection of one of the following: GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education"
+    - all:
+        - EDUC90741
+        - EDUC90742
+        - EDUC90744
+    - any:
+        - EDUC91354
+        - EDUC90743
+corequisites: none
+non_allowed:
+  - EDUC90802
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: quiz
+    weight: 10
+  - kind: presentation
+    weight: 20
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 45
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91375
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

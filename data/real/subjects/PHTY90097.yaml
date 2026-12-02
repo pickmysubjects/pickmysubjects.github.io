@@ -1,0 +1,35 @@
+code: PHTY90097
+title: Musculoskeletal Disorders in Women
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  manual: Working knowledge and clinical experience of orthopaedics, spinal and skeletal structure and function, manual therapy.
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: project
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: assignment
+    weight: 50
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/phty90097
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

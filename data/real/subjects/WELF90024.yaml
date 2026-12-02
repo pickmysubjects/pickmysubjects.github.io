@@ -1,0 +1,31 @@
+code: WELF90024
+title: Counselling Placement A
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - any:
+        - admission: MC-COUNSMO
+          note: "Admission into or selection of one of the following: MC-COUNSMO Master of Counselling GD-COUNSMO Graduate Diploma in Counselling"
+        - admission: GD-COUNSMO
+          note: "Admission into or selection of one of the following: MC-COUNSMO Master of Counselling GD-COUNSMO Graduate Diploma in Counselling"
+    - all:
+        - WELF90017
+        - WELF90018
+        - WELF90019
+        - WELF90020
+        - WELF90022
+        - WELF90021
+        - WELF90023
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/welf90024
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

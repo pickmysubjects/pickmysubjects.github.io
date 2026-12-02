@@ -1,0 +1,41 @@
+code: POPH90318
+title: Health Economics 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  admission: MC-PHMO
+  note: Admission into the MC-PHMO Master of Public Health
+corequisites: none
+non_allowed:
+  - POPH90094
+skills: []
+topics:
+  - economics
+  - health
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: test
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 6.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90318
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

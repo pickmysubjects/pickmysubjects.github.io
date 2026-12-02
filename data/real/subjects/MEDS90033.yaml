@@ -1,0 +1,59 @@
+code: MEDS90033
+title: Advanced Practice in Surgical Education
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - all:
+        - MEDS90006
+        - MEDS90007
+        - MEDS90008
+        - MEDS90009
+        - MEDS90011
+    - all:
+        - MEDS90012
+        - MEDS90013
+        - MEDS90014
+        - MEDS90015
+        - MEDS90016
+        - MEDS90017
+        - MEDS90018
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: presentation
+    weight: 60
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/meds90033
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

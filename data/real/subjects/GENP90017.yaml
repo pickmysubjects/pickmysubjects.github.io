@@ -1,0 +1,40 @@
+code: GENP90017
+title: Nurse Immuniser
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: GC-PCN
+  note: Admission into the GC-PCN Graduate Certificate in Primary Care Nursing
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+  - law
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/genp90017
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

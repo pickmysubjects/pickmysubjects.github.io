@@ -1,0 +1,42 @@
+# Master of Public Health (online), 150-point entry program, 2027 Handbook. Facts re-expressed in
+# our own words. The Handbook runs MC-PHMO as two entry programs (200 and 150 points, the 150 for
+# students given 50 points of advanced standing).
+# 75 points of compulsory subjects, a 25-point capstone (Public Health Project, two parts) and 50
+# points of electives. Subjects run in online terms.
+# Our readings:
+# - The 200-point program is not written: it needs 100 points (eight subjects) from a nine-subject
+#   elective list where four (POPH90319, POPH90322, POPH90325, POPH90326) are "Not available in
+#   2027", so no 2027 plan could complete it. Here the 50 elective points can come from the five
+#   offered ones; the four stay listed, as the Handbook lists them.
+# - The capstone "should be" in the final year or terms: advice, so `last` is not set.
+# - The basis of the 50 points of advanced standing isn't given, so nothing is assumed done.
+code: MC-PHMO-150
+title: Master of Public Health (online, 150-point program)
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcphmo150
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-phmo-entry-2
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [POPH90312, POPH90313, POPH90314, POPH90315, POPH90316, POPH90317]
+    description: The six compulsory subjects (75 points)
+  - id: capstone
+    kind: compulsory
+    subjects: [POPH90327, POPH90328]
+    description: "Capstone: Public Health Project Parts 1 and 2 (25 points)"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [POPH90318, POPH90319, POPH90320, POPH90321, POPH90322, POPH90324, POPH90325, POPH90326, POPH90329] }
+    description: 50 points of electives

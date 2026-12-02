@@ -1,0 +1,33 @@
+code: PSYC90039
+title: Clinical Neuropsychology Placement 1
+level: 9
+points: 12.5
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - admission: 527CN
+          note: "Admission into one of the following: Admission into or selection of one of the following: 527CN Master of Psychology (Clinical Neuropsychology) 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy"
+        - admission: 080CN
+          note: "Admission into one of the following: Admission into or selection of one of the following: 527CN Master of Psychology (Clinical Neuropsychology) 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy"
+    - PSYC90031
+corequisites:
+  all:
+    - PSYC90006
+    - PSYC90008
+    - PSYC90032
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - psychology
+  - health
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90039
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

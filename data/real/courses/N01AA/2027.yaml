@@ -1,0 +1,38 @@
+# Master of Clinical Research, 2027 Handbook. Facts re-expressed in our own words.
+# 150 points: five core subjects (75 points), then either the Research Thesis pathway (a 50-point
+# thesis) or the Industry Project pathway (two 25-point subjects), and 25 points of electives.
+# An old-style course code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - CLRS90028 is both an Industry Project pathway subject and an elective; on that pathway it
+#   counts once, so the 25 elective points come from the other electives.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: N01AA
+title: Master of Clinical Research
+year: 2027
+total_points: 150
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mclinres
+handbook: https://handbook.unimelb.edu.au/2027/courses/n01aa/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: core
+    kind: compulsory
+    subjects: [CLRS90011, CLRS90013, CLRS90010, CLRS90027, CLRS90029]
+    description: The five core subjects (75 points)
+  - id: pathway-and-electives
+    kind: requirement
+    paths:
+      - - all: [CLRS90004]
+        - choose: { points: 25, from: [MEDI90019, CLRS90028, PADM90013, PADM90014, ISYS90069, COMP90094, INFO90011] }
+      - - all: [CLRS90028, MEED90002]
+        - choose: { points: 25, from: [MEDI90019, PADM90013, PADM90014, ISYS90069, COMP90094, INFO90011] }
+    description: The Research Thesis or Industry Project pathway, and 25 points of electives

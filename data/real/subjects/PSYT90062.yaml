@@ -1,0 +1,35 @@
+code: PSYT90062
+title: Advanced Skills in Community Psychiatry
+level: 9
+points: 6.25
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+  - society
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyt90062
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

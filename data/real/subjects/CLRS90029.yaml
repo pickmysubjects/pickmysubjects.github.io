@@ -1,0 +1,60 @@
+code: CLRS90029
+title: Research Development and Translation
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - health
+  - management
+  - law
+assessment:
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 10
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 15
+    group: true
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/clrs90029
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

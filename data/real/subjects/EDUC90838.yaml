@@ -1,0 +1,68 @@
+code: EDUC90838
+title: Clinical Education Research & Practice 2
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-CLINED
+      note: Admission into the MC-CLINED Master of Clinical Education
+    - all:
+        - EDUC90741
+        - EDUC90742
+        - EDUC90744
+        - EDUC90803
+        - EDUC90804
+    - EDUC91354
+    - any:
+        - EDUC91355
+        - EDUC90805
+    - any:
+        - EDUC90801
+        - EDUC91374
+    - any:
+        - EDUC90802
+        - EDUC91375
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+assessment:
+  - kind: report
+    weight: 5
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: presentation
+    weight: 5
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 70
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: end
+      text: End of semester
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90838
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

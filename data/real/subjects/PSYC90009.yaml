@@ -1,0 +1,41 @@
+code: PSYC90009
+title: Individual and Cultural Diversity
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: 527CL
+      note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology GD-CLINPSY Graduate Diploma in Clinical Psychology"
+    - admission: 080CL
+      note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology GD-CLINPSY Graduate Diploma in Clinical Psychology"
+    - admission: MC-PROPSYC
+      note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology GD-CLINPSY Graduate Diploma in Clinical Psychology"
+    - admission: GD-CLINPSY
+      note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology GD-CLINPSY Graduate Diploma in Clinical Psychology"
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - society
+assessment:
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90009
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

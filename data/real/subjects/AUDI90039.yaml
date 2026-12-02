@@ -1,0 +1,27 @@
+code: AUDI90039
+title: Speech Pathology Practice 3
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - AUDI90033
+    - AUDI90034
+    - AUDI90035
+    - AUDI90036
+corequisites:
+  all:
+    - AUDI90041
+    - AUDI90052
+non_allowed: []
+skills: []
+topics:
+  - health
+weekly_contact_hours: 26.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90039
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

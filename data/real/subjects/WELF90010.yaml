@@ -1,0 +1,47 @@
+code: WELF90010
+title: Introduction to Genetic Counselling
+level: 9
+points: 25
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-GENCOUN
+  note: Admission into the MC-GENCOUN Master of Genetic Counselling
+corequisites:
+  all:
+    - WELF90004
+    - WELF90005
+non_allowed: []
+skills: []
+topics:
+  - health
+  - biology
+  - society
+assessment:
+  - kind: assignment
+    weight: 10
+  - kind: exam
+    weight: 20
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 10
+  - kind: presentation
+    weight: 10
+    group: true
+  - kind: assignment
+    weight: 20
+  - kind: assignment
+    weight: 30
+    hurdle: true
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/welf90010
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

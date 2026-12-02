@@ -1,0 +1,45 @@
+code: PSYC90023
+title: Child Psychopathology
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: 527CL
+      note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology GD-CLINPSY Graduate Diploma in Clinical Psychology"
+    - admission: 527CN
+      note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology GD-CLINPSY Graduate Diploma in Clinical Psychology"
+    - admission: 080CL
+      note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology GD-CLINPSY Graduate Diploma in Clinical Psychology"
+    - admission: 080CN
+      note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology GD-CLINPSY Graduate Diploma in Clinical Psychology"
+    - admission: MC-PROPSYC
+      note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology GD-CLINPSY Graduate Diploma in Clinical Psychology"
+    - admission: GD-CLINPSY
+      note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology GD-CLINPSY Graduate Diploma in Clinical Psychology"
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: assignment
+    weight: 40
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 60
+    hurdle: true
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90023
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

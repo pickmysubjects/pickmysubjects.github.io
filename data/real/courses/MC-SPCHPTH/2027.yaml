@@ -1,0 +1,32 @@
+# Master of Speech Pathology, 2027 Handbook. Facts re-expressed in our own words.
+# One 200-point full-time program of core subjects laid out by year (100 points each), with about
+# 400 hours of supervised clinical work inside the practice subjects.
+# Our readings:
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-SPCHPTH
+title: Master of Speech Pathology
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcspchpth
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-spchpth/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [ANAT90011, AUDI90027, AUDI90025, LING90033, AUDI90031, AUDI90030, AUDI90028, AUDI90032, AUDI90029]
+    year: 1
+    description: Year One core subjects (100 points)
+  - id: year2
+    kind: compulsory
+    subjects: [AUDI90034, AUDI90035, AUDI90033, AUDI90002, AUDI90036, AUDI90041, AUDI90039, AUDI90040, AUDI90052]
+    year: 2
+    description: Year Two core subjects (100 points)

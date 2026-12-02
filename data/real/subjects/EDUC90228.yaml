@@ -1,0 +1,47 @@
+code: EDUC90228
+title: Development and Differences
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - any:
+        - admission: DR-PHILEDP
+          note: "Admission into one of the following: DR-PHILEDP Master of Psychology (Educational and Developmental)/Doctor of Philosophy, MC-PSYCHED Master of Psychology (Educational and Developmental)"
+        - admission: MC-PSYCHED
+          note: "Admission into one of the following: DR-PHILEDP Master of Psychology (Educational and Developmental)/Doctor of Philosophy, MC-PSYCHED Master of Psychology (Educational and Developmental)"
+    - EDUC90225
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - society
+  - indigenous-studies
+assessment:
+  - kind: report
+    weight: 20
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: presentation
+    weight: 30
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90228
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

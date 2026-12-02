@@ -1,0 +1,50 @@
+code: MEED90002
+title: Industry Project in Clinical Research
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - CLRS90027
+    - CLRS90011
+    - CLRS90013
+    - CLRS90010
+    - CLRS90029
+    - CLRS90028
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: project
+    weight: 5
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: project
+    weight: 5
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: project
+    weight: 50
+  - kind: presentation
+    weight: 20
+weekly_contact_hours: 7
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/meed90002
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

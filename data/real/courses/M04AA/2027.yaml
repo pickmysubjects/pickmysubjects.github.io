@@ -1,0 +1,34 @@
+# Master of Music Therapy, 2027 Handbook. Facts re-expressed in our own words.
+# One 200-point program of compulsory subjects: eight in Year 1 and eight in Year 2 (100 points each).
+# An old-style course code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - Entry asks for 12.5 points of tertiary psychology (or an approved MOOC); it names no
+#   University subject, so nothing is assumed done.
+code: M04AA
+title: Master of Music Therapy
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mmusther
+handbook: https://handbook.unimelb.edu.au/2027/courses/m04aa/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [MUSI90032, MUSI90036, MUSI90038, MUSI90041, MUSI90033, MUSI90037, MUSI90039, MUSI90042]
+    year: 1
+    description: The eight Year 1 compulsory subjects (100 points)
+  - id: year2
+    kind: compulsory
+    subjects: [MUSI90034, MUSI90040, MUSI90043, MUSI90044, MUSI90035, MUSI90045, MUSI90187, MUSI90263]
+    year: 2
+    description: The eight Year 2 compulsory subjects (100 points)

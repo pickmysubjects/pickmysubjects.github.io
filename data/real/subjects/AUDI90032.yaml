@@ -1,0 +1,29 @@
+code: AUDI90032
+title: Speech Pathology Practice 1
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - ANAT90011
+    - AUDI90025
+    - AUDI90027
+    - LING90033
+corequisites:
+  all:
+    - AUDI90028
+    - AUDI90029
+    - AUDI90030
+    - AUDI90031
+non_allowed: []
+skills: []
+topics:
+  - health
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90032
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

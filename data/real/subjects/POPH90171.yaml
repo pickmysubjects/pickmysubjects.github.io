@@ -1,0 +1,42 @@
+code: POPH90171
+title: Young People and Substance Abuse
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - society
+  - psychology
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 10
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90171
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,50 @@
+code: AUDI90060
+title: Evidence-Based Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - AUDI90053
+    - AUDI90055
+    - AUDI90057
+    - AUDI90059
+corequisites:
+  all:
+    - AUDI90056
+    - AUDI90058
+    - AUDI90054
+non_allowed: []
+skills:
+  - statistics
+topics:
+  - health
+  - statistics
+assessment:
+  - kind: quiz
+    weight: 20
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90060
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,43 @@
+code: WELF90016
+title: Advanced Counselling Practice
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-GENCOUN
+      note: Admission into the MC-GENCOUN Master of Genetic Counselling
+    - WELF90004
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 3
+      to: 5
+      text: From Week 3 to Week 5
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 7
+      to: 9
+      text: From Week 7 to Week 9
+  - kind: report
+    weight: 20
+    timing:
+      kind: exam
+      text: Examination period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/welf90016
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

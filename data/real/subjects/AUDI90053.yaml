@@ -1,0 +1,57 @@
+code: AUDI90053
+title: Audiology Practice A
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites:
+  all:
+    - AUDI90055
+    - AUDI90057
+    - AUDI90059
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - health
+assessment:
+  - kind: test
+    weight: 10
+  - kind: test
+    weight: 10
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 7
+      to: 9
+      text: Week 7-9
+  - kind: exam
+    weight: 30
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: exam
+    weight: 30
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the semester
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90053
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,33 @@
+code: PSYT90093
+title: Psychiatric Research Project
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-2
+prerequisites: PSYT90010
+corequisites: none
+non_allowed:
+  - PSYT90094
+skills:
+  - writing
+topics:
+  - health
+  - psychology
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: report
+    weight: 80
+    timing:
+      kind: end
+      text: End of term
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyt90093
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

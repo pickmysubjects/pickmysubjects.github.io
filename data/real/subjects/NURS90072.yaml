@@ -1,0 +1,47 @@
+code: NURS90072
+title: Advanced Nursing Practice in Context
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: The student is required to have concurrent employment as a Registered Nurse and be engaged in or working towards an advanced practice role in their area of specialisation. The student must also provide documentation of appropriate clinicial mentorship to undertake activities to expand their current scope of practice within their workplace or related agencies.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 70
+    timing:
+      kind: end
+      text: End of semester
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+recommended:
+  - NURS90067
+  - NURS90068
+  - NURS90071
+  - PHRM90002
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90072
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

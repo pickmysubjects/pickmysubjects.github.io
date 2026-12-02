@@ -1,0 +1,46 @@
+code: POPH90329
+title: Applied Epidemiological Methods
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - all:
+        - POPH90316
+        - POPH90317
+    - admission: MC-PHMO
+      note: Admission into the MC-PHMO Master of Public Health
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+topics:
+  - health
+  - statistics
+assessment:
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: test
+    weight: 40
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90329
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

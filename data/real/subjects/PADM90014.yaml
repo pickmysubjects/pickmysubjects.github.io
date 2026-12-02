@@ -1,0 +1,41 @@
+code: PADM90014
+title: Leading Healthcare Change for Impact
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  any:
+    - admission: GD-DTM
+      note: "Admission into or selection of one of the following: SC-CLNLEAD Specialist Certificate in Clinical Leadership GD-DTM Graduate Diploma in Disaster and Terror Medicine N34AA Graduate Diploma in Clinical Research N01AA Master of Clinical Research GC-HTHLEAD Graduate Certificate in Health Leadership To be eligible to undertake this subject as a single subject enrolment through the Community Access Program (CAP), students must meet the entrance requirements for one of the above courses. This subject is not available for students admitted in any other courses."
+    - admission: GC-HTHLEAD
+      note: "Admission into or selection of one of the following: SC-CLNLEAD Specialist Certificate in Clinical Leadership GD-DTM Graduate Diploma in Disaster and Terror Medicine N34AA Graduate Diploma in Clinical Research N01AA Master of Clinical Research GC-HTHLEAD Graduate Certificate in Health Leadership To be eligible to undertake this subject as a single subject enrolment through the Community Access Program (CAP), students must meet the entrance requirements for one of the above courses. This subject is not available for students admitted in any other courses."
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - health
+  - management
+assessment:
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: participation
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/padm90014
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

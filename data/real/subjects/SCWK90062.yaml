@@ -1,0 +1,34 @@
+code: SCWK90062
+title: The Art of Narrative Practice
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - SCWK90060
+    - admission: MC-NTCW
+      note: Admission into the MC-NTCW Master of Narrative Therapy and Community Work
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - society
+assessment:
+  - kind: assignment
+    weight: 80
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/scwk90062
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

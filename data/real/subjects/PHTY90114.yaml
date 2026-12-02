@@ -1,0 +1,37 @@
+code: PHTY90114
+title: Physiotherapy Advanced Clinical Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  manual: Completion of a minimum of 50 credit points of core subjects in a Graduate Diploma or Masters course
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 50
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/phty90114
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

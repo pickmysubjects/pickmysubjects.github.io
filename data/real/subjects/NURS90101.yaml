@@ -1,0 +1,21 @@
+code: NURS90101
+title: Mental Health Nursing Practice 1
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  manual: Current employment and clinical support in a mental health speciality area.
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+  - psychology
+  - law
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90101
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

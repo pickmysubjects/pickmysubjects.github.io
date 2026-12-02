@@ -1,0 +1,47 @@
+code: REHB90009
+title: Innovation and Emerging Technologies
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - engineering
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 8
+      text: From Week 1 to Week 8
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: project
+    weight: 40
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+breadth_for: []
+recommended:
+  - REHB90001
+handbook: https://handbook.unimelb.edu.au/2027/subjects/rehb90009
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

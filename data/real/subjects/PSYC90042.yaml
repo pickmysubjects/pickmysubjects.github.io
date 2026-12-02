@@ -1,0 +1,44 @@
+code: PSYC90042
+title: Developmental Neuropsychology
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - PSYC90003
+    - PSYC90006
+    - PSYC90007
+    - PSYC90029
+    - PSYC90030
+    - PSYC90031
+    - PSYC90032
+    - PSYC90082
+    - PSYC90083
+    - PSYC90084
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: presentation
+    weight: 50
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: report
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90042
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

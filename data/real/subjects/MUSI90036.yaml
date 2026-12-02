@@ -1,0 +1,35 @@
+code: MUSI90036
+title: Music Psychology Research
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - music
+  - psychology
+  - biology
+assessment:
+  - kind: quiz
+    weight: 50
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: test
+    weight: 50
+    timing:
+      kind: week
+      from: 8
+      to: 10
+      text: From Week 8 to Week 10
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90036
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

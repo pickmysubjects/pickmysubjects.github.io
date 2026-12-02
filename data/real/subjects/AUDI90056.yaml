@@ -1,0 +1,58 @@
+code: AUDI90056
+title: Professionalism and Clinical Processes B
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - AUDI90053
+    - AUDI90055
+    - AUDI90057
+    - AUDI90059
+corequisites:
+  all:
+    - AUDI90054
+    - AUDI90058
+    - AUDI90060
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 1
+      to: 6
+      text: From Week 1 to Week 6
+  - kind: test
+    weight: 25
+    timing:
+      kind: week
+      from: 7
+      to: 12
+      text: From Week 7 to Week 12
+  - kind: presentation
+    weight: 20
+    group: true
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: end
+      text: End of semester
+  - kind: exam
+    weight: 30
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90056
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

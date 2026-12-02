@@ -1,0 +1,23 @@
+code: WELF90030
+title: Counselling Research Capstone Part B
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - admission: MC-COUNSMO
+      note: Admission into the MC-COUNSMO Master of Counselling
+    - WELF90029
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - psychology
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/welf90030
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

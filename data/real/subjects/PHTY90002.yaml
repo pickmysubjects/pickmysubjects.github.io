@@ -1,0 +1,44 @@
+code: PHTY90002
+title: The Pelvic Floor:Function&Dysfunction
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-PHTYPH
+      note: "Admission into one of the following: MC-PHTYPH Master of Physiotherapy (Pelvic Health) GC-PHTYPFP Graduate Certificate in Physiotherapy (Pelvic Floor Physiotherapy)"
+    - admission: GC-PHTYPFP
+      note: "Admission into one of the following: MC-PHTYPH Master of Physiotherapy (Pelvic Health) GC-PHTYPFP Graduate Certificate in Physiotherapy (Pelvic Floor Physiotherapy)"
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+  - biology
+assessment:
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      text: Week 1
+  - kind: test
+    weight: 35
+    hurdle: true
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: report
+    weight: 55
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/phty90002
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

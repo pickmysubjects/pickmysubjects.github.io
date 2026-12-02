@@ -1,0 +1,39 @@
+code: PSYC90010
+title: Mental Health Issues Across the Lifespan
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - PSYC90003
+    - PSYC90029
+    - PSYC90031
+    - subject: PSYC90006
+      concurrent: true
+    - subject: PSYC90007
+      concurrent: true
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: presentation
+    weight: 50
+    group: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90010
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page notes PSYC90006 and PSYC90007 may be taken at the same time; read as concurrent prerequisites."

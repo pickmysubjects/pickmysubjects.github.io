@@ -1,0 +1,51 @@
+code: NURS90132
+title: Transitioning to Advanced Practice
+level: 9
+points: 12.5
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - NURS90134
+    - NURS90163
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+  - management
+assessment:
+  - kind: assignment
+    weight: 10
+    hurdle: true
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: presentation
+    weight: 40
+    group: true
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90132
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

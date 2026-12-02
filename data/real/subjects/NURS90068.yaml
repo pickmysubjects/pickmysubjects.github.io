@@ -1,0 +1,30 @@
+code: NURS90068
+title: Health Assessment for Adv. Practice 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - NURS90067
+    - manual: Students are required to have concurrent employment as a Registered Nurse and be engaged in or working towards an advanced practice role in their area of specialisation. The student is required to provide documentation of employer support and appropriate multidisciplinary involvement to demonstrate clinical supervision, mentorship and assessment of clinical competencies in their workplace in preparation for advanced nursing practice. This subject is a mandatory component of the Nurse Practitioner pathway of the Master of Advanced Nursing Practice and is only available to other students subject to approval from the subject coordinator.
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 60
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90068
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,41 @@
+code: POPH90324
+title: Health Program Evaluation 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  admission: MC-PHMO
+  note: Admission into the MC-PHMO Master of Public Health
+corequisites: none
+non_allowed:
+  - POPH90058
+skills:
+  - data
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90324
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

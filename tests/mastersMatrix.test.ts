@@ -7,7 +7,9 @@ import { realData } from './realData'
 // Plans the data genuinely can't finish within the bound, checked by hand: id → [start, load,
 // semesters the shortest valid plan needs, why]. Each still has to carry the planner's
 // extra-semester note.
-const LONGER: Record<string, [string, number, number, string]> = {
+type Longer = [string, number, number, string]
+// One entry, or one per start and load that runs longer.
+const LONGER: Record<string, Longer | Longer[]> = {
   // 2026-12-01: ACTL90025 runs Semester 1 only, ACTL90020 and then ACTL90004 (Semester 1 only)
   // chain from it, so ACTL90004 can't come before the sixth semester from a mid-year start. The
   // other option, ACTL90008, needs MAST20004 and MAST20005, which this course doesn't assume
@@ -18,6 +20,10 @@ const LONGER: Record<string, [string, number, number, string]> = {
   // semester-2 start the first winter is after Semester 1 of year 2, so COMP90096 falls in the
   // winter of year 3 and COMP90098 in the fifth semester.
   'MC-CYBSCMO': ['semester-2', 50, 5, 'Term 4-only chain COMP90095 → COMP90096 → COMP90098'],
+  // 2026-12-02: NURS90134 runs Semester 1 only, NURS90163 (needs it) Semester 2 only, and the Year
+  // Long NURS90132 needs both, so from a mid-year start it begins in the third calendar year's
+  // Semester 1 and ends in its Semester 2 (the course is two years part-time in the Handbook).
+  'MC-ANPNP': ['semester-2', 50, 4, 'Semester 1-only NURS90134 → Semester 2-only NURS90163 → Year Long NURS90132'],
 }
 
 describe("master's plans across every specialisation, start and load", async () => {
@@ -42,8 +48,9 @@ describe("master's plans across every specialisation, start and load", async () 
             const check = checkCourse({ ...r.plan, course: course.code, courseYear: 2027, specialisation: spec.id } as never, data)
             expect(check.statuses.filter((s) => s.status === 'fail').map((s) => `${s.ruleId}: ${s.detail}`)).toEqual([])
             const semesters = r.plan.terms.filter((t) => t.subjects.length && t.period.startsWith('semester')).length
-            const longer = LONGER[spec.id ?? course.code]
-            if (longer && longer[0] === startPeriod && longer[1] === load) {
+            const entry = LONGER[spec.id ?? course.code]
+            const longer = (entry && (Array.isArray(entry[0]) ? (entry as Longer[]) : [entry as Longer]))?.find((l) => l[0] === startPeriod && l[1] === load)
+            if (longer) {
               expect(semesters, `semesters (${longer[3]})`).toBe(longer[2])
               expect(r.notes.map((n) => n.key), 'extra-semester note').toContain('extraTerms')
             } else expect(semesters, 'semesters').toBeLessThanOrEqual(Math.ceil(course.totalPoints / load) + 1)

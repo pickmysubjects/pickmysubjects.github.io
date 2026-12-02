@@ -1,0 +1,42 @@
+code: PHTY90004
+title: Exercise for Women
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: exam
+    weight: 40
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+weekly_contact_hours: 12
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/phty90004
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

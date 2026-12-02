@@ -1,0 +1,35 @@
+# Master of Psychology (Educational and Developmental), 2027 Handbook. Facts re-expressed in our own
+# words. 200 points: nine core subjects (100 points), four field practica (50 points) and a
+# 50-point research project, all compulsory.
+# Our readings:
+# - Held to the Handbook's full-time year layout; its part-time layout spreads the same subjects
+#   over four years.
+# - Entry is an accredited psychology honours degree; it names no University subjects, so nothing
+#   is assumed done.
+code: MC-PSYCHED
+title: Master of Psychology (Educational and Developmental)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: apachons
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-psyched/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [EDUC90229, EDUC90218, EDUC90224, EDUC90223, EDUC90225, EDUC90220, EDUC90227, EDUC90226, EDUC90221]
+    year: 1
+    description: Full-time Year 1 subjects (100 points)
+  - id: year2
+    kind: compulsory
+    subjects: [EDUC90217, EDUC90216, EDUC90219, EDUC90222, EDUC90228]
+    year: 2
+    description: Full-time Year 2 subjects, with the research project (100 points)

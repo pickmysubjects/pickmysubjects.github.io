@@ -1,0 +1,26 @@
+code: POPH90328
+title: Public Health Project Part 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-PHMO
+      note: Admission into the MC-PHMO Master of Public Health
+    - POPH90327
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90328
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

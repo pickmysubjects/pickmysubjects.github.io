@@ -1,0 +1,51 @@
+code: PSYC90113
+title: Professional Psychology Skills 1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  admission: MC-PROPSYC
+  note: Admission into the MC-PROPSYC Master of Professional Psychology
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: presentation
+    weight: 30
+    hurdle: true
+    timing:
+      kind: week
+      from: 5
+      to: 8
+      text: From Week 5 to Week 8
+  - kind: report
+    weight: 20
+    hurdle: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: test
+    weight: 30
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: report
+    weight: 20
+    hurdle: true
+    timing:
+      kind: week
+      from: 3
+      to: 6
+      text: From Week 3 to Week 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90113
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

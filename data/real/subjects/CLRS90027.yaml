@@ -1,0 +1,47 @@
+code: CLRS90027
+title: Principles of Clinical Research
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  manual: "Admission into one of the following: N28AA Professional Certificate in Clinical Research N12AA Graduate Certificate in Clinical Research N34AA Graduate Diploma in Clinical Research N01AA Master of Clinical Research This subject is not available for students admitted in any other courses."
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - statistics
+assessment:
+  - kind: presentation
+    weight: 10
+  - kind: exam
+    weight: 20
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: report
+    weight: 20
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/clrs90027
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

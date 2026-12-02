@@ -1,0 +1,37 @@
+code: MEDS90029
+title: Minor Thesis Part 1
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-SURGED
+      note: Admission into the MC-SURGED Master of Surgical Education
+    - all:
+        - MEDS90006
+        - MEDS90007
+        - MEDS90008
+        - MEDS90009
+        - MEDS90011
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+assessment:
+  - kind: report
+    weight: 10
+  - kind: presentation
+    weight: 20
+  - kind: report
+    weight: 70
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/meds90029
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

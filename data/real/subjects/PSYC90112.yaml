@@ -1,0 +1,37 @@
+code: PSYC90112
+title: Research Project
+level: 9
+points: 25
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  manual: An APAC accredited psychology major sequence including third-year psychological research methods.
+corequisites: PSYC40005
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 0
+    hurdle: true
+  - kind: assignment
+    weight: 25
+    hurdle: true
+  - kind: presentation
+    weight: 15
+    hurdle: true
+  - kind: project
+    weight: 60
+    hurdle: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90112
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

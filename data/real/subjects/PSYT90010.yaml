@@ -1,0 +1,28 @@
+code: PSYT90010
+title: Research Methods in Psychiatry
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+topics:
+  - health
+  - statistics
+assessment:
+  - kind: project
+    weight: 30
+  - kind: presentation
+    weight: 70
+    timing:
+      kind: end
+      text: End of Term
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyt90010
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

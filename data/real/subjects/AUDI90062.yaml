@@ -1,0 +1,46 @@
+code: AUDI90062
+title: Advanced Solutions in Hearing Care
+level: 9
+points: 25
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - AUDI90053
+    - AUDI90055
+    - AUDI90057
+    - AUDI90059
+    - AUDI90054
+    - AUDI90060
+    - AUDI90056
+    - AUDI90058
+corequisites:
+  all:
+    - AUDI90063
+    - AUDI90061
+    - AUDI90064
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 40
+  - kind: exam
+    weight: 20
+    hurdle: true
+  - kind: exam
+    weight: 20
+    hurdle: true
+  - kind: exam
+    weight: 20
+    hurdle: true
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90062
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

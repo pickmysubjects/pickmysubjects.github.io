@@ -1,0 +1,45 @@
+code: CREA90020
+title: Drama Therapy Methods 4
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: CREA90015
+corequisites: none
+non_allowed:
+  - CREA90006
+  - CREA90011
+  - CREA90016
+  - CREA90021
+skills: []
+topics:
+  - health
+  - performance
+  - psychology
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 1
+      to: 3
+      text: From Week 1 to Week 3
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      to: 7
+      text: From Week 5 to Week 7
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/crea90020
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

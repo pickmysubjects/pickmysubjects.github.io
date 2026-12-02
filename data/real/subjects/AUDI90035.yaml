@@ -1,0 +1,47 @@
+code: AUDI90035
+title: Speech and Language Disorders - Advanced
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - AUDI90028
+    - AUDI90029
+    - AUDI90030
+    - AUDI90031
+    - AUDI90032
+corequisites:
+  all:
+    - AUDI90033
+    - AUDI90036
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90035
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

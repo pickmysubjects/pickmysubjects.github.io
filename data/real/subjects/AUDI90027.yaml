@@ -1,0 +1,47 @@
+code: AUDI90027
+title: Clinical Processes A
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites:
+  all:
+    - ANAT90011
+    - AUDI90025
+    - LING90033
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - health
+  - ethics
+  - psychology
+assessment:
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 20
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90027
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

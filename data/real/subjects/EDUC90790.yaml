@@ -1,0 +1,45 @@
+code: EDUC90790
+title: Professional Capstone
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-APP
+      note: Admission into the MC-APP Master of Applied Positive Psychology
+    - points:
+        min: 50
+    - EDUC91041
+corequisites: none
+non_allowed:
+  - EDUC91379
+skills:
+  - writing
+  - presentation
+topics:
+  - psychology
+assessment:
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: early
+      text: Early semester
+  - kind: project
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: project
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90790
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

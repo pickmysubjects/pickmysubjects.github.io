@@ -1,0 +1,55 @@
+code: PSYC90114
+title: Professional Psychology Skills 2
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - PSYC90112
+    - PSYC40005
+    - PSYC90110
+    - PSYC90111
+    - PSYC90102
+    - PSYC90113
+corequisites:
+  all:
+    - PSYC90011
+    - PSYC90031
+non_allowed: []
+skills:
+  - writing
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: presentation
+    weight: 25
+    hurdle: true
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: report
+    weight: 20
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 20
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: presentation
+    weight: 35
+    hurdle: true
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90114
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

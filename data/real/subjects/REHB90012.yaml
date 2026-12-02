@@ -1,0 +1,49 @@
+code: REHB90012
+title: Rehabilitation Professional Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - REHB90001
+    - REHB90002
+    - REHB90003
+    - REHB90009
+    - REHB90010
+    - HLTH90001
+    - REHB90007
+    - MEDI90092
+    - SMED90001
+    - PHTY90002
+    - PHTY90003
+    - PHTY90004
+    - PHTY90097
+    - REHB90005
+    - PHTY90013
+    - PHTY90030
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - business
+topics:
+  - health
+  - management
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: report
+    weight: 20
+  - kind: project
+    weight: 10
+  - kind: project
+    weight: 50
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/rehb90012
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

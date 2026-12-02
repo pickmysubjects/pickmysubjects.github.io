@@ -1,0 +1,42 @@
+code: NURS90149
+title: Emergency Nursing
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - NURS90076
+    - NURS90122
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: participation
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90149
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

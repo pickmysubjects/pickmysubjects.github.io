@@ -1,0 +1,33 @@
+code: NURS90067
+title: Health Assessment for Advanced Practice1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  manual: The student is required to have concurrent employment as a Registered Nurse and be engaged in or working towards an advanced practice nursing role in their area of specialisation. The student must provide documentation of employer support and appropriate multidisciplinary involvement to demonstrate clinical, supervision, mentorship and assessment of clinical competencies in preparation for advanced practice nursing.
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: assignment
+    weight: 50
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90067
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,38 @@
+code: EDUC91043
+title: Systems Informed Approaches to Change
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites: EDUC91041
+non_allowed:
+  - EDUC90789
+skills: []
+topics:
+  - psychology
+  - society
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: project
+    weight: 25
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: report
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91043
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page lists EDUC91041 (may be taken at the same time) and notes that students who started before 2022 may have done EDUC90787 instead; read as EDUC91041 alone, not both."

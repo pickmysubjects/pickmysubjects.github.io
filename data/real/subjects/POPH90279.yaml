@@ -7,9 +7,8 @@ offerings:
     - semester-1
     - semester-2
 prerequisites: POPH90278
-corequisites: POPH90278
-non_allowed:
-  - POPH90278
+corequisites: POPH90243
+non_allowed: []
 skills:
   - statistics
   - writing

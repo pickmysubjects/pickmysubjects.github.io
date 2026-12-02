@@ -1,0 +1,36 @@
+code: PSYC90012
+title: Clinical Placement 1
+level: 9
+points: 12.5
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - admission: 527CL
+          note: "Admission into one of the following: Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) Admission into or selection of one of the following: 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy"
+        - admission: 080CL
+          note: "Admission into one of the following: Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology) Admission into or selection of one of the following: 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy"
+    - all:
+        - PSYC90011
+        - PSYC90031
+corequisites:
+  all:
+    - PSYC90006
+    - PSYC90007
+    - PSYC90008
+non_allowed: []
+skills:
+  - writing
+topics:
+  - psychology
+  - health
+weekly_contact_hours: 26.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90012
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

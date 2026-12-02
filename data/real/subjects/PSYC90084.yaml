@@ -1,0 +1,38 @@
+code: PSYC90084
+title: Neuroanatomy for Neuropsychologists
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: 527CN
+      note: "Admission into or selection of one of the following: 527CN Master of Psychology (Clinical Neuropsychology) 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy"
+    - admission: 080CN
+      note: "Admission into or selection of one of the following: 527CN Master of Psychology (Clinical Neuropsychology) 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy"
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - biology
+  - health
+assessment:
+  - kind: assignment
+    weight: 40
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: exam
+    weight: 60
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90084
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,36 @@
+code: PSYC90032
+title: Adult Neuropsychological Disorders
+level: 9
+points: 12.5
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: 527CN
+      note: "Admission into or selection of one of the following: 527CN Master of Psychology (Clinical Neuropsychology) 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy"
+    - admission: 080CN
+      note: "Admission into or selection of one of the following: 527CN Master of Psychology (Clinical Neuropsychology) 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy"
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+  - biology
+assessment:
+  - kind: assignment
+    weight: 25
+  - kind: exam
+    weight: 25
+  - kind: assignment
+    weight: 25
+  - kind: exam
+    weight: 25
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90032
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

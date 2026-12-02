@@ -1,0 +1,37 @@
+code: MEDI90019
+title: Clinical Research Proposal
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  manual: Admission into the N01AA Master of Clinical Research This subject is not available for students admitted in any other courses
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: report
+    weight: 10
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: report
+    weight: 70
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/medi90019
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

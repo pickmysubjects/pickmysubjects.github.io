@@ -1,0 +1,43 @@
+# Master of Creative Arts Therapy, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 150 points of compulsory subjects (six in Year 1, six in Year 2) and a 50-point
+# specialisation, Drama Therapy or Dance Movement Therapy (one of the two required).
+# Our readings:
+# - Each specialisation is four core subjects, one per semester: two in Year 1 and two in Year 2.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-CAT
+title: Master of Creative Arts Therapy
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mccat
+# Every Semester 2 subject needs a Semester 1 one first (CREA90008 after CREA90004, CREA90009
+# after CREA90003, CREA90012 and CREA90017 after CREA90002, the specialisations' Methods 2 after
+# Methods 1, and Year 2 after Year 1), and the Handbook's Year 1 table starts in Semester 1:
+# a mid-year start has nothing it can take, so the course starts in Semester 1 (as 527CL does).
+entry_periods: [semester-1]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-cat/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course and specialisation pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [CREA90002, CREA90003, CREA90004, CREA90008, CREA90009, CREA90012]
+    year: 1
+    description: The six Year 1 compulsory subjects (75 points)
+  - id: year2
+    kind: compulsory
+    subjects: [CREA90013, CREA90014, CREA90017, CREA90007, CREA90018, CREA90019]
+    year: 2
+    description: The six Year 2 compulsory subjects (75 points)
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation (50 points)

@@ -1,0 +1,57 @@
+# Master of Advanced Nursing Practice/Master of Public Health, 2027 Handbook. Facts re-expressed in
+# our own words. A 200-point combined degree with four pathways (Research, Coursework, Professional,
+# Collaborative Global Leadership), each mixing MC-ANP and MPH core, a core selective, a capstone
+# and electives from the MC-ANP and MPH lists.
+# Our readings:
+# - Common to every kept pathway: NURS90069 and NURS90086, and the five MPH core subjects.
+# - Research: NURS90120, a core selective (NURS90059 or POPH90302), the Independent Study Project
+#   (NURS90164 + NURS90165), three MPH and two MC-ANP electives.
+# - Coursework: a pharmacology core selective (NURS90012, NURS90075 or NURS90167), the capstone
+#   NURS90120 + NURS90070, three MPH and three MC-ANP electives.
+# - Professional: NURS90120, POPH90218, a core selective, Professional Practice Parts 1 and 2
+#   (POPH90286 + POPH90287), two MPH and two MC-ANP electives.
+# - Collaborative Global Leadership is left out: its capstone is named ("Collaborative Global
+#   Leadership Part 1 and Part 2") without subject codes, so it can't be planned.
+# - Contradiction: NURS90120 is flagged "No longer available" in the Professional and Collaborative
+#   tables, yet listed with January and July offerings in the Research and Coursework tables (and
+#   as a 2027 subject in MC-ANP and MC-ANPNP); kept as available.
+# - "No longer available" subjects are left out of the elective lists (and POPH90239, the old
+#   Professional Practice capstone); "Not available in 2027" ones stay listed.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-ADVNPPH
+title: Master of Advanced Nursing Practice/Master of Public Health
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcadvnpph
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-advnpph/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: core
+    kind: compulsory
+    subjects: [NURS90069, NURS90086, POPH90217, POPH90014, POPH90013, POPH90231, POPH90274]
+    description: MC-ANP and MPH core subjects common to every pathway (87.5 points)
+  - id: pathway
+    kind: requirement
+    paths:
+      - - all: [NURS90120, NURS90164, NURS90165]
+        - choose: { points: 12.5, from: [NURS90059, POPH90302] }
+        - choose: { points: 37.5, from: [POPH90137, POPH90189, POPH90200, POPH90243, POPH90206, POPH90020, POPH90169, POPH90270, POPH90201, POPH90095, POPH90199, POPH90094, POPH90112, POPH90227, POPH90070, POPH90244, LING90002, POPH90247, PAED90005, POPH90230, POPH90144, POPH90069, POPH90093, POPH90111, POPH90229, POPH90205, POPH90090, POPH90271, FOOD90040, POPH90275, POPH90068, POPH90291, POPH90209, POPH90088, POPH90191, POPH90145, POPH90066, POPH90058, POPH90242, POPH90297, SCWK90068, POPH90257, POPH90300, POPH90301] }
+        - choose: { points: 25, from: [NURS90012, NURS90018, NURS90072, NURS90077, NURS90078, NURS90084, NURS90085, NURS90087, NURS90088, NURS90093, NURS90101, NURS90104, NURS90119, NURS90141, NURS90142, PHRM90002, PSYT90097, PSYT90112, REHB90001, REHB90002, REHB90005, REHB90006, SCWK90027, HLTH90007, HLTH90008, ISYS90069, MEDI90085, MEDI90107, MEDI90108, NURS90151, NURS90152, MEDI90110, MEDI90111, MEDI90109, PADM90024, HLTH90009, SCWK90056] }
+      - - all: [NURS90120, NURS90070]
+        - choose: { points: 12.5, from: [NURS90012, NURS90075, NURS90167] }
+        - choose: { points: 37.5, from: [POPH90137, POPH90189, POPH90200, POPH90243, POPH90206, POPH90020, POPH90169, POPH90270, POPH90201, POPH90095, POPH90199, POPH90094, POPH90112, POPH90227, POPH90070, POPH90244, LING90002, POPH90247, PAED90005, POPH90230, POPH90144, POPH90069, POPH90093, POPH90111, POPH90229, POPH90205, POPH90090, POPH90271, FOOD90040, POPH90275, POPH90068, POPH90291, POPH90209, POPH90088, POPH90191, POPH90145, POPH90066, POPH90058, POPH90242, POPH90297, SCWK90068, POPH90257, POPH90300, POPH90301] }
+        - choose: { points: 37.5, from: [NURS90012, NURS90018, NURS90072, NURS90077, NURS90078, NURS90084, NURS90085, NURS90087, NURS90088, NURS90093, NURS90101, NURS90104, NURS90119, NURS90141, NURS90142, PHRM90002, PSYT90097, PSYT90112, REHB90001, REHB90002, REHB90005, REHB90006, SCWK90027, HLTH90007, HLTH90008, ISYS90069, MEDI90085, MEDI90107, MEDI90108, NURS90151, NURS90152, MEDI90110, MEDI90111, MEDI90109, PADM90024, HLTH90009, SCWK90056] }
+      - - all: [NURS90120, POPH90218, POPH90286, POPH90287]
+        - choose: { points: 12.5, from: [NURS90059, POPH90302] }
+        - choose: { points: 25, from: [POPH90137, POPH90189, POPH90200, POPH90243, POPH90206, POPH90020, POPH90169, POPH90270, POPH90201, POPH90095, POPH90199, POPH90094, POPH90112, POPH90227, POPH90070, POPH90244, LING90002, POPH90247, PAED90005, POPH90230, POPH90144, POPH90069, POPH90093, POPH90111, POPH90229, POPH90205, POPH90090, POPH90271, FOOD90040, POPH90275, POPH90068, POPH90291, POPH90209, POPH90088, POPH90191, POPH90145, POPH90066, POPH90058, POPH90242, POPH90297, SCWK90068, POPH90257, POPH90300, POPH90301] }
+        - choose: { points: 25, from: [NURS90012, NURS90018, NURS90072, NURS90077, NURS90078, NURS90084, NURS90085, NURS90087, NURS90088, NURS90093, NURS90101, NURS90104, NURS90119, NURS90141, NURS90142, PHRM90002, PSYT90097, PSYT90112, REHB90001, REHB90002, REHB90005, REHB90006, SCWK90027, HLTH90007, HLTH90008, ISYS90069, MEDI90085, MEDI90107, MEDI90108, NURS90151, NURS90152, MEDI90110, MEDI90111, MEDI90109, PADM90024, HLTH90009, SCWK90056] }
+    description: "One pathway: Research, Coursework or Professional, each with its core selective, capstone and electives"

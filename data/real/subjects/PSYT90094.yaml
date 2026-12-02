@@ -1,0 +1,35 @@
+code: PSYT90094
+title: Special Topics in Psychiatry
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed:
+  - PSYT90093
+skills:
+  - presentation
+topics:
+  - health
+  - psychology
+  - ethics
+  - law
+assessment:
+  - kind: presentation
+    weight: 50
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyt90094
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

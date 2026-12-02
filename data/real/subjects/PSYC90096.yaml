@@ -1,0 +1,24 @@
+code: PSYC90096
+title: Thesis (Masters/coursework) Part 2
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - PSYC90029
+    - PSYC90095
+corequisites: none
+non_allowed:
+  - PSYC90005
+skills:
+  - writing
+  - data
+topics:
+  - psychology
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90096
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

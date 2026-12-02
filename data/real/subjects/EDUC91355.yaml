@@ -1,0 +1,52 @@
+code: EDUC91355
+title: Program Evaluation in Clinical Education
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - admission: GD-CLINED
+          note: "Admission into or selection of one of the following: GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education"
+        - admission: MC-CLINED
+          note: "Admission into or selection of one of the following: GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education"
+    - all:
+        - EDUC90741
+        - EDUC90742
+        - EDUC90744
+    - any:
+        - EDUC91354
+        - EDUC90743
+corequisites: none
+non_allowed:
+  - EDUC90805
+skills:
+  - data
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 30
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: presentation
+    weight: 20
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91355
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

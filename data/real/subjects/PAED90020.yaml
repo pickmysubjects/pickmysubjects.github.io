@@ -1,0 +1,41 @@
+code: PAED90020
+title: Clinical Practice
+level: 9
+points: 37.5
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-GENCOUN
+      note: Admission into the MC-GENCOUN Master of Genetic Counselling
+    - manual: Completion of a minimum of 100 credit points of first year subjects in the course
+    - subject: WELF90009
+      concurrent: true
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+  - biology
+assessment:
+  - kind: assignment
+    weight: 12.5
+  - kind: assignment
+    weight: 12.5
+    hurdle: true
+  - kind: report
+    weight: 20
+  - kind: report
+    weight: 25
+  - kind: report
+    weight: 25
+  - kind: report
+    weight: 5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/paed90020
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings. Hand fix (2027): the page notes WELF90009 may be taken at the same time; read as a concurrent prerequisite."

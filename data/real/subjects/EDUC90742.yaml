@@ -1,0 +1,44 @@
+code: EDUC90742
+title: Creating a Clinical Learning Environment
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+prerequisites:
+  any:
+    - admission: GC-CLINED
+      note: "Admission into or selection of one of the following: GC-CLINED Graduate Certificate in Clinical Education GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education This subject is not available for students admitted in any other courses without permission from the Course Director."
+    - admission: GD-CLINED
+      note: "Admission into or selection of one of the following: GC-CLINED Graduate Certificate in Clinical Education GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education This subject is not available for students admitted in any other courses without permission from the Course Director."
+    - admission: MC-CLINED
+      note: "Admission into or selection of one of the following: GC-CLINED Graduate Certificate in Clinical Education GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education This subject is not available for students admitted in any other courses without permission from the Course Director."
+corequisites: EDUC90741
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: participation
+    weight: 40
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90742
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,45 @@
+code: LING90033
+title: Linguistics for Speech Pathology
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites:
+  all:
+    - ANAT90011
+    - AUDI90025
+    - AUDI90027
+non_allowed:
+  - AUDI90026
+  - LING90027
+skills: []
+topics:
+  - languages
+  - health
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      to: 11
+      text: From Week 5 to Week 11
+  - kind: test
+    weight: 20
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ling90033
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,43 @@
+# Master of Psychology (Clinical Neuropsychology), 2027 Handbook. Facts re-expressed in our own words.
+# One 200-point program of compulsory subjects laid out by year: coursework, 126 days of placement
+# (inside the placement subjects) and a minor thesis in two parts.
+# An old-style course code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - First year: 13 subjects (106.25 points), including Core Skills in Psychological Practice
+#   (PSYC90125, listed under the first-year table). Second year: 7 subjects (93.75 points).
+# - Placements run "Year Long" or "Year Long (Extended)"; our subject data holds them as Semester 1
+#   and 2 offerings, so the plan shows the year, not the placement blocks.
+# - Entry is an accredited four-year psychology sequence; it names no University subjects, so
+#   nothing is assumed done.
+code: 527CN
+title: Master of Psychology (Clinical Neuropsychology)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: apachons
+# The first-year placement PSYC90039 runs Year Long from Semester 1 and needs PSYC90031, which run only
+# in Summer Term and sit in the Handbook's first-year list: the course starts in Summer Term (as
+# MC-JURISD does).
+entry_periods: [summer]
+handbook: https://handbook.unimelb.edu.au/2027/courses/527cn/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [PSYC90003, PSYC90039, PSYC90032, PSYC90006, PSYC90029, PSYC90030, PSYC90031, PSYC90084, PSYC90007, PSYC90082, PSYC90083, PSYC90008, PSYC90125]
+    year: 1
+    description: First-year subjects (106.25 points)
+  - id: year2
+    kind: compulsory
+    subjects: [PSYC90079, PSYC90080, PSYC90023, PSYC90042, PSYC90033, PSYC90095, PSYC90096]
+    year: 2
+    description: Second-year subjects, with the two-part thesis (93.75 points)

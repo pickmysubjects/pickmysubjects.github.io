@@ -1,0 +1,36 @@
+code: EDUC90744
+title: Assessing Clinical Learners
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+prerequisites:
+  any:
+    - admission: GC-CLINED
+      note: "Admission into or selection of one of the following: GC-CLINED Graduate Certificate in Clinical Education GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education This subject is not available for students admitted in any other courses without permission from the Course Director."
+    - admission: GD-CLINED
+      note: "Admission into or selection of one of the following: GC-CLINED Graduate Certificate in Clinical Education GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education This subject is not available for students admitted in any other courses without permission from the Course Director."
+    - admission: MC-CLINED
+      note: "Admission into or selection of one of the following: GC-CLINED Graduate Certificate in Clinical Education GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education This subject is not available for students admitted in any other courses without permission from the Course Director."
+corequisites: EDUC91354
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 40
+    group: true
+  - kind: assignment
+    weight: 30
+  - kind: assignment
+    weight: 30
+weekly_contact_hours: 1.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90744
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,61 @@
+code: EDUC90836
+title: Health Professional Education Leadership
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - admission: MC-CLINED
+      note: Admission into the MC-CLINED Master of Clinical Education
+    - all:
+        - EDUC90741
+        - EDUC90742
+        - EDUC90744
+        - EDUC90803
+        - EDUC90804
+    - EDUC91354
+    - all:
+        - any:
+            - EDUC90801
+            - EDUC91374
+        - any:
+            - EDUC90802
+            - EDUC91375
+        - any:
+            - EDUC90805
+            - EDUC91355
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - management
+assessment:
+  - kind: presentation
+    weight: 35
+    timing:
+      kind: early
+      text: Early Semester
+  - kind: presentation
+    weight: 17.5
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: presentation
+    weight: 17.5
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90836
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

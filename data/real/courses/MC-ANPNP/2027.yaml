@@ -1,0 +1,42 @@
+# Master of Advanced Nursing Practice (Nurse Practitioner), 2027 Handbook. Facts re-expressed in our
+# own words. 100 points over two years part-time: eight 12.5-point core subjects, no electives.
+# Our readings:
+# - Year 1: NURS90134, NURS90069, NURS90163 and one of POPH90302 or NURS90120 (the Handbook says
+#   NURS90120 is being introduced as an alternative to POPH90302).
+# - Year 2: PHRM90002, NURS90071 and the Year Long NURS90132 and NURS90002.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-ANPNP
+title: Master of Advanced Nursing Practice (Nurse Practitioner)
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcanpnp
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-anpnp/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [NURS90134, NURS90069, NURS90163]
+    year: 1
+    description: Year 1 core subjects
+  - id: year1-choice
+    kind: requirement
+    paths:
+      - - all: [POPH90302]
+          year: 1
+      - - all: [NURS90120]
+          year: 1
+    description: "Year 1: Introduction to Health Services Research or Evidence in Practice"
+  - id: year2
+    kind: compulsory
+    subjects: [PHRM90002, NURS90071, NURS90132, NURS90002]
+    year: 2
+    description: Year 2 core subjects

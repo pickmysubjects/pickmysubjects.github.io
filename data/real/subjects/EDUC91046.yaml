@@ -1,0 +1,38 @@
+code: EDUC91046
+title: Wellbeing Design, Delivery & Evaluation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: EDUC91041
+corequisites: none
+non_allowed:
+  - EDUC90788
+skills:
+  - data
+topics:
+  - psychology
+assessment:
+  - kind: project
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: presentation
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91046
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page asks for EDUC91041, or EDUC90787 for students who started before 2022; read as EDUC91041 alone, not both."

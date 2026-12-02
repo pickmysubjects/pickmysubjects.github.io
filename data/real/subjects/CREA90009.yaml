@@ -1,0 +1,42 @@
+code: CREA90009
+title: Creative Arts Therapies Research 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: CREA90003
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - art
+  - ethics
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      to: 5
+      text: From Week 3 to Week 5
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      to: 10
+      text: From Week 8 to Week 10
+  - kind: presentation
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/crea90009
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

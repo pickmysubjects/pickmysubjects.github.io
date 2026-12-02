@@ -1,0 +1,42 @@
+code: HLTH90002
+title: Practice Based Research
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - society
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid-teaching period
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: report
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hlth90002
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

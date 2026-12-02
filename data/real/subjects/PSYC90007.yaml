@@ -1,0 +1,44 @@
+code: PSYC90007
+title: Cognitive-Behaviour Therapy
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: 527CL
+      note: "Admission into one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology"
+    - admission: 527CN
+      note: "Admission into one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology"
+    - admission: 080CL
+      note: "Admission into one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology"
+    - admission: 080CN
+      note: "Admission into one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology"
+    - admission: MC-PROPSYC
+      note: "Admission into one of the following: 527CL Master of Psychology (Clinical Psychology) 527CN Master of Psychology (Clinical Neuropsychology) 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy MC-PROPSYC Master of Professional Psychology"
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90007
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,24 @@
+code: WELF90028
+title: Counselling Practice Innovation Part B
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - admission: MC-COUNSMO
+      note: Admission into the MC-COUNSMO Master of Counselling
+    - WELF90027
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - psychology
+  - management
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/welf90028
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

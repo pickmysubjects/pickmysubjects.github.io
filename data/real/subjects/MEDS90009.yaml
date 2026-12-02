@@ -1,0 +1,36 @@
+code: MEDS90009
+title: Curriculum Design in Surgical Education
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - admission: GC-SURGED
+      note: "Admission into one of the following: GC-SURGED Graduate Certificate in Surgical Education GD-SURGED Graduate Diploma in Surgical Education MC-SURGED Master of Surgical Education Students enrolling in this subject as a single subject under the Community Access Program must meet the entrance requirements for the MC-SURGED. This subject is not available for students admitted in any other courses."
+    - admission: GD-SURGED
+      note: "Admission into one of the following: GC-SURGED Graduate Certificate in Surgical Education GD-SURGED Graduate Diploma in Surgical Education MC-SURGED Master of Surgical Education Students enrolling in this subject as a single subject under the Community Access Program must meet the entrance requirements for the MC-SURGED. This subject is not available for students admitted in any other courses."
+    - admission: MC-SURGED
+      note: "Admission into one of the following: GC-SURGED Graduate Certificate in Surgical Education GD-SURGED Graduate Diploma in Surgical Education MC-SURGED Master of Surgical Education Students enrolling in this subject as a single subject under the Community Access Program must meet the entrance requirements for the MC-SURGED. This subject is not available for students admitted in any other courses."
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: report
+    weight: 50
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 50
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/meds90009
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

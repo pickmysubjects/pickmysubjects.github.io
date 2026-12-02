@@ -1,0 +1,31 @@
+code: WELF90027
+title: Counselling Practice Innovation Part A
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: Students are required to complete 125 credit points from subjects within the Master of Counselling (MC-COUNSMO) before undertaking Counselling Practice Innovation Part A and B.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - psychology
+  - management
+assessment:
+  - kind: report
+    weight: 20
+  - kind: assignment
+    weight: 0
+    hurdle: true
+  - kind: project
+    weight: 30
+  - kind: presentation
+    weight: 50
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/welf90027
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

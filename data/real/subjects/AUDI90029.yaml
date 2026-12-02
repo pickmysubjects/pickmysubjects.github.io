@@ -1,0 +1,48 @@
+code: AUDI90029
+title: Clinical Processes B
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - ANAT90011
+    - AUDI90025
+    - AUDI90027
+    - LING90033
+corequisites:
+  all:
+    - AUDI90028
+    - AUDI90030
+    - AUDI90031
+    - AUDI90032
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90029
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,15 @@
+# Drama Therapy, Master of Creative Arts Therapy, 2027 Handbook. Facts re-expressed in our own words.
+# Four core subjects, one per semester: Methods 1 and 2 in Year 1, 3 and 4 in Year 2.
+id: mc-cat-drama-therapy
+course: MC-CAT
+year: 2027
+kind: specialisation
+title: Drama Therapy
+points: 50
+requirements:
+  - all: [CREA90005, CREA90010]
+    year: 1
+  - all: [CREA90015, CREA90020]
+    year: 2
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-cat-spec-1
+verified_on: 2026-12-02 # structure; source: 2027 Handbook

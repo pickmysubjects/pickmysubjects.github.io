@@ -1,0 +1,40 @@
+code: EDUC90223
+title: Exceptionality:Assessment & Intervention
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: 312AA
+      note: "Admission into one of the following: 312AA Master of Educational Psychology, G02AA Master of Educational Psychology/Doctor of Philosophy, MC-PSYCHED Master of Psychology (Educational and Developmental), DR-PHILEDP Master of Psychology (Educational and Developmental)/Doctor of Philosophy"
+    - admission: MC-PSYCHED
+      note: "Admission into one of the following: 312AA Master of Educational Psychology, G02AA Master of Educational Psychology/Doctor of Philosophy, MC-PSYCHED Master of Psychology (Educational and Developmental), DR-PHILEDP Master of Psychology (Educational and Developmental)/Doctor of Philosophy"
+    - admission: DR-PHILEDP
+      note: "Admission into one of the following: 312AA Master of Educational Psychology, G02AA Master of Educational Psychology/Doctor of Philosophy, MC-PSYCHED Master of Psychology (Educational and Developmental), DR-PHILEDP Master of Psychology (Educational and Developmental)/Doctor of Philosophy"
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: report
+    weight: 40
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 60
+    hurdle: true
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90223
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

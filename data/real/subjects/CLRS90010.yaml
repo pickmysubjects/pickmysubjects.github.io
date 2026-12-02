@@ -1,0 +1,39 @@
+code: CLRS90010
+title: Data Analysis in Clinical Research
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - CLRS90011
+    - CLRS90027
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - data
+topics:
+  - health
+  - statistics
+assessment:
+  - kind: report
+    weight: 30
+  - kind: presentation
+    weight: 20
+  - kind: exam
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: report
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/clrs90010
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

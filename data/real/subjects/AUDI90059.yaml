@@ -1,0 +1,44 @@
+code: AUDI90059
+title: Structure & Function Across the Lifespan
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites:
+  all:
+    - AUDI90057
+    - AUDI90053
+    - AUDI90055
+non_allowed: []
+skills: []
+topics:
+  - health
+  - biology
+assessment:
+  - kind: test
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: test
+    weight: 20
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of semester
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90059
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

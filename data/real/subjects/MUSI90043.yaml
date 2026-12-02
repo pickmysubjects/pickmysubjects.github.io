@@ -1,0 +1,44 @@
+code: MUSI90043
+title: Theory for Music Therapists 3
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - MUSI90038
+    - MUSI90042
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - music
+  - psychology
+  - health
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      to: 6
+      text: From Week 4 to Week 6
+  - kind: test
+    weight: 50
+    timing:
+      kind: week
+      from: 7
+      to: 10
+      text: From Week 7 to Week 10
+  - kind: report
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90043
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

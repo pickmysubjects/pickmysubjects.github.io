@@ -1,0 +1,40 @@
+code: POPH90172
+title: SocioEnvironmentalContext of Adolescents
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - society
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 60
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 9
+      text: From Week 1 to Week 9
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90172
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,44 @@
+code: AUDI90041
+title: Complex Case Models in Speech Pathology
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - AUDI90033
+    - AUDI90034
+    - AUDI90035
+    - AUDI90036
+corequisites:
+  all:
+    - AUDI90039
+    - AUDI90052
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+assessment:
+  - kind: presentation
+    weight: 45
+    hurdle: true
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90041
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

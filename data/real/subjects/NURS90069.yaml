@@ -1,0 +1,43 @@
+code: NURS90069
+title: Clinical Leadership in Context
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+  - management
+assessment:
+  - kind: project
+    weight: 10
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: project
+    weight: 35
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: project
+    weight: 15
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: project
+    weight: 40
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90069
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

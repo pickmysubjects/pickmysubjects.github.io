@@ -1,0 +1,50 @@
+code: PSYT90132
+title: Early Psychosis in Young People
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-YMHMO
+      note: Admission into the MC-YMHMO Master of Youth Mental Health
+    - all:
+        - PSYT90121
+        - PSYT90122
+        - PSYT90123
+        - PSYT90124
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: week
+      from: 1
+      to: 5
+      text: From Week 1 to Week 5
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyt90132
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

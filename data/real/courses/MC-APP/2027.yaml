@@ -1,0 +1,50 @@
+# Master of Applied Positive Psychology, 2027 Handbook. Facts re-expressed in our own words.
+# 100 points: five compulsory subjects (62.5 points) and either the Professional or the Research
+# capstone option (37.5 points, two subjects each).
+# Our readings:
+# - The note "Principles of Positive Psychology must be completed in the first semester" names no
+#   subject of that title; the only "Principles" compulsory subject is EDUC91041 (Principles of
+#   Wellbeing Science), so it is held to the first semester.
+# - "Capstone option may only be taken after 50 points (and in the final semester of study)":
+#   only the 25-point capstone subject of each option (EDUC90790, EDUC91379) is set `last`. The
+#   option's other subject (12.5 points) is not, since a 25-point part-time semester can't hold
+#   all 37.5 capstone points at once; it still needs 50 points first (its own prerequisites).
+# - The Research option needs a WAM of 75 in the first 50 points (not checked here).
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-APP
+title: Master of Applied Positive Psychology
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcapp
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-app/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: first
+    kind: compulsory
+    subjects: [EDUC91041]
+    first_semester: true
+    description: Principles of Wellbeing Science, in the first semester
+  - id: compulsory
+    kind: compulsory
+    subjects: [EDUC91042, EDUC91043, EDUC91044, EDUC91045]
+    description: The other four compulsory subjects (50 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      # Handbook: the capstone option is taken "in the final semester of study"
+      - - all: [EDUC91046]
+        - all: [EDUC90790]
+          last: true
+      - - all: [EDUC90419]
+        - all: [EDUC91379]
+          last: true
+    description: "Capstone (37.5 points): the Professional or the Research option"

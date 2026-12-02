@@ -1,0 +1,39 @@
+# Master of Physiotherapy (Pelvic Health), 2027 Handbook. Facts re-expressed in our own words.
+# 150 points: six compulsory subjects (75 points), four electives (50 points) and one 25-point
+# capstone.
+# Our readings:
+# - "All compulsory subjects before the capstone" is left to the subjects' own prerequisites.
+# - "Not available in 2027" electives stay listed (the offered ones are enough for 50 points).
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-PHTYPH
+title: Master of Physiotherapy (Pelvic Health)
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcphtyph
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-phtyph/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [PHTY90002, PHTY90003, PHTY90004, PHTY90097, REHB90003, REHB90010]
+    description: The six compulsory subjects (75 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [REHB90013]
+      - - all: [REHB90012]
+    description: "Capstone (25 points): the Research Project or the Rehabilitation Professional Project"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [HLTH90001, PHTY90114, REHB90006, REHB90007, REHB90001, REHB90002, REHB90005, REHB90009, HLTH90017, PHRM90022, RADI90024] }
+    description: Four electives (50 points)

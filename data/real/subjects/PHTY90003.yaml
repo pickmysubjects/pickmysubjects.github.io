@@ -1,0 +1,42 @@
+code: PHTY90003
+title: Advanced Practice in Pelvic Floor Physio
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - any:
+        - admission: MC-PHTYPH
+          note: "Admission into one of the following: MC-PHTYPH Master of Physiotherapy (Pelvic Health) GC-PHTYEWH Graduate Certificate in Physiotherapy (Exercise and Women's Health) GC-PHTYPFP Graduate Certificate in Physiotherapy (Pelvic Floor Physiotherapy)"
+        - admission: GC-PHTYEWH
+          note: "Admission into one of the following: MC-PHTYPH Master of Physiotherapy (Pelvic Health) GC-PHTYEWH Graduate Certificate in Physiotherapy (Exercise and Women's Health) GC-PHTYPFP Graduate Certificate in Physiotherapy (Pelvic Floor Physiotherapy)"
+        - admission: GC-PHTYPFP
+          note: "Admission into one of the following: MC-PHTYPH Master of Physiotherapy (Pelvic Health) GC-PHTYEWH Graduate Certificate in Physiotherapy (Exercise and Women's Health) GC-PHTYPFP Graduate Certificate in Physiotherapy (Pelvic Floor Physiotherapy)"
+    - PHTY90002
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: exam
+    weight: 35
+    hurdle: true
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 45
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/phty90003
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

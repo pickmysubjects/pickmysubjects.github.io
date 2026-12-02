@@ -1,0 +1,39 @@
+code: MUSI90035
+title: Music Therapy Methods 4
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: MUSI90038
+corequisites: none
+non_allowed: []
+skills:
+  - music
+topics:
+  - music
+  - health
+assessment:
+  - kind: assignment
+    weight: 25
+    group: true
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: assignment
+    weight: 50
+    group: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90035
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

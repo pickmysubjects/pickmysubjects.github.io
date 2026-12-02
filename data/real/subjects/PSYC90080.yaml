@@ -1,0 +1,35 @@
+code: PSYC90080
+title: Neuropsychology Placement 2B
+level: 9
+points: 18.75
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - PSYC90003
+    - PSYC90006
+    - PSYC90007
+    - PSYC90029
+    - PSYC90030
+    - PSYC90031
+    - PSYC90032
+    - PSYC90039
+    - PSYC90082
+    - PSYC90083
+    - PSYC90084
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - psychology
+  - health
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90080
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

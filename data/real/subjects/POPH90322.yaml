@@ -1,0 +1,45 @@
+code: POPH90322
+title: Practice of Public Health Leadership
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - any:
+        - admission: MC-PHMO
+          note: "Admission into or selection of one of the following: MC-PHMO Master of Public Health GC-PHMO Graduate Certificate in Public Health"
+        - admission: GC-PHMO
+          note: "Admission into or selection of one of the following: MC-PHMO Master of Public Health GC-PHMO Graduate Certificate in Public Health"
+    - POPH90315
+corequisites: none
+non_allowed:
+  - POPH90191
+skills: []
+topics:
+  - health
+  - management
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: project
+    weight: 20
+    group: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90322
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

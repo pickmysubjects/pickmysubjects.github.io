@@ -1,0 +1,48 @@
+code: POPH90313
+title: Health Program Development
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - admission: MC-PHMO
+          note: "Admission into or selection of one of the following: MC-PHMO Master of Public Health GC-PHMO Graduate Certificate in Public Health"
+        - admission: GC-PHMO
+          note: "Admission into or selection of one of the following: MC-PHMO Master of Public Health GC-PHMO Graduate Certificate in Public Health"
+    - POPH90312
+corequisites: none
+non_allowed:
+  - POPH90274
+skills: []
+topics:
+  - health
+  - management
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90313
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,40 @@
+code: MEDI90057
+title: Advanced Valve and Aortic Pathology
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-CU
+      note: "Admission into one of the following: MC-CU Master of Clinical Ultrasound GD-CLINUS Graduate Diploma in Clinical Ultrasound This subject is not available for students admitted in any other courses."
+    - admission: GD-CLINUS
+      note: "Admission into one of the following: MC-CU Master of Clinical Ultrasound GD-CLINUS Graduate Diploma in Clinical Ultrasound This subject is not available for students admitted in any other courses."
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: exam
+    weight: 80
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 2.5
+breadth_for: []
+recommended:
+  - MEDI90049
+  - MEDI90050
+  - MEDI90051
+handbook: https://handbook.unimelb.edu.au/2027/subjects/medi90057
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,46 @@
+code: MEDI90108
+title: Terror Medicine Principles & Responses
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+  - society
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: weeks
+      weeks:
+        - 4
+        - 8
+      text: Week 4 and Week 8
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 40
+    hurdle: true
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 weeks after the end of teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/medi90108
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

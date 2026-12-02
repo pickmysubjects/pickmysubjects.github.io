@@ -1,0 +1,42 @@
+code: MEDS90018
+title: Assessment and Evaluation in Surgery
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - any:
+        - admission: GC-SURGED
+          note: "Admission into one of the following: GC-SURGED Graduate Certificate in Surgical Education GD-SURGED Graduate Diploma in Surgical Education MC-SURGED Master of Surgical Education"
+        - admission: GD-SURGED
+          note: "Admission into one of the following: GC-SURGED Graduate Certificate in Surgical Education GD-SURGED Graduate Diploma in Surgical Education MC-SURGED Master of Surgical Education"
+        - admission: MC-SURGED
+          note: "Admission into one of the following: GC-SURGED Graduate Certificate in Surgical Education GD-SURGED Graduate Diploma in Surgical Education MC-SURGED Master of Surgical Education"
+    - all:
+        - MEDS90006
+        - MEDS90007
+        - MEDS90008
+        - MEDS90009
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: report
+    weight: 50
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 50
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/meds90018
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

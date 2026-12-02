@@ -1,0 +1,50 @@
+code: PHTY90030
+title: Clinical Paediatric Physiotherapy
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - PHTY90040
+    - any:
+        - admission: GD-PHTYPAE
+          note: "Admission into or selection of one of the following: GD-PHTYPAE Graduate Diploma in Physiotherapy (Paediatrics) MC-PHTYPAE Master of Physiotherapy (Paediatrics)"
+        - admission: MC-PHTYPAE
+          note: "Admission into or selection of one of the following: GD-PHTYPAE Graduate Diploma in Physiotherapy (Paediatrics) MC-PHTYPAE Master of Physiotherapy (Paediatrics)"
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/phty90030
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

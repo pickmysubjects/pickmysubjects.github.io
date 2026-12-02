@@ -1,0 +1,43 @@
+code: EDUC90219
+title: Research Project
+level: 9
+points: 50
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - admission: 312AA
+          note: "Admission into one of the following: 312AA Master of Educational Psychology, MC-PSYCHED Master of Psychology (Educational and Developmental)"
+        - admission: MC-PSYCHED
+          note: "Admission into one of the following: 312AA Master of Educational Psychology, MC-PSYCHED Master of Psychology (Educational and Developmental)"
+    - EDUC90220
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+topics:
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 15
+    hurdle: true
+  - kind: report
+    weight: 30
+    hurdle: true
+  - kind: presentation
+    weight: 5
+    hurdle: true
+  - kind: report
+    weight: 50
+    hurdle: true
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90219
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

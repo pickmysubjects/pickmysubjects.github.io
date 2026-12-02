@@ -1,0 +1,29 @@
+code: EDUC90217
+title: Ed Psych Practicum 3
+level: 9
+points: 12.5
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - all:
+        - EDUC90229
+        - EDUC90218
+    - manual: • Registration or Provisional Registration with the Psychology Board of Australia
+    - manual: • A current Working with Children Check
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - psychology
+  - health
+weekly_contact_hours: 26
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90217
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

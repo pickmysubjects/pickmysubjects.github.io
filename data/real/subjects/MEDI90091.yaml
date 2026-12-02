@@ -1,0 +1,42 @@
+code: MEDI90091
+title: Sports Medicine Research Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  manual: Enrolling in this subject will normally occur towards the end of the Masters study pathway. This means students will have completed all core subjects and all or most elective subjects. Individual requests to complete the capstone subject earlier in the student’s pathway will be at the discretion of the course coordinator.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: report
+    weight: 15
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: report
+    weight: 45
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/medi90091
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

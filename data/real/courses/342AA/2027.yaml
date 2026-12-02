@@ -1,0 +1,50 @@
+# Master of Psychiatry, 2027 Handbook. Facts re-expressed in our own words.
+# 150 points: six core subjects and four 6.25-point selectives. The Handbook gives two modes,
+# Standard (three years part-time) and Intensive (one year full-time); the subjects are the same,
+# so the year-by-year layout is not enforced.
+# An old-style course code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - Core: Core Psychiatry I and II (25 each), Child and Adolescent, Consultation Liaison and Old Age
+#   Psychiatry (18.75 each), and either Special Topics (PSYT90094) or the Psychiatric Research
+#   Project (PSYT90093). The Intensive table lists only PSYT90094; the Standard text offers either.
+#   PSYT90093 needs PSYT90010 first (left to the subjects' own data).
+# - Selectives: one 12.5-point share from the "May" table and one from the "June/July" table, as
+#   the Handbook groups them. Contradiction: PSYT90023 sits in the May table but runs in June, and
+#   PSYT90088 sits in the June/July table but runs in May; kept in the tables they are listed in.
+# - PSYT90009 is "No longer available", so left out; PSYT90068 and PSYT90062 are "Not available
+#   in 2027" but still listed, so they stay.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: 342AA
+title: Master of Psychiatry
+year: 2027
+total_points: 150
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mpsychiatry
+handbook: https://handbook.unimelb.edu.au/2027/courses/342aa/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: core
+    kind: compulsory
+    subjects: [PSYT90078, PSYT90079, PSYT90006, PSYT90024, PSYT90004]
+    description: Five core subjects (106.25 points)
+  - id: core-choice
+    kind: requirement
+    paths:
+      - - all: [PSYT90094]
+      - - all: [PSYT90093]
+    description: "Sixth core subject: Special Topics in Psychiatry or the Psychiatric Research Project"
+  - id: selectives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [PSYT90059, PSYT90022, PSYT90068, PSYT90023, PSYT90016] }
+        - choose: { points: 12.5, from: [PSYT90061, PSYT90010, PSYT90062, PSYT90090, PSYT90014, PSYT90088] }
+    description: Four selectives (25 points), two from the May list and two from the June/July list

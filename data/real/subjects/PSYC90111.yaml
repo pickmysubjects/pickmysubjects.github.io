@@ -1,0 +1,50 @@
+code: PSYC90111
+title: Well-being in Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: MC-PROPSYC
+  note: Admission into the MC-PROPSYC Master of Professional Psychology
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+  - indigenous-studies
+assessment:
+  - kind: assignment
+    weight: 20
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: quiz
+    weight: 35
+    hurdle: true
+  - kind: assignment
+    weight: 15
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: project
+    weight: 30
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: early
+      text: Early in the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90111
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,41 @@
+code: PSYC90083
+title: Neuroscience and Psychopharmacology
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: 527CN
+      note: Admission into the 527CN Master of Psychology (Clinical Neuropsychology), 527CL Master of Psychology (Clinical Psychology), 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy, 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy
+    - admission: 527CL
+      note: Admission into the 527CN Master of Psychology (Clinical Neuropsychology), 527CL Master of Psychology (Clinical Psychology), 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy, 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy
+    - admission: 080CL
+      note: Admission into the 527CN Master of Psychology (Clinical Neuropsychology), 527CL Master of Psychology (Clinical Psychology), 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy, 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy
+    - admission: 080CN
+      note: Admission into the 527CN Master of Psychology (Clinical Neuropsychology), 527CL Master of Psychology (Clinical Psychology), 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy, 080CN Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - psychology
+  - biology
+  - health
+assessment:
+  - kind: quiz
+    weight: 60
+    timing:
+      kind: week
+      from: 3
+      to: 6
+      text: From Week 3 to Week 6
+  - kind: assignment
+    weight: 40
+    hurdle: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90083
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

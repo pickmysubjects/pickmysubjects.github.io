@@ -1,0 +1,37 @@
+code: SCWK90060
+title: Advanced Narrative Skills Development
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: MC-NTCW
+  note: Admission into the MC-NTCW Master of Narrative Therapy and Community Work This subject is not available for students admitted in any other courses.
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: end
+      text: End of semester
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/scwk90060
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

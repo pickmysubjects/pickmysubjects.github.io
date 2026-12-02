@@ -1,0 +1,42 @@
+code: MUSI90045
+title: Interpretivist Research in Music Therapy
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: MUSI90038
+corequisites: none
+non_allowed: []
+skills:
+  - data
+  - writing
+topics:
+  - music
+  - health
+assessment:
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: week
+      from: 4
+      to: 6
+      text: From Week 4 to Week 6
+  - kind: report
+    weight: 35
+    timing:
+      kind: week
+      from: 8
+      to: 11
+      text: From Week 8 to Week 11
+  - kind: report
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90045
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,36 @@
+code: SCWK90068
+title: Implementation Science in Practice
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: unknown
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - society
+  - management
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 40
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: report
+    weight: 50
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/scwk90068
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,51 @@
+code: AUDI90061
+title: Complex Audiological Cases
+level: 9
+points: 25
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - AUDI90053
+    - AUDI90054
+    - AUDI90055
+    - AUDI90056
+    - AUDI90057
+    - AUDI90058
+    - AUDI90059
+    - AUDI90060
+corequisites:
+  all:
+    - AUDI90062
+    - AUDI90064
+    - AUDI90063
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 15
+  - kind: exam
+    weight: 25
+    hurdle: true
+  - kind: exam
+    weight: 25
+    hurdle: true
+  - kind: presentation
+    weight: 10
+    group: true
+  - kind: presentation
+    weight: 25
+    hurdle: true
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90061
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

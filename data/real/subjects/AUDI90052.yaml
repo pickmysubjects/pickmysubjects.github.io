@@ -1,0 +1,41 @@
+code: AUDI90052
+title: Practice in Diverse Communities
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - AUDI90033
+    - AUDI90034
+    - AUDI90035
+    - subject: AUDI90039
+      concurrent: true
+corequisites: AUDI90041
+non_allowed: []
+skills: []
+topics:
+  - health
+  - society
+  - indigenous-studies
+assessment:
+  - kind: test
+    weight: 50
+    hurdle: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 50
+    group: true
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/audi90052
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page notes AUDI90039 may be taken at the same time; read as a concurrent prerequisite, not one needed beforehand."

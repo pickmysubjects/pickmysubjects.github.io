@@ -1,0 +1,42 @@
+code: MUSI90187
+title: Music Therapy Practice 4
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - MUSI90034
+    - MUSI90040
+corequisites: none
+non_allowed: []
+skills:
+  - music
+topics:
+  - music
+  - health
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 15.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90187
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

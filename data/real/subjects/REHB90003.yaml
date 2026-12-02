@@ -1,0 +1,46 @@
+code: REHB90003
+title: Evaluation of Healthcare Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - data
+topics:
+  - health
+  - management
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+breadth_for: []
+recommended:
+  - REHB90001
+handbook: https://handbook.unimelb.edu.au/2027/subjects/rehb90003
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

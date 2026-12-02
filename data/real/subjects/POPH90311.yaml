@@ -1,0 +1,68 @@
+code: POPH90311
+title: Harnessing Evidence for System Change
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-ADOLHW
+      note: Admission into the MC-ADOLHW Master of Adolescent Health and Wellbeing
+    - permission: application
+      note: Students outside the Master of Adolescent Health and Wellbeing are welcome to apply to study this subject. Applicants should write to the course coordinator with a request to join the subject with their CV and a 100-word statement detailing their current work and why this subject would support this work.
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - health
+  - management
+  - politics
+assessment:
+  - kind: participation
+    weight: 0
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: weeks
+      weeks:
+        - 1
+        - 3
+        - 6
+        - 7
+        - 9
+      text: Week 1, 3, 6, 7 & 9
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/poph90311
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,27 @@
+# Master of Narrative Therapy and Community Work, 2027 Handbook. Facts re-expressed in our own words.
+# 100 points: three compulsory subjects, all online: SCWK90060 (first half year, February),
+# SCWK90062 (second half year) and the Year Long SCWK90061 (50 points).
+# Our readings:
+# - Entry asks for prior narrative therapy study at the Dulwich Centre (or equivalent), not a
+#   University subject, so nothing is assumed done.
+code: MC-NTCW
+title: Master of Narrative Therapy and Community Work
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcntcw
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-ntcw/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [SCWK90060, SCWK90062, SCWK90061]
+    description: The three compulsory subjects (100 points)

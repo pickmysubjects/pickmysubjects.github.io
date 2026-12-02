@@ -1,0 +1,21 @@
+code: MEDS90030
+title: Minor Thesis Part 2
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: MEDS90029
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/meds90030
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

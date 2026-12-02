@@ -1,0 +1,32 @@
+code: EDUC90218
+title: Ed Psych Practicum 2
+level: 9
+points: 12.5
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - admission: 312AA
+          note: "Admission into one of the following: 312AA Master of Educational Psychology, G02AA Master of Educational Psychology/Doctor of Philosophy, MC-PSYCHED Master of Psychology (Educational and Developmental), DR-PHILEDP Master of Psychology (Educational and Developmental)/Doctor of Philosophy"
+        - admission: MC-PSYCHED
+          note: "Admission into one of the following: 312AA Master of Educational Psychology, G02AA Master of Educational Psychology/Doctor of Philosophy, MC-PSYCHED Master of Psychology (Educational and Developmental), DR-PHILEDP Master of Psychology (Educational and Developmental)/Doctor of Philosophy"
+        - admission: DR-PHILEDP
+          note: "Admission into one of the following: 312AA Master of Educational Psychology, G02AA Master of Educational Psychology/Doctor of Philosophy, MC-PSYCHED Master of Psychology (Educational and Developmental), DR-PHILEDP Master of Psychology (Educational and Developmental)/Doctor of Philosophy"
+    - manual: Registration or Provisional Registration with the Psychology Board of Australia
+    - manual: A current Working with Children Check
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+weekly_contact_hours: 19.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90218
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

@@ -1,0 +1,47 @@
+code: WELF90018
+title: Counselling Skills
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-COUNSMO
+      note: "Admission into or selection of one of the following: MC-COUNSMO Master of Counselling GD-COUNSMO Graduate Diploma in Counselling GC-COUNSMO Graduate Certificate in Counselling"
+    - admission: GD-COUNSMO
+      note: "Admission into or selection of one of the following: MC-COUNSMO Master of Counselling GD-COUNSMO Graduate Diploma in Counselling GC-COUNSMO Graduate Certificate in Counselling"
+    - admission: GC-COUNSMO
+      note: "Admission into or selection of one of the following: MC-COUNSMO Master of Counselling GD-COUNSMO Graduate Diploma in Counselling GC-COUNSMO Graduate Certificate in Counselling"
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: weeks
+      weeks:
+        - 3
+        - 6
+      text: Week 3 and Week 6
+weekly_contact_hours: 6.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/welf90018
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

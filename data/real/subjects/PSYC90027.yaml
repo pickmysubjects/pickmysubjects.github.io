@@ -1,0 +1,42 @@
+code: PSYC90027
+title: Clinical Psychology in Medical Settings
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - any:
+        - admission: 527CL
+          note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology), 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy"
+        - admission: 080CL
+          note: "Admission into or selection of one of the following: 527CL Master of Psychology (Clinical Psychology), 080CL Master of Psychology (Clinical Psychology)/Doctor of Philosophy"
+    - all:
+        - PSYC90011
+        - PSYC90007
+        - PSYC90015
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: presentation
+    weight: 30
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 40
+    hurdle: true
+  - kind: assignment
+    weight: 30
+    hurdle: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90027
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,46 @@
+code: MEDI90090
+title: Sports Medicine Professional Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - business
+topics:
+  - health
+  - management
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 15
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: project
+    weight: 10
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: project
+    weight: 60
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/medi90090
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

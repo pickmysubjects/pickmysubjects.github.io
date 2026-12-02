@@ -1,0 +1,39 @@
+code: EDUC90804
+title: Assessment Design and Quality Assurance
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - any:
+        - admission: GD-CLINED
+          note: "Admission into or selection of one of the following: GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education"
+        - admission: MC-CLINED
+          note: "Admission into or selection of one of the following: GD-CLINED Graduate Diploma in Clinical Education MC-CLINED Master of Clinical Education"
+    - all:
+        - EDUC90741
+        - EDUC90742
+        - EDUC90744
+    - EDUC91354
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 50
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 8.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90804
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

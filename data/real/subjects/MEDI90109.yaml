@@ -1,0 +1,43 @@
+code: MEDI90109
+title: Managing Complex Disasters
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: MEDI90107
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - ethics
+assessment:
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/medi90109
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

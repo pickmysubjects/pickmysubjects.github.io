@@ -1,0 +1,29 @@
+code: PSYT90134
+title: Youth Mental Health Research Project 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-YMHMO
+      note: Admission into the MC-YMHMO Master of Youth Mental Health
+    - PSYT90133
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - psychology
+  - health
+weekly_contact_hours: 25
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyt90134
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

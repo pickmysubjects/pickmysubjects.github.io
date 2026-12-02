@@ -1,0 +1,44 @@
+code: PSYC90033
+title: Neuropsychological Rehabilitation
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - PSYC90003
+    - PSYC90006
+    - PSYC90007
+    - PSYC90029
+    - PSYC90030
+    - PSYC90031
+    - PSYC90032
+    - PSYC90082
+    - PSYC90083
+    - PSYC90084
+corequisites: PSYC90079
+non_allowed: []
+skills: []
+topics:
+  - psychology
+  - health
+assessment:
+  - kind: presentation
+    weight: 40
+    group: true
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 60
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90033
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

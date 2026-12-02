@@ -1,0 +1,42 @@
+code: EDUC91379
+title: Research Capstone
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-APP
+      note: Admission into the MC-APP Master of Applied Positive Psychology
+    - points:
+        min: 50
+    - manual: A Weighted Average Mark (WAM) of 75% or above
+corequisites: EDUC90419
+non_allowed:
+  - EDUC90790
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - psychology
+assessment:
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: project
+    weight: 90
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 weeks after the end of the teaching period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91379
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

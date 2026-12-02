@@ -1,0 +1,33 @@
+code: SCWK90061
+title: Narrative Practice & Research Synthesis
+level: 9
+points: 50
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-NTCW
+  note: Admission into the MC-NTCW Master of Narrative Therapy and Community Work This subject is not available for students admitted in any other courses.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - psychology
+  - ethics
+assessment:
+  - kind: assignment
+    weight: 25
+  - kind: presentation
+    weight: 15
+  - kind: report
+    weight: 50
+  - kind: presentation
+    weight: 10
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/scwk90061
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

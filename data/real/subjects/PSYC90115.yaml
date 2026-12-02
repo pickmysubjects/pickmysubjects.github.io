@@ -1,0 +1,32 @@
+code: PSYC90115
+title: Professional Psychology Placement 1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - PSYC40005
+    - PSYC90102
+    - PSYC90110
+    - PSYC90111
+    - PSYC90112
+    - PSYC90113
+corequisites:
+  all:
+    - PSYC90006
+    - PSYC90007
+    - PSYC90010
+    - PSYC90023
+non_allowed: []
+skills:
+  - writing
+topics:
+  - psychology
+  - health
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90115
+source_year: 2027
+verified_on: 2026-12-02
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
