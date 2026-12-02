@@ -1,1 +1,36 @@
-{}
+{
+  "ARCH10003": [
+    {
+      "id": "d39eaedadafb",
+      "text": "Project 3 requires laser cutting. Arrange beforehand to avoid congestion",
+      "lang": "en"
+    }
+  ],
+  "MAST30030": [
+    {
+      "id": "6e54c60e901e",
+      "text": "Fluid Mechanics was very hard, and inhomogeneous non linear PDE, tensor can be hard. Actually requiring very strong fluid mechanics prereq. And no solutions [for the tuts!] beside one past paper and assignments,",
+      "year": 2025,
+      "period": "semester-1",
+      "lang": "en"
+    }
+  ],
+  "MAST30031": [
+    {
+      "id": "4362e5054e9f",
+      "text": "Very heavy on Lie theory (Lie algebras and Lie groups) in the final, with few lectures on it. It assumes MAST20022 group theory and linear algebra, though the listed prereqs are only differential equations and complex/real analysis. The 'give an example or prove why not' final question is extremely hard. Legendre polynomials and the spherical Laplace equation are challenging too.",
+      "year": 2025,
+      "period": "semester-2",
+      "lang": "en"
+    }
+  ],
+  "SCIE10005": [
+    {
+      "id": "40c4098ac554",
+      "text": "必选，逃不了，但是没什么用。2023 年semester 1 再讲和环境，greenhouse gas 有关的。",
+      "year": 2023,
+      "period": "semester-1",
+      "lang": "zh-CN"
+    }
+  ]
+}
