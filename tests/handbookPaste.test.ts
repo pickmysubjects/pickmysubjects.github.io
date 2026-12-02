@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { parseAvailability, parseBreadthFor, parseContactHours, parseHandbookPaste, restructure, structuredFromText } from '../src/engine/handbookPaste'
+import { parseAvailability, parseBreadthFor, parseContactHours, parseHandbookPaste, restructure, structuredFromText, withoutCodes } from '../src/engine/handbookPaste'
 import { subjectYaml } from '../src/engine/serialize'
 import { parse } from 'yaml'
 import { subjectFileSchema } from '../src/engine/schema'
@@ -814,5 +814,50 @@ describe('requirement tables by number of subjects and by kind of student', () =
         { all: [{ subject: 'ABCD90003' }, { admission: 'GC-ABC', note: 'Admission into the GC-ABC Graduate Certificate in Things' }] },
       ],
     })
+  })
+})
+
+describe('a section that only refers to another subject', () => {
+  // Shaped like PSYC90096 Thesis Part 2 (2027): its corequisite and non-allowed sections only
+  // point at Part 1. Reading PSYC90095 as the value made Part 2 non-allowed with its own Part 1.
+  const PART2 = `Thesis (Masters/coursework) Part 2 (PSYC90096)
+Prerequisites
+All of
+Code\tName\tTeaching period\tCredit Points
+PSYC90029\tGraduate Research Methods\t
+Semester 2 (On Campus - Parkville)
+\t12.5
+PSYC90095\tThesis (Masters/coursework) Part 1\t
+Semester 1 (On Campus - Parkville)
+\t18.75
+Corequisites
+Please refer to PSYC90095 Thesis (Masters/coursework) Part 1.
+Non-allowed subjects
+Please refer to PSYC90095 Thesis (Masters/coursework) Part 1.
+Availability
+Semester 2 - On Campus`
+
+  it('never reads the referenced code as the corequisite or non-allowed subject', () => {
+    const r = parseHandbookPaste(PART2)
+    expect(r.prerequisites).toEqual({ all: [{ subject: 'PSYC90029' }, { subject: 'PSYC90095' }] })
+    expect(r.corequisites).toBe('none')
+    expect(r.nonAllowed).toEqual([])
+    expect(r.sameAs).toEqual({ corequisites: 'PSYC90095', nonAllowed: 'PSYC90095' })
+    expect(r.warnings.some((w) => /refer to PSYC90095/.test(w))).toBe(true)
+  })
+
+  it('leaves a real requirement that names a code alone', () => {
+    const r = parseHandbookPaste('Non-allowed subjects\nPSYC90010 Old Thesis\nAvailability\nSemester 1')
+    expect(r.nonAllowed).toEqual(['PSYC90010'])
+    expect(r.sameAs).toBeUndefined()
+  })
+
+  it("the referenced subject's value is copied without the referenced code or the subject itself", () => {
+    const self = new Set(['PSYC90095', 'PSYC90096'])
+    expect(withoutCodes(['PSYC90010', 'PSYC90096'], self)).toEqual(['PSYC90010'])
+    expect(withoutCodes(['PSYC90095'], self)).toEqual([])
+    expect(withoutCodes('PSYC90095', self)).toBe('none')
+    expect(withoutCodes('none', self)).toBe('none')
+    expect(withoutCodes({ all: ['PSYC90096', 'PSYC90020'] }, self)).toBe('PSYC90020')
   })
 })

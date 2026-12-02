@@ -13,7 +13,7 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { parseArgs } from 'node:util'
 import { parse, stringify } from 'yaml'
-import { parseHandbookPaste } from '../src/engine/handbookPaste'
+import { parseHandbookPaste, withoutCodes } from '../src/engine/handbookPaste'
 import { subjectYaml } from '../src/engine/serialize'
 import { ROOT } from './dataset'
 
@@ -50,6 +50,31 @@ const REQUISITES = ['prerequisites', 'corequisites', 'non_allowed'] as const
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
 let written = 0
 
+// Every page in the batch, parsed up front: a page whose section only says "Please refer to
+// PSYC90095 …" takes PSYC90095's value, from this batch when it's here, else from its file.
+const batch = new Map<string, ReturnType<typeof parseHandbookPaste>>()
+for (const file of positionals) {
+  for (const chunk of readFileSync(file, 'utf8').split(/^(?======)/m)) {
+    const [head = '', ...lines] = chunk.split(/\r?\n/)
+    const code = /^=====\s*([A-Z]{4}\d{5})\b/.exec(head)?.[1]
+    if (code) batch.set(code, parseHandbookPaste(lines.filter((l) => !l.startsWith('#')).join('\n'), { courseCodes }))
+  }
+}
+const YAML_KEY = { corequisites: 'corequisites', nonAllowed: 'non_allowed' } as const
+
+/** The referenced subject's value for one field, or undefined when we don't have it. */
+function referencedValue(ref: string, field: keyof typeof YAML_KEY): unknown {
+  const inBatch = batch.get(ref)
+  if (inBatch && !inBatch.sameAs?.[field] && inBatch[field] !== 'unknown') {
+    const y = parse(subjectYaml({ code: ref, title: ref, level: Number(ref[4]), points: 12.5, year: Number(values.year) }, inBatch)) as Record<string, unknown>
+    return y[YAML_KEY[field]]
+  }
+  const path = join(ROOT, 'data', 'real', 'subjects', `${ref}.yaml`)
+  if (!existsSync(path)) return undefined
+  const v = (parse(readFileSync(path, 'utf8')) as Record<string, unknown>)[YAML_KEY[field]]
+  return v === undefined || v === 'unknown' ? undefined : v
+}
+
 for (const file of positionals) {
   // "===== CODE Title" starts each page.
   for (const chunk of readFileSync(file, 'utf8').split(/^(?======)/m)) {
@@ -57,7 +82,7 @@ for (const file of positionals) {
     const code = /^=====\s*([A-Z]{4}\d{5})\b/.exec(head)?.[1]
     if (!code) continue
     const body = lines.filter((l) => !l.startsWith('#')).join('\n')
-    const parsed = parseHandbookPaste(body, { courseCodes })
+    const parsed = batch.get(code) ?? parseHandbookPaste(body, { courseCodes })
     const path = join(ROOT, 'data', 'real', 'subjects', `${code}.yaml`)
     const old = existsSync(path) ? (parse(readFileSync(path, 'utf8')) as Record<string, unknown>) : {}
     // The separator may carry only the code; the page itself has "Title (CODE)".
@@ -70,6 +95,13 @@ for (const file of positionals) {
     const points = onPagePoints ?? (old.points as number | undefined) ?? 12.5
 
     const problems = [...parsed.warnings]
+    // "Please refer to <ref>": that subject's value, never <ref> itself (nor this subject).
+    const copied: Partial<Record<keyof typeof YAML_KEY, unknown>> = {}
+    for (const [field, ref] of Object.entries(parsed.sameAs ?? {}) as [keyof typeof YAML_KEY, string][]) {
+      const v = referencedValue(ref, field)
+      if (v === undefined) problems.push(`${YAML_KEY[field]} refer to ${ref}, whose value we don't have: recorded as none`)
+      else copied[field] = withoutCodes(v, new Set([ref, code]))
+    }
     if (parsed.prerequisites === 'unknown') problems.push('PREREQUISITES UNKNOWN')
     if (parsed.assessment === 'unknown') problems.push('NO ASSESSMENT')
     else {
@@ -82,6 +114,7 @@ for (const file of positionals) {
     if (!values.write || empty || problems.some((p) => p.startsWith('ASSESSMENT SUMS'))) continue
 
     const fresh = parse(subjectYaml({ code, title, level, points, year: Number(values.year) }, parsed)) as Record<string, unknown>
+    for (const [field, v] of Object.entries(copied)) fresh[YAML_KEY[field as keyof typeof YAML_KEY]] = v
     // Start from the file as it is, then lay the page's facts over it: everything the page doesn't
     // carry (year-long, discontinued, campus, attendance, texts, signals, a hand-entered contact
     // hours…) stays instead of being dropped.

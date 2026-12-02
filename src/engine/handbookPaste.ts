@@ -13,6 +13,12 @@ export interface PasteResult {
   prerequisites: ReqField
   corequisites: ReqField
   nonAllowed: string[] | 'unknown'
+  /**
+   * A section that only says "Please refer to PSYC90095 …" means "the same as that subject's":
+   * the field is left empty here and the referenced code is given, for the importer to copy that
+   * subject's value when it has it.
+   */
+  sameAs?: Partial<Record<'corequisites' | 'nonAllowed', string>>
   offerings: Period[] | 'unknown'
   /** Semester version of the assessment table; weights add up to 100. */
   assessment: AssessmentTask[] | 'unknown'
@@ -92,6 +98,16 @@ export function parseHandbookPaste(text: string, options: PasteOptions = {}): Pa
     warnings.push('Corequisites only set an order of placements; recorded as none.')
     sections.co = ['None']
   }
+  // "Please refer to PSYC90095 Thesis Part 1." as the whole section: not a requirement on
+  // PSYC90095, but "same as PSYC90095's". Never read the referenced code as the value.
+  const sameAs: PasteResult['sameAs'] = {}
+  for (const [key, field, label] of [['co', 'corequisites', 'Corequisites'], ['non', 'nonAllowed', 'Non-allowed subjects']] as const) {
+    const ref = referenceOnly(sections[key])
+    if (!ref) continue
+    sameAs[field] = ref
+    sections[key] = ['None']
+    warnings.push(`${label} only say "please refer to ${ref}": same as ${ref}'s, recorded as none until copied from it.`)
+  }
   const coLines = [...(sections.co ?? []).filter((l) => !(split?.concurrent.length && /^none\.?$/i.test(l))), ...(split?.concurrent ?? [])]
   const degrees = sections.pre ? perDegree(latestRuleOnly(sections.pre, [], handbookYear(text)), warnings) : null
   const result: PasteResult = {
@@ -104,6 +120,7 @@ export function parseHandbookPaste(text: string, options: PasteOptions = {}): Pa
     weeklyContactHours: classHours(parseContactHours(text), warnings),
     ...(/marked on a pass\s*\/\s*fail basis|pass\s*\/\s*fail grade/i.test(text) ? { passFail: true } : {}),
     ...parseHeader(text),
+    ...(Object.keys(sameAs).length ? { sameAs } : {}),
     warnings,
   }
   // Recommended (not required) background: only the subject codes it names, minus the
@@ -598,6 +615,37 @@ function isTableNoise(line: string): boolean {
     /^(summer|winter|semester \d|year long|january|february|july|august|september|october|november|december)\b/i.test(line) ||
     /^\d+(\.\d+)?$/.test(line)
   )
+}
+
+/** A requisite value (as written in a subject file) without the given codes; empty → none / []. */
+export function withoutCodes(value: unknown, codes: Set<string>): unknown {
+  const prune = (v: unknown): unknown => {
+    if (typeof v === 'string') return codes.has(v) ? null : v
+    if (Array.isArray(v)) return v.map(prune).filter((x) => x !== null)
+    if (v && typeof v === 'object') {
+      const o = v as Record<string, unknown>
+      for (const key of ['all', 'any']) {
+        if (Array.isArray(o[key])) {
+          const kept = (o[key] as unknown[]).map(prune).filter((x) => x !== null)
+          return kept.length === 0 ? null : kept.length === 1 ? kept[0] : { ...o, [key]: kept }
+        }
+      }
+      if ('subject' in o) return codes.has(String(o.subject)) ? null : o
+    }
+    return v
+  }
+  if (Array.isArray(value)) return prune(value)
+  return prune(value) ?? 'none'
+}
+
+/** The code a section only refers to ("Please refer to PSYC90095 Thesis Part 1."), else undefined. */
+export function referenceOnly(lines: string[] | undefined): string | undefined {
+  if (!lines?.length) return undefined
+  const text = lines.join(' ').trim()
+  const m = /^(?:please )?(?:refer to|see)\s+(?:the\s+)?([A-Z]{4}\d{5})\b[^]*$/i.exec(text)
+  if (!m) return undefined
+  const codes = unique(text.match(CODE) ?? [])
+  return codes.length === 1 ? codes[0] : undefined
 }
 
 function parseNonAllowed(lines: string[]): string[] {
