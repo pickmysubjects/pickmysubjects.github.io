@@ -29,6 +29,7 @@ export const id: Messages = {
     open: "Buka sisi Sarjana",
     copy: "Pakai kekuatan, minat, dan tujuan dari sisi sarjana",
     copied: "Tersalin. Ubah di bawah kapan saja.",
+    borrowed: "Memakai kekuatan, minat, dan tujuan dari S1 Anda sampai Anda mengubahnya di sini.",
     passed: "{n} mata kuliah lulus",
   },
   entryAdvice: {

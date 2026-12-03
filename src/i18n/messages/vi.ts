@@ -29,6 +29,7 @@ export const vi: Messages = {
     open: "Mở phía cử nhân",
     copy: "Dùng điểm mạnh, sở thích và mục tiêu bên cử nhân",
     copied: "Đã chép. Có thể đổi bên dưới bất cứ lúc nào.",
+    borrowed: "Đang dùng điểm mạnh, sở thích và mục tiêu từ bậc cử nhân cho đến khi bạn đổi ở đây.",
     passed: "Đã qua {n} môn",
   },
   entryAdvice: {

@@ -29,6 +29,7 @@ export const ja: Messages = {
     open: "学士側を開く",
     copy: "学士で入力した強み・興味・目標を使う",
     copied: "コピーしました。下でいつでも変えられます。",
+    borrowed: "ここで変更するまで、学士課程の得意分野・興味・目標を使っています。",
     passed: "{n} 科目合格",
   },
   entryAdvice: {

@@ -222,6 +222,32 @@ describe('plans in the app', () => {
     setToday(undefined)
   })
 
+  it("the master's side starts from the bachelor's answers until it has its own; the first change keeps them all", async () => {
+    const { useProfile } = await import('../src/composables/useProfile')
+    const { useStudyLevel } = await import('../src/composables/useStudyLevel')
+    books.value = {}
+    const { level } = useStudyLevel()
+    level.value = 'bachelor'
+    const me = useProfile()
+    me.setInterests(['ai'])
+    me.setSkills({ programming: 4 })
+    me.setCareer('data-scientist')
+    level.value = 'master'
+    expect(me.borrowed.value).toBe(true)
+    expect(me.profile.value.interests).toEqual(['ai'])
+    expect(me.profile.value.career).toBe('data-scientist')
+    // One change on the master's side saves the whole set as its own.
+    me.setGoal('challenge')
+    expect(me.borrowed.value).toBe(false)
+    expect(me.profile.value.interests).toEqual(['ai'])
+    expect(me.profile.value.skills).toEqual({ programming: 4 })
+    expect(me.profile.value.goal).toBe('challenge')
+    // The bachelor's side is unchanged.
+    level.value = 'bachelor'
+    expect(me.profile.value.goal).not.toBe('challenge')
+    level.value = 'bachelor'
+  })
+
   it('keeps a career goal per plan: clearing it in one leaves the other’s', async () => {
     const { usePlans } = await import('../src/composables/usePlans')
     const { useProfile } = await import('../src/composables/useProfile')

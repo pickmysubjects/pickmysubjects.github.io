@@ -12,7 +12,7 @@ import { useI18n } from '@/i18n'
 const { t } = useI18n()
 const record = useBachelorRecord()
 const { level } = useStudyLevel()
-const { profile, setPrefs } = useProfile()
+const { profile, setPrefs, borrowed } = useProfile()
 const theirs = bachelorPrefs()
 const copied = shallowRef(false)
 
@@ -42,6 +42,7 @@ function copy(): void {
       <button type="button" class="button button-quiet" @click="level = 'bachelor'">{{ t('bachelorCard.open') }}</button>
       <button v-if="hasTheirs && mineEmpty && !copied" type="button" class="button button-accent" @click="copy">{{ t('bachelorCard.copy') }}</button>
       <span v-if="copied" class="bach-done" role="status">{{ t('bachelorCard.copied') }}</span>
+      <span v-else-if="borrowed" class="bach-done">{{ t('bachelorCard.borrowed') }}</span>
     </div>
   </div>
 </template>

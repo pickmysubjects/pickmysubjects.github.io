@@ -18,11 +18,19 @@ const profiles = usePersisted<Record<string, Profile>>('sc:profiles', {}, cleanP
  * interests and goal belong to the open plan (Plan A can aim at a WAM, Plan B at a challenge).
  */
 export function useProfile() {
-  const { name, data } = useDataset()
+  const { name, data, all } = useDataset()
 
   // What's saved on the profile itself (the record, and the pre-plans strengths/interests/goal).
   const stored = computed<Profile>(() => profiles.value[name.value] ?? emptyProfile())
-  const prefs = computed<PlanPrefs>(() => prefsOf(activePlan(books.value[name.value]), stored.value))
+  const own = computed<PlanPrefs>(() => prefsOf(activePlan(books.value[name.value]), stored.value))
+  // The master's side with nothing of its own yet starts from the bachelor's side's answers, so
+  // suggestions and fit work from the first visit; the first change saves them as its own.
+  const borrowed = computed<PlanPrefs | null>(() => {
+    if (name.value === all.name || !emptyPrefs(own.value)) return null
+    const theirs = bachelorPrefs()
+    return theirs && !emptyPrefs(theirs) ? theirs : null
+  })
+  const prefs = computed<PlanPrefs>(() => borrowed.value ?? own.value)
   const profile = computed<Profile>(() => withPrefs(stored.value, prefs.value))
   const wam = computed(() => computeWam(profile.value.results, data.value))
 
@@ -40,6 +48,8 @@ export function useProfile() {
 
   return {
     profile,
+    /** The master's side is using the bachelor's side's strengths, interests and goal (none of its own yet). */
+    borrowed: computed(() => borrowed.value !== null),
     /** The record without any plan's settings, for judging another plan (comparing). */
     stored,
     wam,
@@ -104,6 +114,8 @@ export function useBachelorRecord() {
     return { passed: passedCodes(results, all.subjects), ...(wam !== null ? { wam } : {}), majors }
   })
 }
+
+const emptyPrefs = (p: PlanPrefs) => Object.keys(p.skills).length === 0 && p.interests.length === 0 && !p.career
 
 /** The bachelor's side's strengths, interests, goal and career, to start the master's side from. */
 export function bachelorPrefs(): PlanPrefs | null {

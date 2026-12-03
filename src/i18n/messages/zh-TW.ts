@@ -29,6 +29,7 @@ export const zhTW: Messages = {
     open: "打開學士那邊",
     copy: "用學士填的強項、興趣和目標",
     copied: "已複製，可以在下面隨時修改。",
+    borrowed: "正在沿用你大學的強項、興趣和目標；在這裡改動後就以這邊為準。",
     passed: "已通過 {n} 門課",
   },
   entryAdvice: {

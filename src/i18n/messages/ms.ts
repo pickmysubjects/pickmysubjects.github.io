@@ -29,6 +29,7 @@ export const ms: Messages = {
     open: "Buka bahagian Sarjana Muda",
     copy: "Guna kekuatan, minat dan matlamat sarjana muda saya",
     copied: "Disalin. Ubah di bawah bila-bila masa.",
+    borrowed: "Menggunakan kekuatan, minat dan matlamat ijazah sarjana muda anda sehingga anda mengubahnya di sini.",
     passed: "{n} subjek lulus",
   },
   entryAdvice: {

@@ -34,6 +34,7 @@ export const en = {
     open: "Open the Bachelor's side",
     copy: "Use my bachelor's strengths, interests and goal",
     copied: "Copied. Change them below any time.",
+    borrowed: "Using your bachelor's strengths, interests and goal until you change them here.",
     passed: "{n} subjects passed",
   },
   entryAdvice: {

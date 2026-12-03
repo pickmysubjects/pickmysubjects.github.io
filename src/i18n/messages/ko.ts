@@ -29,6 +29,7 @@ export const ko: Messages = {
     open: "학사 쪽 열기",
     copy: "학사에서 입력한 강점, 관심사, 목표 쓰기",
     copied: "복사했어요. 아래에서 언제든 바꿀 수 있어요.",
+    borrowed: "여기서 바꾸기 전까지 학사 과정의 강점, 관심사, 목표를 그대로 씁니다.",
     passed: "{n}과목 통과",
   },
   entryAdvice: {

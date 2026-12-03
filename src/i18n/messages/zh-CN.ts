@@ -29,6 +29,7 @@ export const zhCN: Messages = {
     open: "打开本科那边",
     copy: "用本科填的强项、兴趣和目标",
     copied: "已复制，可以在下面随时修改。",
+    borrowed: "正在沿用你本科的强项、兴趣和目标；在这里改动后就以这边为准。",
     passed: "已通过 {n} 门课",
   },
   entryAdvice: {
