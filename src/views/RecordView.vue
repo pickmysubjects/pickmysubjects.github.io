@@ -2,6 +2,8 @@
 import { MASTER_PLANNING } from '@/release'
 import BachelorCard from '@/components/profile/BachelorCard.vue'
 import AfterDegreeCard from '@/components/profile/AfterDegreeCard.vue'
+import HonoursNote from '@/components/profile/HonoursNote.vue'
+import { honoursFor } from '@/content/honours'
 import { useBachelorRecord } from '@/composables/useProfile'
 import { useStudyLevel } from '@/composables/useStudyLevel'
 import InfoTip from '@/components/InfoTip.vue'
@@ -60,7 +62,7 @@ const interests = computed({ get: () => profile.value.interests, set: setInteres
 const { t } = useI18n()
 const options = computed(() => subjectList.value.map((s) => ({ code: s.code, title: s.title })))
 const ratedSkills = computed(() => Object.keys(profile.value.skills).length)
-const { setupChosen, terms: planTerms, courseCheck, unstale } = usePlan()
+const { setupChosen, terms: planTerms, courseCheck, unstale, setup: planSetup } = usePlan()
 // Old saved data: unmarked record copies go back to their semesters as planned (once).
 unstale()
 // The open plan in one line, or the way to make one.
@@ -148,6 +150,8 @@ const { isMaster } = useStudyLevel()
 // Only once the bachelor's side has a degree or results to read.
 const bachelorRecord = useBachelorRecord()
 const hasAfter = computed(() => !!bachelorRecord.value)
+// The plan's bachelor's has an Honours year: worth saying even before any marks are in.
+const hasHonours = computed(() => setupChosen.value && !!honoursFor(planSetup.value.course))
 </script>
 
 <template>
@@ -190,11 +194,12 @@ const hasAfter = computed(() => !!bachelorRecord.value)
         </section>
 
         <!-- Bachelor's side: the master's this record points to, once there's a degree to read. -->
-        <section v-if="!isMaster && hasAfter && MASTER_PLANNING" class="sec surface" aria-labelledby="sec-after">
+        <section v-if="!isMaster && ((hasAfter && MASTER_PLANNING) || hasHonours)" class="sec surface" aria-labelledby="sec-after">
           <header class="sec-head">
             <h2 id="sec-after" class="sec-title">{{ t('afterDegree.title') }}</h2>
           </header>
-          <AfterDegreeCard />
+          <HonoursNote />
+          <AfterDegreeCard v-if="hasAfter && MASTER_PLANNING" />
         </section>
 
         <!-- Master's side: the bachelor's the student brings, read from the other side. -->

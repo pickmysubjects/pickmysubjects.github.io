@@ -40,4 +40,8 @@ export const URLS = {
   QUOTA: 'https://students.unimelb.edu.au/course-admin/quota-subjects',
   ORIENTATION: 'https://students.unimelb.edu.au/new-students/melbourne-orientation',
   EMPLOYABILITY: 'https://students.unimelb.edu.au/careers/employability-week',
+  // Honours (read 2026-12-04): Science streams and how to apply, and graduate research scholarships.
+  SCI_HONOURS: 'https://study.unimelb.edu.au/lp/science/bachelor-of-science-degree-with-honours-study-options',
+  SCI_HONOURS_APPLY: 'https://study.unimelb.edu.au/find/courses/honours/bachelor-of-science-degree-with-honours/how-to-apply/',
+  GR_SCHOLARSHIPS: 'https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships',
 } as const

@@ -10,6 +10,9 @@ import GradeScale from './GradeScale.vue'
 import { useProfile } from '@/composables/useProfile'
 import { useStudyLevel } from '@/composables/useStudyLevel'
 import GuideMasters from './GuideMasters.vue'
+import HonoursNote from '@/components/profile/HonoursNote.vue'
+import { ExternalLink } from 'lucide-vue-next'
+import { URLS } from '@/utils/guideLinks'
 
 // The "basics" category of the basics guide (see utils/guideSections).
 const { t } = useI18n()
@@ -124,5 +127,20 @@ const { isMaster } = useStudyLevel()
       <span>{{ wam !== null ? t('guide.wamYours', { wam }) : t('guide.wamNone') }}</span>
       <a class="button button-quiet" :href="link('record')">{{ t('guide.wamGo') }}</a>
     </p>
+  </GuideItem>
+
+  <!-- Honours and the research path: official pages only (2027 Handbook, Science Honours and scholarship pages, read 2026-12-04). -->
+  <GuideItem v-if="!isMaster" id="honours" :title="t('honours.title')" :short="t('honours.short')">
+    <p><TermText :text="t('honours.what')" /></p>
+    <p><TermText :text="t('honours.which')" /></p>
+    <p><TermText :text="t('honours.wam')" /></p>
+    <p><TermText :text="t('honours.apply')" /></p>
+    <p><TermText :text="t('honours.cost')" /></p>
+    <p><TermText :text="t('honours.phd')" /></p>
+    <GuideCallout>
+      <HonoursNote :guide="false" />
+      <p><a :href="URLS.SCI_HONOURS" target="_blank" rel="noopener">{{ t('honours.sciLink') }}<ExternalLink :size="13" aria-hidden="true" /></a></p>
+      <p><a :href="URLS.GR_SCHOLARSHIPS" target="_blank" rel="noopener">{{ t('honours.scholarLink') }}<ExternalLink :size="13" aria-hidden="true" /></a></p>
+    </GuideCallout>
   </GuideItem>
 </template>
