@@ -242,6 +242,13 @@ describe('plans in the app', () => {
     expect(me.profile.value.interests).toEqual(['ai'])
     expect(me.profile.value.skills).toEqual({ programming: 4 })
     expect(me.profile.value.goal).toBe('challenge')
+    // Suggestions on the master's side read the bachelor's marks too; its record and WAM don't.
+    level.value = 'bachelor'
+    me.setResults([{ code: 'MAST10006', mark: 85 }])
+    level.value = 'master'
+    expect(me.fitProfile.value.results.map((r) => r.code)).toContain('MAST10006')
+    expect(me.profile.value.results).toHaveLength(0)
+    expect(me.wam.value).toBeNull()
     // The bachelor's side is unchanged.
     level.value = 'bachelor'
     expect(me.profile.value.goal).not.toBe('challenge')

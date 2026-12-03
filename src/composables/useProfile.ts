@@ -32,6 +32,12 @@ export function useProfile() {
   })
   const prefs = computed<PlanPrefs>(() => borrowed.value ?? own.value)
   const profile = computed<Profile>(() => withPrefs(stored.value, prefs.value))
+  // For suggestions and fit only: the master's side also reads the bachelor's marks (how the
+  // student goes in similar subjects, prerequisites met). Its record and WAM stay its own.
+  const fitProfile = computed<Profile>(() => {
+    const earlier = name.value === all.name ? [] : (profiles.value[all.name]?.results ?? [])
+    return earlier.length ? { ...profile.value, results: [...earlier, ...profile.value.results] } : profile.value
+  })
   const wam = computed(() => computeWam(profile.value.results, data.value))
 
   function update(change: (p: Profile) => Profile): void {
@@ -48,6 +54,8 @@ export function useProfile() {
 
   return {
     profile,
+    /** The profile suggestions and fit judge by: on the master's side, with the bachelor's marks too. */
+    fitProfile,
     /** The master's side is using the bachelor's side's strengths, interests and goal (none of its own yet). */
     borrowed: computed(() => borrowed.value !== null),
     /** The record without any plan's settings, for judging another plan (comparing). */

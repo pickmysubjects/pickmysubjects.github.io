@@ -11,7 +11,7 @@ import { useI18n } from '@/i18n'
 
 /** Shows straight away what the record changes: the top suggestions, live. */
 const { data } = useDataset()
-const { profile } = useProfile()
+const { fitProfile: profile } = useProfile()
 const plan = usePlan()
 const { t } = useI18n()
 

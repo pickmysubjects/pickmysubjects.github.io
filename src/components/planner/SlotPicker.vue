@@ -37,7 +37,7 @@ const titleOf = (s: Subject) => {
 }
 const { data, subjectList } = useDataset()
 const plan = usePlan()
-const { profile } = useProfile()
+const { fitProfile: profile } = useProfile()
 const { stackFloor } = usePlanStress()
 const dialog = useTemplateRef<HTMLDialogElement>('dialog')
 const input = useTemplateRef<HTMLInputElement>('input')

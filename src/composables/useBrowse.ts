@@ -37,7 +37,7 @@ import { useSortForMeOptions } from './useSubjectFit'
 export function useBrowse() {
   const { query, param } = useView()
   const { data, subjectList, course: dataCourse } = useDataset()
-  const { profile } = useProfile()
+  const { fitProfile: profile } = useProfile()
   const plan = usePlan()
 
   const year = computed(() => viewYear(plan.terms.value[0]?.year))

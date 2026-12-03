@@ -50,7 +50,7 @@ export interface CompareColumn {
  */
 export function useSubjectCompare(codes: Ref<string[]>) {
   const { data, course: listCourse } = useDataset()
-  const { profile } = useProfile()
+  const { fitProfile: profile } = useProfile()
   const plan = usePlan()
   // As the subject page: the plan's degree (else the one the data shows) and first planned year.
   const course = computed(() => plan.setup.value.course || listCourse.value)

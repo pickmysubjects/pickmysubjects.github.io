@@ -12,7 +12,7 @@ import { useProfile } from './useProfile'
  */
 export function useSortForMeOptions() {
   const { data } = useDataset()
-  const { profile } = useProfile()
+  const { fitProfile: profile } = useProfile()
   const plan = usePlan()
   return computed<RecommendOptions>(() => ({
     planned: plan.plannedCodes.value,
@@ -33,7 +33,7 @@ export function useSortForMeOptions() {
  */
 export function useSubjectFit(code: Ref<string>, year: Ref<number>) {
   const { data, course: listCourse } = useDataset()
-  const { profile } = useProfile()
+  const { fitProfile: profile } = useProfile()
   const options = useSortForMeOptions()
   const plan = usePlan()
   // One degree for both halves: the plan's (as "sort for me" uses), else the one the data shows.
