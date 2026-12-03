@@ -1,6 +1,7 @@
 import { periodsFor } from './availability'
 import { withYearLong } from './yearLongPeriods'
-import { compareListed, inTopShare, listMember, RANK_SLUGS, rankFromSlug, type RankDirection, type RankedSubject } from './easeRanking'
+import { isGraduateCode } from './graduateCourses'
+import { compareListed, GRADUATE_POOL, inTopShare, listMember, RANK_SLUGS, rankFromSlug, type RankDirection, type RankedSubject } from './easeRanking'
 import { simplifyFor } from './expr'
 import { prereqStatus, type Recommendation, type Standing } from './recommend'
 import type { Period, Subject } from './schema'
@@ -676,8 +677,18 @@ export function easeOrder<T extends BrowseRow>(rows: readonly T[], direction: Ra
     else rest.push(r)
   }
   members.sort((a, b) => compareListed(a.ranked, b.ranked, direction))
-  rest.sort((a, b) => a.subject.code.localeCompare(b.subject.code))
-  return [...members.map(({ r, ranked }) => ({ ...r, ranked })), ...rest]
+  // A master's course lists few subjects: after its own, the other graduate subjects follow in
+  // their order among all graduate subjects (not by code), then whatever can't be judged.
+  const others: { r: T; ranked: RankedSubject }[] = []
+  const unjudged: T[] = []
+  for (const r of rest) {
+    const ranked = isGraduateCode(course) ? listMember(r.subject, direction, GRADUATE_POOL, year) : null
+    if (ranked) others.push({ r, ranked })
+    else unjudged.push(r)
+  }
+  others.sort((a, b) => compareListed(a.ranked, b.ranked, direction))
+  unjudged.sort((a, b) => a.subject.code.localeCompare(b.subject.code))
+  return [...members.map(({ r, ranked }) => ({ ...r, ranked })), ...others.map(({ r }) => r), ...unjudged]
 }
 
 /**

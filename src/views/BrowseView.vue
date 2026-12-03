@@ -16,6 +16,7 @@ import { useBrowse } from '@/composables/useBrowse'
 import { useDataset } from '@/composables/useDataset'
 import { useLearnLines } from '@/composables/useLearnLines'
 import { usePlan } from '@/composables/usePlan'
+import { useStudyLevel } from '@/composables/useStudyLevel'
 import { useI18n } from '@/i18n'
 import { reasonText } from '@/i18n/format'
 import { localTitle } from '@/i18n/localized'
@@ -52,6 +53,8 @@ async function goPage(n: number): Promise<void> {
 }
 const anyRated = computed(() => subjectList.value.some((s) => (s.signals?.reviews ?? 0) >= 3))
 // No degree yet: breadth depends on it, so that list asks for it rather than guessing.
+// Breadth is a bachelor's idea: the master's side has no breadth lists or shortcuts.
+const { isMaster } = useStudyLevel()
 const askDegree = computed(() => !plan.courseChosen.value && filters.value.category.includes('breadth'))
 const breadthCount = computed(() => subjectList.value.filter((s) => s.categories[course.value] === 'breadth').length)
 const sheetOpen = shallowRef(false)
@@ -180,7 +183,7 @@ const suggestions = computed(() => (searching.value && !rows.value.length ? sear
           </details>
           <button v-if="filters.rank && !filters.mine && rows.length" class="button button-quiet save-image" type="button" :disabled="imaging" @click="saveListImage">{{ t('browse.saveImage') }}</button>
 
-          <p v-if="choice === 'easy' || choice === 'breadth'" class="cut-link">
+          <p v-if="!isMaster && (choice === 'easy' || choice === 'breadth')" class="cut-link">
             <a :href="link(`subjects/${EASY_CUTS.level3Breadth.slug}/`)">{{ t('rank.l3Breadth') }}</a>
           </p>
 
