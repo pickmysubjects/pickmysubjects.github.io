@@ -75,9 +75,10 @@ describe('menus', () => {
     }
   })
 
-  it('Find subjects: its menu has the three ways in (subjects, majors, careers) and nothing else', () => {
+  // 2026-12-03: the year's Handbook changes joined (students couldn't find them under About).
+  it('Find subjects: its menu has the three ways in (subjects, majors, careers) and the year\'s changes, nothing else', () => {
     const browse = MENUS.find((m) => m.area === 'browse')!
-    expect(browse.items.map((i) => i.to)).toEqual(['subjects/', 'majors/', 'careers/'])
+    expect(browse.items.map((i) => i.to)).toEqual(['subjects/', 'majors/', 'careers/', 'changes/2027/'])
   })
 
   it('every ready-made list on Find subjects is in the site search, landing on that list', () => {

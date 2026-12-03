@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, shallowRef } from 'vue'
+import { computed, nextTick, shallowRef } from 'vue'
 import { link } from '@/composables/useView'
 import { useDataset } from '@/composables/useDataset'
 import { useI18n } from '@/i18n'
@@ -108,7 +108,15 @@ const shownSections = computed(() => {
 })
 // Groups start open when the section is short or a search narrows it; otherwise folded.
 const GROUP_OPEN_UNDER = 15
-const openGroups = (s: { count: number }) => !!query.value.trim() || !!kindFilter.value || s.count < GROUP_OPEN_UNDER
+const openGroups = (s: { count: number }) => !!query.value.trim() || s.count < GROUP_OPEN_UNDER
+// Picking a kind changes how tall the list is: keep the chip that was clicked where it was on screen.
+async function pickKind(k: SubjectChange['field'] | '', e: MouseEvent): Promise<void> {
+  const el = e.currentTarget as HTMLElement
+  const before = el.getBoundingClientRect().top
+  kindFilter.value = k
+  await nextTick()
+  window.scrollBy({ top: el.getBoundingClientRect().top - before, behavior: 'instant' })
+}
 const hrefOf = (kind: 'subject' | 'major', id: string) => link(`${kind === 'subject' ? 'subject' : 'majors'}/${id}`)
 // A year with no comparison (a mistyped or old one) shows the index rather than an empty page.
 const year = computed(() => (diff.value || !loaded.value ? props.year : ''))
@@ -155,8 +163,8 @@ const exists = (kind: 'subject' | 'major', id: string) => (kind === 'subject' ? 
       <p v-if="!shownSections.length" class="note">{{ t('changes.noMatch') }}</p>
       <GuideItem v-for="s in shownSections" :id="s.key" :key="s.key" :title="`${s.title} · ${s.count}`">
         <div v-if="s.key === 'changed' && kindCounts.length > 1" class="kinds" role="group">
-          <button type="button" class="chip" :aria-pressed="!kindFilter" @click="kindFilter = ''">{{ t('changes.all') }}</button>
-          <button v-for="k in kindCounts" :key="k.k" type="button" class="chip" :aria-pressed="kindFilter === k.k" @click="kindFilter = kindFilter === k.k ? '' : k.k">
+          <button type="button" class="chip" :aria-pressed="!kindFilter" @click="pickKind('', $event)">{{ t('changes.all') }}</button>
+          <button v-for="k in kindCounts" :key="k.k" type="button" class="chip" :aria-pressed="kindFilter === k.k" @click="pickKind(kindFilter === k.k ? '' : k.k, $event)">
             {{ t(`changes.kind.${k.k}`) }} <b>{{ k.n }}</b>
           </button>
         </div>
