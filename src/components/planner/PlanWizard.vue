@@ -58,14 +58,21 @@ const shownCourses = computed(() => {
 })
 // A master's entry programs (200/150/100 points) are one course: one card, with the points to pick
 // inside it, so the list isn't three near-identical cards per course.
-const entryBase = (c: Course) => c.code.replace(/-(100|150|200)[A-Z]?$/, '')
 const plainTitle = (c: Course) => c.title.replace(/\s*\(\d+[-\s]point.*\)\s*$/i, '')
+// A points button: the points, a lettered program's letter (100A, 100B), and the code when two
+// programs in the card would still read the same.
+const pointsLabel = (c: Course, g: Course[]) => {
+  const base = t.value('wizard.entryPoints', { n: c.totalPoints }) + (entryLetter(c) ? ` ${entryLetter(c)}` : '')
+  return g.some((o) => o !== c && o.totalPoints === c.totalPoints && entryLetter(o) === entryLetter(c)) ? `${base} · ${c.code}` : base
+}
 // A lettered program (100A, 100B) keeps its letter on its points button.
 const entryLetter = (c: Course) => /-\d{3}([A-Z])$/.exec(c.code)?.[1] ?? ''
 const courseGroups = computed(() => {
   const groups = new Map<string, Course[]>()
   for (const c of shownCourses.value) {
-    const k = `${entryBase(c)}-${c.year}`
+    // By name too: one course can have codes of its own per length (Applied Econometrics is
+    // MC-APPECON at 200 points and MC-AEMTRCS at 150), and a student looks for the name.
+    const k = `${plainTitle(c)}-${c.year}`
     groups.set(k, [...(groups.get(k) ?? []), c])
   }
   return [...groups.values()]
@@ -243,7 +250,7 @@ const adviceFor = (code: string) => advice.value.find((a) => a.course === code)
               :aria-pressed="isChosen(c)"
               @click="chooseCourse(c)"
             >
-              {{ t('wizard.entryPoints', { n: c.totalPoints }) }}{{ entryLetter(c) ? ` ${entryLetter(c)}` : '' }}
+              {{ pointsLabel(c, g) }}
             </button>
           </span>
         </div>
