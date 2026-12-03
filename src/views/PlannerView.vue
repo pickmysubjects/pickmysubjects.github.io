@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { isGraduateCode } from '@/engine/graduateCourses'
 import { pickableCourses, useStudyLevel } from '@/composables/useStudyLevel'
 import { trackEvent } from '@/utils/analytics'
 import { listImageFileName } from '@/utils/listImage'
@@ -170,6 +171,8 @@ const roles = computed(() => {
 // A career goal whose route (accreditation, or a graduate course's prerequisites) still needs subjects the plan doesn't have: one line,
 // leaving out the major's compulsory subjects (the course check already says when they're missing).
 const careerReminder = computed(() => {
+  // The route is the way into a graduate course: a master's plan is already in one.
+  if (isGraduateCode(plan.setup.value.course)) return null
   const goal = careerGoal(data.value, profile.value.career, heldMajorIds(plan.plan.value).filter((id): id is string => !!id))
   const body = goal?.route?.body
   if (!goal || !body) return null
