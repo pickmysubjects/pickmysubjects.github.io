@@ -127,13 +127,28 @@ export function diffYears(a: YearSnapshot, b: YearSnapshot): YearDiff {
     const removed = minus(x.core, y.core)
     if (added.length || removed.length) compChanged.push({ id, added, removed })
   }
+  // Only what the earlier year covered can be new: a subject in a level band (undergraduate or
+  // graduate) that year barely had, or a major in a course it didn't have, was added to our data,
+  // not to the Handbook (2027 brought every coursework master's; 2026 had six graduate subjects).
+  const graduate = (code: string) => /^[A-Z]{4}[5-9]/.test(code)
+  const old = codes(a.subjects)
+  const gradShare = old.length ? old.filter(graduate).length / old.length : 0
+  const bandCovered = (code: string) => (graduate(code) ? gradShare >= COVERED_SHARE : gradShare < 1)
+  const oldCourses = new Set(Object.values(a.components).map((c) => c.course))
   return {
     from: a.year,
     to: b.year,
-    subjects: { added: minus(codes(b.subjects), codes(a.subjects)), discontinued: minus(codes(a.subjects), codes(b.subjects)), changed },
-    components: { added: minus(codes(b.components), codes(a.components)), closed: minus(codes(a.components), codes(b.components)), changed: compChanged },
+    subjects: { added: minus(codes(b.subjects), old).filter(bandCovered), discontinued: minus(old, codes(b.subjects)), changed },
+    components: {
+      added: minus(codes(b.components), codes(a.components)).filter((id) => oldCourses.has(b.components[id]!.course)),
+      closed: minus(codes(a.components), codes(b.components)),
+      changed: compChanged,
+    },
   }
 }
+
+/** A level band counts as covered by a year once it is at least this share of that year's subjects. */
+const COVERED_SHARE = 0.1
 
 /** Nothing to say: no page is made for an empty diff. */
 export function diffIsEmpty(d: YearDiff): boolean {

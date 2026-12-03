@@ -7,6 +7,10 @@ export interface ChangeItem {
   id: string // subject code or component id
   label: string
   details: string[]
+  /** What kinds of change a changed subject has (filterable on the page). */
+  fields?: SubjectChange['field'][]
+  /** The heading it sorts under: a subject's area code (COMP), a major's course. */
+  group: string
 }
 
 export interface ChangeSection {
@@ -18,6 +22,8 @@ export interface ChangeSection {
 interface Names {
   subjectTitle: (code: string) => string | undefined
   componentTitle: (id: string) => string | undefined
+  /** The course a major belongs to, as the page should name it. */
+  componentCourse?: (id: string) => string | undefined
   listSep: string
 }
 
@@ -50,12 +56,19 @@ export function changesSummary(t: Translate, d: YearDiff, sep: string): string {
 
 /** The page's lists, grouped: new subjects, ones that stop, ones that changed, then majors. */
 export function changeSections(t: Translate, d: YearDiff, names: Names): ChangeSection[] {
-  const subject = (code: string, details: string[] = []): ChangeItem => ({ kind: 'subject', id: code, label: [code, names.subjectTitle(code)].filter(Boolean).join(' '), details })
-  const major = (id: string, details: string[] = []): ChangeItem => ({ kind: 'major', id, label: names.componentTitle(id) ?? id, details })
+  const subject = (code: string, details: string[] = [], fields?: SubjectChange['field'][]): ChangeItem => ({
+    kind: 'subject',
+    id: code,
+    label: [code, names.subjectTitle(code)].filter(Boolean).join(' '),
+    details,
+    group: code.slice(0, 4),
+    ...(fields ? { fields } : {}),
+  })
+  const major = (id: string, details: string[] = []): ChangeItem => ({ kind: 'major', id, label: names.componentTitle(id) ?? id, details, group: names.componentCourse?.(id) ?? '' })
   const sections: ChangeSection[] = [
     { key: 'added', title: t('changes.added'), items: d.subjects.added.map((c) => subject(c)) },
     { key: 'discontinued', title: t('changes.discontinued'), items: d.subjects.discontinued.map((c) => subject(c)) },
-    { key: 'changed', title: t('changes.changed'), items: d.subjects.changed.map((x) => subject(x.code, x.changes.map((c) => changeText(t, c, names.listSep)))) },
+    { key: 'changed', title: t('changes.changed'), items: d.subjects.changed.map((x) => subject(x.code, x.changes.map((c) => changeText(t, c, names.listSep)), x.changes.map((c) => c.field))) },
     {
       key: 'majors',
       title: t('changes.majors'),

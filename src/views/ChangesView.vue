@@ -4,7 +4,7 @@ import { link } from '@/composables/useView'
 import { useDataset } from '@/composables/useDataset'
 import { useI18n } from '@/i18n'
 import { localTitle } from '@/i18n/localized'
-import type { YearDiff } from '@/engine/yearDiff'
+import type { SubjectChange, YearDiff } from '@/engine/yearDiff'
 import { changeSections, changesSummary } from '@/utils/changesText'
 import { SITE_RELEASES } from '@/content/updates'
 import { MENUS } from '@/components/layout/nav'
@@ -76,10 +76,39 @@ const sections = computed(() =>
           return s ? localTitle(s, locale.value) || s.title : undefined
         },
         componentTitle: (id) => data.value.components.find((c) => c.id === id)?.title,
+        componentCourse: (id) => {
+          const code = data.value.components.find((c) => c.id === id)?.course
+          return code ? (data.value.courses.find((c) => c.code === code)?.title ?? code) : undefined
+        },
         listSep: sep.value,
       })
     : [],
 )
+// A long list needs finding: a search over code and name, a filter by kind of change (the changed
+// list only), and each section in groups by subject area or course, folded when it's long.
+const query = shallowRef('')
+const kindFilter = shallowRef<SubjectChange['field'] | ''>('')
+const KINDS: SubjectChange['field'][] = ['periods', 'prerequisites', 'exam', 'points', 'title']
+const kindCounts = computed(() => {
+  const changed = sections.value.find((s) => s.key === 'changed')?.items ?? []
+  return KINDS.map((k) => ({ k, n: changed.filter((i) => i.fields?.includes(k)).length })).filter((x) => x.n > 0)
+})
+const shownSections = computed(() => {
+  const q = query.value.trim().toLowerCase()
+  return sections.value
+    .map((s) => {
+      const items = s.items.filter(
+        (i) => (!q || i.label.toLowerCase().includes(q) || i.id.toLowerCase().includes(q) || i.group.toLowerCase().includes(q)) && (!kindFilter.value || s.key !== 'changed' || i.fields?.includes(kindFilter.value)),
+      )
+      const groups = new Map<string, typeof items>()
+      for (const i of items) groups.set(i.group, [...(groups.get(i.group) ?? []), i])
+      return { ...s, total: s.items.length, count: items.length, groups: [...groups.entries()].sort(([a], [b]) => a.localeCompare(b)) }
+    })
+    .filter((s) => s.count > 0)
+})
+// Groups start open when the section is short or a search narrows it; otherwise folded.
+const GROUP_OPEN_UNDER = 15
+const openGroups = (s: { count: number }) => !!query.value.trim() || !!kindFilter.value || s.count < GROUP_OPEN_UNDER
 const hrefOf = (kind: 'subject' | 'major', id: string) => link(`${kind === 'subject' ? 'subject' : 'majors'}/${id}`)
 // A year with no comparison (a mistyped or old one) shows the index rather than an empty page.
 const year = computed(() => (diff.value || !loaded.value ? props.year : ''))
@@ -120,14 +149,27 @@ const exists = (kind: 'subject' | 'major', id: string) => (kind === 'subject' ? 
         <p class="summary-text">{{ summary }}</p>
         <p class="note">{{ t('changes.lede', { from: diff.from }) }}</p>
       </section>
-      <GuideItem v-for="s in sections" :id="s.key" :key="s.key" :title="s.title">
-        <ul class="list">
-          <li v-for="i in s.items" :key="i.kind + i.id">
-            <a v-if="exists(i.kind, i.id)" :href="hrefOf(i.kind, i.id)">{{ i.label }}</a>
-            <span v-else>{{ i.label }}</span>
-            <span v-if="i.details.length" class="detail">{{ i.details.join(' ') }}</span>
-          </li>
-        </ul>
+      <div class="finder surface">
+        <input v-model="query" type="search" class="finder-input" :placeholder="t('changes.search')" :aria-label="t('changes.search')" />
+      </div>
+      <p v-if="!shownSections.length" class="note">{{ t('changes.noMatch') }}</p>
+      <GuideItem v-for="s in shownSections" :id="s.key" :key="s.key" :title="`${s.title} · ${s.count}`">
+        <div v-if="s.key === 'changed' && kindCounts.length > 1" class="kinds" role="group">
+          <button type="button" class="chip" :aria-pressed="!kindFilter" @click="kindFilter = ''">{{ t('changes.all') }}</button>
+          <button v-for="k in kindCounts" :key="k.k" type="button" class="chip" :aria-pressed="kindFilter === k.k" @click="kindFilter = kindFilter === k.k ? '' : k.k">
+            {{ t(`changes.kind.${k.k}`) }} <b>{{ k.n }}</b>
+          </button>
+        </div>
+        <details v-for="[g, items] in s.groups" :key="g" class="group" :open="openGroups(s)">
+          <summary><span class="group-name">{{ g || s.title }}</span> <span class="group-n">{{ items.length }}</span></summary>
+          <ul class="list">
+            <li v-for="i in items" :key="i.kind + i.id">
+              <a v-if="exists(i.kind, i.id)" :href="hrefOf(i.kind, i.id)">{{ i.label }}</a>
+              <span v-else>{{ i.label }}</span>
+              <span v-if="i.details.length" class="detail">{{ i.details.join(' ') }}</span>
+            </li>
+          </ul>
+        </details>
       </GuideItem>
     </template>
     <p v-else-if="loaded" class="foot"><a :href="link('')">{{ t('seo.made') }}</a></p>
@@ -135,6 +177,94 @@ const exists = (kind: 'subject' | 'major', id: string) => (kind === 'subject' ? 
 </template>
 
 <style scoped>
+.finder {
+  position: sticky;
+  top: 64px;
+  z-index: 2;
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  border-radius: var(--radius);
+}
+
+.finder-input {
+  width: 100%;
+  min-height: var(--control-h);
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--glass-fill);
+  color: var(--ink);
+  font: inherit;
+}
+
+.finder-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.kinds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.kinds {
+  margin-bottom: 12px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--glass-fill);
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: var(--fs-meta);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.chip b {
+  color: var(--ink-faint);
+  font-weight: var(--fw-semibold);
+  font-variant-numeric: tabular-nums;
+}
+
+.chip[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent-fill);
+  color: var(--accent-fill-ink);
+}
+
+.chip[aria-pressed='true'] b {
+  color: inherit;
+}
+
+.group {
+  border-top: 1px solid var(--divider);
+}
+
+.group summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  cursor: pointer;
+  font-weight: var(--fw-semibold);
+}
+
+.group-n {
+  color: var(--ink-faint);
+  font-size: var(--fs-meta);
+  font-variant-numeric: tabular-nums;
+}
+
 .log-links {
   display: inline-flex;
   flex-wrap: wrap;
