@@ -1,0 +1,12 @@
+# Development Studies, Master of Development Studies (200-point program), 2027 Handbook. Facts
+# re-expressed in our own words. The version's own compulsory subjects.
+id: 097ab-200-development-studies
+course: 097AB-200
+year: 2027
+kind: specialisation
+title: Development Studies
+points: 37.5
+requirements:
+  - all: [DEVT90045, DEVT90058, DEVT90039]
+handbook: https://handbook.unimelb.edu.au/2027/components/097ab-entry-1
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

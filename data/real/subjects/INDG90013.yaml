@@ -1,0 +1,63 @@
+code: INDG90013
+title: Indigenous Studies Community Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-GIS
+      note: Admission into the MC-GIS Master of Global Indigenous Studies
+    - manual: Students must take this capstone subject in the final 100 points of their study.
+corequisites: INDG90010
+non_allowed:
+  - INDG90014
+  - INDG90011
+  - INDG90012
+skills:
+  - writing
+topics:
+  - indigenous-studies
+  - society
+assessment:
+  - kind: project
+    weight: 10
+    hurdle: true
+    timing:
+      kind: week
+      from: 1
+      text: Week 1
+  - kind: assignment
+    weight: 10
+    group: true
+    hurdle: true
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: project
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: project
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/indg90013
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

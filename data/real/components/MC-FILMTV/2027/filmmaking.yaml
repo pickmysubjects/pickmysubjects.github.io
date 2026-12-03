@@ -1,0 +1,15 @@
+# Filmmaking, Master of Film and Television, 2027 Handbook. Facts re-expressed in our own words.
+# Two core subjects: 37.5 points in Year 1 and 25 in Year 2.
+id: mc-filmtv-filmmaking
+course: MC-FILMTV
+year: 2027
+kind: specialisation
+title: Filmmaking
+points: 62.5
+requirements:
+  - all: [FLTV90057]
+    year: 1
+  - all: [FLTV90055]
+    year: 2
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-filmtv-spec-1
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

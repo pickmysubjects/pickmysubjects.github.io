@@ -1,0 +1,37 @@
+code: DEVT90035
+title: Monitoring and Evaluation in Development
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  manual: Admission into the Master of Development Studies or Master of Environment (Development specialisation).
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+topics:
+  - politics
+  - management
+  - society
+assessment:
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: presentation
+    weight: 70
+weekly_contact_hours: 2
+breadth_for: []
+recommended:
+  - DEVT90001
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90035
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

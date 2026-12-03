@@ -1,0 +1,32 @@
+code: SCRN90006
+title: Film Festival Cultures
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - admission: 175AA
+      note: Admission into the 175AA Master of Arts and Cultural Management
+    - permission: coordinator
+      note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - film-and-screen
+  - history
+assessment:
+  - kind: participation
+    weight: 50
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/scrn90006
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

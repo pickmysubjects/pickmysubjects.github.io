@@ -1,0 +1,31 @@
+code: AHIS90012
+title: Advanced Art Fieldwork
+level: 9
+points: 25
+offerings:
+  "2027": []
+prerequisites:
+  manual: "This is an intensive subject taught in China for approximately three weeks in June and July. Special entry conditions apply for this subject and all students are required to consult the subject coordinator prior to lodgement of an application. Please note special entry conditions apply for this subject. This subject is taught overseas. Students must make an application and obtain approval from the subject co-ordinator. Further information: Link"
+corequisites: none
+non_allowed:
+  - AHIS90011
+  - AHIS30002
+  - AHIS40013
+skills:
+  - fieldwork
+  - writing
+topics:
+  - art
+  - history
+assessment:
+  - kind: project
+    weight: 25
+  - kind: report
+    weight: 50
+  - kind: exam
+    weight: 25
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ahis90012
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

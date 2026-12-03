@@ -1,0 +1,34 @@
+code: DPSS90009
+title: Technical Collaboration (Stage & Screen)
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed:
+  - FLTV90008
+skills:
+  - design
+topics:
+  - design
+  - performance
+  - film-and-screen
+assessment:
+  - kind: project
+    weight: 60
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: project
+    weight: 40
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/dpss90009
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

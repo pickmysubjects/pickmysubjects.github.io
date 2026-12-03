@@ -1,0 +1,14 @@
+# Language Testing, Master of Applied Linguistics (150-point program), 2027 Handbook. Facts re-
+# expressed
+# in our own words. The specialisation's own compulsory subject; the rest of its structure is the
+# course's (see the course file).
+id: mc-apling-150-language-testing
+course: MC-APLING-150
+year: 2027
+kind: specialisation
+title: Language Testing
+points: 12.5
+requirements:
+  - all: [LING90009]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-apling-infspc-2-150
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

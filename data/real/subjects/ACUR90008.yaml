@@ -1,0 +1,43 @@
+code: ACUR90008
+title: Curating Art in Practice
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - wam:
+        min: 70
+      note: Subject coordinator approval is required to enrol in this subject. Applications are due to the subject coordinator by May 31. A minimum WAM of 70 is required. Preference will be given to students in their final semester of study.
+    - permission: application
+      note: Subject coordinator approval is required to enrol in this subject. Applications are due to the subject coordinator by May 31. A minimum WAM of 70 is required. Preference will be given to students in their final semester of study.
+corequisites: none
+non_allowed: []
+skills:
+  - design
+  - writing
+topics:
+  - art
+assessment:
+  - kind: project
+    weight: 25
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: report
+    weight: 50
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: exam
+      text: During the examination period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/acur90008
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

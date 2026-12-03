@@ -1,0 +1,45 @@
+code: MGMT90160
+title: The Secret Life of Organisations
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  admission: MC-EMA
+  note: Admission into the MC-EMA Executive Master of Arts
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - management
+  - society
+  - history
+assessment:
+  - kind: project
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 2
+      to: 3
+      text: From Week 2 to Week 3
+  - kind: report
+    weight: 40
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90160
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

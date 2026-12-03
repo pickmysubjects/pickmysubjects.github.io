@@ -1,0 +1,32 @@
+code: MUSI90256
+title: Side-by-side Project 1
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - music
+topics:
+  - music
+  - performance
+assessment:
+  - kind: assignment
+    weight: 80
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90256
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

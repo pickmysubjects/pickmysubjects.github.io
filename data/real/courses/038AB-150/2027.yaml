@@ -1,0 +1,48 @@
+# Master of Art Curatorship, 150-point entry program, 2027 Handbook. Facts re-expressed in our own
+# words. The Handbook runs 038AB as entry programs by prior study (200/150/100 points); each is kept
+# as its own course here. An old-style course code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - Entry with 50 points of credit (see entry_note); not tied to set subjects, so nothing is
+#   assumed done.
+# - One capstone stream, in the final 100 points (an order, not enforced): the minor thesis (50
+#   points: two parts over two consecutive semesters plus ARTS90032; needs an approved proposal),
+#   the project or the placement (25 points each). The 25-point streams carry 25 more points of
+#   electives, counted in the capstone rule, so every way totals the program.
+# - External subjects need permission: not offered. Subjects marked "Not available in 2027" stay
+#   listed.
+code: 038AB-150
+title: Master of Art Curatorship (150-point program)
+year: 2027
+total_points: 150
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcartcur150
+handbook: https://handbook.unimelb.edu.au/2027/components/038ab-entry-2
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [ACUR90001, ACUR90002, ACUR90006, AHIS90005]
+    description: The 4 compulsory subjects (50 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [ACUR90009, ACUR90010, ARTS90032]
+      - - all: [ACUR90011]
+        - choose: { points: 25, from: [ACUR90005, ACUR90007, ACUR90008, AHIS90004, AHIS90007, AHIS90008, AHIS90011, AHIS90012, AHIS90013, AMGT90001, AMGT90004, AMGT90013, AMGT90017, AMGT90018, AMGT90024, AMGT90032, AMGT90033, CWRI90023, HIST90026, LING90002, MGMT90290, MGMT90127, PUBL90006, SCRN90010] }
+      - - all: [ACUR90012]
+        - choose: { points: 25, from: [ACUR90005, ACUR90007, ACUR90008, AHIS90004, AHIS90007, AHIS90008, AHIS90011, AHIS90012, AHIS90013, AMGT90001, AMGT90004, AMGT90013, AMGT90017, AMGT90018, AMGT90024, AMGT90032, AMGT90033, CWRI90023, HIST90026, LING90002, MGMT90290, MGMT90127, PUBL90006, SCRN90010] }
+    description: "One capstone stream: minor thesis, project or placement"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [ACUR90005, ACUR90007, ACUR90008, AHIS90004, AHIS90007, AHIS90008, AHIS90011, AHIS90012, AHIS90013, AMGT90001, AMGT90004, AMGT90013, AMGT90017, AMGT90018, AMGT90024, AMGT90032, AMGT90033, CWRI90023, HIST90026, LING90002, MGMT90290, MGMT90127, PUBL90006, SCRN90010] }
+    description: 50 points of electives

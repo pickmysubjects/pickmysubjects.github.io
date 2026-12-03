@@ -1,0 +1,39 @@
+code: AHIS90013
+title: Aboriginal Art in the Northern Territory
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  permission: coordinator
+  note: Students must obtain the approval of the subject coordinator to enrol in this subject.
+corequisites: none
+non_allowed:
+  - AHIS40016
+skills:
+  - writing
+  - fieldwork
+topics:
+  - art
+  - indigenous-studies
+  - history
+assessment:
+  - kind: project
+    weight: 30
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: report
+    weight: 70
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+breadth_for: []
+recommended:
+  - AHIS30005
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ahis90013
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

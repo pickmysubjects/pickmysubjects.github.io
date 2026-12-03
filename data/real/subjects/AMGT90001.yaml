@@ -1,0 +1,38 @@
+code: AMGT90001
+title: Principles of Arts Management
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: 175AA
+      note: "Admission into the 175AA Master of Arts and Cultural Management, GDA-ACM Graduate Diploma in Arts and Cultural Management (Advanced), 038AB Master of Art Curatorship Or: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+    - admission: GDA-ACM
+      note: "Admission into the 175AA Master of Arts and Cultural Management, GDA-ACM Graduate Diploma in Arts and Cultural Management (Advanced), 038AB Master of Art Curatorship Or: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+    - admission: 038AB
+      note: "Admission into the 175AA Master of Arts and Cultural Management, GDA-ACM Graduate Diploma in Arts and Cultural Management (Advanced), 038AB Master of Art Curatorship Or: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+corequisites: none
+non_allowed: []
+skills:
+  - business
+  - writing
+topics:
+  - management
+  - art
+assessment:
+  - kind: project
+    weight: 30
+    group: true
+  - kind: test
+    weight: 20
+  - kind: report
+    weight: 50
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/amgt90001
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

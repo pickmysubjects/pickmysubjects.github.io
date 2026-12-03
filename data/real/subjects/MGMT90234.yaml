@@ -1,0 +1,44 @@
+code: MGMT90234
+title: Leaders, Business & Culture in Florence
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  permission: application
+  note: "An application process applies for this overseas intensive subject, which is taught at the International Studies Institute, Florence, Italy, during one week December. Students who wish to apply to enrol in this subject please visit the below link for further information: https://arts.unimelb.edu.au/students/overseas-experience#about"
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - business
+  - management
+  - art
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: quiz
+    weight: 5
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: assignment
+    weight: 5
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: report
+    weight: 75
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mgmt90234
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

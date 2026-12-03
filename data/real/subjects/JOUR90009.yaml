@@ -1,0 +1,47 @@
+code: JOUR90009
+title: Advanced Non Fiction Writing
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: unknown
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - media
+  - literature
+assessment:
+  - kind: presentation
+    weight: 15
+    timing:
+      kind: week
+      from: 2
+      to: 12
+      text: From Week 2 to Week 12
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: report
+    weight: 35
+    timing:
+      kind: week
+      from: 9
+      to: 10
+      text: From Week 9 to Week 10
+  - kind: report
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/jour90009
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

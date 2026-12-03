@@ -1,0 +1,28 @@
+code: MUSI40061
+title: Recital
+level: 4
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: MUSI40060
+corequisites: none
+non_allowed: []
+skills:
+  - music
+topics:
+  - music
+  - performance
+assessment:
+  - kind: exam
+    weight: 100
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi40061
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

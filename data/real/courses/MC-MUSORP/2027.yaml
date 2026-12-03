@@ -1,0 +1,43 @@
+# Master of Music (Orchestral Performance), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 100 points of Year 1 compulsory subjects, 62.5 points of Year 2 compulsory subjects
+# and
+# 37.5 points of electives. Offered full-time only (24 months).
+# Our readings:
+# - Entry names no prerequisite subjects (any bachelor's or six years' experience; audition; places
+#   depend on the instrument), so nothing is assumed done.
+# - MUSI90238 (an elective) is "No longer available" and not in our 2027 subject data: left out.
+#   MUSI90144 is "Not available in 2027" and stays listed.
+# - The orchestral performance practicums (MUSI90221, MUSI90227, MUSI90258) are Year Long (hand fix
+#   on each subject).
+code: MC-MUSORP
+title: Master of Music (Orchestral Performance)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcmusorp
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-musorp/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [MUSI90217, MUSI90254, MUSI90244, MUSI90245, MUSI90220, MUSI90223, MUSI90256, MUSI90246, MUSI90249]
+    year: 1
+    description: The Year 1 compulsory subjects (100 points)
+  - id: year2
+    kind: compulsory
+    subjects: [MUSI90224, MUSI90255, MUSI90250, MUSI90226, MUSI90257]
+    year: 2
+    description: The Year 2 compulsory subjects (62.5 points)
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [MUSI90221, MUSI90227, MUSI90251, MUSI90253, MUSI90196, MUSI90144, MUSI90247, MUSI90258, MUSI90259, MUSI90260, MUSI90261] }
+    description: 37.5 points of electives

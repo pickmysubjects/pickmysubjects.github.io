@@ -1,0 +1,68 @@
+code: SOCI90023
+title: Project-based Policy Analysis
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: 706AA
+      note: Selection of the 100pt Program course entry point in the 706AA Master of Social Policy
+    - all:
+        - admission: 706AA
+          note: Selection of the 150pt Program course entry point in the 706AA Master of Social Policy
+        - points:
+            min: 25
+            from:
+              - SOCI90004
+              - SOCI90005
+              - SOCI90011
+              - SOCI90003
+    - all:
+        - admission: 706AA
+          note: Selection of the 200pt Program course entry point in the 706AA Master of Social Policy
+        - all:
+            - SOCI90004
+            - SOCI90005
+            - SOCI90011
+            - SOCI90003
+corequisites: none
+non_allowed:
+  - PPMN90043
+skills:
+  - writing
+  - presentation
+  - data
+topics:
+  - politics
+  - society
+assessment:
+  - kind: assignment
+    weight: 0
+    hurdle: true
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: project
+    weight: 60
+    group: true
+  - kind: project
+    weight: 10
+    group: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/soci90023
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,26 @@
+code: CHIN90010
+title: Contemporary Chinese Studies Thesis 2
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-CONTCS
+      note: Admission into the MC-CONTCS Master of Contemporary Chinese Studies
+    - CHIN90009
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+  - politics
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chin90010
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

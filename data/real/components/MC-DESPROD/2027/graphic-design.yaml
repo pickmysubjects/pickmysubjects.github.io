@@ -1,0 +1,14 @@
+# Graphic Design, Master of Design and Production, 2027 Handbook. Facts re-expressed in our own
+# words.
+# Two core subjects (25 points), taken in Year 1 with the course's Year 1 subjects.
+id: mc-desprod-graphic-design
+course: MC-DESPROD
+year: 2027
+kind: specialisation
+title: Graphic Design
+points: 25
+requirements:
+  - all: [DPSS90012, DPSS90013]
+    year: 1
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-desprod-spec-3
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

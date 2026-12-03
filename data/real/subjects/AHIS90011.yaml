@@ -1,0 +1,35 @@
+code: AHIS90011
+title: Museology in Florence
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  permission: application
+  note: "An application process applies for this overseas intensive subject, which is taught in Florence, Italy. Students are required to submit a personal statement, including a motivational statement (maximum 500 words) and 1 paragraph statement on prior travel experience, by the application deadline. Selection is determined on the basis of merit and the content of the personal statement. Students who wish to apply to enrol in this subject please visit the below link for further information: https://arts.unimelb.edu.au/students/overseas-experience#graduate-subjects"
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+  - writing
+topics:
+  - art
+  - history
+assessment:
+  - kind: project
+    weight: 10
+  - kind: project
+    weight: 50
+  - kind: report
+    weight: 40
+    timing:
+      kind: afterTeaching
+      weeks: 6
+      text: 6 Weeks after the end of teaching
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ahis90011
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

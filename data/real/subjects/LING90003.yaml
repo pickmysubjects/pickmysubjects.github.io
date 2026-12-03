@@ -1,0 +1,37 @@
+code: LING90003
+title: Research in Applied Linguistics
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-APLING
+  note: Admission into the MC-APLING Master of Applied Linguistics This subject is capstone in the Master of Applied Linguistics and is not available for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+topics:
+  - languages
+assessment:
+  - kind: assignment
+    weight: 55
+    timing:
+      kind: week
+      from: 6
+      to: 10
+      text: From Week 6 to Week 10
+  - kind: assignment
+    weight: 45
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ling90003
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

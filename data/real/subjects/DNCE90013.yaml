@@ -1,0 +1,37 @@
+code: DNCE90013
+title: Body Time Space and Place
+level: 9
+points: 25
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+topics:
+  - performance
+  - indigenous-studies
+  - environment
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: assignment
+    weight: 40
+    group: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/dnce90013
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

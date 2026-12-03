@@ -1,0 +1,21 @@
+code: ACUR90010
+title: Art Curatorship Thesis Part 2
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: ACUR90009
+corequisites: none
+non_allowed:
+  - ACUR90004
+skills:
+  - writing
+topics:
+  - art
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/acur90010
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

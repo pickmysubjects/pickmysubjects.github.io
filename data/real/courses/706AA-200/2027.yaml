@@ -1,0 +1,50 @@
+# Master of Social Policy, 200-point entry program, 2027 Handbook. Facts re-expressed in our own
+# words. The Handbook runs 706AA as entry programs by prior study (200/150/100 points); each is kept
+# as its own course here. An old-style course code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - Entry with any bachelor's (see entry_note); not tied to set subjects, so nothing is assumed
+#   done.
+# - The compulsory subjects are "strongly recommended" in the first year: advice, not enforced.
+# - One capstone option: the minor thesis (50 points: two parts over two consecutive semesters plus
+#   SOCI90027; needs an H1 WAM and an approved proposal), the internship or the policy project (25
+#   points each). The 25-point options carry 25 more points of electives, counted in the capstone
+#   rule, so every way totals the program.
+# - POPH90267 (an elective) is "No longer available" and not in our 2027 subject data: left out.
+# - External subjects need permission: not offered. Subjects marked "Not available in 2027" stay
+#   listed.
+code: 706AA-200
+title: Master of Social Policy (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: msocpol200
+handbook: https://handbook.unimelb.edu.au/2027/components/706aa-entry-3
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [SOCI90005, SOCI90011, SOCI90003]
+    description: The 3 compulsory subjects (37.5 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [PPMN90049, PPMN90050, SOCI90027]
+      - - all: [SOCI90013]
+        - choose: { points: 25, from: [SOCI90004, SOCI90010, SOCI90012, SOCI90018, SOCI90021, SOCI90024, SOCI90025, SOCI90026, PPMN90035, PPMN90056, DEVT90067, DEVT90076, CRIM90011, CRIM90008, CRIM90041, PPMN90032, PPMN90054, POPH90058, POPH90088, POPH90206, ECON90029, ENST90002, ENST90004, ENST90032, ASIA90014, MGMT90049, ABPL90026, ABPL90279, MGMT90290, GEND90016, DEVT90085, DEVT90072, POLS90063, CRIM90042] }
+      - - all: [SOCI90023]
+        - choose: { points: 25, from: [SOCI90004, SOCI90010, SOCI90012, SOCI90018, SOCI90021, SOCI90024, SOCI90025, SOCI90026, PPMN90035, PPMN90056, DEVT90067, DEVT90076, CRIM90011, CRIM90008, CRIM90041, PPMN90032, PPMN90054, POPH90058, POPH90088, POPH90206, ECON90029, ENST90002, ENST90004, ENST90032, ASIA90014, MGMT90049, ABPL90026, ABPL90279, MGMT90290, GEND90016, DEVT90085, DEVT90072, POLS90063, CRIM90042] }
+    description: "One capstone option: minor thesis, internship or policy project"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 112.5, from: [SOCI90004, SOCI90010, SOCI90012, SOCI90018, SOCI90021, SOCI90024, SOCI90025, SOCI90026, PPMN90035, PPMN90056, DEVT90067, DEVT90076, CRIM90011, CRIM90008, CRIM90041, PPMN90032, PPMN90054, POPH90058, POPH90088, POPH90206, ECON90029, ENST90002, ENST90004, ENST90032, ASIA90014, MGMT90049, ABPL90026, ABPL90279, MGMT90290, GEND90016, DEVT90085, DEVT90072, POLS90063, CRIM90042] }
+    description: 112.5 points of electives

@@ -1,0 +1,40 @@
+code: MUSI90227
+title: Orchestral Performance Practicum 2
+level: 9
+points: 6.25
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-MUSORP
+      note: Admission into the MC-MUSORP Master of Music (Orchestral Performance)
+    - permission: application
+      note: "PERMISSION OF COORDINATOR: Students are required to apply for permission to enrol in this subject. Students must submit proof of permission with an Enrolment Assistance form to Stop 1: Link to Enrolment Assistance form"
+corequisites: MUSI90221
+non_allowed: []
+skills:
+  - music
+topics:
+  - music
+  - performance
+assessment:
+  - kind: assignment
+    weight: 75
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 25
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90227
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the Handbook runs it Year Long only (one enrolment over Semesters 1 and 2), which the import read as two separate semester offerings."

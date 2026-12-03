@@ -1,0 +1,37 @@
+code: CHIN90007
+title: Contemporary Chinese Studies Internship
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: MC-CONTCS
+  note: "Admission into the Master of Contemporary Chinese Studies program is a prerequisite for enrolling into this subject. Please note: Students should complete this subject in the final semester of their degree, or should have completed a minimum of 100 points in their degree. Students are required to apply for permission to enrol into this subject prior to commencement of the internship. Students should make this application via the online application form: Application form Applications will be reviewed in three rounds: • Round 1 (Summer and Semester 1 availability): closing 31 October • Round 2 (Semester 1 availability): closing 31 January • Round 3 (Semester 2 availability): closing 31 May The selection process for this subject includes consideration of academic performance in the first half of the degree. Students will receive outcomes within two weeks of the closing date for the relevant round. For further information including FAQS on the Application and Selection Process see: https://arts.unimelb.edu.au/students/experiential-learning#faqs Admission into the MC-CONTCS Master of Contemporary Chinese Studies"
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+  - writing
+topics:
+  - society
+  - politics
+assessment:
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 80
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 10
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chin90007
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,35 @@
+code: INDG90011
+title: Global Indigenous Studies Thesis Part 1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-GIS
+      note: Admission into the MC-GIS Master of Global Indigenous Studies
+    - manual: Students must take this capstone subject in their final 100 points of their study.
+corequisites: INDG90010
+non_allowed:
+  - INDG90013
+  - INDG90014
+skills:
+  - writing
+topics:
+  - indigenous-studies
+assessment:
+  - kind: assignment
+    weight: 0
+    hurdle: true
+  - kind: assignment
+    weight: 0
+    hurdle: true
+  - kind: assignment
+    weight: 100
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/indg90011
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

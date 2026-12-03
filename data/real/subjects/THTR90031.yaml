@@ -1,0 +1,44 @@
+code: THTR90031
+title: Creating a Project Vision
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - THTR90022
+    - THTR90027
+corequisites: none
+non_allowed:
+  - DRAM90018
+skills:
+  - business
+  - presentation
+  - writing
+topics:
+  - performance
+  - entrepreneurship
+assessment:
+  - kind: project
+    weight: 30
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: project
+    weight: 40
+    timing:
+      kind: week
+      from: 9
+      to: 10
+      text: From Week 9 to Week 10
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/thtr90031
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

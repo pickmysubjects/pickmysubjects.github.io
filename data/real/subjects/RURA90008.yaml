@@ -1,0 +1,54 @@
+code: RURA90008
+title: Utilising Knowledge in Aboriginal Health
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  manual: Subjects for the Specialist Certificate in Empowering Health in Aboriginal Communities may not be taken concurrently (in the same study period).
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+  - indigenous-studies
+assessment:
+  - kind: project
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: project
+    weight: 30
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: project
+    weight: 20
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: project
+    weight: 30
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: participation
+    weight: 10
+    hurdle: true
+    timing:
+      kind: week
+      from: 1
+      to: 12
+      text: From Week 1 to Week 12
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/rura90008
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

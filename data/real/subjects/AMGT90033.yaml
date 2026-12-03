@@ -1,0 +1,33 @@
+code: AMGT90033
+title: Arts and Culture Industries
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - subject: AMGT90001
+      concurrent: true
+    - subject: AMGT90013
+      concurrent: true
+corequisites:
+  manual: In order to be considered, students must submit an application to the subject coordinator. Your WAM may be considered as part of the selection criteria. All students must also submit a brief one-page CV and a short statement that addresses the importance of this subject in the context of their degree. The subject coordinator will have final approval of all selected students. Please submit the application by the end of January.
+non_allowed:
+  - SCRN90004
+skills:
+  - business
+topics:
+  - art
+  - management
+assessment:
+  - kind: participation
+    weight: 10
+  - kind: assignment
+    weight: 30
+  - kind: presentation
+    weight: 60
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/amgt90033
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page notes AMGT90001 and AMGT90013 can be taken at the same time; read as concurrent prerequisites."

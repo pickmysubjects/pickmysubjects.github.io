@@ -1,0 +1,42 @@
+code: AMGT90029
+title: Applied Research Methods
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites:
+  any:
+    - admission: 175AA
+      note: Admission into the 175AA Master of Arts and Cultural Management
+    - permission: coordinator
+      note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - statistics
+  - writing
+topics:
+  - management
+  - art
+assessment:
+  - kind: test
+    weight: 25
+  - kind: quiz
+    weight: 25
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+weekly_contact_hours: 2.5
+breadth_for: []
+recommended:
+  - ARTS90024
+  - MULT90064
+handbook: https://handbook.unimelb.edu.au/2027/subjects/amgt90029
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

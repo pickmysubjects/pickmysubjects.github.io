@@ -1,0 +1,25 @@
+code: AMGT90027
+title: Arts Management Thesis Part 1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: AMGT90029
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - art
+  - management
+assessment:
+  - kind: assignment
+    weight: 100
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/amgt90027
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -13,6 +13,8 @@ prerequisites:
       note: "Admission into one of the following: GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), MC-PUBCOM Master of Publishing and Communications, D01LF Master of Creative Writing, Publishing and Editing, 175AA Master of Arts and Cultural Management"
     - admission: 175AA
       note: "Admission into one of the following: GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), MC-PUBCOM Master of Publishing and Communications, D01LF Master of Creative Writing, Publishing and Editing, 175AA Master of Arts and Cultural Management"
+    - admission: D01LF
+      note: "Admission into one of the following: GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), MC-PUBCOM Master of Publishing and Communications, D01LF Master of Creative Writing, Publishing and Editing, 175AA Master of Arts and Cultural Management"
 corequisites: none
 non_allowed: []
 skills:
@@ -50,4 +52,4 @@ breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/publ90019
 source_year: 2027
 verified_on: 2026-12-01
-notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page's admission list names D01LF (Master of Creative Writing, Publishing and Editing), which the import dropped; added as one more admission."

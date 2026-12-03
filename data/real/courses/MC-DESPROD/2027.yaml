@@ -1,0 +1,47 @@
+# Master of Design and Production, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 75 points of Year 1 compulsory subjects, 100 points of Year 2 compulsory subjects and
+# a
+# 25-point specialisation (Stage Design, Production Design for Screen or Graphic Design; one
+# required), whose two core subjects are taken in Year 1. All of Year 1 must be passed before Year
+# 2.
+# Offered full-time only (24 months).
+# Our readings:
+# - Entry names no prerequisite subjects (a related bachelor's or six years' experience; folio,
+#   creative task and interview), so nothing is assumed done.
+# - The Year 2 subjects are each in two parts (Semester 1 extended, then Semester 2 early start).
+code: MC-DESPROD
+title: Master of Design and Production
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcdesprod
+# Year 1 runs Semester 1 then Semester 2, and its Semester 2 subjects need Semester 1 ones first
+# (DPSS90003 after DPSS90002): a mid-year start has nothing it can take, so the course starts in
+# Semester 1 (as MC-CAT does).
+entry_periods: [semester-1]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-desprod/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [DPSS90001, DPSS90002, DPSS90003, DPSS90008]
+    year: 1
+    description: The Year 1 compulsory subjects (75 points)
+  - id: year2
+    kind: compulsory
+    subjects: [DPSS90010, DPSS90004, DPSS90011, DPSS90005]
+    year: 2
+    description: The Year 2 compulsory subjects (100 points)
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation (25 points)

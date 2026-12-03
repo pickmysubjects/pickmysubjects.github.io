@@ -1,0 +1,37 @@
+code: THTR90026
+title: Applied Dramaturgy
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - DRAM90011
+skills:
+  - writing
+topics:
+  - performance
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      to: 6
+      text: From Week 5 to Week 6
+  - kind: project
+    weight: 30
+  - kind: presentation
+    weight: 40
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+weekly_contact_hours: 7
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/thtr90026
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

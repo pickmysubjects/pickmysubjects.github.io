@@ -1,0 +1,12 @@
+# Gender and Development, Master of Development Studies (150-point program), 2027 Handbook. Facts
+# re-expressed in our own words. The version's own compulsory subjects.
+id: 097ab-150-gender-and-development
+course: 097AB-150
+year: 2027
+kind: specialisation
+title: Gender and Development
+points: 25
+requirements:
+  - all: [DEVT90080, DEVT90084]
+handbook: https://handbook.unimelb.edu.au/2027/components/097ab-entry-5
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

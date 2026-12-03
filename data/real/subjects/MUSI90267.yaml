@@ -1,0 +1,33 @@
+code: MUSI90267
+title: Professional Placement 2
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: MUSI90266
+corequisites: MUSI90149
+non_allowed:
+  - MUSI90195
+skills:
+  - music
+  - presentation
+topics:
+  - music
+assessment:
+  - kind: report
+    weight: 40
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 60
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90267
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,53 @@
+code: INDG90014
+title: Indigenous Studies Industry Placement
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-GIS
+      note: Admission into the MC-GIS Master of Global Indigenous Studies
+    - manual: Students must take this capstone subject in their final 100 points of their study.
+    - permission: application
+      note: "Approval from the Subject Coordinator is required to enrol in this subject. To apply for approval to enrol, please email the Subject Coordinator at least 1 week before classes start, with: - A letter from their host organisation agreeing to the internship placement. The Subject Coordinator will then approve the student’s choice of organisation. - A paragraph explaining why you would like to complete this subject, and the benefit to both yourself and the host organisation (no more than 300 words). Please note, students can not adopt their current employer as a host organisation for their internship. Contact the Subject Coordinator for a template internship letter for your host organisation if you do not already have one."
+corequisites: none
+non_allowed:
+  - INDG90011
+  - INDG90012
+  - INDG90013
+skills:
+  - writing
+topics:
+  - indigenous-studies
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: report
+    weight: 20
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: report
+    weight: 30
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 30.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/indg90014
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

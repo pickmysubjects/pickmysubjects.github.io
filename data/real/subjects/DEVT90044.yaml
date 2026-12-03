@@ -1,0 +1,29 @@
+code: DEVT90044
+title: Practising Community-led Development
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+  - fieldwork
+topics:
+  - society
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 60
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90044
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

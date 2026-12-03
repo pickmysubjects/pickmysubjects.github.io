@@ -1,0 +1,40 @@
+code: LING90045
+title: Technology and Language Learning
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - languages
+topics:
+  - languages
+  - ai
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: presentation
+    weight: 50
+    timing:
+      kind: week
+      from: 8
+      to: 9
+      text: From Week 8 to Week 9
+  - kind: test
+    weight: 30
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 24
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ling90045
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

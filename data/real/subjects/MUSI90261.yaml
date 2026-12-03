@@ -1,0 +1,39 @@
+code: MUSI90261
+title: Special Ensemble Project 2
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-MUSORP
+      note: Admission into the MC-MUSORP Master of Music (Orchestral Performance)
+    - permission: application
+      note: "PERMISSION OF COURSE COORDINATOR: Students are required to apply for permission to enrol in this subject. An application form for Special Ensemble Project is available via the direct link below: Special Ensemble Project application form Once the application form has been submitted and assessed by the subject coordinator, students will receive permission to enrol. Students must submit proof of permission with an Enrolment Assistance form to Stop 1: Link to Enrolment Assistance form"
+corequisites: none
+non_allowed: []
+skills:
+  - music
+topics:
+  - music
+  - performance
+assessment:
+  - kind: assignment
+    weight: 75
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90261
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,30 @@
+code: CWRI90015
+title: Creative Writing Thesis Part 1
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: D01LF
+  note: Admission into the D01LF Master of Creative Writing, Publishing and Editing. To be eligible to enrol in the minor thesis, students must submit a 300 word thesis proposal for approval by the course coordinator, be in the final 100 points of their degree and have a weighted average mark of H2A (75%) across the previous 50 points of study.
+corequisites: ARTS90032
+non_allowed:
+  - CWRI90008
+  - CWRI90011
+  - CWRI90017
+  - CWRI90018
+skills:
+  - writing
+topics:
+  - literature
+assessment:
+  - kind: assignment
+    weight: 100
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/cwri90015
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page asks for admission into D01LF and says students 'must also be enrolled in' ARTS90032, which the import read as an ARTS90032 prerequisite and dropped the admission; read as the admission plus ARTS90032 as a corequisite, as ACUR90009 and JOUR90015 have it."

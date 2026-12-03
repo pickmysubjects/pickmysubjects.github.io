@@ -1,0 +1,60 @@
+# Master of Development Studies, 100-point entry program, 2027 Handbook. Facts re-expressed in our
+# own words. The Handbook runs 097AB as entry programs by prior study (200/150/100 points), each in
+# two versions, Development Studies and Gender and Development; each entry program is kept as its
+# own course here, with the two versions as its specialisations (one required). An old-style course
+# code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - Entry with 100 points of credit (see entry_note); not tied to set subjects, so nothing is
+#   assumed done.
+# - The compulsory subjects both versions share are a course rule; the rest are in each
+#   specialisation, which also carries electives where its own compulsory subjects come to fewer
+#   points, so both versions total the program.
+# - One capstone stream, in the final 100 points (an order, not enforced): the study tour (25
+#   points), the minor thesis (62.5 points: DEVT90041 plus two 25-point parts over two consecutive
+#   semesters; needs an H1 average and an approved proposal) or the two-subject stream 3 (25
+#   points). The 25-point streams carry 37.5 more points of electives, counted in the capstone rule.
+#   The Development Studies thesis is DEVT90054/DEVT90055, the Gender and Development one
+#   GEND90011/GEND90012; both are listed, and which version may take which isn't enforced.
+# - Electives: the two versions' lists in one (they differ only by each other's compulsory
+#   subjects). GEND90006 (compulsory in the 200-point Gender and Development version, and an
+#   elective elsewhere) is "No longer available" and not in our 2027 subject data: left out, so that
+#   version's compulsory subjects come to 62.5 points instead of 75.
+# - Up to 25 points of unlisted electives need approval: not offered. Subjects marked "Not
+#   available in 2027" stay listed.
+code: 097AB-100
+title: Master of Development Studies (100-point program)
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcdevst100
+handbook: https://handbook.unimelb.edu.au/2027/courses/097ab/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [DEVT90009]
+    description: The compulsory subjects of both versions (12.5 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [DEVT90060]
+        - choose: { points: 37.5, from: [ABPL90442, ASIA90017, DEVT90007, DEVT90039, DEVT90043, DEVT90044, DEVT90045, DEVT90053, DEVT90058, DEVT90061, DEVT90067, DEVT90072, DEVT90076, DEVT90078, DEVT90079, DEVT90080, DEVT90084, DEVT90040, ENST90002, ENST90005, MGMT90290, POPH90088, POPH90137, PPMN90054, GEND90016, SOCI90018, POPH90297, ABPL90315, POPH90301] }
+      - - all: [DEVT90041, DEVT90054, DEVT90055]
+      - - all: [DEVT90041, GEND90011, GEND90012]
+      - - all: [DEVT90001, DEVT90035]
+        - choose: { points: 37.5, from: [ABPL90442, ASIA90017, DEVT90007, DEVT90039, DEVT90043, DEVT90044, DEVT90045, DEVT90053, DEVT90058, DEVT90061, DEVT90067, DEVT90072, DEVT90076, DEVT90078, DEVT90079, DEVT90080, DEVT90084, DEVT90040, ENST90002, ENST90005, MGMT90290, POPH90088, POPH90137, PPMN90054, GEND90016, SOCI90018, POPH90297, ABPL90315, POPH90301] }
+    description: "One capstone stream: study tour, minor thesis or stream 3"
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: Development Studies or Gender and Development (one required)

@@ -1,0 +1,38 @@
+code: GEND90016
+title: Gender in Cross-Cultural Perspective
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed:
+  - GEND40003
+skills:
+  - writing
+  - presentation
+topics:
+  - society
+  - philosophy
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: report
+    weight: 25
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 60
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/gend90016
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

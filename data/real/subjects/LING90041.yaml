@@ -1,0 +1,68 @@
+code: LING90041
+title: Projects in Applied Linguistics
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-APLING
+      note: Selection of English Language specialisation in the MC-APLING Master of Applied Linguistics
+    - all:
+        - admission: MC-APLING
+          note: Selection of TESOL specialisation in the MC-APLING Master of Applied Linguistics
+        - LING90012
+    - all:
+        - admission: MC-APLING
+          note: Selection of Language Testing specialisation in the MC-APLING Master of Applied Linguistics
+        - LING90009
+corequisites: LING90018
+non_allowed:
+  - LING90010
+skills:
+  - writing
+  - presentation
+topics:
+  - languages
+assessment:
+  - kind: project
+    weight: 10
+    group: true
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: report
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: presentation
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 11
+      text: Week 11
+  - kind: report
+    weight: 30
+    group: true
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ling90041
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

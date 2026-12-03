@@ -1,0 +1,66 @@
+code: ACUR90012
+title: Art Curatorship Core and Placement
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - wam:
+        min: 70
+      note: "This subject is a Capstone in the Master of Art Curatorship. Students must be in their final 100 points of study to enrol. Students must also have achieved a WAM of 70% for all subjects completed for their degree prior to the semester they intend to undertake this subject. Students are required to apply for permission to enrol into this subject prior to commencement of the placement. Students should make this application via the online application form: Link Applications will be reviewed in three rounds: Round 1 (Semester 1 availability): closing 31 October Round 2 (Semester 1 availability): closing 31 January Round 3 (Semester 2 availability): closing 31 May Students will receive outcomes within two weeks of the closing date for the relevant round. For further information including FAQS on the Application and Selection Process see: Link"
+    - permission: application
+      note: "This subject is a Capstone in the Master of Art Curatorship. Students must be in their final 100 points of study to enrol. Students must also have achieved a WAM of 70% for all subjects completed for their degree prior to the semester they intend to undertake this subject. Students are required to apply for permission to enrol into this subject prior to commencement of the placement. Students should make this application via the online application form: Link Applications will be reviewed in three rounds: Round 1 (Semester 1 availability): closing 31 October Round 2 (Semester 1 availability): closing 31 January Round 3 (Semester 2 availability): closing 31 May Students will receive outcomes within two weeks of the closing date for the relevant round. For further information including FAQS on the Application and Selection Process see: Link"
+corequisites: none
+non_allowed:
+  - ACUR90011
+  - ACUR90009
+skills:
+  - writing
+  - fieldwork
+topics:
+  - art
+  - management
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: weeks
+      weeks:
+        - 5
+        - 7
+        - 9
+      text: Week 5, 7 and 9
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: weeks
+      weeks:
+        - 3
+        - 5
+        - 7
+        - 9
+        - 11
+      text: Weeks 3, 5, 7, 9 and 11
+  - kind: report
+    weight: 30
+    timing:
+      kind: week
+      from: 12
+      text: Week 12
+  - kind: report
+    weight: 20
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 0
+    hurdle: true
+weekly_contact_hours: 1
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/acur90012
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

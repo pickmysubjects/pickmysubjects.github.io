@@ -1,0 +1,43 @@
+code: THTR90021
+title: Writing for Performance 3 (Portfolio)
+level: 9
+points: 37.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - THTR90019
+    - THTR90020
+corequisites: none
+non_allowed:
+  - THTR70010
+skills:
+  - writing
+topics:
+  - performance
+  - literature
+assessment:
+  - kind: project
+    weight: 30
+    timing:
+      kind: week
+      from: 4
+      to: 5
+      text: From Week 4 to Week 5
+  - kind: project
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 11.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/thtr90021
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

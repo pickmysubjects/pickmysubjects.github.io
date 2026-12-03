@@ -1,0 +1,51 @@
+code: JOUR90001
+title: Researching/Writing Stories
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - any:
+        - admission: MC-JOURN
+          note: "Admission into or selection of one of the following: MC-JOURN Master of Journalism GCA-JOURN Graduate Certificate in Journalism (Advanced) GDA-JOURN Graduate Diploma in Journalism (Advanced)"
+        - admission: GCA-JOURN
+          note: "Admission into or selection of one of the following: MC-JOURN Master of Journalism GCA-JOURN Graduate Certificate in Journalism (Advanced) GDA-JOURN Graduate Diploma in Journalism (Advanced)"
+        - admission: GDA-JOURN
+          note: "Admission into or selection of one of the following: MC-JOURN Master of Journalism GCA-JOURN Graduate Certificate in Journalism (Advanced) GDA-JOURN Graduate Diploma in Journalism (Advanced)"
+    - permission: coordinator
+      note: Program Coordinator approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - media
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: weeks
+      weeks:
+        - 2
+        - 5
+        - 9
+        - 12
+      text: Week 2, 5, 9 and 12
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 3
+      to: 11
+      text: From Week 3 to Week 11
+  - kind: assignment
+    weight: 25
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/jour90001
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

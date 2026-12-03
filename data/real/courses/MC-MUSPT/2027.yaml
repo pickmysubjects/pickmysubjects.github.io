@@ -1,0 +1,53 @@
+# Master of Music (Performance Teaching), 2027 Handbook. Facts re-expressed in our own words.
+# 150 points: 100 points of compulsory subjects (75 in Year 1, 25 in Year 2), a 25-point Capstone
+# Pathway and a 25-point specialisation (Instrumental or Studio; one required), 12.5 points of each
+# in each year.
+# Our readings:
+# - Entry names no prerequisite subjects (a Bachelor of Music with WAM 65 in the final year, or six
+#   years' experience; audition), so nothing is assumed done.
+# - Capstone Pathways: Research (MUSI90197 then MUSI90198), Performance Pedagogy (MUSI90157 and one
+#   Performance Teaching elective) or Applied Practices (two of its list). One capstone subject a
+#   year is the Handbook's layout, not enforced.
+# - The Instrumental specialisation is held back: its core MUSI90267 is "Not available in 2027"
+#   (see the inbox's held folder). Studio is kept.
+# - Subjects marked "Not available in 2027" stay listed.
+code: MC-MUSPT
+title: Master of Music (Performance Teaching)
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcmuspt
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-muspt/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [MUSI90265, MUSI90147, MUSI90150, MUSI90155, MUSI90194, MUSI90151, MUSI90156]
+    year: 1
+    description: The Year 1 compulsory subjects (75 points)
+  - id: year2
+    kind: compulsory
+    subjects: [MUSI90149, MUSI90179]
+    year: 2
+    description: The Year 2 compulsory subjects (25 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [MUSI90197, MUSI90198]
+      - - all: [MUSI90157]
+        - choose: { points: 12.5, from: [MUSI90003, MUSI90014, MUSI90015, MUSI90027, MUSI90148, MUSI90190, MUSI90196, MUSI90197, MUSI90198, MUSI90262] }
+      - - choose: { points: 25, from: [MUSI90003, MUSI90014, MUSI90015, MUSI90027, MUSI90196, MUSI90262] }
+    description: "One Capstone Pathway (25 points): Research, Performance Pedagogy or Applied Practices"
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation (25 points)

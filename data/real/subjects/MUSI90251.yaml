@@ -1,0 +1,44 @@
+code: MUSI90251
+title: Graduate Chamber Music 3
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - semester-2
+prerequisites: MUSI90250
+corequisites: none
+non_allowed: []
+skills:
+  - music
+topics:
+  - music
+  - performance
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90251
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

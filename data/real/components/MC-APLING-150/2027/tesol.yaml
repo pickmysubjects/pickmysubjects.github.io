@@ -1,0 +1,13 @@
+# TESOL, Master of Applied Linguistics (150-point program), 2027 Handbook. Facts re-expressed
+# in our own words. The specialisation's own compulsory subject; the rest of its structure is the
+# course's (see the course file).
+id: mc-apling-150-tesol
+course: MC-APLING-150
+year: 2027
+kind: specialisation
+title: TESOL
+points: 12.5
+requirements:
+  - all: [LING90012]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-apling-infspc-5-150
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

@@ -1,0 +1,39 @@
+code: FLTV90058
+title: Screen Making 2 (Screen Producing)
+level: 9
+points: 37.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: FLTV90049
+corequisites: none
+non_allowed:
+  - FLTV90051
+skills:
+  - business
+  - presentation
+topics:
+  - film-and-screen
+  - management
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: project
+    weight: 25
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 30.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fltv90058
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

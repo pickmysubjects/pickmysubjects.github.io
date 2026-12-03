@@ -1,0 +1,41 @@
+code: FLTV90053
+title: Screen Post-Production
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites: FLTV90052
+corequisites: none
+non_allowed: []
+skills:
+  - design
+topics:
+  - film-and-screen
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      to: 5
+      text: From Week 3 to Week 5
+  - kind: assignment
+    weight: 60
+    hurdle: true
+    timing:
+      kind: week
+      from: 2
+      to: 12
+      text: From Week 2 to Week 12
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 6.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fltv90053
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

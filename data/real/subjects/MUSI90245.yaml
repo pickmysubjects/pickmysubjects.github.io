@@ -1,0 +1,41 @@
+code: MUSI90245
+title: Orchestra Audition Preparation 1
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - music
+  - writing
+topics:
+  - music
+  - performance
+assessment:
+  - kind: assignment
+    weight: 10
+    hurdle: true
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+  - kind: assignment
+    weight: 20
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90245
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

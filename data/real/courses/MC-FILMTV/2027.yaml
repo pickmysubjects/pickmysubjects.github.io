@@ -1,0 +1,45 @@
+# Master of Film and Television, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 62.5 points of Year 1 compulsory subjects, 75 points of Year 2 compulsory subjects and
+# a 62.5-point specialisation (Filmmaking or Screen Producing; one required), 37.5 points of it in
+# Year 1 and 25 in Year 2. All of Year 1 must be passed before Year 2. Offered full-time only (24
+# months).
+# Our readings:
+# - Entry names no prerequisite subjects (any bachelor's or six years' experience; folio and
+#   interview; a Working with Children Check and a First Aid certificate), so nothing is assumed
+#   done.
+code: MC-FILMTV
+title: Master of Film and Television
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcfilmtv
+# Year 1 runs Semester 1 then Semester 2, and its Semester 2 subjects need Semester 1 ones first
+# (FLTV90046 after FLTV90045, the specialisations' 37.5-point subjects after FLTV90049): a mid-year
+# start has nothing it can take, so the course starts in Semester 1 (as MC-CAT does).
+entry_periods: [semester-1]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-filmtv/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [FLTV90045, FLTV90047, FLTV90049, FLTV90046]
+    year: 1
+    description: The Year 1 compulsory subjects (62.5 points)
+  - id: year2
+    kind: compulsory
+    subjects: [FLTV90052, FLTV90053]
+    year: 2
+    description: The Year 2 compulsory subjects (75 points)
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation (62.5 points)

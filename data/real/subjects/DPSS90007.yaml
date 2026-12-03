@@ -1,0 +1,43 @@
+code: DPSS90007
+title: Creative Collaboration (Screen)
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - FLTV90004
+skills:
+  - design
+topics:
+  - film-and-screen
+  - design
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: project
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: project
+    weight: 30
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: report
+    weight: 20
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/dpss90007
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,37 @@
+code: MUSI90183
+title: Acting for Opera Performance 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - music
+topics:
+  - music
+  - performance
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90183
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

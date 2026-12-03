@@ -1,0 +1,59 @@
+# Master of Contemporary Chinese Studies, 200-point entry program, 2027 Handbook. Facts re-expressed
+# in
+# our own words. The Handbook runs MC-CONTCS as entry programs by prior study (200/150/100 points);
+# each is
+# kept as its own course here.
+# Our readings:
+# - Entry with any bachelor's (see entry_note); not tied to set subjects, so nothing is assumed
+#   done.
+# - Foundation subjects (50 points) "in the first 50 points": the first semester full-time, so
+#   held in the first year.
+# - One capstone stream, in the final 100 points (an order, not enforced): research methods and the
+#   project (25 points), research methods and the minor thesis (50 points: two parts over two
+#   consecutive semesters; needs approval), or the internship (25 points). The 25-point streams
+#   carry 25 more points of electives, counted in the capstone rule.
+# - Chinese language electives (CHIN90005/CHIN90006, placed by a test) count for at most 25 points:
+#   that is both of them, so no limit is needed.
+# - External subjects need permission: not offered. Subjects marked "Not available in 2027" stay
+#   listed.
+code: MC-CONTCS-200
+title: Master of Contemporary Chinese Studies (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mccontcs200
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-contcs-entry-1
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: foundation
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [AHIS30025, ASIA10002, ASIA20001, ASIA20003, ASIA20007, ASIA20008, ASIA30004, CHIN20008, CHIN30002, POLS30011] }
+    first_year: true
+    description: Foundation subjects (50 points), in the first 50 points
+  - id: compulsory
+    kind: compulsory
+    subjects: [ASIA90017, INTS90007]
+    description: The 2 compulsory subjects (25 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [CHIN90011, CHIN90008]
+        - choose: { points: 25, from: [ASIA90008, ASIA90014, ASIA90016, CHIN90005, CHIN90006, HIST90026, MULT90002, POLS90013, POLS90058, TRAN90008, TRAN90020, LAWS90052, LAWS90014, LAWS90122] }
+      - - all: [CHIN90011, CHIN90009, CHIN90010]
+      - - all: [CHIN90007]
+        - choose: { points: 25, from: [ASIA90008, ASIA90014, ASIA90016, CHIN90005, CHIN90006, HIST90026, MULT90002, POLS90013, POLS90058, TRAN90008, TRAN90020, LAWS90052, LAWS90014, LAWS90122] }
+    description: "One capstone stream: project, minor thesis or internship"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 75, from: [ASIA90008, ASIA90014, ASIA90016, CHIN90005, CHIN90006, HIST90026, MULT90002, POLS90013, POLS90058, TRAN90008, TRAN90020, LAWS90052, LAWS90014, LAWS90122] }
+    description: 75 points of electives

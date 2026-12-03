@@ -1,0 +1,32 @@
+code: SOCI90027
+title: Researching the Social
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: 706AA
+      note: Admission into 706AA Master of Social Policy and enrolment in the thesis capstone option.
+    - admission: GDA-ARTS
+      note: "Admission into or selection of one of the following: Sociology specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours) Sociology specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced)"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+assessment:
+  - kind: presentation
+    weight: 10
+  - kind: assignment
+    weight: 25
+  - kind: presentation
+    weight: 65
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/soci90027
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

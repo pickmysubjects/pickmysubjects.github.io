@@ -1,0 +1,39 @@
+code: MUSI90157
+title: Pedagogue Recital
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: MUSI90156
+corequisites: none
+non_allowed: []
+skills:
+  - music
+  - presentation
+topics:
+  - music
+  - performance
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: exam
+    weight: 80
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90157
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,24 @@
+code: DEVT90055
+title: Development Studies Thesis Part 2
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: DEVT90054
+corequisites: none
+non_allowed:
+  - DEVT90011
+  - GEND90004
+skills:
+  - writing
+topics:
+  - society
+  - economics
+  - politics
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/devt90055
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

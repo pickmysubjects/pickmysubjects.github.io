@@ -1,0 +1,33 @@
+code: CHIN90009
+title: Contemporary Chinese Studies Thesis 1
+level: 9
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-CONTCS
+      note: Admission into the MC-CONTCS Master of Contemporary Chinese Studies
+    - subject: CHIN90011
+      concurrent: true
+corequisites:
+  wam:
+    min: 80
+  note: "To be eligible to enrol in the thesis, all students must be in the final 100 points of their program, and must submit a 300 word thesis proposal for approval by the course coordinator prior to the first semester of enrolment in the thesis. For 100 point program: Students must have a minimum WAM of 80% (H1) in their previous qualifying studies in a closely related field. For 150 point program: Students must have a minimum WAM of 80% (H1) in 25 points of completed subjects within the program. For 200 point program: Students must have a minimum WAM of 80% (H1) in 37.5 points of completed subjects within the program."
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+  - politics
+assessment:
+  - kind: assignment
+    weight: 100
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/chin90009
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page notes CHIN90011 can be taken at the same time; read as a concurrent prerequisite."

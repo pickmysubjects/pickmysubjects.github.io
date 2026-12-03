@@ -1,0 +1,53 @@
+code: ACUR90002
+title: Art Museums and Curatorship
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: 038AB
+      note: Admission into the 038AB Master of Art Curatorship
+    - permission: coordinator
+      note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - business
+topics:
+  - art
+  - management
+assessment:
+  - kind: presentation
+    weight: 30
+    timing:
+      kind: weeks
+      weeks:
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 9
+        - 10
+        - 11
+      text: Weeks 3, 4, 5, 6, 8, 9, 10 and 11
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/acur90002
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

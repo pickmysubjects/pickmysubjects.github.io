@@ -1,0 +1,43 @@
+code: CWRI90019
+title: Advanced Creative Writing Project
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - manual: Admission into the D01LF Master of Creative Writing, Publishing and Editing
+    - manual: Must be in the last 100 credit points of program.
+corequisites: none
+non_allowed:
+  - CWRI90004
+  - CWRI90017
+  - CWRI90018
+skills:
+  - writing
+  - presentation
+topics:
+  - literature
+assessment:
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: teaching
+      text: During the teaching period
+  - kind: assignment
+    weight: 80
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/cwri90019
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,14 @@
+# Production Design for Screen, Master of Design and Production, 2027 Handbook. Facts re-expressed
+# in our own words.
+# Two core subjects (25 points), taken in Year 1 with the course's Year 1 subjects.
+id: mc-desprod-production-design-for-screen
+course: MC-DESPROD
+year: 2027
+kind: specialisation
+title: Production Design for Screen
+points: 25
+requirements:
+  - all: [DPSS90007, DPSS90009]
+    year: 1
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-desprod-spec-2
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

@@ -1,0 +1,14 @@
+# Studio, Master of Music (Performance Teaching), 2027 Handbook. Facts re-expressed in our own
+# words.
+# MUSI90268 and 12.5 points of Performance Teaching electives.
+id: mc-muspt-studio
+course: MC-MUSPT
+year: 2027
+kind: specialisation
+title: Studio
+points: 25
+requirements:
+  - all: [MUSI90268]
+  - choose: { points: 12.5, from: [MUSI90003, MUSI90014, MUSI90015, MUSI90027, MUSI90148, MUSI90157, MUSI90190, MUSI90196, MUSI90197, MUSI90198, MUSI90262] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-muspt-spec-2
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

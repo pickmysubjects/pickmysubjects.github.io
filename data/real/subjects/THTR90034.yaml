@@ -1,0 +1,47 @@
+code: THTR90034
+title: Writing for Performance 4 (Digital)
+level: 9
+points: 50
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - THTR90030
+    - THTR90031
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - performance
+  - media
+assessment:
+  - kind: project
+    weight: 15
+    timing:
+      kind: week
+      from: 3
+      to: 5
+      text: From Week 3 to Week 5
+  - kind: project
+    weight: 50
+    timing:
+      kind: week
+      from: 9
+      to: 11
+      text: From Week 9 to Week 11
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/thtr90034
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

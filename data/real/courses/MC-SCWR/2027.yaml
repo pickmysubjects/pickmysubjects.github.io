@@ -1,0 +1,38 @@
+# Master of Screenwriting, 2027 Handbook. Facts re-expressed in our own words.
+# 150 points, all compulsory: five Year 1 subjects (100 points) and two Year 2 subjects (50 points,
+# in Semester 1). Offered full-time only (18 months).
+# Our readings:
+# - Entry names no prerequisite subjects (a related bachelor's, an honours degree, a bachelor's with
+#   graduate study or two years' experience, or six years' experience; folio and interview), so
+#   nothing is assumed done.
+code: MC-SCWR
+title: Master of Screenwriting
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcscwr
+# Year 1 runs Semester 1 then Semester 2, and its Semester 2 subjects need Semester 1 ones first
+# (FLTV70046 after FLTV70041, FLTV70042 and FLTV70043, FLTV70047 with FLTV70046): a mid-year start
+# has nothing it can take, so the course starts in Semester 1 (as MC-CAT does).
+entry_periods: [semester-1]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-scwr/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [FLTV70041, FLTV70042, FLTV70043, FLTV70046, FLTV70047]
+    year: 1
+    description: The Year 1 compulsory subjects (100 points)
+  - id: year2
+    kind: compulsory
+    subjects: [FLTV70044, FLTV70045]
+    year: 2
+    description: The Year 2 compulsory subjects (50 points)

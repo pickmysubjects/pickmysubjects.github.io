@@ -17,6 +17,8 @@ prerequisites:
               note: "Admission into one of the following: D01LF Master of Creative Writing, Publishing and Editing, MC-PUBCOM Master of Publishing and Communications, GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
             - admission: GCA-PUBCOM
               note: "Admission into one of the following: D01LF Master of Creative Writing, Publishing and Editing, MC-PUBCOM Master of Publishing and Communications, GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
+            - admission: D01LF
+              note: "Admission into one of the following: D01LF Master of Creative Writing, Publishing and Editing, MC-PUBCOM Master of Publishing and Communications, GDA-PUBCOM Graduate Diploma in Publishing and Communications (Advanced), GCA-PUBCOM Graduate Certificate in Publishing and Communications (Advanced)"
     - permission: coordinator
       note: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students.
 corequisites: none
@@ -65,4 +67,4 @@ breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/publ90001
 source_year: 2027
 verified_on: 2026-12-01
-notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page's admission list names D01LF (Master of Creative Writing, Publishing and Editing), which the import dropped; added as one more admission."

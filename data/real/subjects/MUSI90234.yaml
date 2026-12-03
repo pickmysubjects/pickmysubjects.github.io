@@ -1,0 +1,44 @@
+code: MUSI90234
+title: Core Skills in Opera 3
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites: MUSI90233
+corequisites: none
+non_allowed: []
+skills:
+  - music
+  - presentation
+topics:
+  - music
+  - performance
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi90234
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

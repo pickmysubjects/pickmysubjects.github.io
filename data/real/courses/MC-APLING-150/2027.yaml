@@ -1,0 +1,59 @@
+# Master of Applied Linguistics, 150-point entry program, 2027 Handbook. Facts re-expressed in our
+# own words. The Handbook runs MC-APLING as entry programs by prior study (200/150/100 points), each
+# with three specialisations (English Language, Language Testing, TESOL; one required); each entry
+# program is kept as its own course here.
+# Our readings:
+# - Entry with 50 points of credit (see entry_note); not tied to set subjects, so nothing is assumed
+#   done.
+# - Each specialisation is the same structure with one compulsory subject of its own (LING90018,
+#   LING90009 or LING90012, kept in the specialisation); LING90039 is compulsory in all and
+#   "strongly recommended" in the first semester (advice, not enforced). Each specialisation's
+#   elective list is the graduate list less its own compulsory subject; the lists are kept as one.
+# - One capstone, in the final 100 points (an order, not enforced): the minor thesis (50 points:
+#   LING90003 and two parts over two consecutive semesters) or LING90041 Projects in Applied
+#   Linguistics (25 points, which carries 25 more points of graduate electives, counted in the
+#   capstone rule).
+# - Electives: graduate electives, with at most 12.5 points of employability electives.
+#   The ESL electives are only for students with an ESL background, which a plan can't check:
+#   not offered.
+# - Subjects marked "Not available in 2027" stay listed.
+code: MC-APLING-150
+title: Master of Applied Linguistics (150-point program)
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcapling150
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-apling/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [LING90039]
+    description: LING90039 Concepts in Applied Linguistics
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [LING90043, LING90044, LING90003]
+      - - all: [LING90041]
+        - choose: { points: 25, from: [LING90002, LING90003, LING90005, LING90007, LING90008, LING90009, LING90012, LING90015, LING90016, LING90018, LING90020, LING90021, LING90026, LING90028, LING90034, LING90042, LING90045] }
+    description: "One capstone: minor thesis or Projects in Applied Linguistics"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 75, from: [LING90002, LING90003, LING90005, LING90007, LING90008, LING90009, LING90012, LING90015, LING90016, LING90018, LING90020, LING90021, LING90026, LING90028, LING90034, LING90042, LING90045] }
+      - - choose: { points: 62.5, from: [LING90002, LING90003, LING90005, LING90007, LING90008, LING90009, LING90012, LING90015, LING90016, LING90018, LING90020, LING90021, LING90026, LING90028, LING90034, LING90042, LING90045] }
+        - choose: { points: 12.5, from: [MGMT90126, MGMT90127, MGMT90128, MGMT90132, MGMT90160, MGMT90291, MGMT90292] }
+    description: 75 points of electives (at most 12.5 of employability electives)
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: "One specialisation: English Language, Language Testing or TESOL"

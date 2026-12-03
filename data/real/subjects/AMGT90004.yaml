@@ -1,0 +1,46 @@
+code: AMGT90004
+title: Cultural Policy
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+prerequisites:
+  any:
+    - admission: 175AA
+      note: "Admission into the 175AA Master of Arts and Cultural Management, 038AB Master of Art Curatorship, GDA-ACM Graduate Diploma in Arts and Cultural Management (Advanced), MC-EMA Executive Master of Arts Or: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+    - admission: 038AB
+      note: "Admission into the 175AA Master of Arts and Cultural Management, 038AB Master of Art Curatorship, GDA-ACM Graduate Diploma in Arts and Cultural Management (Advanced), MC-EMA Executive Master of Arts Or: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+    - admission: GDA-ACM
+      note: "Admission into the 175AA Master of Arts and Cultural Management, 038AB Master of Art Curatorship, GDA-ACM Graduate Diploma in Arts and Cultural Management (Advanced), MC-EMA Executive Master of Arts Or: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+    - admission: MC-EMA
+      note: "Admission into the 175AA Master of Arts and Cultural Management, 038AB Master of Art Curatorship, GDA-ACM Graduate Diploma in Arts and Cultural Management (Advanced), MC-EMA Executive Master of Arts Or: Head of Program approval is required for enrolment by Community Access Program (CAP), Inbound Exchange/Study Abroad or Incoming Cross-institutional students."
+corequisites: none
+non_allowed:
+  - CULS40001
+skills:
+  - writing
+topics:
+  - politics
+  - art
+  - management
+assessment:
+  - kind: test
+    weight: 20
+  - kind: presentation
+    weight: 20
+  - kind: assignment
+    weight: 20
+  - kind: report
+    weight: 40
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/amgt90004
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

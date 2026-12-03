@@ -1,0 +1,40 @@
+code: FINA90006
+title: Perspectives in Art & Cultural Theory 1
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - FINA70007
+skills:
+  - writing
+topics:
+  - art
+  - philosophy
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: report
+    weight: 35
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+  - kind: presentation
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fina90006
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

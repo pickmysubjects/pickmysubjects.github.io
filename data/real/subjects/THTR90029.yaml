@@ -1,0 +1,48 @@
+code: THTR90029
+title: New Writing Dramaturgy
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed:
+  - DRAM90023
+  - DRAM90024
+skills:
+  - writing
+topics:
+  - performance
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: project
+    weight: 25
+    timing:
+      kind: week
+      from: 4
+      to: 12
+      text: From Week 4 to Week 12
+  - kind: project
+    weight: 25
+    timing:
+      kind: week
+      from: 4
+      to: 12
+      text: From Week 4 to Week 12
+  - kind: assignment
+    weight: 35
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 7.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/thtr90029
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

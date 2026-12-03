@@ -1,0 +1,40 @@
+code: SOCI90003
+title: Comparative Social Policy
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: 706AA
+      note: "Admission into one of the following: 706AA Master of Social Policy, MC-EMPA Executive Master of Public Administration"
+    - admission: MC-EMPA
+      note: "Admission into one of the following: 706AA Master of Social Policy, MC-EMPA Executive Master of Public Administration"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+  - politics
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/soci90003
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

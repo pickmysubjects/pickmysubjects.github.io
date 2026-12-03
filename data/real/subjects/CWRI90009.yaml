@@ -1,0 +1,44 @@
+code: CWRI90009
+title: Writing Fiction for Young People
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - admission: GDA-ARTS
+      note: "Admission into or selection of one of the following: Admission into or selection of one of the following: D01LF Master of Creative Writing, Publishing and Editing BH-ARTS Bachelor of Arts (Degree with Honours) GDA-ARTS Graduate Diploma in Arts (Advanced)"
+    - admission: D01LF
+      note: "Admission into or selection of one of the following: Admission into or selection of one of the following: D01LF Master of Creative Writing, Publishing and Editing BH-ARTS Bachelor of Arts (Degree with Honours) GDA-ARTS Graduate Diploma in Arts (Advanced)"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - literature
+assessment:
+  - kind: presentation
+    weight: 10
+    timing:
+      kind: week
+      from: 1
+      to: 12
+      text: From Week 1 to Week 12
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: participation
+    weight: 60
+weekly_contact_hours: 2
+breadth_for: []
+recommended:
+  - CWRI20002
+  - CWRI30001
+handbook: https://handbook.unimelb.edu.au/2027/subjects/cwri90009
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page's admission list names D01LF (Master of Creative Writing, Publishing and Editing), which the import dropped; added as one more admission."

@@ -1,0 +1,38 @@
+code: FLTV70042
+title: Cinematic Writing
+level: 7
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - film-and-screen
+  - literature
+assessment:
+  - kind: presentation
+    weight: 25
+    group: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 65
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+  - kind: participation
+    weight: 10
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/fltv70042
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
