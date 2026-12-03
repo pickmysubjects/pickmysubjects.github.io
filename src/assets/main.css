@@ -1394,35 +1394,37 @@ html {
   }
 }
 
-/* ---------- Master's side: the same field, purple-led (violet, indigo, lilac, periwinkle) ---------- */
+/* ---------- Master's side: the same field in its own three colours ----------
+   Like the bachelor's side (pink lead, periwinkle second, peach warmth), three families, not one:
+   violet leads, a deep blue is the second colour, and a warm gold (a graduation gown's) lights it.
+   Shapes as solid as the bachelor's, so the glass has as much colour to bend. */
 :root[data-level='master'] {
-  background-color: #e6e0f8;
+  background-color: #e7e2f7;
   background-image:
-    radial-gradient(55% 24% at 0% 20%, rgb(178 150 245 / 75%), transparent 65%),
-    radial-gradient(50% 24% at 100% 32%, rgb(157 170 255 / 70%), transparent 65%),
-    radial-gradient(40% 20% at 40% 48%, rgb(139 108 240 / 42%), transparent 65%),
-    radial-gradient(45% 22% at 74% 64%, rgb(150 100 220 / 38%), transparent 65%),
-    radial-gradient(55% 24% at 6% 80%, rgb(190 180 250 / 75%), transparent 65%),
-    radial-gradient(45% 22% at 96% 82%, rgb(196 168 245 / 62%), transparent 65%),
-    linear-gradient(180deg, #e9e0fa 0%, #e0e3fa 35%, #ece2fa 70%, #e9e0fa 100%);
+    radial-gradient(55% 24% at 0% 20%, rgb(176 140 250 / 75%), transparent 65%),
+    radial-gradient(50% 24% at 100% 32%, rgb(128 160 255 / 70%), transparent 65%),
+    radial-gradient(40% 20% at 40% 48%, rgb(120 100 240 / 42%), transparent 65%),
+    radial-gradient(45% 22% at 74% 64%, rgb(150 92 214 / 38%), transparent 65%),
+    radial-gradient(55% 24% at 6% 80%, rgb(255 214 150 / 72%), transparent 65%),
+    radial-gradient(45% 22% at 96% 82%, rgb(150 176 250 / 62%), transparent 65%),
+    linear-gradient(180deg, #ebe0fa 0%, #dfe6fb 35%, #f8ecdc 70%, #ebe0fa 100%);
 }
 
 :root[data-level='master'] .backdrop {
   background:
-    /* Quieter than the bachelor's side: the shapes muted, their glow faint (a more grown-up look). */
-    radial-gradient(circle 110px at 7% 24%, rgb(150 128 220 / 55%), rgb(122 96 200 / 35%) 40%, rgb(122 96 200 / 0%) 100%),
-    radial-gradient(circle 86px at 95% 46%, rgb(140 150 220 / 50%), rgb(110 120 200 / 30%) 40%, rgb(110 120 200 / 0%) 100%),
-    radial-gradient(circle 64px at 72% 9%, rgb(200 186 240 / 50%), rgb(170 150 225 / 30%) 40%, rgb(170 150 225 / 0%) 100%),
-    radial-gradient(circle 210px at 7% 24%, rgb(150 128 220 / 22%), transparent 100%),
-    radial-gradient(circle 170px at 95% 46%, rgb(130 140 220 / 20%), transparent 100%),
-    radial-gradient(circle 130px at 72% 9%, rgb(190 175 235 / 20%), transparent 100%),
-    radial-gradient(55% 45% at 0% 0%, rgb(178 150 245 / 75%), transparent 70%),
-    radial-gradient(50% 50% at 100% 22%, rgb(157 170 255 / 70%), transparent 70%),
-    radial-gradient(40% 36% at 38% 42%, rgb(139 108 240 / 45%), transparent 70%),
-    radial-gradient(45% 40% at 72% 66%, rgb(150 100 220 / 40%), transparent 70%),
-    radial-gradient(55% 45% at 10% 95%, rgb(190 180 250 / 75%), transparent 70%),
-    radial-gradient(45% 40% at 95% 100%, rgb(196 168 245 / 65%), transparent 70%),
-    linear-gradient(160deg, #e9e0fa 0%, #e0e3fa 50%, #ece2fa 100%);
+    radial-gradient(circle 110px at 7% 24%, #a77bf5, rgb(122 70 214 / 85%) 30%, rgb(122 70 214 / 45%) 62%, rgb(122 70 214 / 0%) 100%),
+    radial-gradient(circle 86px at 95% 46%, #7f9cff, rgb(70 98 224 / 85%) 30%, rgb(70 98 224 / 45%) 62%, rgb(70 98 224 / 0%) 100%),
+    radial-gradient(circle 64px at 72% 9%, #ffd59a, rgb(246 178 92 / 85%) 30%, rgb(246 178 92 / 45%) 62%, rgb(246 178 92 / 0%) 100%),
+    radial-gradient(circle 210px at 7% 24%, rgb(167 123 245 / 55%), rgb(167 123 245 / 18%) 55%, transparent 100%),
+    radial-gradient(circle 170px at 95% 46%, rgb(127 156 255 / 55%), rgb(127 156 255 / 18%) 55%, transparent 100%),
+    radial-gradient(circle 130px at 72% 9%, rgb(255 200 130 / 55%), rgb(255 200 130 / 18%) 55%, transparent 100%),
+    radial-gradient(55% 45% at 0% 0%, rgb(176 140 250 / 75%), transparent 70%),
+    radial-gradient(50% 50% at 100% 22%, rgb(128 160 255 / 70%), transparent 70%),
+    radial-gradient(40% 36% at 38% 42%, rgb(120 100 240 / 45%), transparent 70%),
+    radial-gradient(45% 40% at 72% 66%, rgb(150 92 214 / 40%), transparent 70%),
+    radial-gradient(55% 45% at 10% 95%, rgb(255 214 150 / 72%), transparent 70%),
+    radial-gradient(45% 40% at 95% 100%, rgb(150 176 250 / 65%), transparent 70%),
+    linear-gradient(160deg, #ebe0fa 0%, #dfe6fb 50%, #f8ecdc 100%);
 }
 
 @media (prefers-color-scheme: dark) {
