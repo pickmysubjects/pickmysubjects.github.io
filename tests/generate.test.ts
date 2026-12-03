@@ -241,6 +241,42 @@ describe('a winter-only subject that later semester subjects build on', () => {
   })
 })
 
+describe('a summer/winter-only subject a Semester 2 subject needs', () => {
+  // A 100-point coursework master's from a mid-year start: W runs only in summer and winter and
+  // needs the first semester's subjects; D (Semester 2 only) needs W. At the usual two semesters
+  // D can't fit with or without short terms, and a longer plan without short terms never reaches
+  // it (W is only placed once the semesters are filled), so the longer plans need short terms.
+  const C = 'MC-XSHORT'
+  const sub = (code: string, offerings: string[], more: Record<string, unknown> = {}) =>
+    subject({ code, level: 9, source_year: 2027, offerings: Object.fromEntries([2027, 2028, 2029, 2030, 2031].map((y) => [String(y), offerings])), categories: { [C]: 'course' }, ...more })
+  const both = ['semester-1', 'semester-2']
+  const first = ['YYYY90001', 'YYYY90002', 'YYYY90003', 'YYYY90004']
+  const subjects = [
+    ...first.map((c) => sub(c, both)),
+    sub('YYYY90008', ['summer', 'winter'], { prerequisites: { all: first } }),
+    sub('YYYY90009', ['semester-2'], { prerequisites: { all: ['YYYY90008'] } }),
+    sub('YYYY90010', both),
+    sub('YYYY90011', both),
+  ]
+  const course = courseFileSchema.parse({
+    code: C, title: 'Test master', year: 2027, total_points: 100, standard_load: 50, listed_only: true, categories: ['course'],
+    rules: [
+      { id: 'total', kind: 'points', min: 100, description: '100 points' },
+      { id: 'all', kind: 'requirement', paths: [[{ all: subjects.map((s) => s.code) }]], description: 'Everything' },
+    ],
+  })
+  const data = dataset(subjects, { courses: [course] })
+
+  it('plans the Semester 2 after the short term instead of leaving the subject out', () => {
+    const r = generatePlan({ data, profile: { results: [], skills: {}, interests: [], goal: 'balanced' }, course: C, courseYear: 2027, startYear: 2027, startPeriod: 'semester-2', load: 50 })
+    expect(r.unplaced.map((u) => u.code)).toEqual([])
+    const at = (c: string) => r.plan.terms.findIndex((t) => t.subjects.includes(c))
+    expect(['summer', 'winter']).toContain(r.plan.terms[at('YYYY90008')]?.period)
+    expect(r.plan.terms[at('YYYY90009')]?.period).toBe('semester-2')
+    expect(at('YYYY90009')).toBeGreaterThan(at('YYYY90008'))
+  })
+})
+
 describe('generatePlan never takes a graduate route', () => {
   it('plans Informatics the undergraduate way, with nothing from a master’s degree', async () => {
     const real = realData()

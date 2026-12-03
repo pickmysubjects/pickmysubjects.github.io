@@ -1,0 +1,43 @@
+# Master of Psychiatry (online), 2027 Handbook. Facts re-expressed in our own words.
+# 150 points over three years part-time: six core subjects and four 6.25-point selectives.
+# Our readings:
+# - Core: Core Psychiatry I and II, Child and Adolescent, Consultation Liaison and Old Age
+#   Psychiatry, and one of PSYT90093 (Psychiatric Research Project, needs PSYT90010 first, left
+#   to the subjects' data) or PSYT90094 (Special Topics).
+# - Contradiction: the selectives are to be "two May and two July", but none of the listed
+#   selectives runs in July; four run in May (PSYT90088, PSYT90016, PSYT90022, PSYT90059) and five
+#   in June. Read as two from the May subjects and two from the June ones.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-PO
+title: Master of Psychiatry (online)
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mpsychiatry
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-po/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: core
+    kind: compulsory
+    subjects: [PSYT90078, PSYT90079, PSYT90006, PSYT90024, PSYT90004]
+    description: Five core subjects (106.25 points)
+  - id: core-choice
+    kind: requirement
+    paths:
+      - - all: [PSYT90093]
+      - - all: [PSYT90094]
+    description: "Sixth core subject: the Psychiatric Research Project or Special Topics in Psychiatry"
+  - id: selectives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [PSYT90088, PSYT90016, PSYT90022, PSYT90059] }
+        - choose: { points: 12.5, from: [PSYT90090, PSYT90014, PSYT90010, PSYT90061, PSYT90023] }
+    description: Four selectives (25 points), two in May and two in June

@@ -1,0 +1,45 @@
+# Master of Advanced Nursing Practice, 2027 Handbook. Facts re-expressed in our own words.
+# 100 points: 25 points of compulsory subjects, 25 of capstone subjects, and 50 points by either
+# the Coursework option (one pharmacology core selective and three electives) or the Research
+# option (the two-part Independent Study Project, one research core selective and one elective).
+# Our readings:
+# - Electives: the Discipline Electives and Other Electives tables. "No longer available" ones are
+#   left out (POPH90256, PSYT90092); "Not available in 2027" ones stay listed.
+# - The Research option also allows "an additional subject listed under Graduate Certificate
+#   Specialty Subjects" as the elective; no such list is given, so only the tables are offered.
+#   The listed electives are enough to complete either option.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-ANP
+title: Master of Advanced Nursing Practice
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcanp
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-anp/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: core
+    kind: compulsory
+    subjects: [NURS90069, NURS90086]
+    description: Compulsory subjects (25 points)
+  - id: capstone
+    kind: compulsory
+    subjects: [NURS90070, NURS90120]
+    description: Capstone subjects (25 points)
+  - id: option
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [PHRM90002, NURS90012, NURS90075, NURS90167] }
+        - choose: { points: 37.5, from: [NURS90012, NURS90018, NURS90067, NURS90068, NURS90084, NURS90085, NURS90087, NURS90088, NURS90093, NURS90104, NURS90121, NURS90122, NURS90138, NURS90139, NURS90141, NURS90142, NURS90147, NURS90149, NURS90151, NURS90152, NURS90076, NURS90137, EDUC90742, GENP90017, GENP90021, HLTH90007, HLTH90008, HLTH90009, ISYS90069, MEDI90085, MEDI90107, MEDI90108, MEDI90109, MEDI90110, MEDI90111, NURS90105, PHRM90002, POPH90257, POPH90258, PSYT90097, PSYT90112, REHB90001, REHB90002, REHB90005, REHB90006, SCWK90027, EDUC90741, POPH90308, POPH90270] }
+      - - all: [NURS90164, NURS90165]
+        - choose: { points: 12.5, from: [NURS90059, HLTH90002] }
+        - choose: { points: 12.5, from: [NURS90012, NURS90018, NURS90067, NURS90068, NURS90084, NURS90085, NURS90087, NURS90088, NURS90093, NURS90104, NURS90121, NURS90122, NURS90138, NURS90139, NURS90141, NURS90142, NURS90147, NURS90149, NURS90151, NURS90152, NURS90076, NURS90137, EDUC90742, GENP90017, GENP90021, HLTH90007, HLTH90008, HLTH90009, ISYS90069, MEDI90085, MEDI90107, MEDI90108, MEDI90109, MEDI90110, MEDI90111, NURS90105, PHRM90002, POPH90257, POPH90258, PSYT90097, PSYT90112, REHB90001, REHB90002, REHB90005, REHB90006, SCWK90027, EDUC90741, POPH90308, POPH90270] }
+    description: "The Coursework option (core selective and three electives) or the Research option (project, research selective and one elective)"

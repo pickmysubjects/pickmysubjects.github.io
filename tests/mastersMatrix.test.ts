@@ -24,6 +24,13 @@ const LONGER: Record<string, Longer | Longer[]> = {
   // Long NURS90132 needs both, so from a mid-year start it begins in the third calendar year's
   // Semester 1 and ends in its Semester 2 (the course is two years part-time in the Handbook).
   'MC-ANPNP': ['semester-2', 50, 4, 'Semester 1-only NURS90134 → Semester 2-only NURS90163 → Year Long NURS90132'],
+  // 2026-12-03: EDUC90803/EDUC90804 → EDUC90836 run in March (Semester 1) only and follow Year 1,
+  // so full-time from either start EDUC90836 lands in the fifth semester (the Handbook course is
+  // 36 months part-time).
+  'MC-CLINED': [
+    ['semester-1', 50, 5, 'Semester 1-only chain EDUC90803/EDUC90804 → EDUC90836'],
+    ['semester-2', 50, 5, 'Semester 1-only chain EDUC90803/EDUC90804 → EDUC90836'],
+  ],
 }
 
 describe("master's plans across every specialisation, start and load", async () => {

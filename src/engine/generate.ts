@@ -176,7 +176,12 @@ function generateFrom(raw: GenerateInput): GenerateResult {
   const extraForRules = Math.ceil((2 * (course0Load?.standardLoad ?? FULL_LOAD)) / loadOf(input, course0Load))
   for (let terms = base + 1; terms <= Math.max(maxTerms(input), base + extraForRules) && shortfall(result) > 0; terms++) {
     if (terms > base + extraForRules && result.unplaced.length === 0) break
-    const longer = buildPlan({ ...roomInput, maxTerms: terms })
+    let longer = buildPlan({ ...roomInput, maxTerms: terms })
+    // Short terms only tied at the usual length (both left the same subject out) can still be what
+    // a longer plan needs: a summer/winter-only subject comes before a semester subject that needs
+    // it, and only with short terms in the plan does the semester after it get filled (a winter
+    // capstone, then the Semester 2 subject resting on it). Tried when the plain plan doesn't help.
+    if (roomInput === input && shortfall(longer) >= shortfall(result)) longer = buildPlan({ ...input, useShortTerms: true, maxTerms: terms })
     if (shortfall(longer) >= shortfall(result)) continue
     const extra = terms - base
     longer.notes.push(note('extraTerms', { n: extra }, `Planned ${extra} extra semester(s) so every required subject fits.`))

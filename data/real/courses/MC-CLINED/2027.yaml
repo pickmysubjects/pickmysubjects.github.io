@@ -1,0 +1,41 @@
+# Master of Clinical Education, 2027 Handbook. Facts re-expressed in our own words.
+# 150 points of core subjects over three years part-time, laid out by year and semester.
+# Our readings:
+# - Contradiction: the course rules call EDUC90837 "Clinical Education Research Proposal" and
+#   EDUC90836 "Leadership in Clinical Education"; the subject table names them "Clinical Education
+#   Research & Practice 1" and "Health Professional Education Leadership". Same codes, so kept.
+# - The rules put EDUC90838 in Semester 2, Year 3; it is offered Semester 1 (Early-Start) and
+#   Semester 2 (Extended). Held to Year 3 only.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-CLINED
+title: Master of Clinical Education
+year: 2027
+total_points: 150
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcclined
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-clined/course-structure
+verified_on: 2026-12-02 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 150
+    description: 150 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [EDUC90741, EDUC90742, EDUC90744, EDUC91354]
+    year: 1
+    description: Year 1 core subjects (50 points)
+  - id: year2
+    kind: compulsory
+    subjects: [EDUC90803, EDUC90804, EDUC91355, EDUC91375, EDUC91374]
+    year: 2
+    description: Year 2 core subjects (50 points)
+  - id: year3
+    kind: compulsory
+    subjects: [EDUC90837, EDUC90836, EDUC90838]
+    year: 3
+    description: Year 3 core subjects (50 points)
