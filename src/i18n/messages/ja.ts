@@ -3051,6 +3051,8 @@ export const ja: Messages = {
   },
   wizard: {
     searchCourse: "学位を検索（例：Science）",
+    showAllCourses: "全 {n} コースを表示",
+    entryPoints: "{n} 単位",
     qDiploma: "同時履修のディプロマを加えますか？（任意）",
     noDiploma: "ディプロマなし",
     diplomaHint: "学位とは別に 100 ポイント、ふつうは 1 年延びます。",

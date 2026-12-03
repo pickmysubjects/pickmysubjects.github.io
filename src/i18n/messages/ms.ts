@@ -3051,6 +3051,8 @@ export const ms: Messages = {
   },
   wizard: {
     searchCourse: "Cari ijazah, cth. Science",
+    showAllCourses: "Tunjuk semua {n} kursus",
+    entryPoints: "{n} mata",
     qDiploma: "Tambah diploma serentak? (pilihan)",
     noDiploma: "Tiada diploma",
     diplomaHint: "100 mata lagi di sebelah ijazah anda, biasanya setahun lagi.",

@@ -3051,6 +3051,8 @@ export const hi: Messages = {
   },
   wizard: {
     searchCourse: "डिग्री खोजें, जैसे Science",
+    showAllCourses: "सभी {n} कोर्स दिखाएँ",
+    entryPoints: "{n} पॉइंट",
     qDiploma: "साथ में एक डिप्लोमा जोड़ें? (वैकल्पिक)",
     noDiploma: "कोई डिप्लोमा नहीं",
     diplomaHint: "डिग्री के साथ 100 पॉइंट और, आमतौर पर एक साल ज़्यादा।",

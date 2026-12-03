@@ -56,6 +56,29 @@ const shownCourses = computed(() => {
   const sorted = [...props.courses].sort((a, b) => name(a).localeCompare(name(b), 'en') || b.totalPoints - a.totalPoints)
   return q ? sorted.filter((c) => c.title.toLowerCase().includes(q) || c.code.toLowerCase().includes(q) || c.code === draft.value.course) : sorted
 })
+// A master's entry programs (200/150/100 points) are one course: one card, with the points to pick
+// inside it, so the list isn't three near-identical cards per course.
+const entryBase = (c: Course) => c.code.replace(/-(100|150|200)[A-Z]?$/, '')
+const plainTitle = (c: Course) => c.title.replace(/\s*\(\d+[-\s]point.*\)\s*$/i, '')
+// A lettered program (100A, 100B) keeps its letter on its points button.
+const entryLetter = (c: Course) => /-\d{3}([A-Z])$/.exec(c.code)?.[1] ?? ''
+const courseGroups = computed(() => {
+  const groups = new Map<string, Course[]>()
+  for (const c of shownCourses.value) {
+    const k = `${entryBase(c)}-${c.year}`
+    groups.set(k, [...(groups.get(k) ?? []), c])
+  }
+  return [...groups.values()]
+})
+// Without a search, a long list shows its first cards and the one(s) that matter (chosen, advised).
+const COURSE_PREVIEW = 16
+const showAllCourses = shallowRef(false)
+const visibleGroups = computed(() => {
+  if (courseQuery.value.trim() || showAllCourses.value || courseGroups.value.length <= COURSE_PREVIEW + 4) return courseGroups.value
+  return courseGroups.value.filter((g, i) => i < COURSE_PREVIEW || g.some((c) => isChosen(c) || adviceFor(c.code)))
+})
+/** The program a group's card stands for: the chosen one, else the one the background points to, else the longest. */
+const groupLead = (g: Course[]) => g.find(isChosen) ?? g.find((c) => adviceFor(c.code)) ?? g[0]!
 const draft = shallowRef<PlanSetup>({ ...props.setup, ...start0 })
 const step = shallowRef(Math.min(Math.max(props.startAt, 0), 2))
 // Each step counted once per opening (anonymous, no answers), to see where students stop.
@@ -199,25 +222,35 @@ const adviceFor = (code: string) => advice.value.find((a) => a.course === code)
         <input v-model="courseQuery" type="search" class="course-search-input" :placeholder="t('wizard.searchCourse')" :aria-label="t('wizard.searchCourse')" />
       </label>
       <div class="options options-courses">
-        <button
-          v-for="c in shownCourses"
-          :key="`${c.code}-${c.year}`"
-          type="button"
-          class="option"
-          :aria-pressed="isChosen(c)"
-          @click="chooseCourse(c)"
-        >
-          <span>
-            <!-- An entry program the background points to gets the tag; a Data Science stream is a line only. -->
-            <span v-if="adviceFor(c.code) && !adviceFor(c.code)!.stream && !adviceFor(c.code)!.info" class="likely">{{ t('entryAdvice.likely') }}</span>
-            {{ c.title }}
-            <span v-if="adviceFor(c.code)" class="intl-hint likely-why">{{ t(`entryAdvice.${adviceFor(c.code)!.reason}`) }}</span>
-            <!-- The entry conditions, unless the line above already says why this one. -->
-            <span v-else-if="c.entryNote" class="intl-hint">{{ t(`entry.${c.entryNote}`) }}</span>
+        <div v-for="g in visibleGroups" :key="`${g[0]!.code}-${g[0]!.year}`" class="option option-course" :aria-pressed="g.some(isChosen)">
+          <button type="button" class="option-main" :aria-pressed="g.some(isChosen)" @click="chooseCourse(groupLead(g))">
+            <span>
+              <!-- An entry program the background points to gets the tag; a Data Science stream is a line only. -->
+              <span v-if="adviceFor(groupLead(g).code) && !adviceFor(groupLead(g).code)!.stream && !adviceFor(groupLead(g).code)!.info" class="likely">{{ t('entryAdvice.likely') }}</span>
+              {{ g.length > 1 ? plainTitle(groupLead(g)) : groupLead(g).title }}
+              <span v-if="adviceFor(groupLead(g).code)" class="intl-hint likely-why">{{ t(`entryAdvice.${adviceFor(groupLead(g).code)!.reason}`) }}</span>
+              <!-- The entry conditions, unless the line above already says why this one. -->
+              <span v-else-if="groupLead(g).entryNote" class="intl-hint">{{ t(`entry.${groupLead(g).entryNote}`) }}</span>
+            </span>
+            <Check v-if="g.some(isChosen)" :size="18" aria-hidden="true" />
+          </button>
+          <span v-if="g.length > 1" class="entry-points">
+            <button
+              v-for="c in g"
+              :key="c.code"
+              type="button"
+              class="entry-point"
+              :aria-pressed="isChosen(c)"
+              @click="chooseCourse(c)"
+            >
+              {{ t('wizard.entryPoints', { n: c.totalPoints }) }}{{ entryLetter(c) ? ` ${entryLetter(c)}` : '' }}
+            </button>
           </span>
-          <Check v-if="isChosen(c)" :size="18" aria-hidden="true" />
-        </button>
+        </div>
       </div>
+      <button v-if="visibleGroups.length < courseGroups.length" type="button" class="button show-all-courses" @click="showAllCourses = true">
+        {{ t('wizard.showAllCourses', { n: courseGroups.length }) }}
+      </button>
       <p v-if="isMaster" class="scope-note">{{ t('wizard.scopeMaster') }}</p>
       <template v-else>
         <p class="scope-note">{{ t('wizard.scopeShort') }}<InfoTip :text="t('wizard.scope')" /></p>
@@ -515,6 +548,57 @@ const adviceFor = (code: string) => advice.value.find((a) => a.course === code)
 .options-courses .option {
   min-height: 52px;
   padding: 8px 16px;
+}
+
+/* A course card: the course itself, then its entry programs (points) when it has more than one. */
+.option-course {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.option-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.entry-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.entry-point {
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--glass-fill);
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: var(--fs-meta);
+  cursor: pointer;
+}
+
+.entry-point[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent-fill);
+  color: var(--accent-fill-ink);
+}
+
+.show-all-courses {
+  justify-self: center;
+  margin-top: var(--space-2);
 }
 
 .option:hover {

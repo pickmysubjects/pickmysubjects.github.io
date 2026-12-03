@@ -3051,6 +3051,8 @@ export const zhTW: Messages = {
   },
   wizard: {
     searchCourse: "搜尋學位，例如 Science",
+    showAllCourses: "顯示全部 {n} 個課程",
+    entryPoints: "{n} 學分",
     qDiploma: "加讀一個並讀文憑嗎？（可選）",
     noDiploma: "不加文憑",
     diplomaHint: "在學位之外多讀 100 學分，通常多讀一年。",

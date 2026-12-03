@@ -3057,6 +3057,8 @@ export const en = {
   },
   wizard: {
     searchCourse: "Search degrees, e.g. Science",
+    showAllCourses: "Show all {n} courses",
+    entryPoints: "{n} points",
     qDiploma: "Adding a concurrent diploma? (optional)",
     noDiploma: "No diploma",
     diplomaHint: "100 more points next to your degree, usually one more year.",

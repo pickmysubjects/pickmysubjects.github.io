@@ -3051,6 +3051,8 @@ export const zhCN: Messages = {
   },
   wizard: {
     searchCourse: "搜索学位，比如 Science",
+    showAllCourses: "显示全部 {n} 个课程",
+    entryPoints: "{n} 学分",
     qDiploma: "加读一个并读文凭吗？（可选）",
     noDiploma: "不加文凭",
     diplomaHint: "在学位之外多读 100 学分，通常多读一年。",

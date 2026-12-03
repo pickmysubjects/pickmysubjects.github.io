@@ -3051,6 +3051,8 @@ export const vi: Messages = {
   },
   wizard: {
     searchCourse: "Tìm bằng, ví dụ Science",
+    showAllCourses: "Xem tất cả {n} khóa học",
+    entryPoints: "{n} điểm",
     qDiploma: "Học thêm một văn bằng song song? (không bắt buộc)",
     noDiploma: "Không học văn bằng",
     diplomaHint: "Thêm 100 tín chỉ ngoài ngành chính, thường lâu thêm một năm.",
