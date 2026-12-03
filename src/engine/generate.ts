@@ -1297,13 +1297,18 @@ function resolvePrereqs(expr: ReqExpr, done: Set<string>, required: Set<string>,
   return [] // admission / manual can't be resolved to specific subjects
 }
 
-/** Whether `code` needs `target` first, through its prerequisites or corequisites (a few steps deep). */
+/**
+ * Whether `code` needs `target` first, through its prerequisites or corequisites (a few steps deep).
+ * Naming `target` only as a corequisite doesn't count: the two can be taken in the same semester
+ * (a thesis Part 1 and its "enrol in one of these" methods subject name each other that way).
+ */
 function needsFirst(code: string, target: string, data: Dataset, depth = 4): boolean {
   if (depth === 0) return false
   const s = data.subjects[code]
   if (!s) return false
-  const refs = [...referencedSubjects(s.prerequisites), ...referencedSubjects(s.corequisites)]
-  return refs.includes(target) || refs.some((r) => r !== code && needsFirst(r, target, data, depth - 1))
+  const pre = referencedSubjects(s.prerequisites)
+  const refs = [...pre, ...referencedSubjects(s.corequisites)]
+  return pre.includes(target) || refs.some((r) => r !== code && r !== target && needsFirst(r, target, data, depth - 1))
 }
 
 /** Would adding this subject break a non-allowed pair with one already completed or required? */
