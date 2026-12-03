@@ -1,3 +1,4 @@
+import { isGraduateCode } from '../engine/graduateCourses'
 import { computed, type Ref } from 'vue'
 import { hasFitProfile, heldMajorIds, recommend, studyYear, subjectDifficulty, subjectFit, yearLevel, type Dataset, type Exclusion, type Profile, type RecommendOptions, type SubjectFit } from '@/engine'
 import { useDataset } from './useDataset'
@@ -16,7 +17,7 @@ export function useSortForMeOptions() {
   return computed<RecommendOptions>(() => ({
     planned: plan.plannedCodes.value,
     course: plan.setup.value.course,
-    maxLevel: yearLevel(profile.value.results, data.value, profile.value.credit),
+    maxLevel: yearLevel(profile.value.results, data.value, profile.value.credit, plan.setup.value.course),
     programme: {
       courseYear: plan.setup.value.courseYear,
       components: heldMajorIds(plan.plan.value).filter((id): id is string => !!id),
@@ -44,7 +45,8 @@ export function useSubjectFit(code: Ref<string>, year: Ref<number>) {
   const fit = computed(() => card.value?.fit ?? null)
   const ahead = computed(() => card.value?.ahead ?? aheadOf(data.value, options.value, code.value))
   // A graduate subject (level 9) counts as a final-year one: never "taken in year 9".
-  const graduate = computed(() => (data.value.subjects[code.value]?.level ?? 1) > 3)
+  // Only on a bachelor's plan: in a master's, graduate subjects are the course's own.
+  const graduate = computed(() => (data.value.subjects[code.value]?.level ?? 1) > 3 && !isGraduateCode(options.value.course))
   return { difficulty, hasProfile, fit, course, ahead, graduate }
 }
 

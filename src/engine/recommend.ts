@@ -1,3 +1,4 @@
+import { isGraduateCode } from './graduateCourses'
 import { thisYear } from './dataYear'
 import { forCourse } from './forCourse'
 import { offeredIn, periodsFor, termKey } from './availability'
@@ -1247,8 +1248,12 @@ export function studyYear(level: number): number {
   return Math.min(level, 3)
 }
 
-/** The highest level a student can usually take: year 1 until 100 points are done, and so on. */
-export function yearLevel(results: Profile['results'], data: Dataset, credit?: readonly Credit[]): number {
+/**
+ * The highest level a student can usually take: year 1 until 100 points are done, and so on. A
+ * coursework master's has no year levels: its student may take any of its subjects from the start.
+ */
+export function yearLevel(results: Profile['results'], data: Dataset, credit?: readonly Credit[], course?: string): number {
+  if (isGraduateCode(course)) return 3
   const done = passedCodes(results, data.subjects).reduce((sum, c) => sum + (data.subjects[c]?.points ?? 12.5), 0) + creditPoints(credit)
   return Math.min(3, Math.floor(done / 100) + 1)
 }
