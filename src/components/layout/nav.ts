@@ -88,6 +88,8 @@ export const MENUS: MenuArea[] = [
       { key: 'browse.switchSubjects', desc: 'menu.d.allSubjects', to: 'subjects/', icon: Library },
       { key: 'browse.switchMajors', desc: 'menu.d.majors', to: 'majors/', icon: GraduationCap },
       { key: 'browse.switchCareers', desc: 'menu.d.careers', to: 'careers/', icon: Briefcase },
+      // The newest Handbook year's changes, where students look for subjects (update the year with each new Handbook).
+      { key: 'menu.yearChanges', desc: 'menu.d.yearChanges', to: 'changes/2027/', icon: History },
     ],
     searchOnly: [
       { key: 'tools.easy', desc: 'menu.d.easy', to: 'subjects/easy/', icon: Scale },
