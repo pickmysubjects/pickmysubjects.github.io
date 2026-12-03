@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useStudyLevel } from '@/composables/useStudyLevel'
 import InfoTip from '@/components/InfoTip.vue'
 import { computed, shallowRef } from 'vue'
 import { courseFocus, type Skill } from '@/engine'
@@ -22,6 +23,7 @@ const suggestion = (k: Skill) => {
 }
 // The first few, plus any already rated; the rest a tap away.
 const FIRST = 8
+const { isMaster } = useStudyLevel()
 const showAll = shallowRef(false)
 const shown = computed(() => (showAll.value ? order.value : order.value.filter((k, i) => i < FIRST || skills.value[k] !== undefined || suggestion(k) !== null)))
 const hidden = computed(() => order.value.length - shown.value.length)
@@ -32,7 +34,8 @@ const LEVELS = [1, 2, 3, 4, 5] as const
 // (UniMelb bands once they have uni results; their school system's before that). Labels only.
 const scale = computed<MarkScale>(() => {
   const saved = profile.value.markScale
-  return isMarkScale(saved) ? saved : defaultMarkScale(locale.value, profile.value.results.length > 0)
+  // A master's student reads marks from a degree, not school: the university scale by default.
+  return isMarkScale(saved) ? saved : defaultMarkScale(locale.value, profile.value.results.length > 0 || isMaster.value)
 })
 const ranges = computed(() => MARK_SCALES[scale.value])
 function onScale(e: Event): void {
