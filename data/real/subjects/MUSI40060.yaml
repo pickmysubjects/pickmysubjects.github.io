@@ -1,0 +1,29 @@
+code: MUSI40060
+title: Concerto
+level: 4
+points: 18.75
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  manual: Selection of the Performance specialisation (formal) in the BH-MUS Bachelor of Music (Degree with Honours)
+corequisites: none
+non_allowed: []
+skills:
+  - music
+topics:
+  - music
+  - performance
+assessment:
+  - kind: assignment
+    weight: 100
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 4
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi40060
+source_year: 2027
+verified_on: 2026-12-04
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

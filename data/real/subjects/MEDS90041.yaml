@@ -1,0 +1,24 @@
+code: MEDS90041
+title: "MD Discovery 3: Integration"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - winter
+prerequisites:
+  all:
+    - MEDS90004
+    - MEDS90040
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/meds90041
+source_year: 2027
+verified_on: 2026-12-04
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

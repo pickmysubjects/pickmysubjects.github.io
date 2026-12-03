@@ -1,0 +1,22 @@
+code: PHTY90040
+year: 2027
+learn:
+  en: "Credit for professional development: submit a portfolio of courses, workshops, in-services, conferences, talks or research."
+  zh: "为专业发展记学分：提交课程、工作坊、院内培训、会议、报告或研究的作品集。"
+  zh-TW: "為專業發展計學分：提交課程、工作坊、院內訓練、研討會、報告或研究的作品集。"
+  ja: "専門能力開発を単位として認める科目。講座、ワークショップ、院内研修、学会、発表、研究の記録をポートフォリオで提出します。"
+  ko: "전문성 개발을 학점으로 인정합니다. 강좌, 워크숍, 원내 교육, 학회, 발표, 연구 기록을 포트폴리오로 제출합니다."
+  vi: "Công nhận phát triển chuyên môn: nộp hồ sơ gồm khóa học, hội thảo, đào tạo tại viện, hội nghị, bài trình bày hoặc nghiên cứu."
+  ms: "Kredit untuk pembangunan profesional: hantar portfolio kursus, bengkel, latihan dalaman, persidangan, pembentangan atau penyelidikan."
+  id: "Kredit untuk pengembangan profesional: kumpulkan portofolio kursus, lokakarya, pelatihan internal, konferensi, presentasi, atau riset."
+  hi: "पेशेवर विकास के लिए क्रेडिट: कोर्स, वर्कशॉप, इन-सर्विस, सम्मेलन, प्रस्तुतियों या शोध का पोर्टफ़ोलियो जमा करें।"
+outcomes:
+  - en: "Show evidence of ongoing professional learning"
+    zh: "提供持续专业学习的证明"
+    zh-TW: "提供持續專業學習的證明"
+    ja: "継続的な専門学習の証拠を示す"
+    ko: "지속적인 전문 학습의 근거를 보여준다"
+    vi: "Chứng minh việc học tập chuyên môn liên tục"
+    ms: "Menunjukkan bukti pembelajaran profesional berterusan"
+    id: "Menunjukkan bukti pembelajaran profesional berkelanjutan"
+    hi: "निरंतर पेशेवर सीखने के प्रमाण दिखाना"

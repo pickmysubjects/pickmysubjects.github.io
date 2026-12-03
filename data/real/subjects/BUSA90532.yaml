@@ -1,0 +1,48 @@
+code: BUSA90532
+title: Business Essentials
+level: 9
+points: 25
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - business
+topics:
+  - business
+  - management
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 10
+    group: true
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: assignment
+    weight: 15
+    group: true
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: exam
+    weight: 35
+    hurdle: true
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/busa90532
+source_year: 2027
+verified_on: 2026-12-04
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

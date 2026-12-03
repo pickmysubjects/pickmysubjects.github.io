@@ -1,0 +1,19 @@
+code: MEDS90020
+title: Principles of Clinical Practice 3
+level: 9
+points: 81.25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: MEDS90004
+corequisites: MEDS90022
+non_allowed: []
+skills: []
+topics:
+  - health
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/meds90020
+source_year: 2027
+verified_on: 2026-12-04
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

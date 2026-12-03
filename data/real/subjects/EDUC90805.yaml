@@ -1,0 +1,39 @@
+code: EDUC90805
+title: Clinical Simulation
+level: 9
+points: 6.25
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - any:
+        - admission: GD-CLINED
+          note: "Admission into one of the following: Admission into or selection of one of the following: GD-CLINED Graduate Diploma in Clinical Education Admission into or selection of one of the following: MC-CLINED Master of Clinical Education"
+        - admission: MC-CLINED
+          note: "Admission into one of the following: Admission into or selection of one of the following: GD-CLINED Graduate Diploma in Clinical Education Admission into or selection of one of the following: MC-CLINED Master of Clinical Education"
+    - all:
+        - EDUC90741
+        - EDUC90742
+        - EDUC90744
+    - EDUC91354
+corequisites: none
+non_allowed: []
+skills: []
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90805
+source_year: 2027
+verified_on: 2026-12-04
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

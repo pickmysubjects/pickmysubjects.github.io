@@ -1,0 +1,42 @@
+code: ECOM40006
+title: Econometrics 3
+level: 4
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - any:
+        - admission: BH-COM
+          note: Admission into BH-COM, BH-ARTS (Economics), Graduate Diploma in Economics or Master of Economics
+        - admission: BH-ARTS
+          note: Admission into BH-COM, BH-ARTS (Economics), Graduate Diploma in Economics or Master of Economics
+    - ECOM30002
+corequisites: none
+non_allowed:
+  - ECOM90013
+skills:
+  - maths
+  - statistics
+topics:
+  - economics
+  - statistics
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: teaching
+      text: Throughout the semester
+  - kind: exam
+    weight: 70
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/ecom40006
+source_year: 2027
+verified_on: 2026-12-04
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

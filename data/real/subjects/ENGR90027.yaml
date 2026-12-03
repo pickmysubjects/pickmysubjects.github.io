@@ -1,0 +1,39 @@
+code: ENGR90027
+title: Engineering Project
+level: 9
+points: 25
+offerings:
+  "2027": []
+prerequisites:
+  permission: application
+  note: Admission into an Engineering masters level coursework degree at the University of Melbourne. Additionally, a selection interview will be conducted for all students.
+corequisites: none
+non_allowed:
+  - ENGR90033
+skills:
+  - business
+  - presentation
+topics:
+  - engineering
+  - management
+assessment:
+  - kind: report
+    weight: 15
+    group: true
+  - kind: presentation
+    weight: 5
+    group: true
+  - kind: presentation
+    weight: 10
+    group: true
+  - kind: report
+    weight: 60
+    group: true
+  - kind: presentation
+    weight: 10
+    group: true
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/engr90027
+source_year: 2027
+verified_on: 2026-12-04
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

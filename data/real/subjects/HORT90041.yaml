@@ -1,0 +1,28 @@
+code: HORT90041
+title: Tree Growth and Function
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - lab
+topics:
+  - biology
+  - environment
+assessment:
+  - kind: quiz
+    weight: 20
+  - kind: test
+    weight: 30
+  - kind: assignment
+    weight: 50
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hort90041
+source_year: 2027
+verified_on: 2026-12-04
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,19 @@
+code: MUSI40122
+title: Figured Bass Realisation 1
+level: 4
+points: 6.25
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed:
+  - MUSI20244
+skills:
+  - music
+topics:
+  - music
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/musi40122
+source_year: 2027
+verified_on: 2026-12-04
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
