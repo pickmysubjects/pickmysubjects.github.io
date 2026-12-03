@@ -1,0 +1,68 @@
+# Master of Arts and Cultural Management, 200-point entry program, 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook runs 175AA as entry programs by prior study (200/150/100 points);
+# each is kept as its own course here. An old-style course code, so flagged `graduate`
+# (graduateCourses.ts).
+# Our readings:
+# - Entry with any bachelor's (see entry_note); not tied to set subjects, so nothing is assumed
+#   done.
+# - Four foundation subjects (50 points) "in the first 50 points", at most one of them at level 1:
+#   the first semester full-time, so held in the first year. Some need earlier subjects in their
+#   area. LING90002 is listed with them.
+# - One capstone stream, in the final 100 points (an order, not enforced): the internship or the
+#   professional project (25 points each), or the minor thesis (37.5 points: two parts over two
+#   consecutive semesters; needs AMGT90029, a compulsory subject). The 25-point streams carry 12.5
+#   more points of core electives or electives, counted in the capstone rule, so every way totals
+#   the program.
+# - Core electives: 25 to 50 points; electives at most 37.5. Written as 25 points of core electives
+#   and 25 more of either list (with the capstone's 12.5, electives stay within 37.5).
+# - External subjects need permission: not offered. Subjects marked "Not available in 2027" stay
+#   listed.
+code: 175AA-200
+title: Master of Arts and Cultural Management (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcacm200
+handbook: https://handbook.unimelb.edu.au/2027/components/175aa-entry-3
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: foundation
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [AHIS20002, AHIS20011, AHIS20016, AHIS20018, AHIS20020, AHIS20021, AHIS30005, AHIS30003, AHIS30027, ENGL20030, ENGL20033, ENGL20034, ENGL30048, ENGL20031, MUSI30053, MUSI20206, MUSI20231, CREA20001, MGMT20001, MGMT30019, MGMT20004, LING90002] }
+      - - choose: { points: 12.5, from: [ENGL10002, MUSI10227, MUSI10047, MGMT10002] }
+        - choose: { points: 37.5, from: [AHIS20002, AHIS20011, AHIS20016, AHIS20018, AHIS20020, AHIS20021, AHIS30005, AHIS30003, AHIS30027, ENGL20030, ENGL20033, ENGL20034, ENGL30048, ENGL20031, MUSI30053, MUSI20206, MUSI20231, CREA20001, MGMT20001, MGMT30019, MGMT20004, LING90002] }
+    first_year: true
+    description: Four foundation subjects (50 points, at most one at level 1), in the first 50 points
+  - id: compulsory
+    kind: compulsory
+    subjects: [AMGT90001, AMGT90004, AMGT90013, AMGT90018, AMGT90029]
+    description: The 5 compulsory subjects (62.5 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [ARTS90024]
+        - choose: { points: 12.5, from: [AMGT90006, AMGT90007, AMGT90012, AMGT90017, AMGT90024, AMGT90032, SCRN90002, ACUR90005, ACUR90007, ACUR90008, AHIS90005, AHIS90007, IBUS90004, INDG90001, MECM90007, MECM90037, MGMT90013, MGMT90234, MGMT90290, PUBL90006, PUBL90014, SCRN90006, AHIS90011, AHIS90008, PUBL90019, PUBL90027, MGMT90031, MGMT90025, ESLA90003, ESLA90004, CWRI90025, AHIS90013, AHIS90012, AMGT90033] }
+      - - all: [MULT90064]
+        - choose: { points: 12.5, from: [AMGT90006, AMGT90007, AMGT90012, AMGT90017, AMGT90024, AMGT90032, SCRN90002, ACUR90005, ACUR90007, ACUR90008, AHIS90005, AHIS90007, IBUS90004, INDG90001, MECM90007, MECM90037, MGMT90013, MGMT90234, MGMT90290, PUBL90006, PUBL90014, SCRN90006, AHIS90011, AHIS90008, PUBL90019, PUBL90027, MGMT90031, MGMT90025, ESLA90003, ESLA90004, CWRI90025, AHIS90013, AHIS90012, AMGT90033] }
+      - - all: [AMGT90027, AMGT90028]
+    description: "One capstone stream: internship, professional project or minor thesis"
+  - id: core-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [AMGT90006, AMGT90007, AMGT90012, AMGT90017, AMGT90024, AMGT90032, SCRN90002] }
+    description: 25 points of core electives
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [AMGT90006, AMGT90007, AMGT90012, AMGT90017, AMGT90024, AMGT90032, SCRN90002, ACUR90005, ACUR90007, ACUR90008, AHIS90005, AHIS90007, IBUS90004, INDG90001, MECM90007, MECM90037, MGMT90013, MGMT90234, MGMT90290, PUBL90006, PUBL90014, SCRN90006, AHIS90011, AHIS90008, PUBL90019, PUBL90027, MGMT90031, MGMT90025, ESLA90003, ESLA90004, CWRI90025, AHIS90013, AHIS90012, AMGT90033] }
+    description: 25 more points of core electives or electives

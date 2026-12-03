@@ -1,0 +1,67 @@
+# Master of Creative Writing, Publishing and Editing, 200-point entry program, 2027 Handbook. Facts
+# re-expressed in
+# our own words. The Handbook runs D01LF as entry programs by prior study (200/150 points); each is
+# kept as its own course here. An old-style course code, so flagged `graduate` (graduateCourses.ts).
+# Our readings:
+# - Entry with any bachelor's (see entry_note); not tied to set subjects, so nothing is assumed
+#   done.
+# - Foundation creative writing subjects (50 points) "in the first 50 points": the first semester
+#   full-time, so held in the first year. Some need earlier creative writing subjects.
+# - One capstone stream, in the final 100 points (an order, not enforced): the creative writing
+#   thesis (62.5 points: two parts over two consecutive semesters plus ARTS90032), the 25-point
+#   creative project, or the publishing stream (PUBL90025, or PUBL90026 and PUBL90015). The 25-point
+#   streams carry 37.5 more points of core electives or electives, counted in the capstone rule.
+# - Core electives: at least 12.5 points (at most 50, which isn't checked when the 25-point streams
+#   take theirs from the core list); electives at least 12.5 points.
+# - External subjects need permission: not offered. Subjects marked "Not available in 2027" stay
+#   listed.
+code: D01LF-200
+title: Master of Creative Writing, Publishing and Editing (200-point program)
+year: 2027
+total_points: 200
+standard_load: 50
+graduate: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcwpe200
+handbook: https://handbook.unimelb.edu.au/2027/components/d01lf-entry-1
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: foundation
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [CWRI20002, CWRI20005, CWRI20007, CWRI20009, CWRI20010, CWRI30001, CWRI30006, CWRI30013, CWRI30014, CWRI30015] }
+    first_year: true
+    description: Foundation creative writing subjects (50 points), in the first 50 points
+  - id: compulsory
+    kind: compulsory
+    subjects: [PUBL90001, PUBL90002]
+    description: The 2 compulsory subjects (25 points)
+  - id: core-electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [CWRI90020, CWRI90021, CWRI90022, CWRI90024] }
+    description: At least one core elective (12.5 points)
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [CWRI90015, CWRI90016, ARTS90032]
+      - - all: [CWRI90019]
+        - choose: { points: 37.5, from: [CWRI90020, CWRI90021, CWRI90022, CWRI90024, CWRI90009, CWRI90023, CWRI90025, CWRI90026, ESLA90003, ESLA90004, PUBL90003, PUBL90006, PUBL90007, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90016, PUBL90020, PUBL90021, PUBL90027, MULT90018, MGMT90127, MGMT90128, MGMT90160] }
+      - - all: [PUBL90025]
+        - choose: { points: 37.5, from: [CWRI90020, CWRI90021, CWRI90022, CWRI90024, CWRI90009, CWRI90023, CWRI90025, CWRI90026, ESLA90003, ESLA90004, PUBL90003, PUBL90006, PUBL90007, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90016, PUBL90020, PUBL90021, PUBL90027, MULT90018, MGMT90127, MGMT90128, MGMT90160] }
+      - - all: [PUBL90026, PUBL90015]
+        - choose: { points: 37.5, from: [CWRI90020, CWRI90021, CWRI90022, CWRI90024, CWRI90009, CWRI90023, CWRI90025, CWRI90026, ESLA90003, ESLA90004, PUBL90003, PUBL90006, PUBL90007, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90016, PUBL90020, PUBL90021, PUBL90027, MULT90018, MGMT90127, MGMT90128, MGMT90160] }
+    description: "One capstone stream: thesis, creative project or publishing"
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [CWRI90009, CWRI90023, CWRI90025, CWRI90026, ESLA90003, ESLA90004, PUBL90003, PUBL90006, PUBL90007, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90016, PUBL90020, PUBL90021, PUBL90027, MULT90018, MGMT90127, MGMT90128, MGMT90160] }
+        - choose: { points: 37.5, from: [CWRI90020, CWRI90021, CWRI90022, CWRI90024, CWRI90009, CWRI90023, CWRI90025, CWRI90026, ESLA90003, ESLA90004, PUBL90003, PUBL90006, PUBL90007, PUBL90009, PUBL90010, PUBL90013, PUBL90014, PUBL90016, PUBL90020, PUBL90021, PUBL90027, MULT90018, MGMT90127, MGMT90128, MGMT90160] }
+    description: "50 more points: at least 12.5 of electives, the rest electives or core electives"

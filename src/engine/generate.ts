@@ -840,7 +840,7 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
     notes.push(note('passedBefore', { codes }, `${codes} were passed in your bachelor's, so you can't take them again; ask the University about credit (advanced standing) or a shorter entry program.`))
   }
 
-  const groups: { title: string; req: Extract<ComponentReq, { choose: unknown }>; used: Set<string>; owner?: string; limits?: (ComponentLimit & { taken: number })[] }[] = []
+  const groups: { title: string; req: Extract<ComponentReq, { choose: unknown }>; used: Set<string>; owner?: string; limits?: (ComponentLimit & { taken: number })[]; firstYear?: boolean }[] = []
   // Each component's claimed subjects, for courses where a subject counts towards one major or minor only.
   const claimed: { id: string; used: Set<string> }[] = []
   const diploma = findDiploma(data, input.diploma)
@@ -925,7 +925,7 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
     const used = new Set<string>()
     for (const req of path) {
       if ('all' in req) req.all.forEach((c) => !barredByDone(c) && (required.add(c), used.add(c)))
-      else groups.push({ title: rule.description, req, used })
+      else groups.push({ title: rule.description, req, used, ...(rule.firstYear ? { firstYear: true } : {}) })
     }
   }
 
@@ -990,7 +990,22 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
   // Every option is scored as if its prerequisites were met: the plan adds them (closePrereqs),
   // and an empty list here left out every option that needs something first (most of a major's).
   const score = new Map(recommend(data, input.profile, { course: input.course, eligibleWith: Object.keys(data.subjects), year: input.startYear, goalComponents: goalMajors(input) }).map((r) => [r.code, r.score]))
-  for (const { title, req, used, owner, limits = [] } of groups) {
+  // A load's subjects per semester: how many one-semester subjects a first-year choice can hold in each.
+  const perSemester = Math.max(1, Math.floor(loadOf(input, course) / 12.5))
+  for (const { title, req, used, owner, limits = [], firstYear } of groups) {
+    // A choice that must be done in the first year is spread over that year's two semesters: three
+    // Semester 1-only foundation subjects can't all fit in a part-time first year (25 a semester)
+    // when the list has Semester 2 ones too (038AB-200).
+    const firstYearIn = new Map<string, number>()
+    const oneSemester = (c: string) => {
+      const x = data.subjects[c]
+      const ps = x ? periodsFor(x, input.startYear).filter((p) => p === 'semester-1' || p === 'semester-2') : []
+      return ps.length === 1 ? ps[0]! : null
+    }
+    const yearFull = (c: string) => {
+      const p = firstYear ? oneSemester(c) : null
+      return p !== null && (firstYearIn.get(p) ?? 0) >= perSemester
+    }
     // Asked here, not when the group was listed: every component's compulsory subjects are claimed by now.
     const others = owner ? partnersOf(owner) : []
     // An option another component's choice could also use, where the two can't share it, comes
@@ -1120,6 +1135,7 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
       if (done.has(c) || required.has(c)) continue
       if (strict && overCap(c)) continue
       if (strict && input.avoid?.includes(c)) continue
+      if (strict && yearFull(c)) continue
       if (!runsDuringPlan(data.subjects[c], input.startYear)) continue
       // Nor one whose prerequisites nothing that runs can meet (ACCT30001 needs ACCT20008,
       // which isn't running): it would only end up unplaced.
@@ -1136,6 +1152,8 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
       if (!fits(c, data.subjects[c]?.points ?? 12.5)) continue
       required.add(c)
       used.add(c)
+      const sem = firstYear ? oneSemester(c) : null
+      if (sem) firstYearIn.set(sem, (firstYearIn.get(sem) ?? 0) + 1)
       have += data.subjects[c]?.points ?? 12.5
       notes.push(note('chose', { code: c, title }, `Chose ${c} for ${title} (best match among its options).`))
     }
