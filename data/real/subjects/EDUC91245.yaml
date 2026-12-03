@@ -1,0 +1,27 @@
+code: EDUC91245
+title: Learning Area English (SI) 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: EDUC91217
+corequisites: none
+non_allowed:
+  - EDUC91131
+skills:
+  - writing
+topics:
+  - literature
+  - languages
+assessment:
+  - kind: report
+    weight: 40
+  - kind: assignment
+    weight: 60
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91245
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

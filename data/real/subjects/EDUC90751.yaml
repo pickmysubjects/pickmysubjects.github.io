@@ -1,0 +1,34 @@
+code: EDUC90751
+title: Understanding Schools
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  admission: MC-INSLEAD
+  note: "Admission into one of the following: MC-INSLEAD Master of Instructional Leadership, null Professional Certificate in Trauma-Informed Educational Leadership"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - management
+  - society
+assessment:
+  - kind: presentation
+    weight: 50
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90751
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

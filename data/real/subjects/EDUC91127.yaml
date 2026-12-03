@@ -1,0 +1,36 @@
+code: EDUC91127
+title: Learning Area Commerce 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - EDUC91097
+    - EDUC90431
+corequisites: none
+non_allowed:
+  - EDUC90432
+skills:
+  - writing
+topics:
+  - economics
+  - business
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: presentation
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91127
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

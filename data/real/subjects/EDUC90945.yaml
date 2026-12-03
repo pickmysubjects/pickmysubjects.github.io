@@ -1,0 +1,37 @@
+code: EDUC90945
+title: Applied Research Study
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - EDUC90848
+    - all:
+        - any:
+            - admission: MC-EDEBT
+              note: "Admission into one of the following: MC-EDEBT Master of Education in Evidence-Based Teaching, MC-CLINTCH Master of Clinical Teaching"
+            - admission: MC-CLINTCH
+              note: "Admission into one of the following: MC-EDEBT Master of Education in Evidence-Based Teaching, MC-CLINTCH Master of Clinical Teaching"
+        - manual: Full time enrolment
+        - manual: A minimum of a H2A average, or equivalent
+        - points:
+            min: 50
+corequisites: EDUC90848
+non_allowed: []
+skills:
+  - writing
+  - data
+topics:
+  - society
+assessment:
+  - kind: assignment
+    weight: 10
+  - kind: report
+    weight: 90
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90945
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,37 @@
+code: EDUC91057
+title: Early Childhood Multimodal Literacies
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - languages
+  - media
+assessment:
+  - kind: presentation
+    weight: 40
+    timing:
+      kind: early
+      text: Early semester
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the semester
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91057
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

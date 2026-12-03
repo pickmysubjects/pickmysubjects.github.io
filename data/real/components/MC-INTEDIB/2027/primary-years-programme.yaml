@@ -1,0 +1,11 @@
+id: mc-intedib-primary-years-programme
+course: MC-INTEDIB
+year: 2027
+kind: specialisation
+title: Primary Years Programme
+points: 25
+# 25 points of specialisation core: both subjects.
+requirements:
+  - all: [EDUC90261, EDUC90260]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-intedib-spec-3
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

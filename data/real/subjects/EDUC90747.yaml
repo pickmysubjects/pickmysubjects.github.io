@@ -1,0 +1,37 @@
+code: EDUC90747
+title: Evaluation Capstone
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - winter
+prerequisites:
+  all:
+    - EDUC90850
+    - EDUC90848
+corequisites: none
+non_allowed:
+  - EDUC90934
+  - EDUC90935
+  - EDUC90825
+skills:
+  - writing
+  - presentation
+topics:
+  - society
+  - management
+assessment:
+  - kind: project
+    weight: 20
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 80
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90747
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

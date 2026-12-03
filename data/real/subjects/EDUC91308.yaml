@@ -1,0 +1,28 @@
+code: EDUC91308
+title: Learning Area English Additional (SI) 1
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: EDUC91217
+non_allowed:
+  - EDUC91302
+skills:
+  - writing
+topics:
+  - literature
+  - languages
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 50
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91308
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

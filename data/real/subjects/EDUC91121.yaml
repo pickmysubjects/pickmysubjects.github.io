@@ -1,0 +1,43 @@
+code: EDUC91121
+title: Engaging and Assessing Learners (Sec) 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: EDUC91092
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+  - presentation
+  - writing
+topics:
+  - psychology
+  - society
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 15
+    hurdle: true
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91121
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

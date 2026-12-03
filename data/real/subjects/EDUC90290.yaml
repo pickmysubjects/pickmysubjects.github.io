@@ -1,0 +1,45 @@
+code: EDUC90290
+title: Behaviour and Learning
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-LI
+      note: "Admission into or selection of one of the following: MC-LI Master of Learning Intervention GC-LI Graduate Certificate in Learning Intervention MC-INSLEAD Master of Instructional Leadership Or permission of Coordinator"
+    - admission: GC-LI
+      note: "Admission into or selection of one of the following: MC-LI Master of Learning Intervention GC-LI Graduate Certificate in Learning Intervention MC-INSLEAD Master of Instructional Leadership Or permission of Coordinator"
+    - admission: MC-INSLEAD
+      note: "Admission into or selection of one of the following: MC-LI Master of Learning Intervention GC-LI Graduate Certificate in Learning Intervention MC-INSLEAD Master of Instructional Leadership Or permission of Coordinator"
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - psychology
+assessment:
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90290
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

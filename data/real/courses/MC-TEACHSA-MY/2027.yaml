@@ -1,0 +1,65 @@
+# Master of Teaching (Secondary), Mid Year Intake, 2027 Handbook. Facts re-expressed in our own
+# words. The same course as MC-TEACHSA, started in Semester 2: 200 points over two years (37.5,
+# 50, 50 and 62.5 points a semester), with EDUC91301 Professional Learning Capstone (Acc) in
+# place of the Year Long EDUC91152, and the Foundations elective in the first semester.
+# Our readings:
+# - Learning Area subjects: two in each of Learning Area 1, 2 and 3, taken as two study sequences
+#   (or one double sequence) in the student's teaching areas from their undergraduate study. Held
+#   to choices from each level's list; matching the sequences is left to the subjects' own
+#   prerequisites. Learning Area subjects "Not available in 2027" are left out of the lists
+#   (Drama & Theatre B, English Additional, Environmental Science, Legal Studies).
+# - The Foundations elective must be in a different discipline from the student's Learning
+#   Areas, which a plan can't check.
+# - Contradiction: the additional Health and Physical Education sequence is named differently at
+#   each level ("Outdoor Ed Additional 1", "Physical Ed Additional 2", "Health Ed Additional 3");
+#   kept as listed.
+# - The Accelerated Mode (1.5 years, higher loads) and Extended Mode (three years, lighter loads)
+#   are the same subjects at another load, so they aren't kept separately.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+# - Contradiction: the stream page lists EDUC91301 as "Professional Learning Capstone (Acc)",
+#   offered January, but its note says to enrol in the February study period of "Professional
+#   Learning Capstone (Sec Acc)". Same code, kept.
+code: MC-TEACHSA-MY
+title: Master of Teaching (Secondary) (Mid Year Intake)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcteachsa
+entry_periods: [semester-2]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-teachsa/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and stream pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [EDUC91122, EDUC91181, EDUC91092, EDUC91047]
+    year: 1
+    description: Year 1 core and Engaging and Assessing Learners subjects (50 points)
+  - id: year2
+    kind: compulsory
+    subjects: [EDUC91121, EDUC91182, EDUC91151, EDUC91301]
+    year: 2
+    description: Year 2 subjects, with the capstone (62.5 points)
+  - id: learning-areas
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [EDUC91093, EDUC91094, EDUC91095, EDUC91096, EDUC91097, EDUC91098, EDUC91100, EDUC91101, EDUC91104, EDUC91105, EDUC91106, EDUC91107, EDUC91109, EDUC91305, EDUC91110, EDUC91111, EDUC91112, EDUC91114, EDUC91115, EDUC91116, EDUC91117, EDUC91118, EDUC91119, EDUC91120, EDUC91376, EDUC91380] }
+          year: 1
+        - choose: { points: 25, from: [EDUC91123, EDUC91124, EDUC91125, EDUC91126, EDUC91127, EDUC91128, EDUC91130, EDUC91131, EDUC91134, EDUC91135, EDUC91136, EDUC91137, EDUC91139, EDUC91306, EDUC91140, EDUC91141, EDUC91142, EDUC91144, EDUC91145, EDUC91146, EDUC91147, EDUC91148, EDUC91149, EDUC91150, EDUC91377, EDUC91381] }
+          year: 2
+        - choose: { points: 25, from: [EDUC91153, EDUC91154, EDUC91155, EDUC91156, EDUC91157, EDUC91158, EDUC91160, EDUC91161, EDUC91164, EDUC91165, EDUC91166, EDUC91167, EDUC91169, EDUC91307, EDUC91170, EDUC91171, EDUC91172, EDUC91174, EDUC91175, EDUC91176, EDUC91177, EDUC91178, EDUC91179, EDUC91180, EDUC91378, EDUC91382] }
+          year: 2
+    description: Six Learning Area subjects, two at each of levels 1, 2 and 3 (75 points)
+  - id: foundations
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [EDUC91183, EDUC91184, EDUC91185, EDUC91186, EDUC91187, EDUC91188, EDUC91189, EDUC91190] }
+          year: 1
+    description: One Foundations elective (12.5 points)

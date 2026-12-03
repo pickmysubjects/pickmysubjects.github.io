@@ -1,0 +1,30 @@
+code: EDUC91292
+title: Learning Area Visual Arts & Des (SI) B3
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - EDUC91264
+    - EDUC91291
+corequisites: none
+non_allowed:
+  - EDUC91180
+skills:
+  - writing
+topics:
+  - art
+  - design
+assessment:
+  - kind: assignment
+    weight: 30
+  - kind: assignment
+    weight: 70
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91292
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

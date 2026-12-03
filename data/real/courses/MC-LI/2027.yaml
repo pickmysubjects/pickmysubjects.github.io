@@ -1,0 +1,48 @@
+# Master of Learning Intervention, 2027 Handbook. Facts re-expressed in our own words.
+# 100 points: one 62.5-point specialisation (Deaf Education, Disability or Learning Difficulties;
+# all five core subjects), 12.5 points of electives and a 25-point capstone stream.
+# Our readings:
+# - Capstone Stream A (Learning Intervention 1 and 2) suits VIT-registered teachers with two
+#   years' teaching; Stream B (Minor Project 1 and 2) everyone else. Both stay paths; the second
+#   subject of each is taken in the final semester, and both in the final 50 points (that part
+#   not enforced here).
+# - Electives must come from outside the specialisation; the list's other subjects are other
+#   specialisations' fifth core subjects.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-LI
+title: Master of Learning Intervention
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcli
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-li/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and specialisation pages
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [EDUC91200, EDUC90194, EDUC90505, EDUC90507] }
+    description: 12.5 points of electives from outside the specialisation
+  - id: capstone
+    kind: requirement
+    paths:
+      - - all: [EDUC90845]
+        - all: [EDUC90846]
+          last: true
+      - - all: [EDUC90335]
+        - all: [EDUC90334]
+          last: true
+    description: "Capstone Stream A (Learning Intervention 1 and 2) or Stream B (Minor Project in Education 1 and 2), 25 points"
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation (62.5 points)

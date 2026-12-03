@@ -1,0 +1,32 @@
+code: EDUC91174
+title: Learning Area Physics 3
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: EDUC91144
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - physics
+  - science-communication
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91174
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

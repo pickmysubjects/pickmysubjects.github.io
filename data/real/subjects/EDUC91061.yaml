@@ -1,0 +1,35 @@
+code: EDUC91061
+title: STEM Learning in the Early Years
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - presentation
+topics:
+  - science-communication
+  - environment
+  - indigenous-studies
+assessment:
+  - kind: presentation
+    weight: 40
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 40
+  - kind: participation
+    weight: 20
+    timing:
+      kind: teaching
+      text: Throughout the semester
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91061
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

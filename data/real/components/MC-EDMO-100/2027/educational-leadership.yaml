@@ -1,0 +1,11 @@
+id: mc-edmo-100-educational-leadership
+course: MC-EDMO-100
+year: 2027
+kind: specialisation
+title: Educational Leadership
+points: 50
+# 50 points of specialisation core: all four subjects.
+requirements:
+  - all: [EDUC91364, EDUC91365, EDUC91366, EDUC91367]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-edmo-spec-1
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

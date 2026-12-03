@@ -1,0 +1,49 @@
+code: MAST90078
+title: Quantitative Methods for Evaluation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed:
+  - MAST90070
+skills:
+  - statistics
+  - data
+  - writing
+topics:
+  - statistics
+assessment:
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: quiz
+    weight: 10
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+breadth_for: []
+recommended:
+  - EDUC90848
+handbook: https://handbook.unimelb.edu.au/2027/subjects/mast90078
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

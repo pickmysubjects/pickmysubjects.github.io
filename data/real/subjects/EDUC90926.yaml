@@ -1,0 +1,39 @@
+code: EDUC90926
+title: Researching Education Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 40
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90926
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

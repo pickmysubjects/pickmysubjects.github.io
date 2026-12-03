@@ -1,0 +1,28 @@
+code: EDUC90754
+title: Leading Assessment
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  admission: MC-INSLEAD
+  note: Admission into the MC-INSLEAD Master of Instructional Leadership
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - management
+  - society
+assessment:
+  - kind: assignment
+    weight: 50
+  - kind: assignment
+    weight: 50
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90754
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

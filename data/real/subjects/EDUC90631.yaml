@@ -1,0 +1,55 @@
+code: EDUC90631
+title: Second Language Acquisition and Teaching
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - any:
+            - admission: MC-TESOL
+              note: "Admission into one of the following: 200pt Program course entry point in the MC-TESOL Master of TESOL, 200pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+            - admission: MC-MLED
+              note: "Admission into one of the following: 200pt Program course entry point in the MC-TESOL Master of TESOL, 200pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+        - manual: Completion of a minimum of 100 credit points of Master of TESOL or Master of Modern Languages Education, inclusive of 75 credit points of Compulsory subjects 25 credit points of Foundations subjects
+    - any:
+        - admission: MC-TESOL
+          note: "Admission into one of the following: 100pt Program course entry point in the MC-TESOL Master of TESOL, 100pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+        - admission: MC-MLED
+          note: "Admission into one of the following: 100pt Program course entry point in the MC-TESOL Master of TESOL, 100pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+    - any:
+        - admission: GC-TESOL
+          note: "Admission into one of the following: GC-TESOL Graduate Certificate in TESOL, GC-MLED Graduate Certificate in Modern Languages Education"
+        - admission: GC-MLED
+          note: "Admission into one of the following: GC-TESOL Graduate Certificate in TESOL, GC-MLED Graduate Certificate in Modern Languages Education"
+    - all:
+        - manual: Commencement prior to mid-year 2024 in the MC-TESOL Master of TESOL or MC-MLED Master of Modern Languages Education
+        - manual: Completion of a minimum of 100 credit points of Master of TESOL or Master of Modern Languages Education, inclusive of 50 credit points of Compulsory subjects 50 credit points of Elective subjects
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - languages
+  - psychology
+assessment:
+  - kind: presentation
+    weight: 50
+    group: true
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 50
+    timing:
+      kind: end
+      text: End of the teaching period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90631
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

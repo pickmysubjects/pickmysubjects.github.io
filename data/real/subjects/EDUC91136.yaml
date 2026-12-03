@@ -1,0 +1,43 @@
+code: EDUC91136
+title: Learning Area Humanities Additional 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  any:
+    - EDUC91106
+    - EDUC90447
+    - EDUC91135
+    - EDUC91134
+corequisites:
+  any:
+    - EDUC90446
+    - EDUC90444
+    - EDUC91135
+    - EDUC91134
+non_allowed:
+  - EDUC90448
+skills:
+  - writing
+topics:
+  - history
+  - society
+assessment:
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 40
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91136
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

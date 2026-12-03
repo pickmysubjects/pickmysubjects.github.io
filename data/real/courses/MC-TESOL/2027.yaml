@@ -1,0 +1,67 @@
+# Master of TESOL, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 50 points of compulsory subjects, then 25 more compulsory and 25 of foundation
+# subjects, then a final 100 points: Option 1 (75 points of electives, or the EAL Teaching
+# specialisation and 25 points of electives, plus a 25-point capstone in the final semester) or
+# Option 2 (50 points of electives or the specialisation, plus 50 points of research subjects).
+# Our readings:
+# - The specialisation or 50 points of electives is modelled the way MC-ED-200 does it: a required
+#   specialisation slot with a "No specialisation" component that carries those 50 points.
+# - The EAL Teaching specialisation needs VIT teacher-registration eligibility (a prerequisite of
+#   EDUC90050), which a plan can't check.
+# - The Research subjects need a WAM of 75 in the course so far, which a plan can't check; the
+#   Handbook puts them at the end of the course (an order, not enforced here).
+# - Students can be granted 100 points of advanced standing and then do only the final 100
+#   points; the Handbook gives that no program page of its own, so it isn't kept separately.
+# - EDUC90996 (an elective) is "Not available in 2027" and is left out.
+# - The course page calls its elective list "Additional Languages Electives" (the same list as
+#   MC-MLED's); kept as listed.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-TESOL
+title: Master of TESOL
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mctesol
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-tesol/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and specialisation pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: first-compulsory
+    kind: compulsory
+    subjects: [EDUC90929, EDUC90930, EDUC91029, EDUC91316]
+    year: 1
+    description: First 50 points of compulsory subjects
+  - id: second-compulsory
+    kind: compulsory
+    subjects: [EDUC91314, EDUC91315]
+    year: 1
+    description: Second 50 points' compulsory subjects (25 points)
+  - id: foundations
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [EDUC91317, EDUC91318, EDUC91319, EDUC91320, EDUC91321, EDUC91322] }
+    description: Two foundation subjects (25 points)
+  - id: option
+    kind: requirement
+    paths:
+      - - all: [EDUC90989]
+          last: true
+        - choose: { points: 25, from: [EDUC90101, EDUC90481, EDUC90109, EDUC90482, EDUC90587, EDUC90048, EDUC90096, EDUC90631] }
+      - - all: [EDUC91353]
+          last: true
+        - choose: { points: 25, from: [EDUC90101, EDUC90481, EDUC90109, EDUC90482, EDUC90587, EDUC90048, EDUC90096, EDUC90631] }
+      - - all: [EDUC90419, EDUC91197]
+      - - all: [EDUC90419, EDUC91198, EDUC91199]
+    description: "Option 1: a capstone in the final semester and 25 points of electives; or Option 2: 50 points of research subjects"
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: The EAL Teaching specialisation (50 points), or 50 points of electives without it

@@ -1,0 +1,12 @@
+id: mc-tesol-no-specialisation
+course: MC-TESOL
+year: 2027
+kind: specialisation
+title: No specialisation
+points: 50
+# Without the specialisation, 50 more points of electives (Option 1's other 25 sit in the
+# course's option rule).
+requirements:
+  - choose: { points: 50, from: [EDUC90101, EDUC90481, EDUC90109, EDUC90482, EDUC90587, EDUC90048, EDUC90096, EDUC90631] }
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-tesol/course-structure
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

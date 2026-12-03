@@ -1,0 +1,39 @@
+code: EDUC90752
+title: Researching Leadership Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - admission: MC-INSLEAD
+      note: Admission into the MC-INSLEAD Master of Instructional Leadership
+    - manual: a minimum of 50 credit points of study in the Master of Instructional Leadership
+    - EDUC90786
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - data
+  - presentation
+topics:
+  - management
+  - society
+assessment:
+  - kind: report
+    weight: 15
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 85
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90752
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

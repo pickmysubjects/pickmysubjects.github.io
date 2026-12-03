@@ -1,0 +1,38 @@
+# Master of Evaluation (online), 2027 Handbook. Facts re-expressed in our own words.
+# 100 points: three compulsory subjects, the Evaluation Capstone (taken in the final semester) and
+# four electives (50 points). Only the subjects' online offerings count for this course.
+# Our readings:
+# - The course page counts "four compulsory subjects"; its table lists three plus the capstone,
+#   so the capstone is the fourth.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-EVALO
+title: Master of Evaluation
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcevalo
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-evalo/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [EDUC90847, EDUC90848, EDUC90850]
+    description: Compulsory subjects (37.5 points)
+  - id: capstone
+    kind: compulsory
+    subjects: [EDUC90747]
+    last: true
+    description: Evaluation Capstone, in the final semester (12.5 points)
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [EDUC90715, EDUC90716, EDUC90717, EDUC90719, EDUC90849, EDUC90851, MAST90078] }
+    description: Four elective subjects (50 points)

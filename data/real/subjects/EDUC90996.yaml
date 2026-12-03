@@ -1,0 +1,46 @@
+code: EDUC90996
+title: Supervised Teaching-Adult (Second Lang)
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  any:
+    - all:
+        - any:
+            - admission: MC-TESOL
+              note: "Admission into one of the following: 200pt Program course entry point in the MC-TESOL Master of TESOL, 200pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+            - admission: MC-MLED
+              note: "Admission into one of the following: 200pt Program course entry point in the MC-TESOL Master of TESOL, 200pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+        - manual: Completion of a minimum of 100 credit points of Master of TESOL or Master of Modern Languages Education, inclusive of 75 credit points of Compulsory subjects 25 credit points of Foundations subjects
+    - all:
+        - any:
+            - admission: MC-TESOL
+              note: "Admission into one of the following: 100pt Program course entry point in the MC-TESOL Master of TESOL, 100pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+            - admission: MC-MLED
+              note: "Admission into one of the following: 100pt Program course entry point in the MC-TESOL Master of TESOL, 100pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+        - EDUC90048
+    - all:
+        - manual: Commencement prior to mid-year 2024 in the MC-TESOL Master of TESOL or MC-MLED Master of Modern Languages Education
+        - manual: Completion of a minimum of 100 credit points of Master of TESOL or Master of Modern Languages Education, inclusive of 50 credit points of Compulsory subjects 50 credit points of Elective subjects
+        - EDUC90048
+corequisites: EDUC90048
+non_allowed:
+  - EDUC90050
+  - EDUC90096
+skills:
+  - fieldwork
+topics:
+  - languages
+assessment:
+  - kind: assignment
+    weight: 100
+    hurdle: true
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90996
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

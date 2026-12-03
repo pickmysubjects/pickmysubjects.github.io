@@ -1,0 +1,43 @@
+code: EDUC91368
+title: Wellbeing Approaches and Frameworks
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  admission: MC-EDMO
+  note: Admission into the MC-EDMO Master of Education
+corequisites: none
+non_allowed:
+  - EDUC91350
+skills:
+  - writing
+  - presentation
+topics:
+  - health
+  - psychology
+assessment:
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 30
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 3.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91368
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

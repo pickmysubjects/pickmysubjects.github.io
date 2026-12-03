@@ -1,0 +1,31 @@
+code: EDUC91177
+title: Learning Area Science 3
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: EDUC91147
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - science-communication
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: exam
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91177
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

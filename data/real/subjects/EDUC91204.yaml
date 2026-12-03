@@ -1,0 +1,48 @@
+code: EDUC91204
+title: Engaging and Assessing Learners (SI) 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - permission: coordinator
+      note: "Interns must: • have an approved teaching position in a Secondary school; • have Permission to Teach from the Victorian Institute of Teaching (or equivalent Australian state/territory-based authority for Interns with a school appointment outside Victoria)."
+    - EDUC91203
+corequisites: none
+non_allowed:
+  - EDUC91121
+skills:
+  - presentation
+  - fieldwork
+  - writing
+topics:
+  - society
+  - psychology
+assessment:
+  - kind: report
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: participation
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 15
+    hurdle: true
+  - kind: exam
+    weight: 40
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91204
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

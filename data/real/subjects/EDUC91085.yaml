@@ -1,0 +1,39 @@
+code: EDUC91085
+title: Engaging and Assessing Learners (Prim) 3
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - EDUC91081
+    - manual: Teacher Candidates must hold a valid Working with Children Check. The WWCC must be declared at least three weeks prior to the commencement of placement.
+corequisites: none
+non_allowed: []
+skills:
+  - fieldwork
+topics:
+  - psychology
+  - society
+assessment:
+  - kind: quiz
+    weight: 20
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 15
+    hurdle: true
+  - kind: assignment
+    weight: 65
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91085
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

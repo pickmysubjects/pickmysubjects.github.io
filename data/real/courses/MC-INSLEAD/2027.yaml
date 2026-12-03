@@ -1,0 +1,38 @@
+# Master of Instructional Leadership, 2027 Handbook. Facts re-expressed in our own words.
+# 100 points: four compulsory subjects (50 points), then one 50-point option: the Capstone option
+# (three core capstone subjects and a 12.5-point Master of Education elective) or the Research
+# option (Education Research Methodology and the 37.5-point Research Project).
+# Our readings:
+# - The Research option is part-time only and needs an H2A (75) average in the four compulsory
+#   subjects, which a plan can't check; it stays a path here.
+# - EDUC90786 then EDUC90752 must be taken in that order (the course page says so even for
+#   full-time students); not enforced here beyond what the subjects' own prerequisites say.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-INSLEAD
+title: Master of Instructional Leadership
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcinslead
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-inslead/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [EDUC90755, EDUC90753, EDUC90754, EDUC90751]
+    description: Compulsory subjects (50 points)
+  - id: option
+    kind: requirement
+    paths:
+      - - all: [EDUC90750, EDUC90786, EDUC90752]
+        - choose: { points: 12.5, from: [EDUC90872, EDUC90873, EDUC90939, EDUC91323, EDUC91324, EDUC91325, EDUC91326, EDUC91327, EDUC91328, EDUC91329, EDUC91330, EDUC91331, EDUC91332, EDUC91333, EDUC91334, EDUC91335, EDUC91336, EDUC91337, EDUC91338, EDUC91339, EDUC91340, EDUC91341, EDUC91342, EDUC91343, EDUC91344, EDUC91345, EDUC91346, EDUC91347, EDUC91348, EDUC91349, EDUC91350, EDUC91351, EDUC91352, EDUC90006, EDUC90953, EDUC90629, EDUC90137, EDUC90938, EDUC90683, EDUC90680] }
+      - - all: [EDUC90419, EDUC91197]
+    description: "Capstone option (37.5 points of capstone subjects, 12.5 points of electives) or Research option (50 points of research subjects)"

@@ -1,0 +1,42 @@
+code: EDUC90332
+title: Curriculum Frameworks in the IB DP
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: EDUC90333
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - design
+topics:
+  - society
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 2
+      to: 7
+      text: From Week 2 to Week 7
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90332
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

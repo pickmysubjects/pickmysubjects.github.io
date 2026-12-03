@@ -1,0 +1,27 @@
+code: EDUC91238
+title: Learning Area Biology (SI) 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: EDUC91210
+corequisites: none
+non_allowed:
+  - EDUC91124
+skills:
+  - writing
+topics:
+  - biology
+  - science-communication
+assessment:
+  - kind: report
+    weight: 40
+  - kind: assignment
+    weight: 60
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91238
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

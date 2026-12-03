@@ -1,0 +1,35 @@
+code: EDUC90558
+title: Education Research Design
+level: 9
+points: 37.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: 960BA
+  note: Admission into the 960BA Master of Education
+corequisites: EDUC90419
+non_allowed:
+  - EDUC90931
+  - EDUC90420
+  - EDUC90738
+  - EDUC90925
+skills:
+  - writing
+topics:
+  - society
+assessment:
+  - kind: assignment
+    weight: 10
+  - kind: assignment
+    weight: 90
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90558
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

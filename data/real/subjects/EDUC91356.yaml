@@ -1,0 +1,30 @@
+code: EDUC91356
+title: Education Policy in Context
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - politics
+  - society
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: report
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91356
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

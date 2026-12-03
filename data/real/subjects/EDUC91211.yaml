@@ -1,0 +1,28 @@
+code: EDUC91211
+title: Learning Area Business Mgmt (SI) 1
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed:
+  - EDUC91095
+skills:
+  - writing
+topics:
+  - management
+  - business
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: late
+      text: Second half of the teaching period
+  - kind: assignment
+    weight: 60
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91211
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

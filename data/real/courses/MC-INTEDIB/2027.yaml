@@ -1,0 +1,47 @@
+# Master of International Education (International Baccalaureate), online, 2027 Handbook. Facts
+# re-expressed in our own words.
+# 100 points: two compulsory subjects (25 points), at least one 25-point specialisation (Diploma,
+# Middle Years or Primary Years Programme), 25 points of electives and the two capstone subjects
+# (25 points).
+# Our readings:
+# - The Handbook takes the capstone at the end of the degree: an order, not a set semester, so it
+#   isn't pinned here.
+# - The elective list is the course page's: the six IB programme subjects (a second specialisation
+#   is taken through it), and the listed Evidence-Based Teaching and Evaluation subjects. EDUC90975 Neuroscience of Human
+#   Learning is listed but has no 2027 Handbook page, so it is left out.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-INTEDIB
+title: Master of International Education (International Baccalaureate)
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcintedib
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-intedib/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and specialisation pages
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [EDUC90333, EDUC90331]
+    description: Compulsory subjects (25 points)
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [EDUC90332, EDUC90330, EDUC90968, EDUC90969, EDUC90261, EDUC90260, EDUC90828, EDUC90862, EDUC90830, EDUC90832, EDUC90859, EDUC90900, EDUC90831, EDUC90847, EDUC90850, EDUC90715, EDUC90716, EDUC90717, EDUC90719, EDUC90849, EDUC90851, MAST90078, EDUC90848] }
+    description: 25 points of electives
+  - id: capstone
+    kind: compulsory
+    subjects: [EDUC90926, EDUC90871]
+    description: Capstone subjects (25 points)
+  - id: specialisation
+    kind: specialisation
+    max: 2
+    required: true
+    description: At least one specialisation (25 points each)

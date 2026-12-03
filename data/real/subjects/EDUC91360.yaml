@@ -1,0 +1,34 @@
+code: EDUC91360
+title: "Foundations: Curriculum"
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - society
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: report
+    weight: 30
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: project
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91360
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

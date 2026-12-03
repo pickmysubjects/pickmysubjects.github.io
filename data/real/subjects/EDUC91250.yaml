@@ -1,0 +1,32 @@
+code: EDUC91250
+title: Learning Area Humanities Addt'l (SI) 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites:
+  all:
+    - EDUC91222
+    - all:
+        - EDUC91248
+        - EDUC91249
+corequisites: none
+non_allowed:
+  - EDUC91136
+skills:
+  - writing
+topics:
+  - society
+  - indigenous-studies
+assessment:
+  - kind: assignment
+    weight: 60
+  - kind: report
+    weight: 40
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91250
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

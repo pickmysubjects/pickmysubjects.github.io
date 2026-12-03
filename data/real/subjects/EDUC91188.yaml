@@ -1,0 +1,33 @@
+code: EDUC91188
+title: "Foundations: Languages Teaching"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed:
+  - EDUC90453
+  - EDUC91107
+skills:
+  - writing
+topics:
+  - languages
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91188
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

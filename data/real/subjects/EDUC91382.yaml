@@ -1,0 +1,31 @@
+code: EDUC91382
+title: Learning Area Health Ed Additional 3
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: EDUC91377
+corequisites: EDUC91378
+non_allowed: []
+skills:
+  - writing
+topics:
+  - health
+assessment:
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: report
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91382
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

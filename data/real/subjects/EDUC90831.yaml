@@ -1,0 +1,43 @@
+code: EDUC90831
+title: Literacy Across the School Years
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - EDUC90828
+    - EDUC90830
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - literature
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90831
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

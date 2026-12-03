@@ -1,0 +1,35 @@
+code: EDUC91066
+title: "Numeracy: Birth to 8 Years"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - mathematics
+  - psychology
+assessment:
+  - kind: report
+    weight: 25
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 25
+  - kind: exam
+    weight: 50
+    hurdle: true
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91066
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

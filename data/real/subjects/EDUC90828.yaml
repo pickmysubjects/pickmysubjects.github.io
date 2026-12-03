@@ -1,0 +1,46 @@
+code: EDUC90828
+title: Clinical Teaching and Learning
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - psychology
+assessment:
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: week
+      from: 1
+      to: 8
+      text: From Week 1 to Week 8
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 45
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90828
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

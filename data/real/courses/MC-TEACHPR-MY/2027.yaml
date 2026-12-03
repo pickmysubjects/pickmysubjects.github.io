@@ -1,0 +1,40 @@
+# Master of Teaching (Primary), Mid Year Intake, 2027 Handbook. Facts re-expressed in our own
+# words. The same course as MC-TEACHPR, started in Semester 2: 200 points over two years (37.5,
+# 50, 50 and 62.5 points a semester), with EDUC91301 Professional Learning Capstone (Acc) in
+# place of the Year Long EDUC91152.
+# Our readings:
+# - The Handbook gives the subjects in a set sequence per semester; held to the year each sits in
+#   (the subjects' own prerequisites and offerings set the rest).
+# - The Extended Mode (three years) is the same subjects at a lighter load, a part-time plan, so
+#   it isn't kept separately.
+# - Engaging and Assessing Learners subjects carry the placements.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-TEACHPR-MY
+title: Master of Teaching (Primary) (Mid Year Intake)
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcteachpr
+entry_periods: [semester-2]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-teachpr/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and stream pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [EDUC91082, EDUC91083, EDUC91084, EDUC91078, EDUC91079, EDUC91080, EDUC91047]
+    year: 1
+    description: Year 1 subjects (87.5 points)
+  - id: year2
+    kind: compulsory
+    subjects: [EDUC91081, EDUC91089, EDUC91090, EDUC91091, EDUC91085, EDUC91087, EDUC91086, EDUC91301]
+    year: 2
+    description: Year 2 subjects, with the capstone (112.5 points)
+

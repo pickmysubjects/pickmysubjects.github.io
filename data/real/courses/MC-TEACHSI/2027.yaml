@@ -1,0 +1,60 @@
+# Master of Teaching (Secondary) Internship, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points over two years full-time, alongside a two-year employment-based teaching internship
+# in a secondary school: four core subjects, three Engaging and Assessing Learners subjects, six
+# Learning Area subjects (two teaching-area sequences), a Foundations elective and the Year Long
+# Professional Learning Capstone, in a set sequence.
+# Our readings:
+# - Each year starts with a Summer Intensive: the Learning Area 1 and 3 subjects and the
+#   Foundations electives run in January, the Learning Area 2 subjects in June. The first-year
+#   January subjects sit in the Handbook's Year 1, so the course starts in Summer Term (as 527CL
+#   does).
+# - Learning Area subjects: two at each level, as the two sequences confirmed in the Intern's
+#   offer letter. Held to choices from each level's list; matching the sequences is left to the
+#   subjects' own prerequisites. Learning Area and Foundations subjects "Not available in 2027"
+#   are left out of the lists.
+# - Entry needs an internship position with a partner school, which a plan can't check.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+code: MC-TEACHSI
+title: Master of Teaching (Secondary) Internship
+year: 2027
+total_points: 200
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcteachsi
+entry_periods: [summer]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-teachsi/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [EDUC91202, EDUC91203, EDUC91204, EDUC91206]
+    year: 1
+    description: Year 1 core and Engaging and Assessing Learners subjects (50 points)
+  - id: year2
+    kind: compulsory
+    subjects: [EDUC91205, EDUC91152, EDUC91207, EDUC91208]
+    year: 2
+    description: Year 2 subjects, with the Year Long capstone (62.5 points)
+  - id: learning-areas
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [EDUC91210, EDUC91212, EDUC91217, EDUC91220, EDUC91221, EDUC91222, EDUC91223, EDUC91225, EDUC91311, EDUC91230, EDUC91233, EDUC91234, EDUC91235, EDUC91236] }
+          year: 1
+        - choose: { points: 25, from: [EDUC91238, EDUC91240, EDUC91245, EDUC91248, EDUC91249, EDUC91250, EDUC91251, EDUC91253, EDUC91312, EDUC91258, EDUC91261, EDUC91262, EDUC91263, EDUC91264] }
+          year: 1
+        - choose: { points: 25, from: [EDUC91266, EDUC91268, EDUC91273, EDUC91276, EDUC91277, EDUC91278, EDUC91279, EDUC91281, EDUC91313, EDUC91286, EDUC91289, EDUC91290, EDUC91291, EDUC91292] }
+          year: 2
+    description: Six Learning Area subjects, two at each of levels 1, 2 and 3 (75 points)
+  - id: foundations
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [EDUC91293, EDUC91295, EDUC91297, EDUC91299] }
+          year: 2
+    description: One Foundations elective (12.5 points)

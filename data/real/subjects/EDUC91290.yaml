@@ -1,0 +1,30 @@
+code: EDUC91290
+title: Learning Area TESOL (SI) 3
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: EDUC91262
+corequisites: none
+non_allowed:
+  - EDUC91178
+skills:
+  - writing
+topics:
+  - languages
+assessment:
+  - kind: assignment
+    weight: 10
+  - kind: presentation
+    weight: 20
+  - kind: assignment
+    weight: 20
+  - kind: report
+    weight: 50
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91290
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

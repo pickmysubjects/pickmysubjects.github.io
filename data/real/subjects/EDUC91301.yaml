@@ -1,0 +1,65 @@
+code: EDUC91301
+title: Professional Learning Capstone (Acc)
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - all:
+        - manual: Completion of at least 100 points from the Master of Teaching (Secondary)
+        - all:
+            - EDUC91092
+            - EDUC91121
+    - all:
+        - manual: Completion of at least 112.5 points from the Master of Teaching (Early Childhood and Primary)
+        - all:
+            - EDUC91062
+            - EDUC91065
+    - all:
+        - manual: Completion of at least 100 points from the Master of Teaching (Early Childhood)
+        - all:
+            - EDUC91048
+            - EDUC91051
+    - all:
+        - manual: Completion of at least 100 points from the Master of Teaching (Primary)
+        - all:
+            - EDUC91078
+            - EDUC91081
+corequisites: none
+non_allowed:
+  - EDUC91015
+  - EDUC91152
+skills:
+  - writing
+  - presentation
+topics:
+  - society
+  - ethics
+assessment:
+  - kind: presentation
+    weight: 25
+    hurdle: true
+    timing:
+      kind: mid
+      text: Mid Teaching period
+  - kind: project
+    weight: 10
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: mid
+      text: Mid Teaching period
+  - kind: presentation
+    weight: 40
+    hurdle: true
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91301
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

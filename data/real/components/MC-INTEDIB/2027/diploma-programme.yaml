@@ -1,0 +1,11 @@
+id: mc-intedib-diploma-programme
+course: MC-INTEDIB
+year: 2027
+kind: specialisation
+title: Diploma Programme
+points: 25
+# 25 points of specialisation core: both subjects.
+requirements:
+  - all: [EDUC90332, EDUC90330]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-intedib-spec-1
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

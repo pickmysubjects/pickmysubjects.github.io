@@ -1,0 +1,42 @@
+code: EDUC90850
+title: Foundations of Evaluation
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-2
+prerequisites:
+  any:
+    - admission: MC-EVALO
+      note: Students outside the 200-point Master of Education, Master of TESOL and Master of Modern Languages Education programs have no prerequisites
+    - admission: MC-INTEDIB
+      note: Students outside the 200-point Master of Education, Master of TESOL and Master of Modern Languages Education programs have no prerequisites
+    - all:
+        - EDUC90929
+        - EDUC90930
+        - EDUC91029
+corequisites: none
+non_allowed:
+  - EDUC90713
+skills:
+  - writing
+topics:
+  - society
+  - ethics
+assessment:
+  - kind: assignment
+    weight: 35
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 65
+    timing:
+      kind: end
+      text: End of the teaching period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90850
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): the page sets prerequisites only for students in the 200-point Master of Education, Master of TESOL or Master of Modern Languages Education (their compulsory subjects EDUC90929, EDUC90930, EDUC91029 and EDUC91030, with pre-2021 substitutes EDUC90830 and EDUC90900); students in other courses have none. The import read it as all six for everyone. EDUC91030 is no longer available, so it is left out; the substitutes only apply to pre-2021 starters."

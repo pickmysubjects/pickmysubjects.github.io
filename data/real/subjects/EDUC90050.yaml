@@ -1,0 +1,56 @@
+code: EDUC90050
+title: Supervised Teaching (Second Language)
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  any:
+    - all:
+        - any:
+            - admission: MC-TESOL
+              note: "Admission into one of the following: 200pt Program course entry point in the MC-TESOL Master of TESOL, 200pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+            - admission: MC-MLED
+              note: "Admission into one of the following: 200pt Program course entry point in the MC-TESOL Master of TESOL, 200pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+        - manual: Completion of a minimum of 100 credit points of Master of TESOL or Master of Modern Languages Education, inclusive of 75 credit points of Compulsory subjects 25 credit points of Foundations subjects
+        - manual: Students must be eligible for teacher registration with the Victorian Institute of Teaching. Contact the VIT (link below) to determine eligibility if you do not already hold current registration. https://www.vit.vic.edu.au/education/new-teachers
+    - all:
+        - any:
+            - admission: MC-TESOL
+              note: "Admission into one of the following: 100pt Program course entry point in the MC-TESOL Master of TESOL, 100pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+            - admission: MC-MLED
+              note: "Admission into one of the following: 100pt Program course entry point in the MC-TESOL Master of TESOL, 100pt Program course entry point in the MC-MLED Master of Modern Languages Education"
+        - manual: Students must be eligible for teacher registration with the Victorian Institute of Teaching. Contact the VIT (link below) to determine eligibility if you do not already hold current registration. https://www.vit.vic.edu.au/education/new-teachers
+        - EDUC90048
+    - all:
+        - any:
+            - admission: GC-TESOL
+              note: "Admission into one of the following: GC-TESOL Graduate Certificate in TESOL, GC-MLED Graduate Certificate in Modern Languages Education"
+            - admission: GC-MLED
+              note: "Admission into one of the following: GC-TESOL Graduate Certificate in TESOL, GC-MLED Graduate Certificate in Modern Languages Education"
+        - manual: Students must be eligible for teacher registration with the Victorian Institute of Teaching. Contact the VIT (link below) to determine eligibility if you do not already hold current registration. https://www.vit.vic.edu.au/education/new-teachers
+        - EDUC90048
+    - all:
+        - manual: Commencement prior to mid-year 2024 in the MC-TESOL Master of TESOL or MC-MLED Master of Modern Languages Education
+        - manual: Completion of a minimum of 100 credit points of Master of TESOL or Master of Modern Languages Education, inclusive of 50 credit points of Compulsory subjects 50 credit points of Elective subjects
+        - manual: Students must be eligible for teacher registration with the Victorian Institute of Teaching. Contact the VIT (link below) to determine eligibility if you do not already hold current registration. https://www.vit.vic.edu.au/education/new-teachers
+        - EDUC90048
+corequisites: EDUC90048
+non_allowed:
+  - EDUC90096
+  - EDUC90996
+skills:
+  - fieldwork
+topics:
+  - languages
+assessment:
+  - kind: assignment
+    weight: 100
+weekly_contact_hours: 6
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90050
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

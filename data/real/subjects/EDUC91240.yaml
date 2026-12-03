@@ -1,0 +1,27 @@
+code: EDUC91240
+title: Learning Area Chemistry (SI) 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: EDUC91212
+corequisites: none
+non_allowed:
+  - EDUC91126
+skills:
+  - writing
+topics:
+  - chemistry
+  - science-communication
+assessment:
+  - kind: assignment
+    weight: 60
+  - kind: report
+    weight: 40
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91240
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

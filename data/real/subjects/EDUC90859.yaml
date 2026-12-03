@@ -1,0 +1,32 @@
+code: EDUC90859
+title: Autism Intervention
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed:
+  - EDUC91200
+skills:
+  - writing
+topics:
+  - psychology
+assessment:
+  - kind: report
+    weight: 40
+    timing:
+      kind: mid
+      text: Mid-teaching period
+  - kind: project
+    weight: 60
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90859
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

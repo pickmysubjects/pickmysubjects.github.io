@@ -1,0 +1,29 @@
+code: EDUC91297
+title: "Foundations: Humanities Teaching (SI)"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed:
+  - EDUC91187
+  - EDUC91222
+  - EDUC91221
+skills:
+  - writing
+topics:
+  - history
+  - society
+assessment:
+  - kind: report
+    weight: 40
+  - kind: presentation
+    weight: 60
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91297
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

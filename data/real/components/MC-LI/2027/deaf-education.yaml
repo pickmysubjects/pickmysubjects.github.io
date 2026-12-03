@@ -1,0 +1,11 @@
+id: mc-li-deaf-education
+course: MC-LI
+year: 2027
+kind: specialisation
+title: Deaf Education
+points: 62.5
+# 62.5 points of specialisation core: all five subjects.
+requirements:
+  - all: [EDUC91191, EDUC90195, EDUC90290, EDUC90506, EDUC90505]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-li-spec-2
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

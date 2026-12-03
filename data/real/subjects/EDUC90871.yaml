@@ -1,0 +1,56 @@
+code: EDUC90871
+title: International Baccalaureate Capstone
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - winter
+prerequisites:
+  any:
+    - all:
+        - all:
+            - EDUC90333
+            - EDUC90331
+            - EDUC90926
+        - all:
+            - EDUC90261
+            - EDUC90260
+    - all:
+        - EDUC90968
+        - EDUC90969
+    - all:
+        - EDUC90332
+        - EDUC90330
+corequisites: none
+non_allowed:
+  - EDUC90057
+skills:
+  - writing
+  - data
+topics:
+  - society
+assessment:
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 6
+      text: Week 6
+  - kind: report
+    weight: 50
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90871
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

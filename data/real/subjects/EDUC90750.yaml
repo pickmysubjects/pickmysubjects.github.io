@@ -1,0 +1,44 @@
+code: EDUC90750
+title: Leading Trauma-informed Education
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  any:
+    - admission: MC-INSLEAD
+      note: "Admission into one of the following: MC-INSLEAD Master of Instructional Leadership, null Professional Certificate in Trauma-Informed Educational Leadership"
+    - permission: coordinator
+      note: Permission of Coordinator
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - management
+  - health
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: mid
+      text: Mid teaching period
+  - kind: report
+    weight: 30
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90750
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

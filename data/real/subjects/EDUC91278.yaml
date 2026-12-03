@@ -1,0 +1,32 @@
+code: EDUC91278
+title: Learning Area Humanities Addt'l (SI) 3
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites:
+  all:
+    - EDUC91250
+    - all:
+        - EDUC91276
+        - EDUC91277
+corequisites: none
+non_allowed:
+  - EDUC91166
+skills:
+  - writing
+topics:
+  - society
+  - politics
+assessment:
+  - kind: report
+    weight: 50
+  - kind: assignment
+    weight: 50
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91278
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

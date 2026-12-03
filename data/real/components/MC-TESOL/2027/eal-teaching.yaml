@@ -1,0 +1,11 @@
+id: mc-tesol-eal-teaching
+course: MC-TESOL
+year: 2027
+kind: specialisation
+title: EAL Teaching
+points: 50
+# 50 points of specialisation core: all four subjects. VIT eligibility is needed (EDUC90050).
+requirements:
+  - all: [EDUC90587, EDUC90048, EDUC90050, EDUC90631]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-tesol-spec-1
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

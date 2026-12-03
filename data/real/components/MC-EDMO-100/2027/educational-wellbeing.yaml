@@ -1,0 +1,11 @@
+id: mc-edmo-100-educational-wellbeing
+course: MC-EDMO-100
+year: 2027
+kind: specialisation
+title: Educational Wellbeing
+points: 50
+# 50 points of specialisation core: all four subjects.
+requirements:
+  - all: [EDUC91368, EDUC91369, EDUC91370, EDUC91371]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-edmo-spec-2
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

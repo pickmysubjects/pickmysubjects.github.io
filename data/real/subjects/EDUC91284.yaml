@@ -1,0 +1,29 @@
+code: EDUC91284
+title: Learning Area Music (SI) B3
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - EDUC91256
+    - EDUC91283
+corequisites: none
+non_allowed:
+  - EDUC91172
+skills:
+  - writing
+topics:
+  - music
+  - management
+assessment:
+  - kind: report
+    weight: 30
+    group: true
+  - kind: assignment
+    weight: 70
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91284
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,41 @@
+# Master of Teaching (Early Childhood and Primary), Standard Mode (start-year intake), 2027
+# Handbook. Facts re-expressed in our own words. 225 points of 17 compulsory subjects in a set
+# sequence over two years (50, 62.5, 62.5 and 50 points a semester). The mid-year intake has its
+# own sequence and capstone subject, so it is kept as MC-TCHECP-MY.
+# Our readings:
+# - The Handbook gives the subjects in a set sequence per semester; held to the year each sits in
+#   (the subjects' own prerequisites and offerings set the rest).
+# - The Extended Mode (three years) is the same subjects at a lighter load, a part-time plan, so
+#   it isn't kept separately.
+# - Engaging and Assessing Learners subjects carry the placements.
+# - Entry names no prerequisite subjects, so nothing is assumed done.
+# - EDUC91152 Professional Learning Capstone is Year Long over the third and fourth semesters.
+code: MC-TCHECP
+title: Master of Teaching (Early Childhood and Primary)
+year: 2027
+total_points: 225
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mctchecp
+entry_periods: [semester-1]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-tchecp/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and stream pages
+rules:
+  - id: total
+    kind: points
+    min: 225
+    description: 225 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [EDUC91062, EDUC91047, EDUC91063, EDUC91064, EDUC91065, EDUC91066, EDUC91067, EDUC91068, EDUC91069]
+    year: 1
+    description: Year 1 subjects (112.5 points)
+  - id: year2
+    kind: compulsory
+    subjects: [EDUC91070, EDUC91071, EDUC91072, EDUC91073, EDUC91152, EDUC91075, EDUC91076, EDUC91077]
+    year: 2
+    description: Year 2 subjects, with the Year Long capstone (112.5 points)
+

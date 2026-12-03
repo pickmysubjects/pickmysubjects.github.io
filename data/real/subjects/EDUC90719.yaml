@@ -1,0 +1,37 @@
+code: EDUC90719
+title: Developing Evaluation Capacity
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed:
+  - EDUC90800
+skills:
+  - writing
+  - design
+topics:
+  - management
+assessment:
+  - kind: participation
+    weight: 50
+    timing:
+      kind: week
+      from: 1
+      to: 8
+      text: From Week 1 to Week 8
+  - kind: project
+    weight: 50
+    timing:
+      kind: week
+      from: 9
+      text: Week 9
+breadth_for: []
+recommended:
+  - EDUC90850
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90719
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,33 @@
+code: EDUC91079
+title: "Language and Literacy: F to Year 2"
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed:
+  - EDUC90367
+skills:
+  - writing
+topics:
+  - languages
+  - literature
+assessment:
+  - kind: report
+    weight: 50
+    timing:
+      kind: early
+      text: Early semester
+  - kind: assignment
+    weight: 50
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91079
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

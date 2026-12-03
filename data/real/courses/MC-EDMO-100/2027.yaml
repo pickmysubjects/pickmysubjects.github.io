@@ -1,0 +1,45 @@
+# Master of Education (online), 100-point entry program, 2027 Handbook. Facts re-expressed in our
+# own words. The Handbook runs MC-EDMO as two entry programs (200 and 100 points). Only the
+# 100-point one is kept: every subject of the 200-point program's 100 compulsory points is "Not
+# available in 2027", so that program can't be planned for 2027 and is left out.
+# 100 points: a 50-point specialisation (Educational Leadership or Educational Wellbeing, one
+# required), the two-part capstone (25 points) and 25 points of electives.
+# Our readings:
+# - The course runs in six online terms a year, one subject per term; the capstone parts run in
+#   paired online terms (Part 1 in Term 1, 3 or 5, Part 2 in a following even term). Placing them
+#   depends on how our subject data maps those terms.
+# - The elective list is the eight subjects of the two specialisations; in practice the electives
+#   come from the specialisation not taken.
+# - Entry to this program is with 100 points of advanced standing; the Handbook names no subjects
+#   it stands in for, so nothing is assumed done.
+code: MC-EDMO-100
+title: Master of Education (Online, 100-point program)
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcedmo100
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-edmo-entry-2
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course, entry program and specialisation pages
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: capstone
+    kind: compulsory
+    subjects: [EDUC91372, EDUC91373]
+    description: Disciplined Inquiry Capstone, Parts 1 and 2 (25 points)
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [EDUC91364, EDUC91366, EDUC91367, EDUC91368, EDUC91369, EDUC91370, EDUC91371, EDUC91365] }
+    description: 25 points of electives
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One specialisation (50 points)
