@@ -1,0 +1,43 @@
+code: ABPL90360
+title: MUCH Heritage Industry Internship
+level: 9
+points: 25
+offerings:
+  "2027":
+    - summer
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - ABPL90282
+        - ABPL90355
+    - any:
+        - ABPL90020
+        - ABPL90089
+        - ABPL90241
+        - ABPL90075
+        - ABPL90367
+        - ABPL90146
+        - ABPL90385
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+topics:
+  - architecture
+  - urban-planning
+  - history
+assessment:
+  - kind: project
+    weight: 20
+  - kind: project
+    weight: 50
+  - kind: assignment
+    weight: 30
+weekly_contact_hours: 13.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90360
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

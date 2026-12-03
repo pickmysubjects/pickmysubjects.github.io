@@ -1,0 +1,44 @@
+# Master of Urban and Cultural Heritage, 2027 Handbook. Facts re-expressed in our own words.
+# 100 points (12 months): 25 points of core, a 25-point pathway subject (heritage internship or
+# minor thesis), 25 points of selectives and 25 points of electives. No entry programs.
+# Entry: a cognate master's or honours degree with a WAM of 65, or a cognate bachelor's with a WAM
+# of 65 and two years' relevant work; a CV. No UniMelb subject is named, so nothing is assumed done.
+# Our readings: subjects marked "Not available in 2027" stay listed. The elective list repeats
+# some selectives; a subject counts once.
+code: MC-UCH
+title: Master of Urban and Cultural Heritage
+year: 2027
+total_points: 100
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcuch
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-uch/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: core
+    kind: compulsory
+    subjects: [ABPL90282, ABPL90355]
+    description: The core subjects (25 points)
+  - id: pathway
+    kind: requirement
+    paths:
+      - - all: [ABPL90360]
+      - - all: [ABPL90382]
+    description: "One pathway subject: the heritage internship or the minor thesis (25 points)"
+  - id: selectives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [ABPL90020, ABPL90089, ABPL90367, ABPL90146, ABPL90075, ABPL90385] }
+    description: 25 points of selectives
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [ABPL90020, ABPL90085, ABPL90089, ABPL90117, ABPL90265, ABPL90367, ABPL90383, ABPL90385, AMGT90024, AMGT90017, CUMC90027, CUMC90029, ABPL90369, ABPL90134, ABPL90280, ABPL90146, ABPL90241, ABPL90418, ABPL90419, ABPL90409, ABPL90368, ABPL90075] }
+    description: 25 points of electives

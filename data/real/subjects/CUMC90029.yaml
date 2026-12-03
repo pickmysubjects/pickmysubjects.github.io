@@ -1,0 +1,45 @@
+code: CUMC90029
+title: Sustainable Collections
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-CULMC
+      note: "Admission into or selection of one of the following: MC-CULMC Master of Cultural Materials Conservation Principles of Cultural Materials Conservation specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced)"
+    - admission: GCA-ARTS
+      note: "Admission into or selection of one of the following: MC-CULMC Master of Cultural Materials Conservation Principles of Cultural Materials Conservation specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced)"
+corequisites: none
+non_allowed:
+  - CUMC40004
+skills:
+  - writing
+  - presentation
+topics:
+  - art
+  - history
+  - environment
+assessment:
+  - kind: quiz
+    weight: 20
+  - kind: presentation
+    weight: 30
+    group: true
+    timing:
+      kind: afterTeaching
+      weeks: 1
+      text: 1 Weeks after the end of teaching
+  - kind: report
+    weight: 50
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+weekly_contact_hours: 3
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/cumc90029
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,54 @@
+code: ABPL90382
+title: Urban and Cultural Heritage Minor Thesis
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - any:
+        - admission: MC-UCH
+          note: "Admission into one of the following: Admission into or selection of one of the following: MC-UCH Master of Urban and Cultural Heritage Admission into or selection of one of the following: MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage"
+        - admission: MC-ARCHUCH
+          note: "Admission into one of the following: Admission into or selection of one of the following: MC-UCH Master of Urban and Cultural Heritage Admission into or selection of one of the following: MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage"
+    - any:
+        - ABPL90282
+        - ABPL90355
+    - any:
+        - ABPL90020
+        - ABPL90089
+        - ABPL90241
+        - ABPL90367
+        - ABPL90385
+        - ABPL90146
+        - ABPL90075
+corequisites: none
+non_allowed:
+  - ABPL90066
+  - ABPL90067
+  - ABPL90383
+skills:
+  - writing
+topics:
+  - urban-planning
+  - history
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 90
+    timing:
+      kind: end
+      text: End of semester
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90382
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

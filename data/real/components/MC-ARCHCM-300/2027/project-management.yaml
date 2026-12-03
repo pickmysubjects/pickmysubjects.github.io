@@ -1,0 +1,19 @@
+# Project Management, Master of Architecture/Master of Construction Management (300-point program), 2027
+# Handbook. Facts re-expressed in our own words.
+# 300 points: 150 points of architecture core and 125 of Project Management core (275 points over Years 1-3,
+# incl. the ABPL90169 Design Thesis), and 25 points of specialisation electives.
+# Our readings: the Handbook's year headings are an order, not calendar years. ABPL90438 Design
+# Studio D shows as "No longer available" on some of these pages but is offered in 2027 and named
+# on the Project Management page, so it stays in the core.
+id: mc-archcm-300-project-management
+course: MC-ARCHCM-300
+year: 2027
+kind: specialisation
+title: Project Management
+points: 300
+requirements:
+  - all: [ABPL90437, ABPL90118, ABPL90438, ABPL90032, ABPL90030, ABPL90035, LAWS70469, ABPL90334, ABPL90295, ABPL90140, ABPL90439, ABPL90358, ABPL90117, ABPL90323, ABPL90028, ABPL90424, ABPL90169, ABPL90208]
+  # Subjects marked "Not available in 2027" stay listed; core subjects are left out of the pool.
+  - choose: { points: 25, from: [ABPL90207, ABPL90268, ABPL90277, ABPL90309, ABPL90311, ABPL90325, ABPL90327, ABPL90330, ABPL90331, ABPL90332, ABPL90359, ABPL90010, CONS90001, ABPL90370, ABPL90405, ABPL90129, ABPL90414, ABPL90085, ABPL90413, ABPL90432, ABPL90433, ABPL90434, ABPL90442, ABPL90443] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-archcm-infspc-3
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

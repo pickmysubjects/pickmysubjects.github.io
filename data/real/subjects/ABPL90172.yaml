@@ -24,6 +24,8 @@ prerequisites:
               note: "Admission into one of the following: 300pt Program course entry point in the MC-LARCH Master of Landscape Architecture 400pt Program course entry point in the MC-LARCHUD Master of Landscape Architecture/Master of Urban Design 400pt Program course entry point in the MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning"
             - admission: MC-LARCHUP
               note: "Admission into one of the following: 300pt Program course entry point in the MC-LARCH Master of Landscape Architecture 400pt Program course entry point in the MC-LARCHUD Master of Landscape Architecture/Master of Urban Design 400pt Program course entry point in the MC-LARCHUP Master of Landscape Architecture/Master of Urban Planning"
+            - admission: MC-ARCLARC
+              note: "Hand fix (2027): the 400-point MC-ARCLARC program takes ABPL90176 in its first 100 points, as the other landscape courses do, but is missing from this route's admission list"
         - ABPL90176
 corequisites: none
 non_allowed: []
@@ -56,4 +58,4 @@ breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90172
 source_year: 2027
 verified_on: 2026-12-01
-notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): MC-ARCLARC added to the route through ABPL90176, which its 400-point program takes first; the Handbook's direct admission names only its 300-point program."

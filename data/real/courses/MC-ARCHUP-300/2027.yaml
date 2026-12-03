@@ -1,0 +1,37 @@
+# Master of Architecture/Master of Urban Planning, 300-point program, 2027 Handbook. Facts
+# re-expressed in our own words. The Handbook describes a 400-point and a 300-point program; each
+# is kept as its own course, as for MC-ARCH.
+# 300 points (from an architecture major, with 100 points of advanced standing for the first-year
+# core): 275 points of architecture and urban planning core and 25 points of electives.
+# Entry: any bachelor's with a WAM of 65, one undergraduate design studio subject and one
+# art/architecture/built environment/design history subject, plus a design folio.
+code: MC-ARCHUP-300
+title: Master of Architecture/Master of Urban Planning (300-point program)
+year: 2027
+total_points: 300
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+# Our reading: the 100 points of advanced standing stand in for the first-year core.
+assumed_done: [ABPL90284, ABPL90285, ABPL90286, ABPL90287, ABPL90288, ABPL90289]
+entry_note: mcarchup300
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-archup/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 300
+    description: 300 points in total
+  # ABPL90377, ABPL90384 are marked "No longer available" (not in 2027), so left out.
+  - id: core
+    kind: compulsory
+    subjects: [ABPL90118, ABPL90132, ABPL90135, ABPL90437, ABPL90246, ABPL90315, ABPL90064, ABPL90130, ABPL90131, ABPL90134, ABPL90140, ABPL90438, ABPL90424, ABPL90439, ABPL90117, ABPL90169, ABPL90396, ABPL90397]
+    description: The architecture and urban planning core, incl. the ABPL90169 Design Thesis and the MSD minor thesis (275 points)
+  # Subjects marked "Not available in 2027" stay listed.
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [ABPL90017, ABPL90020, ABPL90022, ABPL90040, ABPL90055, ABPL90056, ABPL90065, ABPL90075, ABPL90077, ABPL90085, ABPL90086, ABPL90089, ABPL90090, ABPL90123, ABPL90146, ABPL90147, ABPL90149, ABPL90152, ABPL90153, ABPL90222, ABPL90241, ABPL90266, ABPL90268, ABPL90279, ABPL90280, ABPL90281, ABPL90282, ABPL90283, ABPL90304, ABPL90310, ABPL90316, ABPL90319, ABPL90320, ABPL90321, ABPL90322, ABPL90339, ABPL90341, ABPL90355, ABPL90361, ABPL90367, ABPL90368, ABPL90369, ABPL90370, ABPL90371, ABPL90378, ABPL90385, ABPL90386, ABPL90388, ABPL90394, ABPL90403, ABPL90404, ABPL90405, ABPL90406, ABPL90409, ABPL90412, ABPL90418, ABPL90419, ABPL90420, ABPL90421, ABPL90422, ABPL90430, ABPL90432, ABPL90433, ABPL90449, ABPL90450, CVEN90048, CVEN90061, ENST90002, EVSC90015, EVSC90022, EVSC90023, FOOD90041, FRST90017, FRST90025, ENST90048, NRMT90003, PLAN90001, PLAN90002, PLAN90003, SOCI90011, ABPL90325] }
+    description: 25 points of architecture or urban planning electives

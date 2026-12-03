@@ -1,0 +1,39 @@
+code: ABPL90388
+title: Polemic Design in East Asia
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  manual: Admission into a course at the Melbourne School of Design.
+corequisites: none
+non_allowed: []
+skills:
+  - writing
+  - presentation
+topics:
+  - architecture
+  - history
+  - urban-planning
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: report
+    weight: 10
+    timing:
+      kind: week
+      from: 7
+      text: Week 7
+  - kind: report
+    weight: 50
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90388
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

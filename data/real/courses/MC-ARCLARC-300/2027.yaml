@@ -1,0 +1,35 @@
+# Master of Architecture/Master of Landscape Architecture, 300-point program, 2027 Handbook. Facts
+# re-expressed in our own words. Two entry programs (400/300 points); each kept as its own course,
+# as for MC-ARCH.
+# 300 points (a double major in architecture and landscape architecture, with 100 points of
+# advanced standing): 300 points of architecture and landscape architecture core.
+# Entry: a bachelor's in architecture or landscape architecture with a WAM of 65, one undergraduate
+# design studio subject and one art/architecture/built environment/design history subject, plus a
+# design folio.
+# Our readings:
+# - The advanced standing stands in for both first-100 sets of the 400-point program.
+# - Swapping ABPL90072 Landscape Studio 5 for a travelling studio needs approval, so not offered.
+# - Two capstones: ABPL90169 Design Thesis and ABPL90375 Landscape Architecture Design Thesis; the
+#   Handbook gives them no set semester, so they are left to their prerequisites.
+code: MC-ARCLARC-300
+title: Master of Architecture/Master of Landscape Architecture (300-point program)
+year: 2027
+total_points: 300
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+assumed_done: [ABPL90284, ABPL90285, ABPL90286, ABPL90287, ABPL90288, ABPL90289, ABPL90107, HORT90033, ABPL90271, ABPL90283, ABPL90176]
+entry_note: mcarclarc300
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-arclarc-entry-2
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 300
+    description: 300 points in total
+  - id: core
+    kind: compulsory
+    subjects: [ABPL90437, ABPL90118, ABPL90078, ABPL90140, ABPL90265, ABPL90424, ABPL90117, ABPL90172, ABPL90263, ABPL90170, ABPL90438, ABPL90048, ABPL90439, ABPL90072, ABPL90169, ABPL90375]
+    description: The core subjects, incl. both design theses (300 points)

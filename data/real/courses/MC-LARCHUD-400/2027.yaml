@@ -1,0 +1,49 @@
+# Master of Landscape Architecture/Master of Urban Design, 400-point program, 2027 Handbook. Facts
+# re-expressed in our own words. The Handbook describes a 400-point and a 300-point program; each
+# is kept as its own course, as for MC-ARCH.
+# 400 points (from a non-cognate discipline): the 87.5-point landscape first year and a 12.5-point
+# architecture or landscape elective, then 287.5 points of landscape and urban design core and a
+# 12.5-point urban design elective.
+# Entry: any bachelor's with a WAM of 65, plus a design folio.
+# Our readings:
+# - The urban design elective points to the Master of Urban Design elective list (the link is to
+#   its 2026 page); the 2027 MC-URBDES list is used, without the subjects core here.
+# - Two capstones: ABPL90375 Landscape Architecture Design Thesis and ABPL90376 Urban Design Thesis;
+#   the Handbook gives them no set semester, so they are left to their prerequisites.
+# - Subjects marked "Not available in 2027" stay listed.
+code: MC-LARCHUD-400
+title: Master of Landscape Architecture/Master of Urban Design (400-point program)
+year: 2027
+total_points: 400
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mclarchud400
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-larchud/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 400
+    description: 400 points in total
+  - id: year1-core
+    kind: compulsory
+    subjects: [ABPL90107, HORT90033, ABPL90271, ABPL90283, ABPL90176]
+    year: 1
+    description: The first-year landscape subjects (87.5 points)
+  - id: year1-elective
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ABPL90075, ABPL90085, ABPL90086, ABPL90089, ABPL90123, ABPL90146, ABPL90147, ABPL90149, ABPL90152, ABPL90153, ABPL90222, ABPL90241, ABPL90268, ABPL90282, ABPL90310, ABPL90316, ABPL90319, ABPL90321, ABPL90322, ABPL90341, ABPL90355, ABPL90361, ABPL90367, ABPL90368, ABPL90369, ABPL90370, ABPL90371, ABPL90374, ABPL90378, ABPL90380, ABPL90385, ABPL90386, ABPL90394, ABPL90403, ABPL90404, ABPL90405, ABPL90412, ABPL90441, ABPL90418, ABPL90419, ABPL90420, ABPL90421, ABPL90422, EVSC90022, EVSC90023, PLAN90002, ABPL90337, FRST90032, ERTH90028, ABPL90451, ABPL90452, ABPL90064] }
+    description: A 12.5-point architecture or landscape architecture elective
+  - id: core
+    kind: compulsory
+    subjects: [ABPL90078, ABPL90061, ABPL90170, ABPL90074, ABPL90265, ABPL90172, ABPL90263, ABPL90017, ABPL90273, ABPL90131, ABPL90048, ABPL90389, ABPL90246, ABPL90130, ABPL90375, ABPL90376]
+    description: The landscape and urban design core, incl. both theses (287.5 points)
+  - id: urban-design-elective
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ABPL90266, ABPL90279, ABPL90425, ABPL90086, ABPL90123, ABPL90132, ABPL90149, ABPL90167, ABPL90304, ABPL90307, ABPL90319, ABPL90320, ABPL90321, ABPL90380, ABPL90404, EVSC90015, MULT90005, ABPL90316, ABPL90386, ABPL90446, ABPL90457, ABPL90458, ABPL90022, ABPL90040, ABPL90090, ABPL90056, ABPL90064, ABPL90077, ABPL90134, ABPL90281, ABPL90315, ABPL90341, ABPL90405, EVSC90022, MULT90004, PLAN90002, PLAN90003, ABPL90454, ABPL90066, ABPL90135, ABPL90322, ABPL90417] }
+    description: A 12.5-point urban design elective

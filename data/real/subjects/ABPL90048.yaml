@@ -10,6 +10,10 @@ prerequisites:
     - ABPL90074
     - admission: MC-ARCLARC
       note: Admission into the MC-ARCLARC Master of Architecture/Master of Landscape Architecture
+    - admission: MC-LARCHUD
+      note: "Hand fix (2027): MC-LARCHUD lists this subject in its course structure but is missing from the Handbook's admission list"
+    - admission: MC-LARCHUP
+      note: "Hand fix (2027): MC-LARCHUP lists this subject in its course structure but is missing from the Handbook's admission list"
 corequisites: none
 non_allowed:
   - ABPL40004
@@ -46,4 +50,4 @@ breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90048
 source_year: 2027
 verified_on: 2026-12-01
-notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): prerequisites also admit MC-LARCHUD, MC-LARCHUP, whose 2027 course structures list this subject but which the subject page's admission list leaves out."

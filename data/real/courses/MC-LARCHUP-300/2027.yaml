@@ -1,0 +1,38 @@
+# Master of Landscape Architecture/Master of Urban Planning, 300-point program, 2027 Handbook.
+# Facts re-expressed in our own words. The Handbook describes a 400-point and a 300-point program;
+# each is kept as its own course, as for MC-ARCH.
+# 300 points (from a landscape architecture major, with 100 points of advanced standing for the
+# first year): 275 points of landscape and urban planning core and 25 points of electives.
+# Entry: any bachelor's with a WAM of 65, plus a design folio.
+# Our readings:
+# - The advanced standing stands in for the first-year landscape subjects.
+# - Swapping ABPL90170 Landscape Studio 4 or ABPL90072 Landscape Studio 5 for a travelling studio
+#   needs approval, so not offered.
+# - Subjects marked "Not available in 2027" stay listed.
+code: MC-LARCHUP-300
+title: Master of Landscape Architecture/Master of Urban Planning (300-point program)
+year: 2027
+total_points: 300
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+assumed_done: [ABPL90107, HORT90033, ABPL90271, ABPL90176, ABPL90283, ABPL90265]
+entry_note: mclarchup300
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-larchup/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 300
+    description: 300 points in total
+  - id: core
+    kind: compulsory
+    subjects: [ABPL90170, ABPL90072, ABPL90078, ABPL90246, ABPL90134, ABPL90135, ABPL90074, ABPL90315, ABPL90172, ABPL90263, ABPL90130, ABPL90132, ABPL90131, ABPL90064, ABPL90048, ABPL90396, ABPL90375, ABPL90397]
+    description: The landscape and urban planning core, incl. the ABPL90375 thesis and the MSD minor thesis (275 points)
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [ABPL90026, ABPL90017, ABPL90022, ABPL90040, ABPL90055, ABPL90056, ABPL90065, ABPL90075, ABPL90077, ABPL90090, ABPL90266, ABPL90279, ABPL90280, ABPL90316, ABPL90281, ABPL90283, ABPL90319, ABPL90320, ABPL90321, ABPL90322, ABPL90339, ABPL90341, ABPL90374, ABPL90337, ABPL90380, ABPL90404, ABPL90405, ABPL90406, ABPL90409, ABPL90422, ABPL90441, ABPL90450, ABPL90455, CVEN90048, CVEN90061, ABPL90451, ENST90002, EVSC90015, EVSC90022, EVSC90023, FOOD90041, FRST90017, FRST90032, FRST90025, ERTH90028, ENST90048, NRMT90003, PLAN90001, PLAN90002, PLAN90003, SOCI90011, ABPL90452] }
+    description: 25 points of electives

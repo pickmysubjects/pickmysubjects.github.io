@@ -9,6 +9,10 @@ prerequisites:
   any:
     - admission: MC-CM
       note: "Admission into or selection of one of the following: MC-CONMG2Y Master of Construction Management GC-ENVDES Graduate Certificate in Environmental Design 200pt Program course entry point in the MC-CM Master of Construction Management"
+    - admission: MC-ARCHCM
+      note: "Hand fix (2027): MC-ARCHCM lists this subject in its course structure but is missing from the Handbook's admission list"
+    - admission: MC-CMPROP
+      note: "Hand fix (2027): MC-CMPROP lists this subject in its course structure but is missing from the Handbook's admission list"
     - admission: MC-CONMG2Y
       note: "Admission into or selection of one of the following: MC-CONMG2Y Master of Construction Management GC-ENVDES Graduate Certificate in Environmental Design 200pt Program course entry point in the MC-CM Master of Construction Management"
     - admission: GC-ENVDES
@@ -50,4 +54,4 @@ breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90032
 source_year: 2027
 verified_on: 2026-11-28
-notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): prerequisites also admit MC-ARCHCM, MC-CMPROP, whose 2027 course structures list this subject but which the subject page's admission list leaves out."

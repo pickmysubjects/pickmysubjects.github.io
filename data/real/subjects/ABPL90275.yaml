@@ -11,6 +11,8 @@ prerequisites:
       note: "Admission into one of the following: 300pt Program course entry point in the MC-PROP Master of Property 400pt Program course entry point in the MC-PROPUP Master of Property/Master of Urban Planning 400pt Program Course entry in the MC-ARCPROP (Master of Architecture / Master of Property - Architecture background) 400pt Program Course entry in the MC-CM PROP (Master of Construction Management / Master of Property - Construction background) This subject is not available to any students who are enrolled in the MC-PROP2Y-200 point /MC-PROP (200 point) or equivalent valuation studies."
     - admission: MC-PROPUP
       note: "Admission into one of the following: 300pt Program course entry point in the MC-PROP Master of Property 400pt Program course entry point in the MC-PROPUP Master of Property/Master of Urban Planning 400pt Program Course entry in the MC-ARCPROP (Master of Architecture / Master of Property - Architecture background) 400pt Program Course entry in the MC-CM PROP (Master of Construction Management / Master of Property - Construction background) This subject is not available to any students who are enrolled in the MC-PROP2Y-200 point /MC-PROP (200 point) or equivalent valuation studies."
+    - admission: MC-CMPROP
+      note: "Hand fix (2027): MC-CMPROP lists this subject in its course structure but is missing from the Handbook's admission list"
     - admission: MC-ARCPROP
       note: "Admission into one of the following: 300pt Program course entry point in the MC-PROP Master of Property 400pt Program course entry point in the MC-PROPUP Master of Property/Master of Urban Planning 400pt Program Course entry in the MC-ARCPROP (Master of Architecture / Master of Property - Architecture background) 400pt Program Course entry in the MC-CM PROP (Master of Construction Management / Master of Property - Construction background) This subject is not available to any students who are enrolled in the MC-PROP2Y-200 point /MC-PROP (200 point) or equivalent valuation studies."
     - admission: MC-CM
@@ -47,4 +49,4 @@ breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90275
 source_year: 2027
 verified_on: 2026-11-28
-notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): prerequisites also admit MC-CMPROP, whose 2027 course structures list this subject but which the subject page's admission list leaves out."

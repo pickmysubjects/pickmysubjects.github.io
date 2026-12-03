@@ -1,0 +1,22 @@
+# Cost Management, Master of Construction Management/Master of Property (400-point program), 2027
+# Handbook. Facts re-expressed in our own words.
+# 300 points: 250 points of construction and property core, one of two property research subjects,
+# 25 points of construction management electives and 12.5 points of property electives.
+# Our reading: the core list's "LAW70469" (shown as no longer available) is a typo for LAWS70469
+# Construction Law, which every other specialisation has in its core; the list only adds up to
+# 262.5 points with it.
+id: mc-cmprop-400-cost-management
+course: MC-CMPROP-400
+year: 2027
+kind: specialisation
+title: Cost Management
+points: 300
+requirements:
+  - all: [ABPL90295, ABPL90334, ABPL90041, ABPL90026, ABPL90416, ABPL90045, ABPL90011, ABPL90027, LAWS70469, ABPL90129, ABPL90413, ABPL90339, ABPL90358, ABPL90032, ABPL90031, ABPL90036, ABPL90028, ABPL90363, ABPL90034, ABPL90208]
+  - choose: { points: 12.5, from: [ABPL90362, ABPL90364] }
+  # Subjects marked "Not available in 2027" stay listed; core subjects are left out of both pools.
+  - choose: { points: 25, from: [ABPL90010, ABPL90207, ABPL90268, ABPL90309, ABPL90325, ABPL90327, ABPL90330, ABPL90331, ABPL90332, ABPL90359, ABPL90370, ABPL90030, ABPL90035, ABPL90405, ABPL90432, ABPL90433, ABPL90414, ABPL90085, ABPL90434, ABPL90442, CONS90001] }
+  # ABPL90377 is marked "No longer available" (not in 2027), so left out.
+  - choose: { points: 12.5, from: [ABPL90016, ABPL90040, ABPL90246, ABPL90281, ABPL90314, ABPL90320, ABPL90406, ABPL90407, ABPL90408, ABPL90409, ABPL90415, ABPL90428, ENGR90034, GEOM90045, MGMT90031, ABPL90311] }
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-cmprop-infspc-2
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

@@ -1,0 +1,49 @@
+code: ABPL90383
+title: Urban & Cultural Heritage Research Proj
+level: 9
+points: 12.5
+offerings:
+  "2027": []
+prerequisites:
+  all:
+    - any:
+        - admission: MC-UCH
+          note: "Admission into one of the following: MC-UCH Master of Urban and Cultural Heritage MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage"
+        - admission: MC-ARCHUCH
+          note: "Admission into one of the following: MC-UCH Master of Urban and Cultural Heritage MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage"
+    - any:
+        - ABPL90020
+        - ABPL90282
+        - ABPL90355
+    - any:
+        - ABPL90089
+        - ABPL90117
+        - ABPL90241
+        - ABPL90367
+corequisites: none
+non_allowed:
+  - ABPL90066
+  - ABPL90067
+  - ABPL90382
+skills:
+  - writing
+topics:
+  - urban-planning
+  - history
+assessment:
+  - kind: assignment
+    weight: 10
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: assignment
+    weight: 90
+    timing:
+      kind: end
+      text: End of semester
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90383
+source_year: 2027
+verified_on: 2026-12-03
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."

@@ -1,0 +1,47 @@
+# Master of Property/Master of Urban Planning, 400-point program, 2027 Handbook. Facts re-expressed
+# in our own words. The Handbook describes a 400-point and a 300-point program; each is kept as its
+# own course, as for MC-ARCH.
+# 400 points (from a non-cognate area): 87.5 points of property first-year core and a 12.5-point
+# elective, then 250 points of property and urban planning core, one of two property research
+# subjects and 37.5 points of electives.
+# Entry: a bachelor's in urban planning, commerce, construction, architecture, engineering or law
+# with a WAM of 65.
+# Our readings:
+# - Both elective rules draw on the same list; a subject counts once.
+# - Subjects marked "Not available in 2027" stay listed.
+code: MC-PROPUP-400
+title: Master of Property/Master of Urban Planning (400-point program)
+year: 2027
+total_points: 400
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcpropup400
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-propup/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 400
+    description: 400 points in total
+  - id: year1-core
+    kind: compulsory
+    subjects: [ABPL90290, ABPL90274, ABPL90275, ACCT90041, ABPL90029, FNCE90060, ECON90015]
+    year: 1
+    description: The first-year property subjects (87.5 points)
+  - id: core
+    kind: compulsory
+    subjects: [ABPL90041, ABPL90026, ABPL90130, ABPL90134, ABPL90045, ABPL90064, ABPL90011, ABPL90131, ABPL90339, ABPL90363, ABPL90246, ABPL90135, ABPL90416, ABPL90132, ABPL90315, ABPL90396, ABPL90034, ABPL90031, ABPL90397, ABPL90036]
+    description: The property and urban planning core, incl. the MSD minor thesis (250 points)
+  - id: research
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ABPL90362, ABPL90364] }
+    description: One of the two property research subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [ABPL90016, ABPL90017, ABPL90022, ABPL90027, ABPL90032, ABPL90038, ABPL90040, ABPL90055, ABPL90056, ABPL90065, ABPL90077, ABPL90090, ABPL90266, ABPL90279, ABPL90280, ABPL90281, ABPL90283, ABPL90292, ABPL90311, ABPL90313, ABPL90314, ABPL90319, ABPL90320, ABPL90321, ABPL90322, ABPL90341, ABPL90404, ABPL90405, ABPL90406, ABPL90428, ABPL90441, ABPL90450, ABPL90409, ABPL90415, CVEN90048, CVEN90061, ENST90002, EVSC90015, EVSC90022, EVSC90023, FOOD90041, FRST90017, FRST90025, ENST90048, NRMT90003, PLAN90001, PLAN90002, PLAN90003, ABPL90449, ABPL90451, GEOM90045, MGMT90031, SOCI90011] }
+    description: 50 points of urban planning or property electives (12.5 in the first year)

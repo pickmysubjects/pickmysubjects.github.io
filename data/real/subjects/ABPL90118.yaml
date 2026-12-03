@@ -18,6 +18,12 @@ prerequisites:
               note: "Admission into or selection of one of the following: MC-ARCHENG Master of Architectural Engineering MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-ARCPROP Master of Architecture/Master of Property MC-ARCH3Y Master of Architecture 300pt Program course entry point in the MC-ARCH Master of Architecture"
             - admission: MC-ARCHUCH
               note: "Admission into or selection of one of the following: MC-ARCHENG Master of Architectural Engineering MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-ARCPROP Master of Architecture/Master of Property MC-ARCH3Y Master of Architecture 300pt Program course entry point in the MC-ARCH Master of Architecture"
+            - admission: MC-ARCHUD
+              note: "Hand fix (2027): MC-ARCHUD lists this subject in its course structure but is missing from the Handbook's admission list"
+            - admission: MC-ARCHUP
+              note: "Hand fix (2027): MC-ARCHUP lists this subject in its course structure but is missing from the Handbook's admission list"
+            - admission: MC-ARCLARC
+              note: "Hand fix (2027): MC-ARCLARC lists this subject in its course structure but is missing from the Handbook's admission list"
             - admission: MC-ARCHCM
               note: "Admission into or selection of one of the following: MC-ARCHENG Master of Architectural Engineering MC-ARCHUCH Master of Architecture/Master of Urban Cultural Heritage MC-ARCHCM Master of Architecture/Master of Construction Management MC-ARCPROP Master of Architecture/Master of Property MC-ARCH3Y Master of Architecture 300pt Program course entry point in the MC-ARCH Master of Architecture"
             - admission: MC-ARCPROP
@@ -82,4 +88,4 @@ breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90118
 source_year: 2027
 verified_on: 2026-11-27
-notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): prerequisites also admit MC-ARCHUD, MC-ARCHUP, MC-ARCLARC, whose 2027 course structures list this subject but which the subject page's admission list leaves out."

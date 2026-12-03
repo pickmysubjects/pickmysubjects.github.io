@@ -10,6 +10,12 @@ prerequisites:
     - any:
         - admission: MC-LARCH3Y
           note: "Admission into or selection of one of the following: MC-LARCH3Y Master of Landscape Architecture 300 point Master of Landscape Architecture major in the MC-LARCH Master of Landscape Architecture"
+        - admission: MC-ARCLARC
+          note: "Hand fix (2027): MC-ARCLARC lists this subject in its course structure but is missing from the Handbook's admission list"
+        - admission: MC-LARCHUD
+          note: "Hand fix (2027): MC-LARCHUD lists this subject in its course structure but is missing from the Handbook's admission list"
+        - admission: MC-LARCHUP
+          note: "Hand fix (2027): MC-LARCHUP lists this subject in its course structure but is missing from the Handbook's admission list"
         - admission: MC-LARCH
           note: "Admission into or selection of one of the following: MC-LARCH3Y Master of Landscape Architecture 300 point Master of Landscape Architecture major in the MC-LARCH Master of Landscape Architecture"
     - manual: Approval from the MC-LARCH Course coordinator.
@@ -54,4 +60,4 @@ breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90265
 source_year: 2027
 verified_on: 2026-12-01
-notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): prerequisites also admit MC-ARCLARC, MC-LARCHUD, MC-LARCHUP, whose 2027 course structures list this subject but which the subject page's admission list leaves out."

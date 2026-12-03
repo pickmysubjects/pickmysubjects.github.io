@@ -12,6 +12,8 @@ prerequisites:
       note: "Admission into one of the following: MC-URBDES Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-ARCHUD Master of Architecture/Master of Urban Design"
     - admission: MC-UPUD
       note: "Admission into one of the following: MC-URBDES Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-ARCHUD Master of Architecture/Master of Urban Design"
+    - admission: MC-LARCHUD
+      note: "Hand fix (2027): MC-LARCHUD lists this subject in its course structure but is missing from the Handbook's admission list"
     - admission: MC-ARCHUD
       note: "Admission into one of the following: MC-URBDES Master of Urban Design MC-UPUD Master of Urban Planning/Master of Urban Design MC-ARCHUD Master of Architecture/Master of Urban Design"
 corequisites: none
@@ -38,4 +40,4 @@ breadth_for: []
 handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90061
 source_year: 2027
 verified_on: 2026-11-28
-notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked. Hand fix (2027): prerequisites also admit MC-LARCHUD, whose 2027 course structures list this subject but which the subject page's admission list leaves out."

@@ -1,0 +1,32 @@
+# Master of Architecture/Master of Construction Management, 300-point program, 2027 Handbook. Facts
+# re-expressed in our own words. Two entry programs (400/300 points); each kept as its own course,
+# as for MC-ARCH.
+# For a bachelor's with a double major in architecture and construction: 100 points of advanced
+# standing, then one construction specialisation (Building, Cost Management or Project Management)
+# of 300 points: 150 points of architecture core, 125 of specialisation core and 25 of
+# specialisation electives.
+code: MC-ARCHCM-300
+title: Master of Architecture/Master of Construction Management (300-point program)
+year: 2027
+total_points: 300
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+# Our reading: the 100 points of advanced standing for the double major stand in for both first-100
+# sets of the 400-point program (the architecture and the construction first-year subjects).
+assumed_done: [ABPL90284, ABPL90285, ABPL90286, ABPL90287, ABPL90288, ABPL90289, ABPL90292, ABPL90086, ABPL90313, ABPL90324, ABPL90293, ABPL90312, ABPL90335, ABPL90435]
+entry_note: mcarchcm300
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-archcm-entry-2
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 300
+    description: 300 points in total
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One construction specialisation (Building, Cost Management or Project Management) of 300 points

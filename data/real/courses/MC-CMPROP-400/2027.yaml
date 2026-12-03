@@ -1,0 +1,44 @@
+# Master of Construction Management/Master of Property, 400-point program, 2027 Handbook. Facts
+# re-expressed in our own words. Two entry programs (400/300 points); each kept as its own course,
+# as for MC-ARCH.
+# 400 points: a first 100 points that depend on the student's background, then one construction
+# specialisation (Building, Cost Management or Project Management) of 300 points, as in the
+# 300-point program.
+# Entry: a bachelor's in property or construction with a WAM of 65.
+# Our readings:
+# - The first 100 points are the construction first-year subjects for students from property, or
+#   the property first-year subjects plus one property elective for students from construction.
+#   Both are offered as ways to meet the rule; the student takes the one for the other discipline.
+# - The first-100 property elective is drawn from the specialisation pages' property elective
+#   list, without the subjects the course makes core.
+# - No UniMelb subject is named for entry, so nothing is assumed done.
+code: MC-CMPROP-400
+title: Master of Construction Management/Master of Property (400-point program)
+year: 2027
+total_points: 400
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mccmprop400
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-cmprop-entry-1
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 400
+    description: 400 points in total
+  - id: first-100
+    kind: requirement
+    # ABPL90377 is marked "No longer available" (not in 2027), so left out.
+    paths:
+      - - all: [ABPL90292, ABPL90086, ABPL90313, ABPL90324, ABPL90293, ABPL90312, ABPL90335, ABPL90435]
+      - - all: [ABPL90290, ABPL90274, ABPL90275, ACCT90041, ABPL90130, FNCE90060, ECON90015]
+        - choose: { points: 12.5, from: [ABPL90016, ABPL90040, ABPL90246, ABPL90281, ABPL90314, ABPL90320, ABPL90406, ABPL90407, ABPL90408, ABPL90409, ABPL90415, ABPL90428, ENGR90034, GEOM90045, MGMT90031, ABPL90311] }
+    description: "First 100 points: the construction subjects (from property) or the property subjects and a property elective (from construction)"
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: One construction specialisation (Building, Cost Management or Project Management) of 300 points

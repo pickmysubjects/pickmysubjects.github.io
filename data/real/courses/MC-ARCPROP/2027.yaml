@@ -1,0 +1,54 @@
+# Master of Architecture/Master of Property, 2027 Handbook. Facts re-expressed in our own words.
+# 400 points: a first 100 points that depend on the student's background, 275 points of
+# architecture and property core, one of two property research subjects (12.5 points) and a
+# 12.5-point architecture or property elective. No entry programs.
+# Entry: a bachelor's in architecture, property, construction or business with a WAM of 65, one
+# undergraduate design studio subject and one art/architecture/built environment/design history
+# subject, plus a design folio. No UniMelb subject is named, so nothing is assumed done.
+# Our readings:
+# - The first 100 points are the property subjects plus a property elective for students from
+#   architecture, or the Master of Architecture first-year subjects for students from property.
+#   Both are offered; the student takes the one for the other discipline.
+# - ABPL90118 Applied Architectural Technology shows as "No longer available" in the core list but
+#   is offered in 2027 and core in the other architecture courses, so it stays.
+# - Subjects marked "Not available in 2027" stay listed; core subjects are left out of the pools.
+code: MC-ARCPROP
+title: Master of Architecture/Master of Property
+year: 2027
+total_points: 400
+standard_load: 50
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcarcprop
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-arcprop/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 400
+    description: 400 points in total
+  # ABPL90377 is marked "No longer available" (not in 2027), so left out.
+  - id: first-100
+    kind: requirement
+    paths:
+      - - all: [ABPL90290, ABPL90274, ABPL90275, ACCT90041, ABPL90130, FNCE90060, ECON90015]
+        - choose: { points: 12.5, from: [ABPL90016, ABPL90027, ABPL90032, ABPL90038, ABPL90040, ABPL90246, ABPL90281, ABPL90314, ABPL90406, ABPL90409, ABPL90415, ABPL90292, ABPL90311, ABPL90313, ABPL90320, MGMT90031, GEOM90045, ENGR90039] }
+      - - all: [ABPL90284, ABPL90285, ABPL90286, ABPL90287, ABPL90288, ABPL90289]
+    description: "First 100 points: the property subjects and a property elective (from architecture) or the architecture subjects (from property)"
+  - id: core
+    kind: compulsory
+    subjects: [ABPL90437, ABPL90118, ABPL90026, ABPL90117, ABPL90045, ABPL90011, ABPL90416, ABPL90438, ABPL90140, ABPL90439, ABPL90031, ABPL90424, ABPL90041, ABPL90339, ABPL90363, ABPL90034, ABPL90169, ABPL90036]
+    description: The architecture and property core, incl. the ABPL90169 Design Thesis (275 points)
+  - id: research
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ABPL90362, ABPL90364] }
+    description: One of the two property research subjects
+  # ABPL90124, ABPL90260, ABPL90264, ABPL90377, ABPL90410 are marked "No longer available" (not in 2027), so left out.
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ABPL90017, ABPL90020, ABPL90075, ABPL90085, ABPL90086, ABPL90089, ABPL90123, ABPL90146, ABPL90147, ABPL90149, ABPL90152, ABPL90153, ABPL90222, ABPL90241, ABPL90268, ABPL90282, ABPL90304, ABPL90310, ABPL90316, ABPL90321, ABPL90322, ABPL90355, ABPL90361, ABPL90325, ABPL90367, ABPL90368, ABPL90369, ABPL90370, ABPL90371, ABPL90378, ABPL90385, ABPL90386, ABPL90388, ABPL90394, ABPL90403, ABPL90404, ABPL90405, ABPL90412, ABPL90418, ABPL90419, ABPL90420, ABPL90421, ABPL90422, ABPL90430, EVSC90022, EVSC90023, FRST90025, ABPL90432, ABPL90433, ABPL90449, ABPL90452, ABPL90016, ABPL90027, ABPL90032, ABPL90038, ABPL90040, ABPL90130, ABPL90246, ABPL90281, ABPL90314, ABPL90406, ABPL90409, ABPL90415, ABPL90292, ABPL90311, ABPL90313, ABPL90320, MGMT90031, GEOM90045, ENGR90039] }
+    description: 12.5 points of architecture or property electives
