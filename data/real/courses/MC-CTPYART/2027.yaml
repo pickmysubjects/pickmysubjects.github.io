@@ -1,0 +1,43 @@
+# Master of Contemporary Art, 2027 Handbook. Facts re-expressed in our own words.
+# 200 points, all compulsory: Year 1 is Studio Practice 1 and 2 (25 and 37.5 points), Perspectives
+# in
+# Art and Cultural Theory 1 and 2 and Professional Perspectives; Year 2 is the 75-point Studio
+# Project
+# (Year Long) with Perspectives 3 and 4. Offered full-time only (24 months).
+# Our readings:
+# - Entry names no prerequisite subjects (any bachelor's, or six years' experience; folio, proposal
+#   and interview), so nothing is assumed done.
+# - FINA70011 is Year Long (hand fix on the subject).
+code: MC-CTPYART
+title: Master of Contemporary Art
+year: 2027
+total_points: 200
+standard_load: 50
+# The Handbook: offered full-time only (24 months).
+full_time_only: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcctpyart
+# Year 1 runs Semester 1 then Semester 2, and its Semester 2 subjects need Semester 1 ones first
+# (FINA70009 after FINA70006, FINA90007 with it): a mid-year start has nothing it can take, so the
+# course starts in Semester 1 (as MC-CAT does).
+entry_periods: [semester-1]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-ctpyart/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [FINA70006, FINA90006, FINA70008, FINA70009, FINA90007]
+    year: 1
+    description: The Year 1 compulsory subjects (100 points)
+  - id: year2
+    kind: compulsory
+    subjects: [FINA70011, FINA90008, FINA90009]
+    year: 2
+    description: The Year 2 compulsory subjects (100 points)

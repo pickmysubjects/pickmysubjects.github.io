@@ -713,6 +713,7 @@ export const ja: Messages = {
     closedToCourse: 'この学位の学生は履修できない',
   },
   genNote: {
+    fullTimeOnly: "このコースはフルタイムのみのため、フルタイムで計画しています。",
     shortTerm: "{code} は学期外にしか開講されないため、{year} 年の{period}に入れました。",
     shortTermChain: "{code} は {year} 年の{period}に入れています。後に続く科目が1学期遅れないようにするためです。",
     finishEarlier: "{codes} を {term} に入れたので、1 科目のためにもう半年残らず、1 学期早く卒業できます。",

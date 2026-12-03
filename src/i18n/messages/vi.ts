@@ -713,6 +713,7 @@ export const vi: Messages = {
     closedToCourse: 'môn này không mở cho sinh viên ngành của bạn',
   },
   genNote: {
+    fullTimeOnly: "Khóa học này chỉ học toàn thời gian, nên kế hoạch được xếp toàn thời gian.",
     shortTerm: "{code} chỉ mở ngoài học kỳ chính, nên được xếp vào {period} {year}.",
     shortTermChain: "{code} được xếp vào {period} {year} để các môn học sau không bị chậm một học kỳ.",
     finishEarlier: "Xếp {codes} vào {term} để bạn tốt nghiệp sớm một học kỳ, không phải học thêm nửa năm chỉ vì một môn.",

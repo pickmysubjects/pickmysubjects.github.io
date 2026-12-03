@@ -713,6 +713,7 @@ export const ms: Messages = {
     closedToCourse: 'tidak dibuka kepada pelajar kursus ini',
   },
   genNote: {
+    fullTimeOnly: "Kursus ini hanya ditawarkan sepenuh masa, jadi rancangan dibuat sepenuh masa.",
     shortTerm: "{code} hanya ditawarkan di luar semester, jadi dirancang pada {period} {year}.",
     shortTermChain: "{code} dirancang dalam {period} {year} supaya subjek selepasnya tidak lewat satu semester.",
     finishEarlier: "{codes} dalam {term}, jadi anda tamat satu semester lebih awal tanpa kembali untuk satu subjek.",

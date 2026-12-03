@@ -1,0 +1,20 @@
+# Singer, Master of Music (Opera Performance), 2027 Handbook. Facts re-expressed in our own words.
+# Two subjects in Year 1 and two in Year 2 (50 points).
+# The second subject each year is one of a short list "or an elective from the Melbourne
+# Conservatorium
+# of Music" (any elective there, which isn't listed, so not offered). MUSI90235, MUSI90236 and
+# MUSI90242 are "No longer available" and not in our 2027 subject data: left out, leaving MUSI90239
+# (Year 1) and MUSI90243 (Year 2).
+id: mc-musop-singer
+course: MC-MUSOP
+year: 2027
+kind: specialisation
+title: Singer
+points: 50
+requirements:
+  - all: [MUSI90183, MUSI90239]
+    year: 1
+  - all: [MUSI90237, MUSI90243]
+    year: 2
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-musop-infspc-1
+verified_on: 2026-12-03 # structure; source: 2027 Handbook

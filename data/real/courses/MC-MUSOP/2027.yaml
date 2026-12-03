@@ -1,0 +1,45 @@
+# Master of Music (Opera Performance), 2027 Handbook. Facts re-expressed in our own words.
+# 200 points: 150 points of compulsory subjects (four in Year 1, three in Year 2) and a 50-point
+# specialisation, Singer or Repetiteur (one required), two subjects in each year. Offered full-time
+# only, over two consecutive years.
+# Our readings:
+# - Entry names no prerequisite subjects (a bachelor's in vocal performance with European language
+#   or diction training; audition), so nothing is assumed done.
+code: MC-MUSOP
+title: Master of Music (Opera Performance)
+year: 2027
+total_points: 200
+standard_load: 50
+# The Handbook: "only offered as a Full Time course over 2 consecutive years".
+full_time_only: true
+# Not shown to students until the master's planner is ready (1.2.0).
+listed: false
+listed_only: true
+categories: [course]
+entry_note: mcmusop
+# Year 1 runs Semester 1 then Semester 2, and its Semester 2 subjects need Semester 1 ones first
+# (MUSI90169 and MUSI90233 after the Semester 1 practicum and core skills): a mid-year start has
+# nothing it can take, so the course starts in Semester 1 (as MC-CAT does).
+entry_periods: [semester-1]
+handbook: https://handbook.unimelb.edu.au/2027/courses/mc-musop/course-structure
+verified_on: 2026-12-03 # structure read from the 2027 Handbook course and entry program pages
+rules:
+  - id: total
+    kind: points
+    min: 200
+    description: 200 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [MUSI90160, MUSI90231, MUSI90169, MUSI90233]
+    year: 1
+    description: The Year 1 compulsory subjects (75 points)
+  - id: year2
+    kind: compulsory
+    subjects: [MUSI90171, MUSI90172, MUSI90234]
+    year: 2
+    description: The Year 2 compulsory subjects (75 points)
+  - id: specialisation
+    kind: specialisation
+    max: 1
+    required: true
+    description: Singer or Repetiteur (50 points)

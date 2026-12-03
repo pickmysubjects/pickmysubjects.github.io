@@ -719,6 +719,7 @@ export const en = {
     closedToCourse: 'it isn’t open to students in this course',
   },
   genNote: {
+    fullTimeOnly: "This course is offered full-time only, so the plan is full-time.",
     shortTerm: "{code} only runs outside semesters, so it's planned in {period} {year}.",
     shortTermChain: "{code} is planned in {period} {year}, so the subjects after it don’t fall a semester behind.",
     finishEarlier: "{codes} in {term}, so you finish a semester earlier instead of coming back for one subject.",

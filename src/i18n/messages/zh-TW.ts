@@ -713,6 +713,7 @@ export const zhTW: Messages = {
     closedToCourse: '這門課不對本學位的學生開放',
   },
   genNote: {
+    fullTimeOnly: "這個課程只開全日制，所以計畫按全日制排。",
     shortTerm: "{code} 只在學期之外開，所以排在 {year} 年{period}。",
     shortTermChain: "{code} 排在 {year} 年{period}，這樣後面的課不會因此延後一個學期。",
     finishEarlier: "把 {codes} 放在 {term}，這樣可以早一個學期畢業，不用為一門課多讀半年。",

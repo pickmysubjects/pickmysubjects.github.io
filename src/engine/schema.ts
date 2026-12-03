@@ -623,6 +623,8 @@ export const courseFileSchema = z
     year: z.number().int(),
     total_points: z.number().positive(),
     standard_load: z.number().positive(),
+    // The Handbook offers it full-time only ("only offered as a Full Time course"): no part-time plan.
+    full_time_only: z.boolean().default(false),
     categories: z.array(z.string()).default([]),
     // Subjects with no category of their own for this course get one from their area (code
     // prefix): the course's own areas are `home`, every other subject is `other` (e.g. breadth).
@@ -665,6 +667,7 @@ export const courseFileSchema = z
     year: c.year,
     totalPoints: c.total_points,
     standardLoad: c.standard_load,
+    ...(c.full_time_only ? { fullTimeOnly: true } : {}),
     categories: c.categories,
     areaCategories: c.area_categories,
     listedOnly: c.listed_only,

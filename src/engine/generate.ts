@@ -86,6 +86,10 @@ export function generatePlan(given: GenerateInput): GenerateResult {
   const entry = started ? { year: given.startYear, period: given.startPeriod } : nextEntry(course, { year: given.startYear, period: given.startPeriod })
   const moved = entry.year !== given.startYear || entry.period !== given.startPeriod
   const result = generateFrom({ ...given, startYear: entry.year, startPeriod: entry.period })
+  // Asked for part-time in a course offered full-time only: planned full-time, and said so.
+  if (course?.fullTimeOnly && given.load !== undefined && given.load < course.standardLoad) {
+    result.notes.unshift(note('fullTimeOnly', {}, 'This course is offered full-time only, so the plan is full-time.'))
+  }
   // Once more on the finished plan, as the plan page judges it: steps after the builder's own pass
   // (a longer or shorter plan, trimming) can leave a semester heavy that a safe swap still fixes,
   // and the page would then offer that swap on a plan just made for the student.
@@ -278,8 +282,10 @@ const MAX_TERMS = 10
 const FULL_LOAD = 50
 
 /** Points a semester a plan is built with: the student's (part-time) choice, never above the course's standard load. */
-export function chosenLoad(load: number | undefined, course: Pick<Course, 'standardLoad'> | undefined): number {
+export function chosenLoad(load: number | undefined, course: Pick<Course, 'standardLoad' | 'fullTimeOnly'> | undefined): number {
   const standard = course?.standardLoad ?? FULL_LOAD
+  // A course offered full-time only is planned full-time whatever load was asked for.
+  if (course?.fullTimeOnly) return standard
   return load !== undefined && load > 0 ? Math.min(load, standard) : standard
 }
 

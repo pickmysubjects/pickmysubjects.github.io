@@ -713,6 +713,7 @@ export const ko: Messages = {
     closedToCourse: '이 학위 학생에게는 열려 있지 않음',
   },
   genNote: {
+    fullTimeOnly: "이 과정은 전일제로만 운영되어 전일제로 계획했습니다.",
     shortTerm: "{code}은(는) 학기 외에만 열려서 {year}년 {period}에 넣었어요.",
     shortTermChain: "{code}은(는) {year}년 {period}에 배치했습니다. 이어지는 과목이 한 학기 밀리지 않도록 하기 위해서입니다.",
     finishEarlier: "{codes}를 {term}에 넣어서, 한 과목 때문에 반년 더 다니지 않고 한 학기 일찍 졸업해요.",

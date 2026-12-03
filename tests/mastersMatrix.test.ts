@@ -46,7 +46,8 @@ describe("master's plans across every specialisation, start and load", async () 
     for (const spec of specs.length ? specs : [{ id: undefined as unknown as string }]) {
       // Courses that only take new students in some periods (the JD starts in Summer Term) start there.
       for (const startPeriod of (course.entryPeriods ?? ['semester-1', 'semester-2']) as ('semester-1' | 'semester-2')[]) {
-        for (const load of [50, 25]) {
+        // A course offered full-time only is planned full-time whatever is asked (its own test below).
+        for (const load of course.fullTimeOnly ? [50] : [50, 25]) {
           it(`${spec.id ?? course.code} from ${startPeriod}, ${load} a semester`, () => {
             const r = generatePlan({ data, profile, course: course.code, courseYear: 2027, specialisation: spec.id, startYear: 2027, startPeriod, load })
             const codes = r.plan.terms.flatMap((t) => t.subjects)
@@ -66,4 +67,17 @@ describe("master's plans across every specialisation, start and load", async () 
       }
     }
   }
+})
+
+describe('a course offered full-time only', async () => {
+  const { generatePlan } = await import('../src/engine/generate')
+  const data = realData()
+  it('is planned full-time when part-time is asked, and the plan says why', () => {
+    const course = data.courses.find((c) => c.fullTimeOnly)!
+    expect(course).toBeDefined()
+    const profile = { results: [], skills: {}, interests: [], goal: 'balanced' as const, credit: [] }
+    const r = generatePlan({ data, profile, course: course.code, courseYear: 2027, startYear: 2027, startPeriod: 'semester-1', load: 25 } as never)
+    expect(r.notes.some((n) => n.key === 'fullTimeOnly')).toBe(true)
+    expect(Math.max(...r.plan.terms.map((t) => t.subjects.reduce((a, c) => a + (data.subjects[c]?.points ?? 12.5), 0)))).toBeGreaterThan(25)
+  })
 })
