@@ -677,7 +677,7 @@ export const hi: Messages = {
     'offering-unknown': '{code} कब चलता है, यह अभी जोड़ा नहीं गया — Handbook देखें।',
     'far-campus': "{code} {campus} कैंपस में पढ़ाया जाता है, जो Parkville से दूर है। एनरोल करने से पहले पक्का करें कि आप वहाँ जा सकते हैं।",
     'prereq-unmet': '{term} में {code} के लिए पहले {needs} चाहिए।',
-    'prereq-unknown': '{code}: पूर्वापेक्षाओं की पुष्टि नहीं हो सकती — {needs}।',
+    'prereq-unknown': "{code} की एक शर्त हम आपके लिए जाँच नहीं सकते। Handbook से खुद मिलाएँ: {needs}।",
     'prereq-unknown-missing': "{code}: इससे पहले आपके प्लान में {missing} नहीं है, इसलिए सिर्फ़ “समकक्ष” वाला रास्ता बचा है — {needs}।",
     'prereq-advisory': "{code}: आपको {needs} चाहिए। यह हम चेक नहीं कर सकते।",
     'coreq-unmet': '{code} के लिए उसी या पहले के सेमेस्टर में {needs} चाहिए।',

@@ -677,7 +677,7 @@ export const zhCN: Messages = {
     'offering-unknown': '{code} 的开课学期还没有整理——请查看 Handbook。',
     'far-campus': "{code} 在 {campus} 校区上课，离 Parkville 很远。选课前先确认你去得了。",
     'prereq-unmet': '{code}（{term}）需要先修 {needs}。',
-    'prereq-unknown': '{code}：无法确认先修要求——{needs}。',
+    'prereq-unknown': "{code} 有一条我们没法替你检查的条件，请对照 Handbook 自己确认：{needs}。",
     'prereq-unknown-missing': "{code}：你的计划在它之前还没有排 {missing}，所以只剩“同等课程”这条路——{needs}。",
     'prereq-advisory': "{code}：需要 {needs}。这一项我们没法检查。",
     'coreq-unmet': '{code} 需要在同一学期或更早修 {needs}。',

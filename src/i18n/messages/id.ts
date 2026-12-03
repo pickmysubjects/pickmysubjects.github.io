@@ -677,7 +677,7 @@ export const id: Messages = {
     'offering-unknown': 'Jadwal buka {code} belum dimasukkan — cek Handbook.',
     'far-campus': "{code} diajar di kampus {campus}, jauh dari Parkville. Pastikan kamu bisa ke sana sebelum mendaftar.",
     'prereq-unmet': '{code} di {term} memerlukan {needs} lebih dulu.',
-    'prereq-unknown': '{code}: prasyarat belum bisa dipastikan — {needs}.',
+    'prereq-unknown': "{code} punya syarat yang tidak bisa kami cek untuk Anda. Cocokkan dengan Handbook: {needs}.",
     'prereq-unknown-missing': "{code}: {missing} belum ada di rencanamu sebelum ini, jadi hanya tersisa “setara” — {needs}.",
     'prereq-advisory': "{code}: kamu perlu {needs}. Ini tidak bisa kami cek.",
     'coreq-unmet': '{code} memerlukan {needs} di semester yang sama atau sebelumnya.',

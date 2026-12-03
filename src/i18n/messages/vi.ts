@@ -677,7 +677,7 @@ export const vi: Messages = {
     'offering-unknown': 'Chưa nhập học kỳ mở môn {code} — hãy xem Handbook.',
     'far-campus': "{code} học ở cơ sở {campus}, cách xa Parkville. Hãy chắc là bạn đi học được trước khi đăng ký.",
     'prereq-unmet': '{code} ở {term} cần học {needs} trước.',
-    'prereq-unknown': '{code}: không xác nhận được môn tiên quyết — {needs}.',
+    'prereq-unknown': "{code} có một điều kiện chúng tôi không kiểm tra giúp được. Hãy tự đối chiếu với Handbook: {needs}.",
     'prereq-unknown-missing': "{code}: kế hoạch chưa có {missing} trước môn này, nên chỉ còn cách “môn tương đương” — {needs}.",
     'prereq-advisory': "{code}: cần {needs}. Điều này chúng tôi không kiểm tra được.",
     'coreq-unmet': '{code} cần học {needs} cùng kỳ hoặc sớm hơn.',

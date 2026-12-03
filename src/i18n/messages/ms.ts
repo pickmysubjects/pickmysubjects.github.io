@@ -677,7 +677,7 @@ export const ms: Messages = {
     'offering-unknown': 'Bila {code} ditawarkan belum dimasukkan — semak Handbook.',
     'far-campus': "{code} diajar di kampus {campus}, jauh dari Parkville. Pastikan anda boleh ke sana sebelum mendaftar.",
     'prereq-unmet': '{code} pada {term} memerlukan {needs} terlebih dahulu.',
-    'prereq-unknown': '{code}: prasyarat belum dapat disahkan — {needs}.',
+    'prereq-unknown': "{code} ada syarat yang kami tidak dapat semak untuk anda. Semak dengan Handbook: {needs}.",
     'prereq-unknown-missing': "{code}: {missing} belum ada dalam rancangan sebelum ini, jadi hanya tinggal “setara” — {needs}.",
     'prereq-advisory': "{code}: anda perlukan {needs}. Kami tidak dapat menyemak ini.",
     'coreq-unmet': '{code} memerlukan {needs} pada semester yang sama atau lebih awal.',

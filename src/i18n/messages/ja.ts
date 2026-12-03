@@ -677,7 +677,7 @@ export const ja: Messages = {
     'offering-unknown': '{code} の開講時期はまだ整理されていません。Handbook を確認してください。',
     'far-campus': "{code} は Parkville から遠い {campus} キャンパスの授業です。通えるか確認してから履修登録してください。",
     'prereq-unmet': '{term} の {code} には、先に {needs} が必要です。',
-    'prereq-unknown': '{code}：前提科目を確認できません（{needs}）。',
+    'prereq-unknown': "{code} には、こちらで確認できない条件があります。Handbook で確かめてください：{needs}。",
     'prereq-unknown-missing': "{code}：この前に {missing} がプランにないため、「同等の科目」しか残っていません（{needs}）。",
     'prereq-advisory': "{code}：{needs} が必要です。これは自動では確認できません。",
     'coreq-unmet': '{code} には、同じかそれ以前のセメスターに {needs} が必要です。',

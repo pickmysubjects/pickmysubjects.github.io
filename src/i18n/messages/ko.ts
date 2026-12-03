@@ -677,7 +677,7 @@ export const ko: Messages = {
     'offering-unknown': '{code}의 개설 학기는 아직 정리되지 않았습니다. Handbook을 확인하세요.',
     'far-campus': "{code}는 Parkville에서 먼 {campus} 캠퍼스 수업입니다. 다닐 수 있는지 확인한 뒤 수강 신청하세요.",
     'prereq-unmet': '{term}의 {code}는 먼저 {needs}이(가) 필요합니다.',
-    'prereq-unknown': '{code}: 선수 과목 요건을 확인할 수 없습니다 ({needs}).',
+    'prereq-unknown': "{code}에는 저희가 대신 확인할 수 없는 조건이 있습니다. Handbook에서 직접 확인하세요: {needs}.",
     'prereq-unknown-missing': "{code}: 이 과목 전에 {missing}이(가) 계획에 없어서 '동등 과목' 조건만 남았어요 ({needs}).",
     'prereq-advisory': "{code}: {needs} 조건이 필요해요. 이 조건은 자동으로 확인할 수 없어요.",
     'coreq-unmet': '{code}는 같은 학기나 그 이전에 {needs}이(가) 필요합니다.',

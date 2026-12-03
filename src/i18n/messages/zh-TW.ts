@@ -677,7 +677,7 @@ export const zhTW: Messages = {
     'offering-unknown': '{code} 的開課學期還沒有整理——請查看 Handbook。',
     'far-campus': "{code} 在 {campus} 校區上課，離 Parkville 很遠。選課前先確認你到得了。",
     'prereq-unmet': '{code}（{term}）需要先修 {needs}。',
-    'prereq-unknown': '{code}：無法確認先修要求——{needs}。',
+    'prereq-unknown': "{code} 有一條我們沒辦法替你檢查的條件，請對照 Handbook 自己確認：{needs}。",
     'prereq-unknown-missing': "{code}：你的計畫在它之前還沒有排 {missing}，所以只剩「同等課程」這條路——{needs}。",
     'prereq-advisory': "{code}：需要 {needs}。這一項我們沒辦法檢查。",
     'coreq-unmet': '{code} 需要在同一學期或更早修 {needs}。',

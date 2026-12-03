@@ -683,7 +683,7 @@ export const en = {
     'offering-unknown': 'When {code} runs hasn’t been curated yet — check the Handbook.',
     'far-campus': "{code} is taught at {campus}, far from Parkville. Check you can get there before enrolling.",
     'prereq-unmet': '{code} in {term} needs {needs} first.',
-    'prereq-unknown': '{code}: prerequisites can’t be confirmed — {needs}.',
+    'prereq-unknown': "{code} has a condition we can't check for you. Check it against the Handbook: {needs}.",
     'prereq-unknown-missing': "{code}: {missing} isn't in your plan before it, so only “or equivalent” is left — {needs}.",
     'prereq-advisory': "{code}: you need {needs}. We can’t check this.",
     'coreq-unmet': '{code} needs {needs} in the same or an earlier term.',
