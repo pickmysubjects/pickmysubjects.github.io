@@ -226,7 +226,7 @@ const adviceFor = (code: string) => advice.value.find((a) => a.course === code)
       <BackgroundPicker v-if="isMaster" :model-value="draft.background" :record="bachelor" @update:model-value="set({ background: $event })" />
       <label v-if="courses.length > 8" class="course-search">
         <Search :size="18" aria-hidden="true" class="course-search-icon" />
-        <input v-model="courseQuery" type="search" class="course-search-input" :placeholder="t('wizard.searchCourse')" :aria-label="t('wizard.searchCourse')" />
+        <input v-model="courseQuery" type="search" class="course-search-input" :placeholder="t(isMaster ? 'wizard.searchCourseMaster' : 'wizard.searchCourse')" :aria-label="t(isMaster ? 'wizard.searchCourseMaster' : 'wizard.searchCourse')" />
       </label>
       <div class="options options-courses">
         <div v-for="g in visibleGroups" :key="`${g[0]!.code}-${g[0]!.year}`" class="option option-course" :aria-pressed="g.some(isChosen)">

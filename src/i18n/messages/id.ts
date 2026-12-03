@@ -3076,6 +3076,7 @@ export const id: Messages = {
   },
   wizard: {
     searchCourse: "Cari gelar, mis. Science",
+    searchCourseMaster: "Cari program, mis. Data Science",
     showAllCourses: "Tampilkan semua {n} program",
     entryPoints: "{n} poin",
     qDiploma: "Tambah diploma bersamaan? (opsional)",

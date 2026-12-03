@@ -3076,6 +3076,7 @@ export const ko: Messages = {
   },
   wizard: {
     searchCourse: "학위 검색 (예: Science)",
+    searchCourseMaster: "과정 검색 (예: Data Science)",
     showAllCourses: "과정 {n}개 모두 보기",
     entryPoints: "{n}학점",
     qDiploma: "동시 이수 디플로마를 추가할까요? (선택)",

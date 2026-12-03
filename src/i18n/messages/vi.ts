@@ -3076,6 +3076,7 @@ export const vi: Messages = {
   },
   wizard: {
     searchCourse: "Tìm bằng, ví dụ Science",
+    searchCourseMaster: "Tìm khóa học, ví dụ Data Science",
     showAllCourses: "Xem tất cả {n} khóa học",
     entryPoints: "{n} điểm",
     qDiploma: "Học thêm một văn bằng song song? (không bắt buộc)",

@@ -3082,6 +3082,7 @@ export const en = {
   },
   wizard: {
     searchCourse: "Search degrees, e.g. Science",
+    searchCourseMaster: "Search courses, e.g. Data Science",
     showAllCourses: "Show all {n} courses",
     entryPoints: "{n} points",
     qDiploma: "Adding a concurrent diploma? (optional)",

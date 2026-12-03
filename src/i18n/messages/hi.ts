@@ -3076,6 +3076,7 @@ export const hi: Messages = {
   },
   wizard: {
     searchCourse: "डिग्री खोजें, जैसे Science",
+    searchCourseMaster: "कोर्स खोजें, जैसे Data Science",
     showAllCourses: "सभी {n} कोर्स दिखाएँ",
     entryPoints: "{n} पॉइंट",
     qDiploma: "साथ में एक डिप्लोमा जोड़ें? (वैकल्पिक)",

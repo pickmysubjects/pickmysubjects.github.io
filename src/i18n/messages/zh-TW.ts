@@ -3076,6 +3076,7 @@ export const zhTW: Messages = {
   },
   wizard: {
     searchCourse: "搜尋學位，例如 Science",
+    searchCourseMaster: "搜尋課程，例如 Data Science",
     showAllCourses: "顯示全部 {n} 個課程",
     entryPoints: "{n} 學分",
     qDiploma: "加讀一個並讀文憑嗎？（可選）",

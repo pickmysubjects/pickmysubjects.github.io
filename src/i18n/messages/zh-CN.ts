@@ -3076,6 +3076,7 @@ export const zhCN: Messages = {
   },
   wizard: {
     searchCourse: "搜索学位，比如 Science",
+    searchCourseMaster: "搜索课程，比如 Data Science",
     showAllCourses: "显示全部 {n} 个课程",
     entryPoints: "{n} 学分",
     qDiploma: "加读一个并读文凭吗？（可选）",

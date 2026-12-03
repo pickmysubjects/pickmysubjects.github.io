@@ -3076,6 +3076,7 @@ export const ja: Messages = {
   },
   wizard: {
     searchCourse: "学位を検索（例：Science）",
+    searchCourseMaster: "コースを検索（例：Data Science）",
     showAllCourses: "全 {n} コースを表示",
     entryPoints: "{n} 単位",
     qDiploma: "同時履修のディプロマを加えますか？（任意）",
