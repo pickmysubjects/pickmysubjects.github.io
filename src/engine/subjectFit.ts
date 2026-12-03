@@ -1,6 +1,7 @@
 import { knownNotRunning } from './dataYear'
-import { comparesInTopShare, listPlace, rankable, rankSubject, type ListPlace, type RankDirection, type RankReason } from './easeRanking'
+import { comparesInTopShare, GRADUATE_POOL, listPlace, rankable, rankSubject, type ListPlace, type RankDirection, type RankReason } from './easeRanking'
 import type { Note } from './plan'
+import { isGraduateCode } from './graduateCourses'
 import { skillsOf } from './skills'
 import { recommend, type Exclusion, type FitFactor, type Profile, type Recommendation, type RecommendOptions } from './recommend'
 import { discussionCount, type Dataset, type Subject } from './schema'
@@ -82,9 +83,11 @@ export function subjectDifficulty(subjects: Record<string, Subject>, code: strin
   // neither: about average. The lists have no cut-off of their own, so a third is ours.
   // A subject the lists leave out is compared with them by the same rules, and the card says it
   // isn't on them (`unranked`); Find subjects' filter, which is the list, leaves it out.
-  const direction: RankDirection | null = comparesInTopShare(subjects, s, 'easy', course, year) ? 'easy' : comparesInTopShare(subjects, s, 'hard', course, year) ? 'hard' : null
+  // A graduate subject seen outside a master's course is compared with graduate subjects only.
+  const against = s.level > 3 && !isGraduateCode(course) ? GRADUATE_POOL : course
+  const direction: RankDirection | null = comparesInTopShare(subjects, s, 'easy', against, year) ? 'easy' : comparesInTopShare(subjects, s, 'hard', against, year) ? 'hard' : null
   // Display only: its place near the top of a list, as the header chip shows it.
-  const listed = rankable(s, course, year) ? listPlace(subjects, code, course, year) : null
+  const listed = against === course && rankable(s, course, year) ? listPlace(subjects, code, course, year) : null
   const v = verdict(direction)
   const fromEasy = new Set(easy.reasons)
   return {

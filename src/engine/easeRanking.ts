@@ -1,6 +1,7 @@
 import { periodsFor } from './availability'
 import { FITTED } from './fitted'
 import { sharedOffset } from './grades'
+import { isGraduateCode } from './graduateCourses'
 import { discussionVerdict, type Period, type Subject } from './schema'
 
 /**
@@ -190,14 +191,23 @@ export function rankTier(reviews: number | null, direction: RankDirection): numb
 }
 
 /** Can a student of `course` take it in `year`, as far as our data says? */
+/**
+ * The pool of every graduate (master's) subject, for comparing one with its own kind when no
+ * master's course is in view: a graduate subject is never compared with undergraduate ones.
+ */
+export const GRADUATE_POOL = '*graduate'
+
 export function rankable(s: Subject, course: string, year: number): boolean {
-  if (s.level > 3) return false // graduate subjects
+  const pool = course === GRADUATE_POOL
+  // Undergraduate degrees' lists leave graduate subjects out; the graduate pool keeps only them.
+  // A master's course lists its own subjects at any level (foundation subjects included).
+  if (pool ? s.level <= 3 : s.level > 3 && !isGraduateCode(course)) return false
   if (s.passFail) return false // no mark, so nothing to gain or lose for a WAM
   if (s.campus) return false // taught far from Parkville
   if (s.discontinuedFrom !== undefined && year >= s.discontinuedFrom) return false
   if (s.offerings === 'unknown' || periodsFor(s, year).length === 0) return false
   // A degree whose subjects are sorted into categories counts only the ones it lists.
-  if (course && !s.categories[course]) return false
+  if (course && !pool && !s.categories[course]) return false
   return true
 }
 
