@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, toRef } from 'vue'
 import { ArrowRight, Check, CircleMinus, Info, Minus, Plus, ThumbsUp, TriangleAlert } from 'lucide-vue-next'
-import { fitBasis, reviewSources, whyNotFit, type Subject, latestCourse } from '@/engine'
+import { fitBand, fitBasis, reviewSources, whyNotFit, type Subject, latestCourse } from '@/engine'
 import InfoTip from '@/components/InfoTip.vue'
 import RowWarnings from '@/components/browse/RowWarnings.vue'
 import { link } from '@/composables/useView'
@@ -70,6 +70,14 @@ const whyNotItems = computed(() => {
   return whyNotFit(f.rec, profile.value, props.subject, data.value).map((x) => whyText(t.value, x))
 })
 const fitRec = computed(() => (fit.value?.kind === 'fit' ? fit.value.rec : null))
+// Under the headline: the share only where it says something good (a low fit's headline already
+// says so; "better than 0% of your options" read oddly), and a note when the data is thin.
+const fitSub = computed(() => {
+  const r = fitRec.value
+  if (!r) return ''
+  const parts = [fitBand(r.betterThan) !== 'low' ? t.value('fit.betterThan', { n: r.betterThan }) : '', r.confidence === 'low' ? t.value('suggest.thinData') : '']
+  return parts.filter(Boolean).join(' · ')
+})
 // Watch out, without what "why it's not a strong match" already says about weak skills.
 const SAID_IN_WHY = new Set(['weakSkills', 'struggleSkills'])
 const watchRec = computed(() => {
@@ -134,9 +142,7 @@ const hasLists = computed(() => easierItems.value.length + harderItems.value.len
             <Info v-else :size="18" aria-hidden="true" />
             {{ fitHeadline }}
           </span>
-          <span v-if="fitRec" class="sub">
-            {{ t('fit.betterThan', { n: fitRec.betterThan }) }}<template v-if="fitRec.confidence === 'low'"> · {{ t('suggest.thinData') }}</template>
-          </span>
+          <span v-if="fitSub" class="sub">{{ fitSub }}</span>
           <span v-if="graduate && fitRec" class="sub">{{ t('fit.aheadGraduate') }}</span>
           <span v-else-if="ahead && fitRec" class="sub">{{ t('fit.ahead', { level: ahead }) }}</span>
         </template>
