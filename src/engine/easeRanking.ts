@@ -310,8 +310,10 @@ export function listPlace(subjects: Record<string, Subject>, code: string, cours
     for (const direction of ['easy', 'hard'] as const) {
       // The place is the row's position on the list (ties go by code, as the list shows them),
       // so "#12" on a subject page is the 12th card on the list it links to.
+      // Only where the page's verdict agrees (the list's top share): a short list (a master's
+      // course) would otherwise put every subject "near the top", average ones included.
       rankSubjects(list, { direction, course, year }).forEach((r, i) => {
-        if (i < top && !places!.has(r.subject.code)) places!.set(r.subject.code, { direction, place: i + 1 })
+        if (i < top && !places!.has(r.subject.code) && comparesInTopShare(subjects, r.subject, direction, course, year)) places!.set(r.subject.code, { direction, place: i + 1 })
       })
     }
     byKey.set(key, places)

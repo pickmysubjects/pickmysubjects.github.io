@@ -1477,7 +1477,7 @@ export const zhTW: Messages = {
       hard: "在 {course} 難課榜第 {n} 名",
     },
     unranked: {
-      graduate: "研究生課程，不在涼課/難課榜上；這裡是和 {course} 的課比較的結果。",
+      graduate: "研究所課程：這裡是和所有碩士課程比較的結果。",
       passFail: "只記通過／不通過，不算進 WAM，也不在榜上。",
       campus: "不在 Parkville 上課，不在榜上。",
       notRunning: "{year} 年不開，不在榜上。",

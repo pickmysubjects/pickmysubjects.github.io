@@ -1477,7 +1477,7 @@ export const zhCN: Messages = {
       hard: "在 {course} 难课榜第 {n} 名",
     },
     unranked: {
-      graduate: "研究生课程，不在水课/难课榜上；这里是和 {course} 的课比较的结果。",
+      graduate: "研究生课程：这里是和所有硕士课程比较的结果。",
       passFail: "只记通过/不通过，不算进 WAM，也不在榜上。",
       campus: "不在 Parkville 上课，不在榜上。",
       notRunning: "{year} 年不开，不在榜上。",

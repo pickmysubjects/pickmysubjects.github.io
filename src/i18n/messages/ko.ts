@@ -1477,7 +1477,7 @@ export const ko: Messages = {
       hard: "{course} 어려운 과목 목록 {n}위",
     },
     unranked: {
-      graduate: "대학원 과목이라 쉬운/어려운 과목 목록에는 없습니다. 여기서는 {course} 과목들과 비교한 결과입니다.",
+      graduate: "대학원 과목입니다: 모든 석사 과목과 비교한 결과입니다.",
       passFail: "Pass/Fail 과목이라 WAM에 들어가지 않고 목록에도 없어요.",
       campus: "Parkville 밖에서 열려 목록에 없어요.",
       notRunning: "{year}년에 열리지 않아 목록에 없어요.",

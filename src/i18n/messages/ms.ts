@@ -1477,7 +1477,7 @@ export const ms: Messages = {
       hard: "Tempat ke-{n} dalam senarai subjek susah {course}",
     },
     unranked: {
-      graduate: "Subjek pascasiswazah, jadi tiada dalam senarai mudah dan sukar; ini perbandingannya dengan subjek {course}.",
+      graduate: "Subjek pascasiswazah: ini perbandingannya dengan semua subjek sarjana.",
       passFail: "Lulus/gagal sahaja, jadi tidak dikira dalam WAM dan tiada dalam senarai.",
       campus: "Diajar di luar Parkville, jadi tiada dalam senarai.",
       notRunning: "Tidak ditawarkan pada {year}, jadi tiada dalam senarai.",

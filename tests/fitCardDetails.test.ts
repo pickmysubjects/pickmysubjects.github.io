@@ -110,7 +110,9 @@ describe('graduate (level-9) subjects', () => {
     const d = subjectDifficulty({ ...data.subjects, COMP90003: withAssessment }, 'COMP90003', 'B-SCI', 2026)
     expect(d.level).not.toBe('unknown')
     expect(d.unranked).toBe('graduate')
-    expect(T.zh('fit.unranked.graduate', { course: 'Bachelor of Science' })).toContain('Bachelor of Science')
+    // 2026-12-03: a graduate subject seen from a bachelor's course (or outside the master's course in
+    // view) is compared with all graduate subjects, so the note says that, not the course.
+    expect(T.zh('fit.unranked.graduate', {})).toContain('硕士')
   })
   it('the card notes never say "year 9"', () => {
     for (const m of [en, zhCN, ja]) expect(m.fit.aheadGraduate).not.toMatch(/9 ?年|year 9/)

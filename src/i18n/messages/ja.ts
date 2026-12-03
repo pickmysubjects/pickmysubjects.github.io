@@ -1477,7 +1477,7 @@ export const ja: Messages = {
       hard: "{course} の難しい科目リストで {n} 位",
     },
     unranked: {
-      graduate: "大学院の科目なので、楽な科目・難しい科目のリストには載りません。ここでは {course} の科目と比べた結果です。",
+      graduate: "大学院の科目です：すべての修士科目と比べた結果です。",
       passFail: "合否のみの評価で WAM に入らないため、リストには載っていません。",
       campus: "Parkville 以外で開講のため、リストには載っていません。",
       notRunning: "{year}年は開講されないため、リストには載っていません。",

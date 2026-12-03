@@ -84,7 +84,8 @@ export function subjectDifficulty(subjects: Record<string, Subject>, code: strin
   // A subject the lists leave out is compared with them by the same rules, and the card says it
   // isn't on them (`unranked`); Find subjects' filter, which is the list, leaves it out.
   // A graduate subject seen outside a master's course is compared with graduate subjects only.
-  const against = s.level > 3 && !isGraduateCode(course) ? GRADUATE_POOL : course
+  // So is one from outside the master's course in view: another course's pool says nothing about it.
+  const against = s.level > 3 && (!isGraduateCode(course) || !s.categories[course]) ? GRADUATE_POOL : course
   const direction: RankDirection | null = comparesInTopShare(subjects, s, 'easy', against, year) ? 'easy' : comparesInTopShare(subjects, s, 'hard', against, year) ? 'hard' : null
   // Display only: its place near the top of a list, as the header chip shows it.
   const listed = against === course && rankable(s, course, year) ? listPlace(subjects, code, course, year) : null
@@ -97,7 +98,7 @@ export function subjectDifficulty(subjects: Record<string, Subject>, code: strin
     place: listed,
     factsOnly,
     reviews: factsOnly ? 0 : reviewCount(s),
-    ...(rankable(s, course, year) ? {} : { unranked: unrankedWhy(s, course) }),
+    ...(against === GRADUATE_POOL ? { unranked: 'graduate' as const } : rankable(s, course, year) ? {} : { unranked: unrankedWhy(s, course) }),
   }
 }
 

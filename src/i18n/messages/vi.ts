@@ -1477,7 +1477,7 @@ export const vi: Messages = {
       hard: "Hạng {n} trong danh sách môn khó của {course}",
     },
     unranked: {
-      graduate: "Môn sau đại học nên không có trong danh sách môn dễ/khó; đây là kết quả so với các môn của {course}.",
+      graduate: "Môn sau đại học: đây là so sánh với tất cả các môn thạc sĩ.",
       passFail: "Chỉ chấm đạt/không đạt nên không tính vào WAM và không có trong danh sách.",
       campus: "Học ngoài Parkville nên không có trong danh sách.",
       notRunning: "Không mở năm {year} nên không có trong danh sách.",

@@ -1477,7 +1477,7 @@ export const id: Messages = {
       hard: "Peringkat {n} di daftar mata kuliah tersulit {course}",
     },
     unranked: {
-      graduate: "Mata kuliah pascasarjana, jadi tidak ada di daftar mudah dan sulit; ini perbandingannya dengan mata kuliah {course}.",
+      graduate: "Mata kuliah pascasarjana: ini perbandingannya dengan semua mata kuliah magister.",
       passFail: "Hanya lulus/tidak lulus, jadi tidak dihitung dalam WAM dan tidak ada di daftar.",
       campus: "Diajarkan di luar Parkville, jadi tidak ada di daftar.",
       notRunning: "Tidak dibuka pada {year}, jadi tidak ada di daftar.",

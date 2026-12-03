@@ -1483,7 +1483,7 @@ export const en = {
       hard: "#{n} on the hardest list for {course}",
     },
     unranked: {
-      graduate: "A graduate subject, so it isn't on the easy and hard lists; this is how it compares with {course}'s subjects.",
+      graduate: "A graduate subject: this is how it compares with all master's subjects.",
       passFail: "Pass/fail, so it doesn't count in your WAM and isn't on the lists.",
       campus: "Taught away from Parkville, so it isn't on the lists.",
       notRunning: "Not running in {year}, so it isn't on the lists.",

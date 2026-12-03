@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { subjectDifficulty } from '../src/engine/subjectFit'
 import { listPlace, rankSubject, rankSubjects, type RankOptions } from '../src/engine/easeRanking'
 import type { DiscussionSummary, Subject } from '../src/engine/schema'
 import { realData } from './realData'
@@ -156,8 +157,16 @@ describe('listPlace (subject page chip)', () => {
 
   it('gives the same place as the ranking list, for each direction', () => {
     expect(listPlace(subjects, 'EASY10001', 'B-SCI', 2026)).toEqual({ direction: 'easy', place: 1 })
-    expect(listPlace(subjects, 'EASY10002', 'B-SCI', 2026)).toEqual({ direction: 'easy', place: 2 })
-    expect(listPlace(subjects, 'HARD10001', 'B-SCI', 2026)).toEqual({ direction: 'hard', place: 1 })
+  })
+
+  // 2026-12-03: a place shows only where the page's verdict agrees (the list's top share). On this
+  // two-subject list #2 isn't in the top third; a master's course (a few dozen subjects) showed
+  // "#1 on the hard list" next to an "about average" verdict before.
+  it('is null for a place outside the list\'s top share, as the verdict reads it', () => {
+    expect(listPlace(subjects, 'EASY10002', 'B-SCI', 2026)).toBeNull()
+    // A one-subject hard list has no top third, so its verdict is "about average": no place either.
+    expect(listPlace(subjects, 'HARD10001', 'B-SCI', 2026)).toBeNull()
+    expect(subjectDifficulty(subjects, 'HARD10001', 'B-SCI', 2026).level).not.toBe('harder')
   })
 
   it('is null for a subject on neither list, an unknown code, or below the cut-off', () => {
