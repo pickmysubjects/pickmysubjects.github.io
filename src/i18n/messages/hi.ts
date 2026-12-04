@@ -188,6 +188,9 @@ export const hi: Messages = {
     sciLink: "Science Honours: स्ट्रीम और आवेदन का तरीका",
     scholarLink: "ग्रेजुएट रिसर्च स्कॉलरशिप",
     psychLink: "साइकोलॉजिस्ट कैसे बनें",
+    streamTitle: "इस क्षेत्र में Honours",
+    streamWam: "साथ ही डिग्री का न्यूनतम WAM {min} होना चाहिए।",
+    stream: { geography: "Geography Honours (Science) के लिए Geography major और लेवल-2 व लेवल-3 Geography विषयों में कम से कम 70 का औसत चाहिए।", chemistry: "Chemistry Honours (Science) के लिए Chemistry major चाहिए।", pathology: "Pathology Honours (Science) के लिए Pathology major, या कोई दूसरा संबंधित major और PATH30001 व PATH30002 चाहिए।", accounting: "Accounting Honours (Commerce) के लिए इस major के हर लेवल-3 विषय में कम से कम 70, और BUSA20001 या ECOM30002 (या समकक्ष) चाहिए।", actuarial: "Actuarial Honours (Commerce) के लिए किन्हीं चार लेवल-3 actuarial विषयों में कम से कम 70 चाहिए।", economics: "Economics Honours (Commerce) के लिए लेवल-3 Macroeconomics, Microeconomics और Econometrics 2 में कम से कम 70, और जिस क्षेत्र में शोध करना है उसका एक पेज का विवरण चाहिए। सीटें सीमित हैं।", finance: "Finance Honours (Commerce) के लिए इस major के हर लेवल-3 विषय और Econometrics 2 में कम से कम 70 चाहिए। सीटें सीमित हैं।" },
   },
   changes: {
     inYear: "{year} में बदला",

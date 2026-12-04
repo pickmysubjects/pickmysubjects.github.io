@@ -52,3 +52,27 @@ export const HONOURS_TABLE: readonly { degree: string; minWam: number; withinYea
   { degree: 'Music', minWam: 65, withinYears: 5, extra: 'folio' },
   { degree: 'Science', minWam: 65, withinYears: 10, extra: 'sci' },
 ]
+
+/**
+ * Majors whose Honours stream asks for more than "a relevant major" and the minimum WAM: the
+ * Handbook's own stream prerequisites (BH-SCI and BH-COM entry pages, 2027, read 2026-12-04).
+ * Only where an official rule exists; every other major gets nothing here. The value is a message
+ * key under honours.stream.
+ */
+export const HONOURS_STREAMS: Readonly<Record<string, { course: string; key: 'geography' | 'chemistry' | 'pathology' | 'accounting' | 'actuarial' | 'economics' | 'finance' }>> = {
+  geography: { course: 'B-SCI', key: 'geography' },
+  chemistry: { course: 'B-SCI', key: 'chemistry' },
+  pathology: { course: 'B-SCI', key: 'pathology' },
+  accounting: { course: 'B-COM', key: 'accounting' },
+  'actuarial-studies': { course: 'B-COM', key: 'actuarial' },
+  economics: { course: 'B-COM', key: 'economics' },
+  finance: { course: 'B-COM', key: 'finance' },
+}
+
+/** The Honours stream rule shown on a major's page, or null (only the majors above, in their own degree). */
+export function honoursStream(id: string, course: string): { key: string; honours: HonoursYear } | null {
+  const s = HONOURS_STREAMS[id]
+  const honours = honoursFor(course)
+  if (!s || !honours || honours.code !== honoursFor(s.course)?.code) return null
+  return { key: s.key, honours }
+}

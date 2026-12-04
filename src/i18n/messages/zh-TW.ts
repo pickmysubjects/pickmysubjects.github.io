@@ -188,6 +188,9 @@ export const zhTW: Messages = {
     sciLink: "Science Honours：各方向和申請方式",
     scholarLink: "研究生研究獎學金",
     psychLink: "如何成為心理師",
+    streamTitle: "這個方向的 Honours",
+    streamWam: "另外，整個學位的 WAM 至少要 {min}。",
+    stream: { geography: "地理學 Honours（理學院）要求修完地理學 major，並且 2、3 年級地理課的平均分至少 70。", chemistry: "化學 Honours（理學院）要求修完化學 major。", pathology: "病理學 Honours（理學院）要求修完病理學 major，或者修其他相關 major 並修過 PATH30001 和 PATH30002。", accounting: "會計 Honours（商學院）要求這個 major 的每門 3 年級課至少 70 分，另外修過 BUSA20001 或 ECOM30002（或同等課程）。", actuarial: "精算 Honours（商學院）要求任意四門 3 年級精算課都至少 70 分。", economics: "經濟學 Honours（商學院）要求 3 年級總體經濟學、個體經濟學和 Econometrics 2 都至少 70 分，另外交一頁想研究方向的說明。名額有限。", finance: "金融 Honours（商學院）要求這個 major 的每門 3 年級課和 Econometrics 2 都至少 70 分。名額有限。" },
   },
   changes: {
     inYear: "{year} 年有變化",

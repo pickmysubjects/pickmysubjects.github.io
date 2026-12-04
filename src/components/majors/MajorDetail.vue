@@ -8,6 +8,8 @@ import { viewYear } from '@/engine/dataYear'
 import { computed, shallowRef } from 'vue'
 import { ExternalLink, Route } from 'lucide-vue-next'
 import MajorCareers from './MajorCareers.vue'
+import MajorHonours from './MajorHonours.vue'
+import { honoursStream } from '@/content/honours'
 import MajorStructure from './MajorStructure.vue'
 import DetailHero from '@/components/browse/DetailHero.vue'
 import GuideToc from '@/components/guide/GuideToc.vue'
@@ -61,6 +63,7 @@ const structureShort = computed(() => {
     .filter(Boolean)
     .join(sep)
 })
+const hasHonours = computed(() => !!major.value && !!honoursStream(major.value.id, major.value.course))
 const hasCareers = computed(() => !!componentCareers(data.value.careers, props.id))
 const tocArt = () => import('@/components/browse/art/MiniMajor.vue')
 const heroArt = () => import('@/components/browse/art/ArtMajor.vue')
@@ -84,6 +87,7 @@ const sections = computed(() =>
   [
     { id: 'm-core', title: t.value('majors.structureTitle'), show: !!overview.value },
     { id: 'm-compare', title: t.value('majors.compareTitle'), show: !!overview.value && others.value.length > 0 },
+    { id: 'm-honours', title: t.value('honours.streamTitle'), show: hasHonours.value },
     { id: 'm-careers', title: t.value('careers.title'), show: hasCareers.value },
   ]
     .filter((x) => x.show)
@@ -204,6 +208,10 @@ function planWithIt(): void {
             </p>
             <a class="compare-open" :href="link(`majors/${otherId}`)">{{ t('majors.compareOpen') }}</a>
           </template>
+        </SubjectSection>
+
+        <SubjectSection v-if="hasHonours" id="m-honours" :title="t('honours.streamTitle')">
+          <MajorHonours :id="major.id" :course="major.course" />
         </SubjectSection>
 
         <div v-if="hasCareers" id="m-careers" class="card surface">

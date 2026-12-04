@@ -188,6 +188,9 @@ export const ja: Messages = {
     sciLink: "Science Honours：分野と出願方法",
     scholarLink: "大学院研究奨学金",
     psychLink: "心理士になるには",
+    streamTitle: "この分野のHonours",
+    streamWam: "あわせて学位全体のWAMが{min}以上必要です。",
+    stream: { geography: "地理学Honours（理学部）は地理学メジャーの修了と、レベル2・3の地理学科目の平均70以上が条件です。", chemistry: "化学Honours（理学部）は化学メジャーの修了が条件です。", pathology: "病理学Honours（理学部）は病理学メジャー、または関連する他のメジャーとPATH30001・PATH30002の履修が条件です。", accounting: "会計Honours（商学部）は、このメジャーのレベル3科目すべてで70以上と、BUSA20001またはECOM30002（または同等科目）が条件です。", actuarial: "アクチュアリーHonours（商学部）は、レベル3のアクチュアリー科目のうち任意の4科目で70以上が条件です。", economics: "経済学Honours（商学部）は、レベル3のマクロ経済学・ミクロ経済学とEconometrics 2でそれぞれ70以上、さらに研究したい分野を1ページで説明した書類が条件です。定員があります。", finance: "金融Honours（商学部）は、このメジャーのレベル3科目すべてとEconometrics 2で70以上が条件です。定員があります。" },
   },
   changes: {
     inYear: "{year}年に変更あり",

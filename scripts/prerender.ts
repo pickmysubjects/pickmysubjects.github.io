@@ -15,7 +15,7 @@
 import './releaseGlobals'
 import { isGraduateCode, registerGraduateCourses } from '../src/engine/graduateCourses'
 import { isCourseCard, withCourseCards } from '../src/engine/courseCards'
-import { HONOURS_TABLE } from '../src/content/honours'
+import { HONOURS_TABLE, honoursEntryUrl, honoursStream } from '../src/content/honours'
 import { APP_VERSION, copyright, releaseDate } from '../src/release'
 import { localTitle, pickLocalized, withLocalTitle } from '../src/i18n/localized'
 import { degreeCourses, latestCourse } from '../src/engine/courseRules'
@@ -571,6 +571,12 @@ function majorPage(code: LocaleCode, m: (typeof majors)[number]): Page {
       parts.push(`<h2>${esc(t('majors.routeTitle'))}</h2>${levels.join('')}`)
     }
   }
+  // The Honours stream rule, only for the majors where the Handbook sets one (honours.ts).
+  const stream = honoursStream(m.id, m.course)
+  if (stream)
+    parts.push(
+      `<h2>${esc(t('honours.streamTitle'))}</h2><p>${esc(t(`honours.stream.${stream.key}`))} ${esc(t('honours.streamWam', { min: stream.honours.minWam }))}</p><p><a href="${honoursEntryUrl(stream.honours.code)}">${esc(t('honours.entryPage'))}</a> · <a href="${href(code, 'guide/basics/')}#honours">${esc(t('honours.more'))}</a></p>`,
+    )
   const careers = careersHtml(data, m.id, m.course, t, code, (c) => href(code, `subject/${c}`), (id) => href(code, `majors/${id}`), (id) => href(code, `careers/${id}`))
   if (careers) parts.push(careers)
   parts.push(`<p>${esc(t('majors.source'))}</p>`)
