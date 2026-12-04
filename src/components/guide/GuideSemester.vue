@@ -60,7 +60,7 @@ const { t } = useI18n()
     <GuideCallout>
       <p><TermText :text="t('guide.hurdleTip')" /></p>
       <p><a :href="link('tools/final/')">{{ t('guide.hurdleCalc') }}</a></p>
-      <p><a :href="link('semester/')">{{ t('guide.semTargetLink') }}</a></p>
+      <p><a :href="link('this-semester/')">{{ t('guide.semTargetLink') }}</a></p>
     </GuideCallout>
     <GuideLinks :links="[{ href: URLS.ASSESS_POLICY, label: t('guide.policyLink') }]" />
   </GuideItem>
