@@ -411,7 +411,14 @@ function buildPlan(given: GenerateInput): GenerateResult {
   const completed = [...passedCodes(given.profile.results, given.data.subjects), ...creditCodes(given.profile.credit)]
   // Prior study is done for prerequisites and non-allowed clashes, but not in `completed`, so it
   // never counts towards this course's rules or totals.
-  const done = new Set([...completed, ...(findCourse(given.data, given.course, given.courseYear)?.assumedDone ?? []), ...(given.priorStudy ?? [])])
+  // A specialisation's background (MC-SCIMAT's majors) counts as done too, as the plan check and
+  // the first pass above count it: else its subjects were planned again and read as duplicates.
+  const done = new Set([
+    ...completed,
+    ...(findCourse(given.data, given.course, given.courseYear)?.assumedDone ?? []),
+    ...planComponentIds(given).flatMap((id) => findComponent(given.data, id)?.assumedDone ?? []),
+    ...(given.priorStudy ?? []),
+  ])
   const prior = given.priorStudy?.length ? { priorStudy: given.priorStudy } : {}
   const load = loadOf(given, course)
 
@@ -824,6 +831,18 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
   // The path chosen for each requirement with several, and the fixed subjects it brought in.
   const chosen: { key: string; fixed: string[] }[] = []
   const course = findCourse(data, input.course, input.courseYear)
+  // What fills the course's own rules: subjects actually passed. Background the course or a
+  // specialisation assumes (MC-SCIMAT's major) and an earlier degree meet prerequisites, as `done`
+  // has them, but count towards no rule here, as the course check counts them: a route needing
+  // MAST20030 isn't met by a MAST20030 only assumed, so the route without it is the one to plan.
+  const passedHere = new Set(passedCodes(input.profile.results, data.subjects))
+  const counts = (c: string) => done.has(c) && (passedHere.has(c) || !assumedHere.has(c))
+  const assumedHere = new Set([
+    ...(course?.assumedDone ?? []),
+    ...planComponentIds(input).flatMap((id) => findComponent(data, id)?.assumedDone ?? []),
+    ...(input.priorStudy ?? []),
+  ])
+  const counted = new Set([...done].filter(counts))
   const required = new Set<string>()
   // A compulsory subject (the course's, or a major's or specialisation's) the Handbook doesn't
   // allow alongside one already passed (here or in an earlier degree) can't be planned: the course
@@ -859,7 +878,16 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
     const used = new Set<string>()
     if (component) claimed.push({ id: component.id, used })
     // A major with routes follows the one the student's record points to.
-    const needs = componentNeeds(component, done)
+    // A route that only background could fill (MC-SCIMAT's "One foundational subject" when the
+    // foundational subjects are all assumed) can't be planned: the routes the plan can meet first.
+    const plannable = (reqs: ComponentReq[]) =>
+      reqs.every((q) =>
+        'all' in q
+          ? !q.all.some((c) => assumedHere.has(c) && !counted.has(c))
+          : q.choose.from.filter((c) => !assumedHere.has(c) || counted.has(c)).reduce((a, c) => a + (data.subjects[c]?.points ?? 12.5), 0) >= q.choose.points,
+      )
+    const open = component?.routes?.filter((r) => plannable(r.requirements))
+    const needs = componentNeeds(component && open?.length ? { ...component, routes: open } : component, counted)
     // The component's caps on its choices ("no more than 25 points of level-1 electives"), with
     // the route's own, shared by all its "choose" groups as the course check counts them.
     const route = component?.routes?.find((r) => r.requirements === needs)
@@ -922,7 +950,7 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
     )
     const score = (path: ComponentReq[]) => {
       const codes = codesOf(path)
-      return codes.filter((c) => done.has(c) || required.has(c)).length * 10 + codes.filter((c) => named.has(c)).length
+      return codes.filter((c) => counted.has(c) || required.has(c)).length * 10 + codes.filter((c) => named.has(c)).length
     }
     // With every path passed over, a retry's skipped subjects come back before a clash would.
     const clashFree = rule.paths.filter((p) => !p.flatMap((r) => ('all' in r ? r.all : [])).some((c) => clashes(c, done, ahead, data)))
@@ -1034,7 +1062,7 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
     closePrereqs(input, coming, done, [], new Map())
     for (const c of req.choose.from) {
       if (have >= req.choose.points) break
-      if ((done.has(c) || coming.has(c)) && !taken(c) && fits(c, data.subjects[c]?.points ?? 12.5)) {
+      if ((counted.has(c) || (coming.has(c) && !done.has(c))) && !taken(c) && fits(c, data.subjects[c]?.points ?? 12.5)) {
         if (!done.has(c)) required.add(c)
         used.add(c)
         // A subject we have no data for counts as a standard 12.5 points, as the course check counts it.

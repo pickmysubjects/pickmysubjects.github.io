@@ -679,13 +679,28 @@ export function capExempt(rule: Extract<CourseRule, { kind: 'area-cap' }>, data:
   return out
 }
 
+/** The first of a component's routes the plan fully meets, or null (none, or no routes). */
+function metRoute(component: Component, ctx: RuleCtx): Component | null {
+  if (!component.routes) return null
+  for (const r of component.routes) {
+    const c = { ...component, requirements: r.requirements, limits: [...(component.limits ?? []), ...(r.limits ?? [])] }
+    const used = new Set(ctx.blocked.get(component.id) ?? [])
+    const limits = (c.limits ?? []).map((l) => ({ ...l, taken: 0 }))
+    const ordered = [...c.requirements.filter((q) => 'all' in q), ...c.requirements.filter((q) => !('all' in q))]
+    if (unmetAll(ordered, ctx, used, limits, ctx.contested.get(component.id)).length === 0) return c
+  }
+  return null
+}
+
 function componentStatus(
   base: { ruleId: string; description: string },
   component: Component,
   ctx: RuleCtx,
 ): RuleStatus {
-  // With routes, check the one that fits what's done and planned (and that route's own limits).
-  component = onRoute(component, ctx.codes)
+  // With routes, check the one that fits what's done and planned (and that route's own limits);
+  // a route the plan fully meets wins over one sharing more subjects but left short (MC-SCIMAT's
+  // "No foundational subject" route when the foundational subjects are background).
+  component = metRoute(component, ctx) ?? onRoute(component, ctx.codes)
   if (component.requirements === 'unknown') {
     const detail = `${component.title}: structure not curated yet`
     return { ...base, status: 'unknown', detail, detailKey: 'componentUnknown', params: { title: component.title } }
