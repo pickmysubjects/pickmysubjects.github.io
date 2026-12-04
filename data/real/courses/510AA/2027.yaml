@@ -16,7 +16,7 @@ year: 2027
 total_points: 100
 standard_load: 50
 graduate: true
-# Not shown to students until the master's planner is ready (1.2.0).
+# Kept out of the bachelor's degree list; the master's side lists it (useStudyLevel).
 listed: false
 listed_only: true
 categories: [course]

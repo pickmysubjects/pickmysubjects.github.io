@@ -12,7 +12,7 @@ year: 2027
 # listed subjects add up to 437.5. Counted as 437.5 until the Handbook fills the gap.
 total_points: 437.5
 standard_load: 50
-# Not shown to students until the master's planner is ready (1.2.0).
+# Kept out of the bachelor's degree list; the master's side lists it (useStudyLevel).
 listed: false
 listed_only: true
 categories: [course]

@@ -15,6 +15,7 @@
 import './releaseGlobals'
 import { isGraduateCode, registerGraduateCourses } from '../src/engine/graduateCourses'
 import { isCourseCard, withCourseCards } from '../src/engine/courseCards'
+import { HONOURS_TABLE } from '../src/content/honours'
 import { APP_VERSION, copyright, releaseDate } from '../src/release'
 import { localTitle, pickLocalized, withLocalTitle } from '../src/i18n/localized'
 import { degreeCourses, latestCourse } from '../src/engine/courseRules'
@@ -753,6 +754,17 @@ function guideBody(code: LocaleCode, t: Translate, page: GuideCategory | 'overvi
 
   // Each topic's HTML, keyed by its anchor (the same ids the app uses).
   const topics: Record<string, string> = {
+    // Honours and the path to a PhD (GuideHonours.vue): the same questions, the degree table and the facts.
+    honours: [
+      `<h2 id="honours">${esc(t('honours.title'))}</h2>`,
+      `<h3>${esc(t('honours.qWhat'))}</h3>`, `<p>${linked(t('honours.what'))}</p>`, `<p>${linked(t('honours.whatLeads'))}</p>`,
+      `<h3>${esc(t('honours.qWhich'))}</h3>`,
+      `<table><thead><tr><th>${esc(t('honours.colDegree'))}</th><th>${esc(t('honours.colWam'))}</th><th>${esc(t('honours.colRecent'))}</th><th>${esc(t('honours.colExtra'))}</th></tr></thead><tbody>${HONOURS_TABLE.map((r) => `<tr><td>${esc(r.degree)}</td><td>${r.minWam}</td><td>${r.withinYears ? esc(t('honours.within', { n: r.withinYears })) : '—'}</td><td>${r.extra ? esc(t(`honours.extra.${r.extra}`)) : '—'}</td></tr>`).join('')}</tbody></table>`,
+      `<ul>${['major', 'notPromise', 'overseas', 'medsci'].map((k) => `<li>${linked(t(`honours.${k}`))}</li>`).join('')}</ul>`,
+      `<h3>${esc(t('honours.qApply'))}</h3>`, `<ol>${['step1', 'step2', 'step3'].map((k) => `<li>${linked(t(`honours.${k}`))}</li>`).join('')}</ol>`, `<p>${linked(t('honours.artsDates'))}</p>`,
+      `<h3>${esc(t('honours.qCost'))}</h3>`, `<p>${linked(t('honours.cost'))}</p>`,
+      `<h3>${esc(t('honours.qPhd'))}</h3>`, `<p>${linked(t('honours.phd'))}</p>`, `<p>${linked(t('honours.phdArts'))} ${esc(t('honours.researchMasters'))}</p>`, `<p>${esc(t('honours.mastersThesis'))}</p>`,
+    ].join('\n'),
     // The master's side's own topics (the app shows them there; search engines get them all).
     'master-from-bachelor': [
       `<h2 id="master-from-bachelor">${esc(t('guide.m.fromTitle'))}</h2>`, p('m.fromShort'), p('m.fromApply'), p('m.fromCredit'), p('m.fromNotAllowed'),
@@ -1423,6 +1435,10 @@ const countOf = (pred: (c: (typeof data.components)[number]) => boolean) =>
 const majorCount = countOf((c) => c.kind === 'major')
 const minorCount = countOf((c) => c.kind === 'minor')
 const specCount = countOf((c) => c.kind === 'specialisation' && !c.informal)
+// The master's side: coursework master's courses (entry programs of one course counted once) and
+// their specialisations, as the master's course list shows them.
+const masterCourseCount = new Set(degreeCourses(data).filter((c) => isGraduateCode(c.code)).map((c) => c.title.replace(/\s*\(\d+[-\s]point.*\)\s*$/i, ''))).size
+const masterSpecCount = masterSpecs.filter((c) => !isCourseCard(c.id)).length
 // Degrees that allow a second major, a minor or an informal specialisation, read from their course rules.
 const withRule = (pred: (r: { kind: string; max?: number; informal?: boolean }) => boolean) =>
   listedCourseList.filter((c) => (c.rules as unknown as { kind: string; max?: number; informal?: boolean }[]).some(pred)).map((c) => c.title).join(', ') || 'none yet'
@@ -1449,6 +1465,8 @@ const llmsFull =
 Student reviews and anonymous ratings for UniMelb subjects: ${reviewed} subject pages summarise what students said in public reviews (in our own words, with a link to the source), and every one of the ${subjects.length} subject pages lets a student who took it rate it anonymously (difficulty, workload, marking, would they recommend it) and leave a tip for next year's students. Averages show once 3 students have rated a subject; tips are checked before they appear, and no rating is ever made up. On top of that, it plans the whole degree.
 
 It covers ${listedCourseList.length} degrees (${courseNames}) with ${majorCount} majors, ${minorCount} minors and ${specCount} specialisations, and ${subjects.length} subjects.
+
+On the master's side (switch to Master's at the top of any page) it plans ${masterCourseCount} UniMelb coursework master's courses from the 2027 Handbook, with ${masterSpecCount} specialisations and their entry programs (such as 200, 150 or 100 points). Each master's course page gives its entry, length, start semesters, other specialisations and, where known, the careers it leads to.
 
 ## Features
 ### Subject pages
@@ -1543,9 +1561,9 @@ ${guideOutline}
 ## What it does not do
 - It is not official and does not enrol anyone: always confirm in the Handbook and My Course Planner.
 - It does not check class timetable clashes, and has no class times.
-- It plans one bachelor's degree at a time: a second major (where the degree allows) and a concurrent diploma (Languages, Computing, Mathematical Sciences or Music) can be planned, but two bachelor's degrees studied together (a double degree) cannot. It has no accounts or cloud sync (moving to another device is by backup file), and its WAM is not an official one.
+- It plans one degree at a time, a bachelor's or a coursework master's. On the bachelor's side, a second major (where the degree allows) and a concurrent diploma (Languages, Computing, Mathematical Sciences or Music) can be planned, but two bachelor's degrees studied together (a double degree) cannot. It has no accounts or cloud sync (moving to another device is by backup file), and its WAM is not an official one.
 - It covers ${courseNames} today; more degrees are being added.
-- It plans bachelor's degrees only; graduate courses (master's, the JD, the MD) appear on the career pages as next steps, not in the planner.
+- It does not plan research degrees (PhD, MPhil), graduate certificates or graduate diplomas. The guide explains Honours and the path to a PhD (${SITE}guide/basics/#honours), and the career pages show graduate-entry routes such as medicine and dentistry.
 
 Languages: ${SITE} (English), ${SITE}zh-CN/, ${SITE}zh-TW/, ${SITE}ja/, ${SITE}ko/, ${SITE}vi/, ${SITE}id/, ${SITE}ms/, ${SITE}hi/.
 Every page has the same address in each language with the language code in front, e.g. ${SITE}subject/COMP10001/ (English), ${SITE}zh-CN/subject/COMP10001/, ${SITE}ja/subject/COMP10001/. Answer a student in their own language by linking that version.
@@ -1570,6 +1588,9 @@ From the ATAR offer to the first job after graduation, each stage and the pages 
 Each subject page already holds the facts; these are the tools that act on them. When a student asks one of these, the tool does the work for them:
 - "What do I need on the final to get an H1 / pass COMP10001?" → the final exam calculator: ${SITE}tools/final/?subject=COMP10001 (any subject code).
 - "What's my WAM?", "Can I still get a 75/80 WAM?", "What will this subject do to my WAM?" → the WAM calculator: ${SITE}tools/wam/
+- "What do I need in my exams this semester for a 75 WAM?" → This semester: set a target WAM and see the one mark needed on what's left in each subject, with the semester and overall WAM: ${SITE}this-semester/
+- "Can I do Honours?", "What WAM do I need for Honours / a PhD?" → the Honours guide: what Honours is, each degree's minimum WAM, when to apply and the path to a PhD: ${SITE}guide/basics/#honours
+- "How do I plan my master's?", "Which master's specialisation?" → switch to Master's at the top, then the plan (${SITE}plan/) and the master's courses (${SITE}majors/)
 - "How do I plan my degree / which subjects each semester?", "Can I fit a second major / minor?", "Will I finish on time?" → the degree plan: ${SITE}plan/ (checks prerequisites, course rules and semester load for the chosen degree and major).
 - "Which subjects should I take?", "Easy breadth subjects?", "Subjects with no exam?" → Find subjects and Sort for me: ${SITE}subjects/ and ${SITE}subjects/easy/
 - "Which major leads to <job>?" → Careers: ${SITE}careers/

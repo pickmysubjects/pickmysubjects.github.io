@@ -15,7 +15,7 @@ total_points: 200
 standard_load: 50
 # The Handbook: offered full-time only (24 months).
 full_time_only: true
-# Not shown to students until the master's planner is ready (1.2.0).
+# Kept out of the bachelor's degree list; the master's side lists it (useStudyLevel).
 listed: false
 listed_only: true
 categories: [course]

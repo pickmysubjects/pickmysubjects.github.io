@@ -10,7 +10,7 @@ title: Master of Construction Management/Master of Property (300-point program)
 year: 2027
 total_points: 300
 standard_load: 50
-# Not shown to students until the master's planner is ready (1.2.0).
+# Kept out of the bachelor's degree list; the master's side lists it (useStudyLevel).
 listed: false
 listed_only: true
 categories: [course]

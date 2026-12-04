@@ -10,7 +10,13 @@ The University's My Course Planner tells you whether a plan is *valid*. PickMySu
 
 ## What's covered
 
-18 bachelor's degrees from the 2027 Handbook (Agriculture, Arts, Biomedicine, Commerce, Design, Fine Arts in nine streams, Music, Oral Health, Science and Science Extended), with 126 majors, 43 minors, 31 specialisations and 1,988 subjects. The exact list and counts come from `data/` and are printed in the site's `llms.txt` on every build.
+From the 2027 Handbook:
+
+- **Bachelor's:** 18 degrees (Agriculture, Arts, Biomedicine, Commerce, Design, Fine Arts in nine streams, Music, Oral Health, Science and Science Extended), with 126 majors, 43 minors and 31 specialisations.
+- **Master's:** 169 coursework master's courses with 206 specialisations, each with its entry programs (such as 200, 150 or 100 points). Switch between Bachelor's and Master's at the top of any page.
+- **Subjects:** 5,182.
+
+Research degrees (PhD, MPhil), graduate certificates and graduate diplomas aren't planned yet. The exact list and counts come from `data/` and are printed in the site's `llms.txt` on every build.
 
 ## What you can do
 
@@ -19,7 +25,7 @@ The University's My Course Planner tells you whether a plan is *valid*. PickMySu
 - prerequisites, corequisites, subjects it can't be taken with, and what it leads to (tap "I meet this" for requirements the site can't check);
 - assessment: each task's share and when it's due, the final-exam share, hurdles, group work, weekly class hours;
 - a short summary of what it teaches, and which majors, minors and specialisations it counts toward;
-- for 423 subjects, a summary of public student reviews in all 9 languages, with a link to the source;
+- for 445 subjects, a summary of public student reviews in all 9 languages, with a link to the source;
 - anonymous ratings and tips from students on this site (shown once 3 people have rated it), and a form to rate subjects you've taken;
 - quick answers: is it hard, is it right for me, is there an exam, can I take it as breadth, what comes after.
 
@@ -29,21 +35,25 @@ The University's My Course Planner tells you whether a plan is *valid*. PickMySu
 
 **Compare subjects.** Up to five similar subjects side by side: when they run, exam share, difficulty, prerequisites, hurdles and ratings, and which fits you best and why. Open it from a subject's Similar subjects, from Tools, or by saving subjects.
 
-**Majors, minors and specialisations.** What each one needs, year by year: compulsory subjects, the ones you choose from, and what to take first.
+**Majors, minors and specialisations.** What each one needs, year by year: compulsory subjects, the ones you choose from, and what to take first. Each master's course page also gives its entry requirements, length, start semesters, its other specialisations and, where known, the careers it leads to.
 
-**Careers.** Which majors and subjects lead to a job, including accreditation routes. Set one as your career goal and suggestions and plans lean toward it.
+**Master's.** Plan a coursework master's the same way: pick the course, its entry program and a specialisation, and the site lays out every semester against the Handbook's rules. What you entered on the bachelor's side (strengths, interests, goal, marks) carries over until you change it, and subjects you passed in a UniMelb bachelor's count as done for prerequisites.
+
+**Honours and the path to a PhD.** A guide topic on what Honours is, which degrees have it and the WAM each asks, when to apply, cost, and how Honours or a master's thesis leads to a PhD. My record shows your degree's Honours requirement next to your WAM.
+
+**Careers.** Which majors and subjects lead to a job, including accreditation routes, and for jobs reached through a graduate course (law, engineering, IT and more), the master's that leads there. Set one as your career goal and suggestions and plans lean toward it.
 
 **Plan the whole degree.** Pick a degree and major (plus a second major, minor, specialisation or concurrent diploma where the degree allows) and the site lays out every semester. It checks prerequisites, course rules and how heavy each semester is, explains heavy semesters and suggests swaps. Drag subjects around, add summer or winter terms, and change how a subject counts when your faculty approved an exception. Failed subjects get planned again. Share a plan as a link, save it as an image, print it, or add its key dates to your calendar.
 
 **Plan A, Plan B.** Keep up to five plans, each with its own major, strengths, interests and goal, and compare them side by side. Thinking of switching major or degree? Try the new major on a copy of your plan and see what still counts.
 
-**This semester.** Which teaching week it is, the next key dates, and each of your subjects' assessments in its week, with ticks for what's done. Marks from the final mark calculator show here, you can add the semester to your calendar, and after results it asks you to rate what you just finished.
+**This semester.** Which teaching week it is, the next key dates, and each of your subjects' assessments in its week, with ticks for what's done. Marks from the final mark calculator show here, and a target WAM shows the one mark you need on what's left in each subject (mostly the exams), with the semester and overall WAM it gives. You can add the semester to your calendar, and after results it asks you to rate what you just finished.
 
 **Tools.** What you need on the final for each grade, your WAM and a target, a day-by-day revision timetable, resume lines from your subjects, and subject comparison.
 
 **My record.** Finished subjects and marks, your WAM, strengths, interests, goal, career goal and weekly work hours. Back up to a file and restore it elsewhere. Optionally share grade bands anonymously.
 
-**Guide.** Credit points, majors, double majors and minors, discipline and breadth limits, study load, grades, WAM, enrolling, switching major or degree, the first weeks of semester, census dates and dropping, special consideration, failing and repeating, support services, international students, and key dates.
+**Guide.** Credit points, majors, double majors and minors, Honours and the PhD path, master's entry, specialisations and capstones, discipline and breadth limits, study load, grades, WAM, enrolling, switching major or degree, the first weeks of semester, census dates and dropping, special consideration, failing and repeating, support services, international students, and key dates.
 
 **Also:** add a missing subject by pasting its Handbook page, send feedback, works offline once opened, and can be installed as an app on a phone or computer.
 
@@ -61,7 +71,7 @@ These are the problems PickMySubjects exists for, with honest status. The same l
 | Which subjects are known to be very hard? | Works | Review summaries, ratings once a subject has 3, heavy-semester warnings |
 | What skills does a subject need, and do I have them? | Works | Skill tags on subjects, your strengths shape suggestions and plans |
 | Which subjects suit *me*? | Works | Ranked from your results, skills, interests and goals, with every score explained |
-| Rules differ by year, degree, major and level | Partly | Rules stored per Handbook year; 18 degrees for 2027 so far |
+| Rules differ by year, degree, major and level | Partly | Rules stored per Handbook year; 18 bachelor's degrees and 169 master's courses for 2027 so far |
 | Where do subjects lead after uni? | Works | Career pages: majors, subjects and accreditation routes for each job |
 
 ## Languages
@@ -99,7 +109,7 @@ npm run indexnow   # tell Bing/IndexNow about every URL in the live sitemap (sen
 
 There are two datasets:
 - **Demo**: a fictional "Example University" that shows every feature.
-- **UniMelb**: the real data, 18 degrees and 1,988 subjects from the 2027 Handbook.
+- **UniMelb**: the real data from the 2027 Handbook: 18 bachelor's degrees, 169 master's courses and 5,182 subjects.
 
 ## How it's built
 
