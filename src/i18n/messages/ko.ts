@@ -2095,7 +2095,7 @@ export const ko: Messages = {
       fromApply: "석사 지원은 다른 사람과 똑같아요. Graduate Degree Packages로 성적이 좋은 고교 졸업생은 처음부터 일부 석사 자리를 확보할 수 있어요.",
       fromCredit: "학사가 석사를 줄여 줄 수 있어요. 컴퓨팅 전공에 WAM 65면 Master of IT의 150학점 입학에 해당하고, Computing and Software Systems 전공이면 Master of Software Engineering에서 최대 100학점을 인정받아요.",
       fromNotAllowed: "학사에서 비슷한 과목을 들었다면 들을 수 없는 석사 과목이 있어요(Handbook에 non-allowed subjects로 나와요). 플래너는 이 과목들을 빼요.",
-      fromSite: "석사 쪽에서는 계획과 내 정보가 이 사이트의 학사 기록을 읽어 오니까 다시 입력할 필요가 없어요.",
+      fromSite: "석사 쪽에서는 계획과 내 정보가 이 사이트의 학사 기록을 읽어 오니까 다시 입력할 필요가 없어요. 추천도 여기서 바꾸기 전까지는 학사 과정의 강점, 관심사, 목표를 그대로 써요.",
     },
     plansTitle: "여기서 계획 짜기: 플랜 A와 B",
     plansShort: "두 플랜을 나란히 비교해요. 둘 다 내 초안일 뿐이에요.",

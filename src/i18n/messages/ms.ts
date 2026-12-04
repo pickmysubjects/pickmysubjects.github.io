@@ -2095,7 +2095,7 @@ export const ms: Messages = {
       fromApply: "Anda memohon sarjana sama seperti orang lain. Graduate Degree Packages membolehkan lepasan sekolah yang cemerlang menjamin tempat dalam sesetengah sarjana dari awal.",
       fromCredit: "Ijazah sarjana muda anda boleh memendekkannya: major pengkomputeran dengan WAM 65 menunjuk kepada titik masuk 150 mata Master of IT, dan major Computing and Software Systems kepada kredit sehingga 100 mata dalam Master of Software Engineering.",
       fromNotAllowed: "Sesetengah subjek sarjana tidak boleh diambil jika anda sudah ambil subjek sarjana muda yang serupa (Handbook menyenaraikannya sebagai non-allowed subjects); perancang tidak memasukkannya.",
-      fromSite: "Di bahagian sarjana, Rancangan dan Saya membaca rekod sarjana muda anda dari laman ini, jadi tiada apa perlu ditaip semula.",
+      fromSite: "Di bahagian sarjana, Rancangan dan Saya membaca rekod sarjana muda anda dari laman ini, jadi tiada apa perlu ditaip semula. Cadangan juga bermula daripada kekuatan, minat dan matlamat ijazah sarjana muda anda sehingga anda mengubahnya di sini.",
     },
     plansTitle: "Merancang di sini: rancangan A dan B",
     plansShort: "Banding dua rancangan sebelah-menyebelah; kedua-duanya draf anda sahaja.",

@@ -2095,7 +2095,7 @@ export const zhTW: Messages = {
       fromApply: "申請碩士和其他人一樣。Graduate Degree Packages 讓成績好的高中畢業生一開始就能確保某些碩士的名額。",
       fromCredit: "你的學士可以讓碩士變短：資訊相關主修、WAM 65，對應 Master of IT 的 150 學分級別；Computing and Software Systems 主修最多可以在 Master of Software Engineering 抵免 100 學分。",
       fromNotAllowed: "如果你學士修過類似的課，有些碩士課就不能再修（Handbook 列為 non-allowed subjects）；排課時會把這些拿掉。",
-      fromSite: "在碩士那邊，「排課」和「我的」會直接讀取你在本站的學士紀錄，不用再輸入一次。",
+      fromSite: "在碩士那邊，「排課」和「我的」會直接讀取你在本站的學士紀錄，不用再輸入一次。推薦也會先沿用你大學填的強項、興趣和目標，你在這邊改了就以這邊為準。",
     },
     plansTitle: "在本站排課：計畫 A 和 B",
     plansShort: "兩個計畫並排比，都只是你的草稿。",

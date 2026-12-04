@@ -2095,7 +2095,7 @@ export const id: Messages = {
       fromApply: "Kamu mendaftar magister sama seperti orang lain. Graduate Degree Packages memungkinkan lulusan SMA berprestasi mengamankan tempat di beberapa magister sejak awal.",
       fromCredit: "Sarjanamu bisa memperpendeknya: major komputasi dengan WAM 65 mengarah ke titik masuk 150 poin Master of IT, dan major Computing and Software Systems ke kredit hingga 100 poin di Master of Software Engineering.",
       fromNotAllowed: "Beberapa mata kuliah magister tidak boleh diambil kalau kamu sudah mengambil mata kuliah sarjana yang mirip (Handbook mencantumkannya sebagai non-allowed subjects); perencana tidak memasukkannya.",
-      fromSite: "Di sisi magister, Rencana dan Saya membaca catatan sarjanamu dari situs ini, jadi tidak perlu mengetik ulang.",
+      fromSite: "Di sisi magister, Rencana dan Saya membaca catatan sarjanamu dari situs ini, jadi tidak perlu mengetik ulang. Rekomendasi juga memakai kekuatan, minat, dan tujuan dari S1 Anda sampai Anda mengubahnya di sini.",
     },
     plansTitle: "Merencanakan di sini: rencana A dan B",
     plansShort: "Bandingkan dua rencana berdampingan; keduanya hanya draf kamu.",

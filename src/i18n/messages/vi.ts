@@ -2095,7 +2095,7 @@ export const vi: Messages = {
       fromApply: "Bạn nộp đơn thạc sĩ như mọi người khác. Graduate Degree Packages cho học sinh mới tốt nghiệp phổ thông có thành tích cao giữ chỗ ở một số chương trình thạc sĩ ngay từ đầu.",
       fromCredit: "Bằng cử nhân có thể làm thạc sĩ ngắn lại: ngành chính về máy tính với WAM 65 ứng với mức đầu vào 150 tín chỉ của Master of IT, và ngành chính Computing and Software Systems được công nhận tối đa 100 tín chỉ ở Master of Software Engineering.",
       fromNotAllowed: "Một số môn thạc sĩ không được học nếu bạn đã học môn tương tự ở cử nhân (Handbook ghi là non-allowed subjects); công cụ lập kế hoạch sẽ bỏ các môn đó ra.",
-      fromSite: "Ở phần thạc sĩ, Kế hoạch và Của tôi đọc hồ sơ cử nhân của bạn trên trang này, nên không cần nhập lại.",
+      fromSite: "Ở phần thạc sĩ, Kế hoạch và Của tôi đọc hồ sơ cử nhân của bạn trên trang này, nên không cần nhập lại. Gợi ý cũng dùng điểm mạnh, sở thích và mục tiêu từ bậc cử nhân cho đến khi bạn đổi ở đây.",
     },
     plansTitle: "Lập kế hoạch ở đây: kế hoạch A và B",
     plansShort: "So hai kế hoạch cạnh nhau; cả hai chỉ là bản nháp của bạn.",

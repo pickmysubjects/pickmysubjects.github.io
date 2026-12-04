@@ -2096,7 +2096,7 @@ export const zhCN: Messages = {
       fromApply: "申请硕士和其他人一样。Graduate Degree Packages 让成绩好的高中毕业生一开始就能锁定某些硕士的位置。",
       fromCredit: "你的本科可以让硕士变短：计算机方向的主修、WAM 65，对应 Master of IT 的 150 学分档位；Computing and Software Systems 主修最多可以在 Master of Software Engineering 减免 100 学分。",
       fromNotAllowed: "如果你本科修过类似的课，有些硕士课就不能再选（Handbook 里列为 non-allowed subjects）；排课时会把这些去掉。",
-      fromSite: "在硕士那边，「排课」和「我的」会直接读取你在本站的本科记录，不用再输一遍。",
+      fromSite: "在硕士那边，「排课」和「我的」会直接读取你在本站的本科记录，不用再输一遍。推荐也会先沿用你本科填的强项、兴趣和目标，你在这边改了就以这边为准。",
     },
     plansTitle: "在本站排课：计划 A 和 B",
     plansShort: "两个计划并排比，都只是你的草稿。",

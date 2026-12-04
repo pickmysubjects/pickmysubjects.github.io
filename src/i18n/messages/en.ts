@@ -2102,7 +2102,7 @@ export const en = {
       fromApply: "You apply for a master's like anyone else. Graduate Degree Packages let high-achieving school leavers secure a place in some master's from the start.",
       fromCredit: "Your bachelor's can shorten it: a computing major with WAM 65 points to the Master of IT's 150-point entry, and a Computing and Software Systems major to up to 100 points of credit in the Master of Software Engineering.",
       fromNotAllowed: "Some master's subjects can't be taken if you did a similar bachelor's one (the Handbook lists them as non-allowed subjects); the planner leaves those out.",
-      fromSite: "On the Master's side, Plan and My record read your bachelor's record from this site, so there's nothing to type again.",
+      fromSite: "On the Master's side, Plan and My record read your bachelor's record from this site, so there's nothing to type again. Suggestions also start from your bachelor's strengths, interests and goal until you change them here.",
     },
     plansTitle: "Planning here: Plan A and Plan B",
     plansShort: "Try two plans side by side; both are only your drafts.",

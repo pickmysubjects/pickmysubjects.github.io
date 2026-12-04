@@ -2095,7 +2095,7 @@ export const ja: Messages = {
       fromApply: "修士への出願はほかの人と同じです。Graduate Degree Packages を使うと、成績優秀な高校卒業生は最初から一部の修士の席を確保できます。",
       fromCredit: "学士の内容で修士が短くなることがあります。コンピューティング系メジャーで WAM 65 なら Master of IT の 150 ポイント入学に当たり、Computing and Software Systems メジャーなら Master of Software Engineering で最大 100 ポイントの単位認定になります。",
       fromNotAllowed: "学士で似た科目を取っていると履修できない修士科目があります（Handbook では non-allowed subjects として載っています）。プランナーはそれらを除きます。",
-      fromSite: "修士側では、「プラン」と「マイ」がこのサイトの学士の記録を読み込むので、もう一度入力する必要はありません。",
+      fromSite: "修士側では、「プラン」と「マイ」がこのサイトの学士の記録を読み込むので、もう一度入力する必要はありません。おすすめも、ここで変えるまでは学士課程の得意分野・興味・目標をもとにします。",
     },
     plansTitle: "このサイトで計画：プラン A と B",
     plansShort: "2 つのプランを並べて比較。どちらも下書きです。",
