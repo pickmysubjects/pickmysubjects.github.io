@@ -673,42 +673,9 @@ function buildPlan(given: GenerateInput): GenerateResult {
   // A semester holding the second half of a year-long subject has no codes of its own but isn't empty.
   while (terms.length > 1 && (terms.at(-1) as PlanTerm).subjects.length === 0 && termLoad(terms, terms.length - 1, data) === 0) terms.pop()
 
-  // Spread the load, so the hard subjects don't all land in one semester.
-  const draft: Plan = { course: input.course, courseYear: input.courseYear, major: input.major, major2: input.major2, specialisation: input.specialisation, minors: input.minors, diploma: input.diploma, diplomaStream: input.diplomaStream, completed, ...prior, terms }
-  for (const { a, b } of balanceTerms(draft, data, input.profile)) {
-    notes.push(note('balanced', { a, b }, `Swapped ${a} and ${b} between semesters to spread the load.`))
-  }
-  // A subject swapped out for a lighter one was only one way to meet a requirement; the swap is
-  // checked to keep every requirement met, so it isn't "left out" any more.
-  const replaced = new Set<string>()
-  const swappedTo = new Map<string, string>()
-  for (const { a, b, kind } of fixHeavyTerms(draft, data, input.profile)) {
-    if (kind === 'replace') {
-      replaced.add(a)
-      swappedTo.set(a, b)
-    }
-    if (kind === 'swap') notes.push(note('balanced', { a, b }, `Swapped ${a} and ${b} between semesters to spread the load.`))
-    else notes.push(note('lighter', { a, b }, `Took ${b} instead of ${a}, which would have made that semester heavy.`))
-  }
-  // Keep "added in …" notes true to where each subject now sits, and to what replaced it.
-  for (const n of notes) {
-    if (n.key === 'added' && typeof n.params.code === 'string') {
-      const now = swappedTo.get(n.params.code)
-      if (now) {
-        n.text = n.text.replace(n.params.code, now).replace(/; it helps toward .*\.$/, '.')
-        n.params.code = now
-        // The career goal chose the subject that was replaced, not this one.
-        for (const k of Object.keys(n.params)) if (k === 'career' || k.startsWith('career_')) delete n.params[k]
-      }
-    }
-    const where = typeof n.params.code === 'string' && 'year' in n.params ? terms.find((t) => t.subjects.includes(n.params.code as string)) : undefined
-    if (!where) continue
-    const was = `${n.params.year} ${n.params.period}`
-    Object.assign(n.params, { year: where.year, period: where.period })
-    n.text = n.text.replace(was, `${where.year} ${where.period}`)
-  }
-  // Subjects the Handbook puts in the final semester of study (`last`): one with anything planned
-  // after it moves into the final semester, or trades places with a subject there, when that
+  // Subjects the Handbook puts in the final semester of study (`last`), before the load is spread:
+  // a swap judged while one sits early can't see the rule it would break (MC-MGMTMKT-150 lost its
+  // capstone selective that way). One with anything planned after it moves into the final semester, or trades places with a subject there, when that
   // keeps every prerequisite, offering and other rule as it was.
   if (course) {
     const lastSet = [...new Set([
@@ -757,6 +724,40 @@ function buildPlan(given: GenerateInput): GenerateResult {
       n.text = n.text.replace(`${n.params.year} ${n.params.period}`, `${where.year} ${where.period}`)
       Object.assign(n.params, { year: where.year, period: where.period })
     }
+  }
+  // Spread the load, so the hard subjects don't all land in one semester.
+  const draft: Plan = { course: input.course, courseYear: input.courseYear, major: input.major, major2: input.major2, specialisation: input.specialisation, minors: input.minors, diploma: input.diploma, diplomaStream: input.diplomaStream, completed, ...prior, terms }
+  for (const { a, b } of balanceTerms(draft, data, input.profile)) {
+    notes.push(note('balanced', { a, b }, `Swapped ${a} and ${b} between semesters to spread the load.`))
+  }
+  // A subject swapped out for a lighter one was only one way to meet a requirement; the swap is
+  // checked to keep every requirement met, so it isn't "left out" any more.
+  const replaced = new Set<string>()
+  const swappedTo = new Map<string, string>()
+  for (const { a, b, kind } of fixHeavyTerms(draft, data, input.profile)) {
+    if (kind === 'replace') {
+      replaced.add(a)
+      swappedTo.set(a, b)
+    }
+    if (kind === 'swap') notes.push(note('balanced', { a, b }, `Swapped ${a} and ${b} between semesters to spread the load.`))
+    else notes.push(note('lighter', { a, b }, `Took ${b} instead of ${a}, which would have made that semester heavy.`))
+  }
+  // Keep "added in …" notes true to where each subject now sits, and to what replaced it.
+  for (const n of notes) {
+    if (n.key === 'added' && typeof n.params.code === 'string') {
+      const now = swappedTo.get(n.params.code)
+      if (now) {
+        n.text = n.text.replace(n.params.code, now).replace(/; it helps toward .*\.$/, '.')
+        n.params.code = now
+        // The career goal chose the subject that was replaced, not this one.
+        for (const k of Object.keys(n.params)) if (k === 'career' || k.startsWith('career_')) delete n.params[k]
+      }
+    }
+    const where = typeof n.params.code === 'string' && 'year' in n.params ? terms.find((t) => t.subjects.includes(n.params.code as string)) : undefined
+    if (!where) continue
+    const was = `${n.params.year} ${n.params.period}`
+    Object.assign(n.params, { year: where.year, period: where.period })
+    n.text = n.text.replace(was, `${where.year} ${where.period}`)
   }
   const placed = allPlaced()
   // A subject failed on the record and planned again is a retake, not something new.
