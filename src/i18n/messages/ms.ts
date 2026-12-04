@@ -177,6 +177,8 @@ export const ms: Messages = {
     qPhd: "Kemudian PhD?",
     phd: "Untuk PhD dalam Science, Handbook minta Honours atau ijazah sarjana dalam bidang berkaitan, kedua-duanya dengan bahagian penyelidikan sekurang-kurangnya suku tahun sepenuh masa, dan WAM 75 (dalam dua tahun terakhir bagi Honours), serta English Level 1, sokongan penyelia, cadangan penyelidikan dan temu duga (fakulti lain mungkin berbeza). Pelajar domestik yang ditawarkan tempat dibiayai yurannya (RTP fee offset); elaun sara hidup (A$41,100 setahun pada 2027) diberi kepada pemohon berkedudukan tertinggi, dan anda dipertimbangkan jika memohon sebelum tarikh tutup.",
     phdArts: "PhD Arts lebih ketat: sekurang-kurangnya 80% bagi bahagian penyelidikan, serta WAM 75.",
+    researchMasters: "Sarjana penyelidikan Arts juga tidak melangkau langkah ini: ia turut memerlukan penyelidikan setaraf Honours dahulu.",
+    artsDates: "Tarikh tutup Honours Arts: untuk mula awal tahun, 30 November bagi pelajar domestik dan 31 Oktober bagi pelajar antarabangsa (Economics 31 Oktober untuk semua); pertengahan tahun 31 Mei. Sesetengah major seperti Psychology, History dan Economics tiada pengambilan pertengahan tahun.",
     line: "{degree} ada tahun Honours: minimum dalam Handbook ialah WAM {min}.",
     yourWam: "WAM anda sekarang: {wam}",
     noWam: "Masukkan markah anda dan WAM anda dipaparkan di sini.",

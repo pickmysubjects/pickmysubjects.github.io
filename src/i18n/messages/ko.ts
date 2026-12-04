@@ -177,6 +177,8 @@ export const ko: Messages = {
     qPhd: "그다음 PhD는요?",
     phd: "Science PhD에 대해 Handbook은 관련 분야의 Honours나 석사를 요구하는데, 어느 쪽이든 연구 부분이 풀타임 1년의 4분의 1 이상이어야 하고, WAM 75(Honours는 마지막 2년), English Level 1, 그리고 지도교수 추천, 연구 계획서, 면접도 필요해요(다른 단과대는 다를 수 있어요). 합격한 국내 학생은 학비가 면제돼요(RTP fee offset). 생활비 장학금(2027년 연 A$41,100)은 순위가 가장 높은 지원자에게 가고, 마감일까지 지원하면 심사 대상이 돼요.",
     phdArts: "Arts PhD는 더 까다로워요: 연구 부분 80% 이상, WAM 75도 필요해요.",
+    researchMasters: "Arts 연구 석사로도 이 단계를 건너뛸 수 없어요. 똑같이 Honours 수준의 연구가 먼저 필요해요.",
+    artsDates: "Arts Honours 마감: 연초 입학은 국내 학생 11월 30일, 유학생 10월 31일(Economics는 모두 10월 31일), 연중 입학은 5월 31일이에요. Psychology, History, Economics 등 일부 전공은 연중 입학이 없어요.",
     line: "{degree}에는 Honours 연도가 있어요: Handbook의 최소 조건은 WAM {min}이에요.",
     yourWam: "지금 내 WAM: {wam}",
     noWam: "성적을 넣으면 여기에 WAM이 표시돼요.",

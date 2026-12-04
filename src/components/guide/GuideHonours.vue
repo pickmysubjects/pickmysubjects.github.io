@@ -62,6 +62,7 @@ const { t } = useI18n()
         <li><TermText :text="t('honours.step2')" /></li>
         <li><TermText :text="t('honours.step3')" /></li>
       </ol>
+      <p class="small">{{ t('honours.artsDates') }}</p>
     </section>
 
     <section class="part">
@@ -72,7 +73,7 @@ const { t } = useI18n()
     <section class="part">
       <h3>{{ t('honours.qPhd') }}</h3>
       <p><TermText :text="t('honours.phd')" /></p>
-      <p><TermText :text="t('honours.phdArts')" /></p>
+      <p><TermText :text="t('honours.phdArts')" /> {{ t('honours.researchMasters') }}</p>
     </section>
 
     <GuideCallout>

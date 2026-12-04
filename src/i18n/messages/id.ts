@@ -177,6 +177,8 @@ export const id: Messages = {
     qPhd: "Lalu PhD?",
     phd: "Untuk PhD di Science, Handbook mensyaratkan Honours atau magister di bidang terkait, keduanya dengan bagian riset minimal seperempat tahun penuh waktu, dan WAM 75 (di dua tahun terakhir untuk Honours), ditambah English Level 1, rekomendasi pembimbing, proposal riset dan wawancara (fakultas lain bisa berbeda). Mahasiswa domestik yang diterima dibebaskan biaya kuliahnya (RTP fee offset); tunjangan hidup (A$41,100 per tahun pada 2027) diberikan ke pendaftar peringkat teratas, dan kamu ikut dipertimbangkan kalau mendaftar sebelum tenggat.",
     phdArts: "PhD Arts lebih ketat: minimal 80% untuk bagian riset, ditambah WAM 75.",
+    researchMasters: "Magister riset Arts juga tidak melewati langkah ini: tetap butuh riset setingkat Honours lebih dulu.",
+    artsDates: "Batas pendaftaran Honours Arts: untuk mulai awal tahun, 30 November bagi mahasiswa domestik dan 31 Oktober bagi mahasiswa internasional (Economics 31 Oktober untuk semua); pertengahan tahun 31 Mei. Beberapa jurusan seperti Psychology, History dan Economics tidak membuka penerimaan pertengahan tahun.",
     line: "{degree} punya tahun Honours: minimum di Handbook adalah WAM {min}.",
     yourWam: "WAM kamu sekarang: {wam}",
     noWam: "Isi nilaimu, dan WAM kamu akan muncul di sini.",

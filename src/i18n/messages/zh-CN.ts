@@ -177,6 +177,8 @@ export const zhCN: Messages = {
     qPhd: "之后读 PhD 呢？",
     phd: "读 Science 的 PhD，Handbook 要求：相关领域的 Honours 或硕士，研究部分至少占一个全日制学年的四分之一，WAM 75（Honours 看最后两年），英语 Level 1，再加导师推荐、研究计划和面试（其他学院可能不同）。本地学生拿到录取学费全免（RTP fee offset）；生活津贴（2027 年每年 41,100 澳元）给排名最高的申请人，在截止日前申请就会被考虑。",
     phdArts: "Arts 的 PhD 要求更高：研究部分至少 80 分，WAM 也要 75。",
+    researchMasters: "Arts 的研究型硕士也绕不开这一步：它同样要求先有 Honours 水平的研究。",
+    artsDates: "Arts 的 Honours 申请截止：年初入学，本地学生 11 月 30 日，国际学生 10 月 31 日（Economics 都是 10 月 31 日）；年中入学 5 月 31 日。Psychology、History、Economics 等部分专业没有年中入学。",
     line: "{degree} 有 Honours 年：Handbook 写的最低要求是 WAM {min}。",
     yourWam: "你现在的 WAM：{wam}",
     noWam: "填上成绩后，这里会显示你的 WAM。",
