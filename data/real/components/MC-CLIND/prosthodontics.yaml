@@ -1,0 +1,15 @@
+# Prosthodontics, Master of Clinical Dentistry, 2027 Handbook. Facts re-expressed in our own words.
+# 100 points: the 75-point advanced clinical subject and the 25-point Research Proposal (DENT90108).
+# Full-time students take DENT90143 (75 points); part-time students take DENT90144 (25) and
+# DENT90145 (50) instead. One 75-point choice from the three holds either way.
+id: mc-clind-prosthodontics
+course: MC-CLIND
+year: 2027
+kind: specialisation
+title: Prosthodontics
+points: 100
+requirements:
+  - choose: { points: 75, from: [DENT90143, DENT90144, DENT90145] }
+  - all: [DENT90108]
+handbook: https://handbook.unimelb.edu.au/2027/components/mc-clind-spec-1
+verified_on: 2026-12-02 # structure; source: 2027 Handbook

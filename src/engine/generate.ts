@@ -1170,6 +1170,9 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
       if (strict && overCap(c)) continue
       if (strict && input.avoid?.includes(c)) continue
       if (strict && yearFull(c)) continue
+      // Nor one bigger in a semester than the whole load: MC-CLIND's 75-point year-long clinical
+      // subject is 37.5 a semester, past a part-time 25, where its 25 + 50 part-time pair fits.
+      if (strict && termShare(data.subjects[c]) > loadOf(input, course)) continue
       if (!runsDuringPlan(data.subjects[c], input.startYear)) continue
       // Nor one whose prerequisites nothing that runs can meet (ACCT30001 needs ACCT20008,
       // which isn't running): it would only end up unplaced.

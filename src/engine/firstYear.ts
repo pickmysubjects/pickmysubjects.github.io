@@ -37,6 +37,9 @@ export function firstYear(data: Dataset, course: string): FirstYear {
   const year = latestDataYear(data.subjects)
   const courseYear = Math.max(...data.courses.filter((c) => c.code === course).map((c) => c.year))
   const majors = openMajors(data, course)
+  // No majors and a single specialisation (MC-CLIND): it's the course's content, so it's planned.
+  const own = componentCourse(data, course)
+  const specs = majors.length ? [] : data.components.filter((c) => c.course === own && c.kind === 'specialisation' && (c.closedFrom === undefined || year < c.closedFrom))
   const { plan, notes } = generatePlan({
     data,
     profile: { results: [], skills: {}, interests: [], goal: 'balanced' },
@@ -46,6 +49,7 @@ export function firstYear(data: Dataset, course: string): FirstYear {
     startPeriod: 'semester-1',
     minors: [],
     ...(majors.length ? { keepOpen: majors } : {}),
+    ...(specs.length === 1 ? { specialisation: specs[0]!.id } : {}),
   })
   // Electives the planner added to fill a rule, and options it picked from a choice.
   const added = new Map(notes.filter((n) => n.key === 'added').map((n) => [String(n.params.code), String(n.params.rule)]))
