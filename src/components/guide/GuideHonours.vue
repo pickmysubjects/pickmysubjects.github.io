@@ -74,6 +74,7 @@ const { t } = useI18n()
       <h3>{{ t('honours.qPhd') }}</h3>
       <p><TermText :text="t('honours.phd')" /></p>
       <p><TermText :text="t('honours.phdArts')" /> {{ t('honours.researchMasters') }}</p>
+      <p>{{ t('honours.mastersThesis') }}</p>
     </section>
 
     <GuideCallout>

@@ -178,6 +178,7 @@ export const ja: Messages = {
     phd: "Science の PhD には、Handbook によると関連分野の Honours か修士が必要で、どちらも研究部分がフルタイム1年の4分の1以上あること、WAM 75（Honours は最後の2年間）、English Level 1、さらに指導教員の推薦、研究計画書、面接が求められます（ほかの学部は違う場合があります）。入学が決まった国内学生は学費が免除されます（RTP fee offset）。生活費の奨学金（2027年は年 A$41,100）は上位の出願者に出され、締め切りまでに出願すれば選考の対象になります。",
     phdArts: "Arts の PhD はさらに厳しく、研究部分で80%以上、WAM 75 も必要です。",
     researchMasters: "Arts の研究修士でもこれは省けません。同じく Honours レベルの研究が先に必要です。",
+    mastersThesis: "授業型修士でも、やりたい研究と同じ分野の論文を書けば Arts の PhD に出願できます。早めにコースアドバイザーに相談しましょう。合格者は通常、全体の成績と論文の両方が H1 です。",
     artsDates: "Arts の Honours の締切：年初入学は国内学生 11 月 30 日、留学生 10 月 31 日（Economics はどちらも 10 月 31 日）、年度途中入学は 5 月 31 日。Psychology、History、Economics など一部の専攻は年度途中入学がありません。",
     line: "{degree} には Honours の年があります：Handbook の最低条件は WAM {min} です。",
     yourWam: "今の WAM：{wam}",

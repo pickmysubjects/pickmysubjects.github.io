@@ -178,6 +178,7 @@ export const vi: Messages = {
     phd: "Để học PhD ngành Science, Handbook yêu cầu Honours hoặc thạc sĩ trong lĩnh vực liên quan, cả hai đều phải có phần nghiên cứu ít nhất bằng một phần tư năm học toàn thời gian, và WAM 75 (với Honours là hai năm cuối), cộng English Level 1, thư giới thiệu của người hướng dẫn, đề cương nghiên cứu và phỏng vấn (các khoa khác có thể khác). Sinh viên trong nước được nhận sẽ được miễn học phí (RTP fee offset); trợ cấp sinh hoạt (A$41,100 một năm vào năm 2027) dành cho người xếp hạng cao nhất, và bạn được xét nếu nộp đơn trước hạn.",
     phdArts: "PhD ngành Arts đòi hỏi cao hơn: phần nghiên cứu ít nhất 80%, cùng WAM 75.",
     researchMasters: "Thạc sĩ nghiên cứu ngành Arts cũng không bỏ qua được bước này: vẫn cần nghiên cứu ở mức Honours trước.",
+    mastersThesis: "Thạc sĩ theo môn học cũng có thể dẫn tới PhD ngành Arts nếu có luận văn cùng lĩnh vực với nghiên cứu bạn muốn làm; hãy hỏi cố vấn khóa học sớm. Người trúng tuyển thường đạt H1 cả điểm tổng và luận văn.",
     artsDates: "Hạn chót Honours ngành Arts: kỳ đầu năm là 30/11 cho sinh viên trong nước và 31/10 cho sinh viên quốc tế (Economics đều là 31/10); kỳ giữa năm là 31/5. Một số ngành như Psychology, History, Economics không nhận giữa năm.",
     line: "{degree} có năm Honours: WAM tối thiểu trong Handbook là {min}.",
     yourWam: "WAM hiện tại của bạn: {wam}",

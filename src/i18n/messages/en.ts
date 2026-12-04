@@ -183,6 +183,7 @@ export const en = {
     phd: "For a PhD in Science, the Handbook asks for Honours or a master's in a related field, either with a research part of at least a quarter of a full-time year, and WAM 75 (in the final two years for Honours), plus English Level 1, a supervisor's endorsement, a research proposal and an interview (other faculties may differ). Domestic students offered a place have their fees covered (RTP fee offset); stipends (A$41,100 a year in 2027) go to the highest-ranked applicants, and you're considered if you apply by the closing date.",
     phdArts: "A PhD in Arts asks more: at least 80% on that research part, as well as WAM 75.",
     researchMasters: "A research master's in Arts doesn't skip this: it asks for the same Honours-level research first.",
+    mastersThesis: "A coursework master's can also lead to an Arts PhD if it includes a thesis in the same area as the research you want to do; ask a course advisor early. Successful applicants typically have H1 results both overall and on the thesis.",
     artsDates: "Arts Honours closing dates: for a start in the new year, 30 November for domestic students and 31 October for international students (Economics 31 October for both); for mid-year, 31 May. Some majors, such as Psychology, History and Economics, have no mid-year start.",
     line: "{degree} has an Honours year: the Handbook's minimum is WAM {min}.",
     yourWam: "Your WAM now: {wam}",

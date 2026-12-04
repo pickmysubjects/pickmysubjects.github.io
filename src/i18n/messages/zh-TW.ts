@@ -178,6 +178,7 @@ export const zhTW: Messages = {
     phd: "讀 Science 的 PhD，Handbook 要求：相關領域的 Honours 或碩士，研究部分至少占一個全職學年的四分之一，WAM 75（Honours 看最後兩年），英文 Level 1，再加上指導教授推薦、研究計畫書和面試（其他學院可能不同）。本地學生拿到錄取就免學費（RTP fee offset）；生活津貼（2027 年每年 A$41,100）給排名最高的申請人，在截止日前申請就會被考慮。",
     phdArts: "Arts 的 PhD 要求更高：研究部分至少 80 分，WAM 也要 75。",
     researchMasters: "Arts 的研究型碩士也繞不開這一步：它同樣要求先有 Honours 水準的研究。",
+    mastersThesis: "授課型碩士如果修了和你想做的研究同一領域的論文，也能申請 Arts 的 PhD，最好儘早問課程顧問。成功的申請人一般總成績和論文都是 H1。",
     artsDates: "Arts 的 Honours 申請截止：年初入學，本地學生 11 月 30 日，國際學生 10 月 31 日（Economics 都是 10 月 31 日）；年中入學 5 月 31 日。Psychology、History、Economics 等部分主修沒有年中入學。",
     line: "{degree} 有 Honours 年：Handbook 寫的最低要求是 WAM {min}。",
     yourWam: "你現在的 WAM：{wam}",
