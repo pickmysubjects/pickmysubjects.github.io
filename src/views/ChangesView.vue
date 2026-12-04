@@ -179,6 +179,7 @@ const exists = (kind: 'subject' | 'major', id: string) => (kind === 'subject' ? 
           </ul>
         </details>
       </GuideItem>
+      <p class="note"><a :href="link('guide/enrolling/')">{{ t('seo.enrolTitle') }}</a></p>
     </template>
     <p v-else-if="loaded" class="foot"><a :href="link('')">{{ t('seo.made') }}</a></p>
   </InfoPage>

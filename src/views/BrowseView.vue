@@ -209,6 +209,7 @@ const suggestions = computed(() => (searching.value && !rows.value.length ? sear
           </div>
 
           <Pager v-if="rows.length" :page="page" :pages="pages" @go="goPage" />
+          <p v-if="filters.rank && !isMaster" class="cut-link"><a :href="link('guide/enrolling/')">{{ t('seo.enrolTitle') }}</a></p>
 
           <p class="coverage">{{ t('browse.coverage', { n: subjectList.length, breadth: breadthCount }) }}</p>
         </template>

@@ -646,6 +646,7 @@ function rankPages(code: LocaleCode, t: Translate): Page[] {
       `<ol>${all.slice(0, RANK_TOP).map(item).join('')}</ol>`,
       ...(breadth.length ? [`<h2>${esc(t('rank.breadthSection'))}</h2><ol>${breadth.map(item).join('')}</ol>`] : []),
       ...(direction === 'easy' ? [`<p><a href="${href(code, `subjects/${EASY_CUTS.level3Breadth.slug}`)}">${esc(t('rank.l3Breadth'))}</a></p>`] : []),
+      `<p><a href="${href(code, 'guide/enrolling')}">${esc(t('seo.enrolTitle'))}</a></p>`,
       `<p><a href="${href(code, `subjects/${RANK_SLUGS[other]}`)}">${esc(t(`rank.other.${direction}`))}</a> · <a href="${href(code, 'subjects')}">${esc(t('browse.switchSubjects'))}</a></p>`,
       `<p><a href="${href(code, '')}">${esc(t('seo.made'))}</a></p>`,
     ].join('\n')
@@ -1224,6 +1225,7 @@ function changesPage(code: LocaleCode, d: YearDiff): Page {
       `<p>${esc(summary)}</p>`,
       `<p>${esc(t('changes.lede', { from: d.from }))}</p>`,
       ...sections.map((s) => `<h2>${esc(s.title)}</h2><ul>${s.items.map(item).join('')}</ul>`),
+      `<p><a href="${href(code, 'guide/enrolling')}">${esc(t('seo.enrolTitle'))}</a></p>`,
       `<p><a href="${href(code, '')}">${esc(t('seo.made'))}</a></p>`,
     ].join('\n'),
   }
