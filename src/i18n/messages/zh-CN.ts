@@ -182,6 +182,7 @@ export const zhCN: Messages = {
     entryPage: "Handbook 里的入学要求",
     sciLink: "Science Honours：各方向和申请方法",
     scholarLink: "研究生研究奖学金",
+    psychLink: "怎样成为心理学家",
   },
 
   changes: {
@@ -1410,8 +1411,10 @@ export const zhCN: Messages = {
     subjectsDesc: "按课号或课名查 {n} 门墨大课程：开课学期、先修课、期末考试占比，{r} 门有同学评价总结。还有水课榜、难课榜和无期末考的课。",
     guideTitle: "墨大新生指南：选课流程、学分、成绩、WAM",
     guideDesc: "墨大的规则一次讲清楚：学分、breadth、成绩等级（H1 到 N）和 WAM、选课流程、census date 和学费、special consideration、退课。",
-    homeTitle: "墨大本科选课攻略：评价、难度、水课、排课 | PickMySubjects",
-    homeDesc: "免费墨大本科选课工具：每门课难不难、期末占比、哪些是水课，{n} 门课有同学评价总结；自动排好整个学位并检查先修课。9 种语言，不用登录。",
+    enrolTitle: "墨大选课注册日期 2027",
+    enrolDesc: "2027 学年：重新注册 2026 年 11 月 16 日至 12 月 14 日；课表偏好 2027 年 1 月 12 日至 2 月 3 日；第一学期自行选课截止 3 月 12 日，census 3 月 31 日。",
+    homeTitle: "墨大选课排课：本科硕士、水课、难度 | PickMySubjects",
+    homeDesc: "免费墨大选课工具，本科和硕士都能用：自动排好整个学位、检查先修课，每门课难不难、期末占比、哪些是水课，{n} 门课有同学评价总结。9 种语言，不用登录。",
     majorTitleCareers: "墨大 {title} 专业：必修课、就业方向和排课",
     presetSummerWinter: "墨大夏季和冬季课程（{year}）",
     presetSummerWinterDesc: "{year} 年墨尔本大学在夏季或冬季学期开的 {n} 门课，每门都有先修要求、考试占比和每周课时。",
@@ -1452,7 +1455,6 @@ export const zhCN: Messages = {
     rateCta: "修过这门课？匿名给它打分（难度、作业量、给分、推不推荐），再给明年的同学留一条建议。",
     rateLink: "给 {code} 评分",
     noReviews: "还没有同学评价，来做第一个评分的人吧。",
-    rateDesc: "可匿名评分。",
   },
   fit: {
     holdsBackGroup: "拉低分数的地方",
@@ -2231,6 +2233,8 @@ export const zhCN: Messages = {
         supp: "特殊考试和补考",
         reenrol: "注册下一学年",
         reenrolLate: "逾期注册（会留处分记录）",
+        timetablePrefs: "提交课表偏好（MyTimetable）",
+        timetableOut: "公布课表",
       },
     },
     enrolTitle: "墨大选课流程：从排课方案到正式选课",

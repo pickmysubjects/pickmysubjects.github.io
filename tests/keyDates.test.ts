@@ -44,7 +44,8 @@ describe('2027 re-enrolment', () => {
   })
   it('sits in date order in the Summer Term 2027 group', () => {
     const g = groupKeyDates(KEY_DATES, '2026-10-26').upcoming.find((x) => x.year === 2027 && x.term === 'summer')!
-    expect(g.items.map((i) => i.kind)).toEqual(['reenrol', 'teaching', 'reenrolLate', 'exams'])
+    // 2026-12-04: Summer Term's timetable preferences and release joined (official timetable-dates page).
+    expect(g.items.map((i) => i.kind)).toEqual(['reenrol', 'teaching', 'timetablePrefs', 'timetableOut', 'reenrolLate', 'exams'])
   })
   it('goes into the calendar file as all-day events with the re-enrol link', () => {
     const ics = buildIcs(re, (d) => d.kind)

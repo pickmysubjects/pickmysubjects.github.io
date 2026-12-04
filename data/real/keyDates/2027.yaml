@@ -35,3 +35,10 @@ dates:
   - { kind: exams, term: semester-2, start: '2027-11-01', end: '2027-11-19', source: https://students.unimelb.edu.au/course-admin/key-dates }
   - { kind: results, term: semester-2, start: '2027-12-03', source: https://students.unimelb.edu.au/course-admin/key-dates }
   - { kind: supp, term: semester-2, start: '2027-12-10', end: '2027-12-17', source: https://students.unimelb.edu.au/course-admin/key-dates }
+  # Class timetable preferences and release (MyTimetable; not used by Melbourne Medical School or MBS).
+  - { kind: timetablePrefs, term: summer, start: '2026-11-24', end: '2026-12-07', source: https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates }
+  - { kind: timetableOut, term: summer, start: '2026-12-11', source: https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates }
+  - { kind: timetablePrefs, term: semester-1, start: '2027-01-12', end: '2027-02-03', source: https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates }
+  - { kind: timetableOut, term: semester-1, start: '2027-02-12', source: https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates }
+  - { kind: timetablePrefs, term: semester-2, start: '2027-06-01', end: '2027-07-07', source: https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates }
+  - { kind: timetableOut, term: semester-2, start: '2027-07-16', source: https://students.unimelb.edu.au/course-admin/class-timetable/timetable-dates }

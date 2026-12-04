@@ -21,7 +21,7 @@ import { degreeCourses, latestCourse } from '../src/engine/courseRules'
 import { emphasisParts } from '../src/engine/reviewAspects'
 import { comparePairs, isComparePair, pairSlug } from '../src/engine/comparePairs'
 import { NEWS } from '../src/content/news'
-import { aggregateRatingLd, BRAND, listPageDescription, listPageTitle, PRESET_TITLE_KEYS, subjectFactSentences, subjectPageDescription, subjectPageTitle } from '../src/utils/seo'
+import { aggregateRatingLd, BRAND, GUIDE_SEO, listPageDescription, listPageTitle, PRESET_TITLE_KEYS, subjectFactSentences, subjectPageDescription, subjectPageTitle } from '../src/utils/seo'
 import { execFileSync } from 'node:child_process'
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import type { YearDiff } from '../src/engine/yearDiff'
@@ -1112,8 +1112,8 @@ function mainPages(code: LocaleCode): Page[] {
     },
     ...GUIDE_CATEGORIES.map((c) => ({
       path: `guide/${c}`,
-      title: `${t(`guide.cat.${c}.title`)} | ${t('guide.title')} | PickMySubjects`,
-      description: t(`guide.cat.${c}.lede`),
+      title: GUIDE_SEO[c] ? `${t(GUIDE_SEO[c]!.title)} | PickMySubjects` : `${t(`guide.cat.${c}.title`)} | ${t('guide.title')} | PickMySubjects`,
+      description: GUIDE_SEO[c] ? t(GUIDE_SEO[c]!.desc) : t(`guide.cat.${c}.lede`),
       body: guideBody(code, t, c),
     })),
     {

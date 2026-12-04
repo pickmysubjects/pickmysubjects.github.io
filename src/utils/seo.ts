@@ -180,11 +180,11 @@ export function subjectPageDescription(t: Translate, s: Subject, locale: LocaleC
   return fitSentences(
     [
       `${s.code}${CJK.has(locale) ? '：' : ': '}${first}`,
-      ...rest,
+      // What students say comes next: the one thing the Handbook doesn't give.
       firstPoint ? plainEmphasis(pickLocalized(firstPoint, locale)) : '',
+      ...rest,
       s.about ? pickLocalized(s.about.learn, locale) : '',
       t('seo.subjectDesc', { code: s.code, title, level: s.level, points: s.points }),
-      t('seo.rateDesc'),
     ],
     CJK.has(locale) ? '' : ' ',
   )
@@ -209,4 +209,13 @@ export function aggregateRatingLd(s: Subject): object | undefined {
   const g = s.signals
   if (!g || g.overall === undefined || (g.overallCount ?? 0) < MIN_RATING_MARKUP) return undefined
   return { '@type': 'AggregateRating', ratingValue: g.overall, ratingCount: g.overallCount, bestRating: 5, worstRating: 1 }
+}
+
+/**
+ * Guide pages with their own search title and description, where searchers ask something the
+ * page's heading doesn't say (Enrolling: "when do I re-enrol", "census date"). Dates in these
+ * texts come from the key dates data (official pages) and carry their year.
+ */
+export const GUIDE_SEO: Partial<Record<string, { title: 'seo.enrolTitle'; desc: 'seo.enrolDesc' }>> = {
+  enrolling: { title: 'seo.enrolTitle', desc: 'seo.enrolDesc' },
 }

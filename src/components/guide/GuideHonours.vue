@@ -2,6 +2,7 @@
 import { ExternalLink } from 'lucide-vue-next'
 import { HONOURS_TABLE } from '@/content/honours'
 import { useI18n } from '@/i18n'
+import { link } from '@/composables/useView'
 import { URLS } from '@/utils/guideLinks'
 import HonoursNote from '@/components/profile/HonoursNote.vue'
 import GuideCallout from './GuideCallout.vue'
@@ -76,6 +77,7 @@ const { t } = useI18n()
       <HonoursNote :guide="false" />
       <p><a :href="URLS.SCI_HONOURS" target="_blank" rel="noopener">{{ t('honours.sciLink') }}<ExternalLink :size="13" aria-hidden="true" /></a></p>
       <p><a :href="URLS.GR_SCHOLARSHIPS" target="_blank" rel="noopener">{{ t('honours.scholarLink') }}<ExternalLink :size="13" aria-hidden="true" /></a></p>
+      <p><a :href="link('careers/psychologist/')">{{ t('honours.psychLink') }}</a></p>
     </GuideCallout>
   </div>
 </template>

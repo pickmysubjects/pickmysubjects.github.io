@@ -168,7 +168,7 @@ export function teachingProgress(now: SemesterNow): number {
 }
 
 /** Official key dates still to come (or running), soonest first; the semester's own teaching period is left out. */
-const NEXT_KINDS: readonly KeyDateKind[] = ['census', 'withdraw', 'selfEnrol', 'employability', 'reenrol', 'reenrolLate', 'orientation', 'teaching', 'break', 'swotvac', 'exams', 'results', 'supp']
+const NEXT_KINDS: readonly KeyDateKind[] = ['census', 'withdraw', 'selfEnrol', 'employability', 'reenrol', 'reenrolLate', 'timetablePrefs', 'timetableOut', 'orientation', 'teaching', 'break', 'swotvac', 'exams', 'results', 'supp']
 export function nextKeyDates(dates: KeyDate[], today: string, max = 4): { date: KeyDate; days: number; running: boolean }[] {
   return dates
     .filter((d) => NEXT_KINDS.includes(d.kind) && d.end >= today && !(d.kind === 'teaching' && d.start <= today))

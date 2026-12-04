@@ -187,6 +187,7 @@ export const en = {
     entryPage: "Entry requirements in the Handbook",
     sciLink: "Science Honours: streams and how to apply",
     scholarLink: "Graduate research scholarships",
+    psychLink: "How to become a psychologist",
   },
 
   changes: {
@@ -1416,8 +1417,10 @@ export const en = {
     subjectsDesc: "Look up {n} UniMelb subjects by code or name: semesters, prerequisites, final-exam share. Review summaries for {r}. Easy, hard and no-exam lists.",
     guideTitle: "UniMelb guide: WAM, grades, census date, enrolment",
     guideDesc: "How UniMelb works: credit points, breadth, grades (H1 to N) and WAM, enrolling, census dates and fees, special consideration, dropping a subject.",
-    homeTitle: "UniMelb subject planner, easy subjects | PickMySubjects",
-    homeDesc: "Free subject guide for UniMelb undergrads: how hard each subject is, final-exam share, easy subjects, reviews for {n} subjects, a checked degree plan.",
+    enrolTitle: "UniMelb enrolment dates 2027",
+    enrolDesc: "For 2027: re-enrol 16 Nov–14 Dec 2026; timetable preferences 12 Jan–3 Feb 2027; Semester 1 self-enrol by 12 Mar, census 31 Mar. Plus load and fees.",
+    homeTitle: "Plan your UniMelb degree, easy subjects | PickMySubjects",
+    homeDesc: "Free UniMelb planner for bachelor's and master's: plan your degree, how hard each subject is, exam share, easy subjects, reviews for {n} subjects.",
     majorTitleCareers: "{title} major at UniMelb: subjects, careers and planning",
     presetSummerWinter: "UniMelb summer and winter subjects ({year})",
     presetSummerWinterDesc: "{n} University of Melbourne subjects offered in summer or winter term in {year}, each with its prerequisites, exam share and weekly hours.",
@@ -1458,7 +1461,6 @@ export const en = {
     rateCta: "Taken this subject? Rate it anonymously (difficulty, workload, marking, would you recommend it) and leave a tip for next year's students.",
     rateLink: "Rate {code}",
     noReviews: "No student reviews yet — be the first to rate it.",
-    rateDesc: "Rate it anonymously.",
   },
   fit: {
     holdsBackGroup: "What holds it back",
@@ -2237,6 +2239,8 @@ export const en = {
         supp: "Special and supplementary exams",
         reenrol: "Re-enrol for next year",
         reenrolLate: "Late re-enrolment (sanction on record)",
+        timetablePrefs: "Timetable preferences (MyTimetable)",
+        timetableOut: "Class timetable released",
       },
     },
     enrolTitle: "From plan to enrolment",

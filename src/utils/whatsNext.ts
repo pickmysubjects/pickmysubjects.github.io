@@ -6,9 +6,9 @@ import type { KeyDate, KeyDateKind, KeyDateTerm } from './keyDates'
  */
 
 /** Dates worth a line on the home page (teaching periods only for when they start). */
-const STRIP_KINDS: readonly KeyDateKind[] = ['census', 'withdraw', 'selfEnrol', 'reenrol', 'reenrolLate', 'orientation', 'teaching', 'break', 'swotvac', 'exams', 'results', 'supp']
+const STRIP_KINDS: readonly KeyDateKind[] = ['census', 'withdraw', 'selfEnrol', 'reenrol', 'reenrolLate', 'timetablePrefs', 'timetableOut', 'orientation', 'teaching', 'break', 'swotvac', 'exams', 'results', 'supp']
 /** Ranges still shown while they run ("until …"). */
-const RUNNING_KINDS: readonly KeyDateKind[] = ['reenrol', 'reenrolLate', 'swotvac', 'exams', 'supp', 'break']
+const RUNNING_KINDS: readonly KeyDateKind[] = ['reenrol', 'reenrolLate', 'timetablePrefs', 'swotvac', 'exams', 'supp', 'break']
 /** How far ahead a date counts as "coming up". */
 export const STRIP_HORIZON_DAYS = 14
 

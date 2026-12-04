@@ -20,7 +20,7 @@ import { useDataset } from './composables/useDataset'
 import { sideKey, useStudyLevel } from './composables/useStudyLevel'
 import { isCourseCard, withCourseCards } from '@/engine/courseCards'
 import { useI18n } from './i18n'
-import { listPageTitle, PRESET_TITLE_KEYS, subjectPageTitle } from '@/utils/seo'
+import { GUIDE_SEO, listPageTitle, PRESET_TITLE_KEYS, subjectPageTitle } from '@/utils/seo'
 import { careerTarget, presetFromSlug, rankFromSlug, subjectDifficulty, latestCourse } from '@/engine'
 import { careerPhrase } from '@/utils/careerPathText'
 import { guidePageOf } from '@/utils/guideSections'
@@ -112,7 +112,9 @@ watchEffect(() => {
       : preset
         ? `${breadthElsewhere ? t.value('seo.presetBreadthFor', { course: breadthElsewhere, year }) : t.value(PRESET_TITLE_KEYS[preset], { year })} | PickMySubjects`
       : guidePage.kind !== 'overview'
-        ? `${t.value(guidePage.kind === 'category' ? `guide.cat.${guidePage.category}.title` : 'guide.kd.title')} | ${t.value('guide.title')} | PickMySubjects`
+        ? guidePage.kind === 'category' && GUIDE_SEO[guidePage.category]
+          ? `${t.value(GUIDE_SEO[guidePage.category]!.title)} | PickMySubjects`
+          : `${t.value(guidePage.kind === 'category' ? `guide.cat.${guidePage.category}.title` : 'guide.kd.title')} | ${t.value('guide.title')} | PickMySubjects`
       : view.value === 'plan' && param.value === 'compare'
         ? `${t.value('cmp.seoTitle')} | PickMySubjects`
       : view.value === 'tools'
