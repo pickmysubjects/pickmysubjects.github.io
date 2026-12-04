@@ -41,6 +41,37 @@ const degrees = computed(() =>
     .sort((a, b) => a.title.replace(/\s*\(.*\)$/, '').localeCompare(b.title.replace(/\s*\(.*\)$/, ''), 'en') || b.points - a.points),
 )
 
+// A master's course is one chip whatever its entry programs (MC-IT 200/150/100, or a course with
+// codes of its own per length); its programs are picked in a row of their own. Bachelor's stay one
+// chip each.
+const plainTitle = (title: string) => title.replace(/\s*\(\d+[-\s]point.*\)\s*$/i, '')
+const degreeGroups = computed(() => {
+  const groups = new Map<string, { title: string; codes: string[]; points: number[] }>()
+  for (const d of degrees.value) {
+    const k = isMaster.value ? plainTitle(d.title) : d.code
+    const g = groups.get(k) ?? { title: isMaster.value ? plainTitle(d.title) : d.title, codes: [], points: [] }
+    g.codes.push(d.code)
+    g.points.push(d.points)
+    groups.set(k, g)
+  }
+  return [...groups.values()]
+})
+const chosenGroup = computed(() => degreeGroups.value.find((g) => g.codes.includes(degree.value)))
+// The first courses and the chosen one, until the student asks for all.
+const DEGREE_PREVIEW = 12
+const allDegrees = shallowRef(false)
+const shownGroups = computed(() =>
+  allDegrees.value || degreeGroups.value.length <= DEGREE_PREVIEW + 4 ? degreeGroups.value : degreeGroups.value.filter((g, i) => i < DEGREE_PREVIEW || g === chosenGroup.value),
+)
+// A program's button: its points, and its letter or code when two programs share them.
+const programLabel = (code: string, g: { codes: string[]; points: number[] }) => {
+  const i = g.codes.indexOf(code)
+  // A lettered program (100A, 100B) keeps its letter, as in the plan setup.
+  const letter = /-\d{3}([A-Z])$/.exec(code)?.[1] ?? ''
+  const base = t.value('wizard.entryPoints', { n: g.points[i] ?? 0 }) + (letter ? ` ${letter}` : '')
+  return !letter && g.points.filter((p) => p === g.points[i]).length > 1 ? `${base} · ${code}` : base
+}
+
 // Degree, kind, field and search are kept in the address (see majorsAddress): what it names when
 // that's on offer, else the defaults (the student's own degree, majors first, any field).
 const wanted = computed(() => majorsFromQuery(address.value))
@@ -140,9 +171,14 @@ const { isMaster } = useStudyLevel()
     <div v-if="!q" class="pick surface">
       <div class="pick-row" role="group" :aria-label="t('majors.degree')">
         <span class="pick-label">{{ t('majors.degree') }}</span>
-        <button v-for="d in degrees" :key="d.code" type="button" class="opt" :aria-pressed="degree === d.code" @click="setDegree(d.code)">
-          {{ d.title.replace(/^(Bachelor|Master) of /, '') }}
+        <button v-for="g in shownGroups" :key="g.codes[0]" type="button" class="opt" :aria-pressed="g.codes.includes(degree)" @click="g.codes.includes(degree) || setDegree(g.codes[0]!)">
+          {{ g.title.replace(/^(Bachelor|Master) of /, '') }}
         </button>
+        <button v-if="shownGroups.length < degreeGroups.length" type="button" class="opt opt-more" @click="allDegrees = true">{{ t('wizard.showAllCourses', { n: degreeGroups.length }) }}</button>
+      </div>
+      <div v-if="chosenGroup && chosenGroup.codes.length > 1" class="pick-row" role="group" :aria-label="t('majors.program')">
+        <span class="pick-label">{{ t('majors.program') }}</span>
+        <button v-for="c in chosenGroup.codes" :key="c" type="button" class="opt" :aria-pressed="degree === c" @click="setDegree(c)">{{ programLabel(c, chosenGroup) }}</button>
       </div>
       <div class="pick-row" role="group" :aria-label="t('majors.kind')">
         <span class="pick-label">{{ t('majors.kind') }}</span>

@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { latestCourse } from '@/engine'
+import { graduateCareers } from '@/engine/careerPaths'
+import { careerLabel } from '@/utils/careersHtml'
 import { isCourseCard, withCourseCards } from '@/engine/courseCards'
 import { useDataset } from '@/composables/useDataset'
 import { link } from '@/composables/useView'
@@ -8,16 +10,18 @@ import { useI18n } from '@/i18n'
 
 /**
  * A master's course in a few lines, for its course and specialisation pages: entry (the
- * Handbook's, in our words), length, when it takes new students, and its other specialisations.
+ * Handbook's, in our words), length, when it takes new students, the careers it leads to
+ * (careers/graduate.yaml), and its other specialisations.
  * The prerendered page (scripts/prerender.ts masterFacts) says the same.
  */
 const props = defineProps<{ id: string; course: string }>()
-const { t } = useI18n()
+const { t, locale } = useI18n()
 const { data } = useDataset()
 const course = computed(() => latestCourse(data.value, props.course))
 // Whole semesters at the standard load: 225 points is five semesters, 2.5 years.
 const years = computed(() => (course.value ? Math.ceil(course.value.totalPoints / course.value.standardLoad) / 2 : 0))
 const starts = computed(() => ((course.value as { entryPeriods?: string[] } | undefined)?.entryPeriods ?? ['semester-1', 'semester-2']).map((p) => t.value(`period.${p}`)).join(t.value('listSep')))
+const careers = computed(() => graduateCareers(data.value, props.course))
 const siblings = computed(() => withCourseCards(data.value).components.filter((c) => c.course === props.course && c.id !== props.id && !isCourseCard(c.id)))
 </script>
 
@@ -35,6 +39,12 @@ const siblings = computed(() => withCourseCards(data.value).components.filter((c
       <div>
         <dt>{{ t('majors.mStarts') }}</dt>
         <dd>{{ starts }}</dd>
+      </div>
+      <div v-if="careers.length">
+        <dt>{{ t('majors.mCareers') }}</dt>
+        <dd>
+          <template v-for="(c, i) in careers" :key="c.id"><a :href="link(`careers/${c.id}`)">{{ careerLabel(c.names, locale) }}</a><template v-if="i < careers.length - 1">{{ t('listSep') }}</template></template>
+        </dd>
       </div>
     </dl>
     <p v-if="siblings.length" class="mf-others">

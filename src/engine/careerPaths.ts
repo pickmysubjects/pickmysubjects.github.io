@@ -71,6 +71,14 @@ export function careerTargets(data: Dataset): CareerTarget[] {
   return out
 }
 
+/**
+ * Careers a graduate course leads to (careers/graduate.yaml), for that course's own pages: the
+ * other way from a career's graduate route. Entry programs count as their course (MC-IT-200 is MC-IT).
+ */
+export function graduateCareers(data: Dataset, course: string): CareerTarget[] {
+  return careerTargets(data).filter((t) => t.graduate && (course === t.graduate.course || course.startsWith(`${t.graduate.course}-`)))
+}
+
 export function careerTarget(data: Dataset, id: string): CareerTarget | undefined {
   return careerTargets(data).find((t) => t.id === id)
 }
