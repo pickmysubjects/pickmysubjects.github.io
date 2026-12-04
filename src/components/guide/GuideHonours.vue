@@ -50,6 +50,7 @@ const { t } = useI18n()
       <ul class="plain small">
         <li>{{ t('honours.major') }}</li>
         <li>{{ t('honours.notPromise') }}</li>
+        <li>{{ t('honours.overseas') }}</li>
         <li>{{ t('honours.medsci') }}</li>
       </ul>
     </section>
@@ -71,6 +72,7 @@ const { t } = useI18n()
     <section class="part">
       <h3>{{ t('honours.qPhd') }}</h3>
       <p><TermText :text="t('honours.phd')" /></p>
+      <p><TermText :text="t('honours.phdArts')" /></p>
     </section>
 
     <GuideCallout>
