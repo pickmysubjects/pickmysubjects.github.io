@@ -5,6 +5,7 @@ import DetailHero from '@/components/browse/DetailHero.vue'
 import WeekStrip, { type StripTask } from '@/components/semester/WeekStrip.vue'
 import QuickRate from '@/components/rating/QuickRate.vue'
 import RatingForm from '@/components/rating/RatingForm.vue'
+import SemesterTarget from '@/components/semester/SemesterTarget.vue'
 import { link } from '@/composables/useView'
 import { useDataset } from '@/composables/useDataset'
 import { usePersisted } from '@/composables/usePersisted'
@@ -374,6 +375,14 @@ const caption = computed(() => {
             {{ t('sem.hiddenCount', { n: hiddenCount }) }}
             <button class="text-button" type="button" @click="showAll">{{ t('sem.showHidden') }}</button>
           </p>
+        </section>
+
+        <!-- A target WAM against this semester's subjects: what's needed on what's left (see SemesterTarget). -->
+        <section v-if="teachingish && cards.length" class="surface card" aria-labelledby="sem-target">
+          <header class="card-head">
+            <h2 id="sem-target" class="card-title">{{ t('semTarget.title') }}</h2>
+          </header>
+          <SemesterTarget :codes="cards.map((c) => c.code)" />
         </section>
 
         <!-- Under way but nothing of theirs: one way to add them. -->
