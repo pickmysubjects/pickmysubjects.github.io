@@ -1818,6 +1818,12 @@ export const ko: Messages = {
     nothingHere: "이 전공의 과목이 아직 없습니다.",
   },
   majors: {
+    mEntry: "입학 요건:",
+    mLength: "기간:",
+    mLengthValue: "{points}학점, 풀타임 {years}년",
+    mStarts: "입학 시기:",
+    mOthers: "{course}의 다른 전공:",
+    mPlan: "{course}을(를) 학기별로 계획하기",
     structureTitle: "과목 구성",
     tagFirst: "먼저 들을 과목",
     tagCore: "필수",

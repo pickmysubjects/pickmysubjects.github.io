@@ -1818,6 +1818,12 @@ export const id: Messages = {
     nothingHere: "Belum ada mata kuliah untuk jurusan ini.",
   },
   majors: {
+    mEntry: "Syarat masuk:",
+    mLength: "Lama studi:",
+    mLengthValue: "{points} poin, {years} tahun penuh waktu",
+    mStarts: "Mulai:",
+    mOthers: "Spesialisasi lain di {course}:",
+    mPlan: "Rencanakan {course} per semester",
     structureTitle: "Struktur",
     tagFirst: "Ambil dulu",
     tagCore: "Wajib",

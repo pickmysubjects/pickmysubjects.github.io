@@ -1,0 +1,88 @@
+<script setup lang="ts">
+import { computed } from 'vue'
+import { latestCourse } from '@/engine'
+import { isCourseCard, withCourseCards } from '@/engine/courseCards'
+import { useDataset } from '@/composables/useDataset'
+import { link } from '@/composables/useView'
+import { useI18n } from '@/i18n'
+
+/**
+ * A master's course in a few lines, for its course and specialisation pages: entry (the
+ * Handbook's, in our words), length, when it takes new students, and its other specialisations.
+ * The prerendered page (scripts/prerender.ts masterFacts) says the same.
+ */
+const props = defineProps<{ id: string; course: string }>()
+const { t } = useI18n()
+const { data } = useDataset()
+const course = computed(() => latestCourse(data.value, props.course))
+// Whole semesters at the standard load: 225 points is five semesters, 2.5 years.
+const years = computed(() => (course.value ? Math.ceil(course.value.totalPoints / course.value.standardLoad) / 2 : 0))
+const starts = computed(() => ((course.value as { entryPeriods?: string[] } | undefined)?.entryPeriods ?? ['semester-1', 'semester-2']).map((p) => t.value(`period.${p}`)).join(t.value('listSep')))
+const siblings = computed(() => withCourseCards(data.value).components.filter((c) => c.course === props.course && c.id !== props.id && !isCourseCard(c.id)))
+</script>
+
+<template>
+  <div v-if="course" class="mf surface">
+    <dl>
+      <div v-if="course.entryNote">
+        <dt>{{ t('majors.mEntry') }}</dt>
+        <dd>{{ t(`entry.${course.entryNote}`) }}</dd>
+      </div>
+      <div>
+        <dt>{{ t('majors.mLength') }}</dt>
+        <dd>{{ t('majors.mLengthValue', { points: course.totalPoints, years }) }}</dd>
+      </div>
+      <div>
+        <dt>{{ t('majors.mStarts') }}</dt>
+        <dd>{{ starts }}</dd>
+      </div>
+    </dl>
+    <p v-if="siblings.length" class="mf-others">
+      {{ t('majors.mOthers', { course: course.title }) }}
+      <template v-for="(s, i) in siblings" :key="s.id"><a :href="link(`majors/${s.id}`)">{{ s.title }}</a><template v-if="i < siblings.length - 1">, </template></template>
+    </p>
+  </div>
+</template>
+
+<style scoped>
+.mf {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius);
+}
+
+dl {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+dl > div {
+  display: grid;
+  grid-template-columns: minmax(6em, max-content) 1fr;
+  gap: var(--space-3);
+}
+
+dt {
+  font-weight: var(--fw-semibold);
+  color: var(--ink);
+}
+
+dd {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.mf-others {
+  margin: 0;
+  font-size: var(--fs-small);
+}
+
+@media (max-width: 520px) {
+  dl > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+</style>

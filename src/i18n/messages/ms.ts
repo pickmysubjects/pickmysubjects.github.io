@@ -1818,6 +1818,12 @@ export const ms: Messages = {
     nothingHere: "Belum ada subjek disenaraikan untuk major ini.",
   },
   majors: {
+    mEntry: "Syarat kemasukan:",
+    mLength: "Tempoh:",
+    mLengthValue: "{points} mata, {years} tahun sepenuh masa",
+    mStarts: "Bermula pada:",
+    mOthers: "Pengkhususan lain dalam {course}:",
+    mPlan: "Rancang {course} mengikut semester",
     structureTitle: "Struktur",
     tagFirst: "Ambil dahulu",
     tagCore: "Wajib",

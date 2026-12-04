@@ -1825,6 +1825,12 @@ export const en = {
     nothingHere: "No subjects listed for this major yet.",
   },
   majors: {
+    mEntry: "Entry:",
+    mLength: "Length:",
+    mLengthValue: "{points} points, {years} years full-time",
+    mStarts: "Starts in:",
+    mOthers: "Other specialisations in {course}:",
+    mPlan: "Plan the {course} semester by semester",
     structureTitle: "Structure",
     tagFirst: "Take first",
     tagCore: "Compulsory",

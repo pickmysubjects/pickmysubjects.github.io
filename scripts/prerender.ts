@@ -520,6 +520,22 @@ function masterSection(code: LocaleCode, t: Translate): string {
   return items.length ? `<h2>${esc(`${t('level.master')} · ${t('majors.navMaster')}`)}</h2>${items.join('')}` : ''
 }
 
+/** Entry, length, intakes and sibling specialisations of a master's course, for its pages. */
+function masterFacts(code: LocaleCode, t: Translate, m: (typeof majors)[number]): string {
+  const c = latestCourse(data, m.course)
+  if (!c) return ''
+  const years = Math.ceil(c.totalPoints / c.standardLoad) / 2
+  const starts = ((c as { entryPeriods?: string[] }).entryPeriods ?? ['semester-1', 'semester-2']).map((p) => t(`period.${p}`)).join(t('listSep'))
+  const rows = [
+    c.entryNote ? `<li><strong>${esc(t('majors.mEntry'))}</strong> ${esc(t(`entry.${c.entryNote}`))}</li>` : '',
+    `<li><strong>${esc(t('majors.mLength'))}</strong> ${esc(t('majors.mLengthValue', { points: c.totalPoints, years }))}</li>`,
+    `<li><strong>${esc(t('majors.mStarts'))}</strong> ${esc(starts)}</li>`,
+  ]
+  const siblings = masterSpecs.filter((x) => x.course === m.course && x.id !== m.id && !isCourseCard(x.id))
+  const others = siblings.length ? `<p>${esc(t('majors.mOthers', { course: c.title }))} ${siblings.map((x) => `<a href="${href(code, `majors/${x.id}`)}">${esc(x.title)}</a>`).join(', ')}</p>` : ''
+  return `<ul>${rows.join('')}</ul>${others}<p><a href="${href(code, 'plan')}">${esc(t('majors.mPlan', { course: c.title }))}</a></p>`
+}
+
 function majorPage(code: LocaleCode, m: (typeof majors)[number]): Page {
   const t = translator(code)
   const o = overviews.get(m.id)
@@ -527,6 +543,9 @@ function majorPage(code: LocaleCode, m: (typeof majors)[number]): Page {
   const card = isCourseCard(m.id)
   const heading = card ? `${m.title}: ${t('majors.courseKind')}` : t(m.informal ? 'majors.informalTitle' : m.kind === 'minor' ? 'majors.minorTitle' : m.kind === 'specialisation' ? 'majors.specTitle' : 'majors.majorTitle', { title: m.title })
   const parts = [`<h1>${esc(heading)}</h1>`, `<p>${esc(t('majors.points', { n: m.points }))}</p>`]
+  // A master's course page says what the Handbook spreads over several pages: entry, length,
+  // when it starts and its other specialisations, so each page carries more than its subject list.
+  if (isGraduateCode(m.course)) parts.push(masterFacts(code, t, m))
   if (!o) parts.push(`<p>${esc(t('majors.notCurated'))}</p>`)
   else {
     const coreTitle = t(isGraduateCode(m.course) ? 'majors.coreTitleMaster' : 'majors.coreTitle')

@@ -1818,6 +1818,12 @@ export const ja: Messages = {
     nothingHere: "この専攻の科目はまだ載っていません。",
   },
   majors: {
+    mEntry: "入学要件：",
+    mLength: "期間：",
+    mLengthValue: "{points} 単位、フルタイムで {years} 年",
+    mStarts: "入学時期：",
+    mOthers: "{course} のほかの専攻：",
+    mPlan: "{course} を学期ごとに計画する",
     structureTitle: "科目の構成",
     tagFirst: "先に履修",
     tagCore: "必修",

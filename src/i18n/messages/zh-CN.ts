@@ -1819,6 +1819,12 @@ export const zhCN: Messages = {
     nothingHere: "这个专业还没有列出课程。",
   },
   majors: {
+    mEntry: "入学要求：",
+    mLength: "时长：",
+    mLengthValue: "{points} 学分，全日制 {years} 年",
+    mStarts: "入学时间：",
+    mOthers: "{course} 的其他方向：",
+    mPlan: "把 {course} 按学期排出来",
     structureTitle: "课程结构",
     tagFirst: "要先修",
     tagCore: "必修",

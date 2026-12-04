@@ -1818,6 +1818,12 @@ export const hi: Messages = {
     nothingHere: "इस मेजर के विषय अभी सूचीबद्ध नहीं हैं।",
   },
   majors: {
+    mEntry: "प्रवेश की शर्तें:",
+    mLength: "अवधि:",
+    mLengthValue: "{points} पॉइंट, {years} साल फ़ुल-टाइम",
+    mStarts: "शुरुआत:",
+    mOthers: "{course} की दूसरी स्पेशलाइज़ेशन:",
+    mPlan: "{course} को सेमेस्टर-दर-सेमेस्टर प्लान करें",
     structureTitle: "ढाँचा",
     tagFirst: "पहले लें",
     tagCore: "ज़रूरी",

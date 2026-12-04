@@ -1818,6 +1818,12 @@ export const vi: Messages = {
     nothingHere: "Ngành này chưa có môn nào được liệt kê.",
   },
   majors: {
+    mEntry: "Điều kiện đầu vào:",
+    mLength: "Thời gian:",
+    mLengthValue: "{points} tín chỉ, {years} năm toàn thời gian",
+    mStarts: "Bắt đầu vào:",
+    mOthers: "Các chuyên ngành khác của {course}:",
+    mPlan: "Lên kế hoạch {course} theo từng học kỳ",
     structureTitle: "Cấu trúc",
     tagFirst: "Học trước",
     tagCore: "Bắt buộc",

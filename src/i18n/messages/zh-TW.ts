@@ -1818,6 +1818,12 @@ export const zhTW: Messages = {
     nothingHere: "這個主修還沒有列出課程。",
   },
   majors: {
+    mEntry: "入學要求：",
+    mLength: "時長：",
+    mLengthValue: "{points} 學分，全日制 {years} 年",
+    mStarts: "入學時間：",
+    mOthers: "{course} 的其他方向：",
+    mPlan: "把 {course} 按學期排出來",
     structureTitle: "課程結構",
     tagFirst: "要先修",
     tagCore: "必修",

@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import MasterFacts from './MasterFacts.vue'
+import { isGraduateCode } from '@/engine/graduateCourses'
 import { lastMajorsList } from '@/utils/majorsAddress'
 import { starterYear } from '@/engine/dataYear'
 import { pickText } from '@/utils/majorPick'
@@ -166,6 +168,7 @@ function planWithIt(): void {
       </div>
 
       <div class="body">
+        <MasterFacts v-if="isGraduateCode(major.course)" :id="major.id" :course="major.course" />
         <p v-if="!overview" class="note surface">{{ t('majors.notCurated') }}</p>
 
         <template v-else>
