@@ -40,9 +40,9 @@ const { t } = useI18n()
           <tbody>
             <tr v-for="r in HONOURS_TABLE" :key="r.degree">
               <th scope="row">{{ r.degree }}</th>
-              <td class="num">{{ r.minWam }}</td>
-              <td class="num">{{ r.withinYears ? t('honours.within', { n: r.withinYears }) : '—' }}</td>
-              <td class="extra">{{ r.extra ? t(`honours.extra.${r.extra}`) : '—' }}</td>
+              <td class="num" :data-label="t('honours.colWam')">{{ r.minWam }}</td>
+              <td class="num" :class="{ none: !r.withinYears }" :data-label="t('honours.colRecent')">{{ r.withinYears ? t('honours.within', { n: r.withinYears }) : '—' }}</td>
+              <td class="extra" :class="{ none: !r.extra }" :data-label="t('honours.colExtra')">{{ r.extra ? t(`honours.extra.${r.extra}`) : '—' }}</td>
             </tr>
           </tbody>
         </table>
@@ -162,6 +162,51 @@ tbody th {
 .small {
   font-size: var(--fs-small);
   color: var(--ink-soft);
+}
+
+/* Phones: each degree as a small block, labels beside the values, nothing scrolls sideways. */
+@media (max-width: 520px) {
+  thead {
+    display: none;
+  }
+
+  table,
+  tbody,
+  tr,
+  th,
+  td {
+    display: block;
+  }
+
+  tr {
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--divider);
+  }
+
+  tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  th,
+  td {
+    padding: 2px 0;
+    border: 0;
+    white-space: normal;
+  }
+
+  td.num {
+    text-align: start;
+  }
+
+  td::before {
+    content: attr(data-label);
+    margin-inline-end: 0.6em;
+    color: var(--ink-faint);
+  }
+
+  td.none {
+    display: none;
+  }
 }
 
 .steps {
