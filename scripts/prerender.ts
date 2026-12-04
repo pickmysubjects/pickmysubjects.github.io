@@ -613,7 +613,7 @@ function browseBody(code: LocaleCode, t: Translate): string {
     return `<h2><a href="${href(code, `subjects/${PRESET_SLUGS[preset]}`)}">${esc(t(`browse.preset.${preset}`))}</a></h2><ul>${rows.map((r) => `<li>${subjectLink(code, r.subject.code)}</li>`).join('')}</ul>`
   }
   const ranked = RANKS.map((d) => `<li><a href="${href(code, `subjects/${RANK_SLUGS[d]}`)}">${esc(t(`rank.title.${d}`))}</a></li>`).join('')
-  return `<h1>${esc(t('browse.title'))}</h1><p>${esc(t('browse.lede'))}</p><h2>${esc(t('browse.rankLabel'))}</h2><ul>${ranked}</ul>${(Object.keys(PRESETS) as PresetName[]).map(section).join('')}`
+  return `<h1>${esc(t('browse.title'))}</h1><p>${esc(t('browse.lede'))}</p><h2>${esc(t('browse.rankLabel'))}</h2><ul>${ranked}</ul>${(Object.keys(PRESETS) as PresetName[]).map(section).join('')}<h2>${esc(t('seo.subjects'))}</h2><ul>${subjects.map((s) => `<li>${subjectLink(code, s.code)}</li>`).join('')}</ul>`
 }
 
 // ---------- easy / hard lists ----------
@@ -1086,7 +1086,7 @@ function mainPages(code: LocaleCode): Page[] {
 <li><a href="${href(code, 'about')}">${esc(t('nav.about'))}</a></li></ul>
 <h2>${esc(t('can.title'))}</h2><ul>${[['finalCalc', 'tools/final'], ['wam', 'tools/wam'], ['share', 'plan'], ['plans', 'plan'], ['print', 'plan'], ['mine', 'subjects'], ['easyHard', 'subjects/easy'], ['rate', 'subjects'], ['shortlist', 'shortlist']].map(([k, to]) => `<li><a href="${href(code, to!)}">${esc(t(`can.${k}`))}</a></li>`).join('')}</ul>
 <h2>${esc(SEARCH_PHRASES[code].heading)}</h2><ul>${SEARCH_PHRASES[code].items.map((i) => `<li><a href="${href(code, i.to)}">${esc(i.text)}</a></li>`).join('')}</ul>
-<h2>${esc(t('seo.subjects'))}</h2><ul>${subjects.map((s) => `<li>${subjectLink(code, s.code)}</li>`).join('')}</ul>`,
+<h2><a href="${href(code, 'subjects')}">${esc(t('seo.subjects'))}</a></h2>`,
     },
     simple('plan', 'plan.title', 'plan.lede'),
     {
