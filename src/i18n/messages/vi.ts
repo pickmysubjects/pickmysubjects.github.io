@@ -2223,7 +2223,7 @@ export const vi: Messages = {
       official: "Lịch chính thức (key dates)",
       employabilityText: "Employability Week: sự kiện, workshop và Volunteering and Experience Fair, để gặp nhà tuyển dụng và tìm cơ hội trải nghiệm. Mỗi sự kiện bạn phải đăng ký riêng.",
       employabilityLink: "Employability Week",
-      yearRound: "Trang chủ cho biết đang là tuần mấy và sắp tới có gì; mùa thi thì hiện các môn thi của bạn và lịch ôn tập. Trong kế hoạch, bạn có thể thêm ngày census, thi và công bố điểm vào lịch. Trang Học kỳ này còn thêm các bài Handbook ghi rõ tuần, và hiện điểm bạn đã nhập vào máy tính điểm cuối kỳ.",
+      yearRound: "Trang chủ cho biết đang là tuần mấy và sắp tới có gì; mùa thi thì hiện các môn thi của bạn và lịch ôn tập. Trong kế hoạch, bạn có thể thêm ngày census, thi và công bố điểm vào lịch. Trang Học kỳ này còn thêm các bài Handbook ghi rõ tuần, và hiện điểm bạn đã nhập vào máy tính điểm cuối kỳ. Nhập WAM mục tiêu, trang sẽ tính bạn cần bao nhiêu điểm ở phần còn lại của mỗi môn.",
       kind: {
         teaching: "Thời gian học",
         orientation: "Orientation (tuần định hướng)",

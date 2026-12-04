@@ -2223,7 +2223,7 @@ export const ko: Messages = {
       official: "공식 주요 일정",
       employabilityText: "Employability Week: 행사, 워크숍, Volunteering and Experience Fair가 열려서 고용주를 만나고 경험을 쌓을 기회를 찾을 수 있어요. 행사마다 따로 신청해야 해요.",
       employabilityLink: "Employability Week",
-      yearRound: "홈에서 지금 몇 주차인지와 다가오는 일정을, 시험 기간엔 내 시험과 복습 계획을 보여 줘요. 계획에서 census·시험·성적 발표일을 캘린더에 추가할 수 있어요. ‘이번 학기’ 페이지에서는 Handbook에 주차가 나온 과제도 추가하고, 기말 계산기에 입력한 점수도 보여 줘요.",
+      yearRound: "홈에서 지금 몇 주차인지와 다가오는 일정을, 시험 기간엔 내 시험과 복습 계획을 보여 줘요. 계획에서 census·시험·성적 발표일을 캘린더에 추가할 수 있어요. ‘이번 학기’ 페이지에서는 Handbook에 주차가 나온 과제도 추가하고, 기말 계산기에 입력한 점수도 보여 줘요. 목표 WAM을 넣으면 과목마다 남은 평가에서 몇 점이 필요한지도 계산해 줘요.",
       kind: {
         teaching: "수업 기간",
         orientation: "오리엔테이션",

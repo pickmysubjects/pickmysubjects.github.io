@@ -2230,7 +2230,7 @@ export const en = {
       official: "Official key dates",
       employabilityText: "Employability Week: events, workshops and the Volunteering and Experience Fair, to meet employers and find experience. You register for each event.",
       employabilityLink: "Employability Week",
-      yearRound: "The home page shows which week it is and what's coming up; in exam season, your exams and the revision planner. Your plan can add its census, exam and results dates to your calendar. The This semester page also adds assessments the Handbook gives a week for, and shows the marks you typed into the final mark calculator.",
+      yearRound: "The home page shows which week it is and what's coming up; in exam season, your exams and the revision planner. Your plan can add its census, exam and results dates to your calendar. The This semester page also adds assessments the Handbook gives a week for, and shows the marks you typed into the final mark calculator. Give it a target WAM and it works out what you need on what's still to come in each subject.",
       kind: {
         teaching: "Teaching period",
         orientation: "Orientation",

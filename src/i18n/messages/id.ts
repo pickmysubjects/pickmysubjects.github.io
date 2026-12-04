@@ -2223,7 +2223,7 @@ export const id: Messages = {
       official: "Key dates resmi",
       employabilityText: "Employability Week: acara, workshop dan Volunteering and Experience Fair, untuk bertemu pemberi kerja dan mencari pengalaman. Tiap acara harus daftar sendiri.",
       employabilityLink: "Employability Week",
-      yearRound: "Beranda menampilkan minggu ke berapa dan apa yang akan datang; saat masa ujian, ujianmu dan perencana belajar. Dari rencanamu, tanggal census, ujian, dan pengumuman nilai bisa ditambahkan ke kalender. Halaman Semester ini juga menambahkan tugas yang minggunya tertulis di Handbook, dan menampilkan nilai yang kamu isi di kalkulator nilai akhir.",
+      yearRound: "Beranda menampilkan minggu ke berapa dan apa yang akan datang; saat masa ujian, ujianmu dan perencana belajar. Dari rencanamu, tanggal census, ujian, dan pengumuman nilai bisa ditambahkan ke kalender. Halaman Semester ini juga menambahkan tugas yang minggunya tertulis di Handbook, dan menampilkan nilai yang kamu isi di kalkulator nilai akhir. Masukkan target WAM dan halaman ini menghitung nilai yang Anda perlukan di sisa tiap mata kuliah.",
       kind: {
         teaching: "Periode kuliah",
         orientation: "Orientasi",

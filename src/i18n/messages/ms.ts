@@ -2223,7 +2223,7 @@ export const ms: Messages = {
       official: "Key dates rasmi",
       employabilityText: "Employability Week: acara, bengkel dan Volunteering and Experience Fair, untuk berjumpa majikan dan cari pengalaman. Anda perlu daftar untuk setiap acara.",
       employabilityLink: "Employability Week",
-      yearRound: "Halaman utama menunjukkan minggu ke berapa dan apa yang akan tiba; pada musim peperiksaan, peperiksaan anda dan perancang ulang kaji. Rancangan anda boleh menambah tarikh census, peperiksaan dan keputusan ke kalendar. Halaman Semester ini juga menambah tugasan yang minggunya dinyatakan dalam Handbook, dan menunjukkan markah yang anda isi dalam kalkulator markah akhir.",
+      yearRound: "Halaman utama menunjukkan minggu ke berapa dan apa yang akan tiba; pada musim peperiksaan, peperiksaan anda dan perancang ulang kaji. Rancangan anda boleh menambah tarikh census, peperiksaan dan keputusan ke kalendar. Halaman Semester ini juga menambah tugasan yang minggunya dinyatakan dalam Handbook, dan menunjukkan markah yang anda isi dalam kalkulator markah akhir. Masukkan sasaran WAM dan ia mengira markah yang anda perlukan pada baki setiap subjek.",
       kind: {
         teaching: "Tempoh pengajaran",
         orientation: "Orientasi",

@@ -2223,7 +2223,7 @@ export const ja: Messages = {
       official: "公式の日程（key dates）",
       employabilityText: "Employability Week：イベントやワークショップ、Volunteering and Experience Fair があり、雇用主と会ったり経験の機会を探したりできます。イベントごとに申し込みが必要です。",
       employabilityLink: "Employability Week",
-      yearRound: "ホームには今が第何週かと次の予定、試験期間には自分の試験と復習計画への入口が出ます。プランから census・試験・成績発表の日をカレンダーに追加できます。「今学期」ページでは Handbook に週の記載がある課題も追加でき、期末計算機に入れた点数も表示されます。",
+      yearRound: "ホームには今が第何週かと次の予定、試験期間には自分の試験と復習計画への入口が出ます。プランから census・試験・成績発表の日をカレンダーに追加できます。「今学期」ページでは Handbook に週の記載がある課題も追加でき、期末計算機に入れた点数も表示されます。目標の WAM を入れると、各科目の残りで何点必要かも計算します。",
       kind: {
         teaching: "授業期間",
         orientation: "オリエンテーション",

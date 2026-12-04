@@ -2224,7 +2224,7 @@ export const zhCN: Messages = {
       official: "官方重要日期",
       employabilityText: "Employability Week：有活动、工作坊和 Volunteering and Experience Fair，可以认识雇主、找实践经验。每个活动要单独报名。",
       employabilityLink: "Employability Week",
-      yearRound: "首页会显示现在第几周和接下来的事；考试季会列出你的考试和复习计划入口。排课页可以把 census、考试和出分日期加到日历。「本学期」页还能把 Handbook 写明了哪一周的考核加到日历，并显示你在期末计算器里填的成绩。",
+      yearRound: "首页会显示现在第几周和接下来的事；考试季会列出你的考试和复习计划入口。排课页可以把 census、考试和出分日期加到日历。「本学期」页还能把 Handbook 写明了哪一周的考核加到日历，并显示你在期末计算器里填的成绩。填一个目标 WAM，它还会算出每门课剩下的部分要拿多少分。",
       kind: {
         teaching: "教学期",
         orientation: "Orientation 迎新",
