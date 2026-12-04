@@ -37,3 +37,18 @@ export function honoursFor(course: string | undefined): HonoursYear | null {
 
 /** The Handbook page of an Honours course's entry requirements. */
 export const honoursEntryUrl = (code: string) => `https://handbook.unimelb.edu.au/2027/courses/${code.toLowerCase()}/entry-participation-requirements`
+
+/**
+ * The guide's table: each Honours year, its minimum WAM, how recent the bachelor's must be, and
+ * the extra the Handbook asks (`extra` is a message key under honours.extra). Same sources.
+ */
+export const HONOURS_TABLE: readonly { degree: string; minWam: number; withinYears: number | null; extra?: 'com' | 'sci' | 'arts' | 'bmed' | 'folio' }[] = [
+  { degree: 'Agriculture', minWam: 65, withinYears: 10 },
+  { degree: 'Arts', minWam: 70, withinYears: 5, extra: 'arts' },
+  { degree: 'Biomedicine', minWam: 65, withinYears: 10, extra: 'bmed' },
+  { degree: 'Commerce', minWam: 70, withinYears: 2, extra: 'com' },
+  { degree: 'Design', minWam: 70, withinYears: 5 },
+  { degree: 'Fine Arts', minWam: 70, withinYears: null, extra: 'folio' },
+  { degree: 'Music', minWam: 65, withinYears: 5, extra: 'folio' },
+  { degree: 'Science', minWam: 65, withinYears: 10, extra: 'sci' },
+]
