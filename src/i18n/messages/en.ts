@@ -2345,6 +2345,7 @@ export const en = {
     hurdleText: "Some subjects have hurdles: a task or requirement you have to pass on its own. Fail one and you fail the subject, even if your total is over 50. The grade is NH and your transcript shows 49.",
     hurdleTip: "Each subject's hurdles are in its assessment on the Handbook page, and on this site's subject pages. Subject pages here also show the attendance requirement, an open- or closed-book exam and whether there's a prescribed textbook, when the Handbook says.",
     hurdleCalc: "Want to know what you need on the exam? The final calculator uses each subject's weights, shows what each mark adds, and warns when a hurdle is under 50%.",
+    semTargetLink: "For all this semester's subjects at once: set a target WAM and see the mark you need on what's left in each, with the semester and overall WAM it gives.",
     lateTitle: "Late submission penalties",
     lateShort: "No uni-wide rule. Each subject sets its own.",
     lateText: "There's no university-wide late penalty. Each subject sets its own and puts it in the subject outline, and it has to be the same for everyone in that subject. Check the outline before a deadline.",

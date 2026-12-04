@@ -2338,6 +2338,7 @@ export const id: Messages = {
     hurdleText: "Sebagian mata kuliah punya hurdle: tugas atau syarat yang harus lulus tersendiri. Gagal satu saja, kamu gagal mata kuliah itu, walau totalmu di atas 50. Nilainya NH dan transkrip menunjukkan 49.",
     hurdleTip: "Hurdle tiap mata kuliah ada di bagian penilaiannya di halaman Handbook, dan di halaman mata kuliah situs ini. Halaman mata kuliah di sini juga menampilkan syarat kehadiran, ujian open book atau closed book, dan ada tidaknya buku teks wajib, kalau Handbook menyebutkannya.",
     hurdleCalc: "Ingin tahu nilai ujian akhir yang dibutuhkan? Kalkulator ujian akhir memakai bobot tiap mata kuliah, menunjukkan sumbangan tiap nilai, dan memperingatkan jika hurdle di bawah 50%.",
+    semTargetLink: "Untuk semua mata kuliah semester ini sekaligus: tetapkan target WAM dan lihat nilai yang dibutuhkan pada sisa tiap mata kuliah, beserta WAM semester dan keseluruhan.",
     lateTitle: "Penalti terlambat mengumpulkan",
     lateShort: "Tidak ada aturan yang berlaku untuk seluruh kampus. Tiap mata kuliah menetapkan sendiri.",
     lateText: "Tidak ada penalti terlambat yang berlaku untuk seluruh universitas. Tiap mata kuliah menetapkan sendiri dan menuliskannya di subject outline, dan aturannya harus sama untuk semua mahasiswa di mata kuliah itu. Cek outline sebelum tenggat.",

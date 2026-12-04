@@ -2338,6 +2338,7 @@ export const vi: Messages = {
     hurdleText: "Một số môn có hurdle: một bài hoặc yêu cầu bạn phải qua riêng. Trượt hurdle là trượt môn, kể cả khi tổng điểm trên 50. Xếp loại là NH và bảng điểm ghi 49.",
     hurdleTip: "Hurdle của từng môn có trong phần đánh giá trên trang Handbook, và trên trang môn học của web này. Trang môn học ở đây cũng ghi yêu cầu điểm danh, thi mở hay đóng tài liệu và có giáo trình bắt buộc không, nếu Handbook có nói.",
     hurdleCalc: "Muốn biết thi cuối kỳ cần bao nhiêu điểm? Công cụ tính điểm dùng tỷ trọng từng môn, cho thấy mỗi điểm cộng vào tổng bao nhiêu, và cảnh báo khi hurdle dưới 50%.",
+    semTargetLink: "Xem cùng lúc mọi môn học kỳ này: đặt WAM mục tiêu để biết mỗi môn phần còn lại cần bao nhiêu điểm, cùng WAM học kỳ và WAM tổng.",
     lateTitle: "Phạt nộp bài muộn",
     lateShort: "Không có quy định chung cho cả trường. Mỗi môn tự đặt.",
     lateText: "Trường không có mức phạt nộp muộn chung. Mỗi môn tự đặt mức phạt, ghi trong subject outline, và áp dụng như nhau cho mọi người trong môn đó. Hãy xem outline trước hạn nộp.",

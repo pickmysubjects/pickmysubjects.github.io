@@ -2338,6 +2338,7 @@ export const ms: Messages = {
     hurdleText: "Sesetengah subjek ada hurdle: tugasan atau syarat yang mesti lulus sendiri. Gagal satu dan anda gagal subjek, walaupun jumlah markah melebihi 50. Gred ialah NH dan transkrip menunjukkan 49.",
     hurdleTip: "Hurdle setiap subjek tertera dalam penilaiannya di halaman Handbook, dan di halaman subjek laman ini. Halaman subjek di sini juga menunjukkan syarat kehadiran, peperiksaan buku terbuka atau tertutup dan sama ada ada buku teks wajib, jika Handbook menyebutnya.",
     hurdleCalc: "Mahu tahu markah peperiksaan akhir yang perlu? Kalkulator akhir guna wajaran setiap subjek, tunjuk sumbangan setiap markah, dan beri amaran jika hurdle bawah 50%.",
+    semTargetLink: "Untuk semua subjek semester ini sekali gus: tetapkan WAM sasaran dan lihat markah yang perlu pada baki setiap subjek, serta WAM semester dan keseluruhan.",
     lateTitle: "Penalti hantar lewat",
     lateShort: "Tiada peraturan seluruh universiti. Setiap subjek tetapkan sendiri.",
     lateText: "Tiada penalti lewat untuk seluruh universiti. Setiap subjek menetapkan sendiri dan menulisnya dalam subject outline, dan ia mesti sama untuk semua dalam subjek itu. Semak outline sebelum tarikh akhir.",

@@ -2339,6 +2339,7 @@ export const zhCN: Messages = {
     hurdleText: "有些课有 hurdle：一项必须单独通过的作业或要求。挂了它整门课就挂，就算总分超过 50。成绩是 NH，成绩单上显示 49。",
     hurdleTip: "每门课的 hurdle 写在 Handbook 页面的考核部分，本站的课程页面也有。本站课程页还会标出出勤要求、开卷还是闭卷考、有没有指定教材（手册写了才显示）。",
     hurdleCalc: "想知道期末要考几分？期末计算器按每门课的占比算，会显示每项分数算进总分多少，hurdle 不到 50% 也会提醒。",
+    semTargetLink: "想一次看这学期所有课？填目标 WAM，就能看到每门课剩下的部分要考多少，以及这学期和总 WAM 会是多少。",
     lateTitle: "迟交扣分",
     lateShort: "全校没有统一规定，每门课自己定。",
     lateText: "学校没有统一的迟交扣分规定。每门课自己定，写在 subject outline 里，而且同一门课对所有人都一样。截止之前看一下 outline。",

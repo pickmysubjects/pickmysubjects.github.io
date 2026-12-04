@@ -2338,6 +2338,7 @@ export const zhTW: Messages = {
     hurdleText: "有些課有 hurdle：一項必須單獨通過的作業或要求。沒過的話整門課就被當，就算總分超過 50。成績是 NH，成績單上會顯示 49。",
     hurdleTip: "每門課的 hurdle 寫在 Handbook 頁面的評分部分，本站的課程頁面也有。本站課程頁也會標出出席要求、開書還是閉書考、有沒有指定教科書（手冊有寫才顯示）。",
     hurdleCalc: "想知道期末要考幾分？期末計算機照每門課的比重算，會顯示每項分數計入總分多少，hurdle 不到 50% 也會提醒。",
+    semTargetLink: "想一次看這學期所有課？填目標 WAM，就能看到每門課剩下的部分要考多少，以及這學期和總 WAM 會是多少。",
     lateTitle: "遲交扣分",
     lateShort: "全校沒有統一規定，每門課自己訂。",
     lateText: "學校沒有統一的遲交扣分規定。每門課自己訂，寫在 subject outline 裡，而且同一門課對所有人都一樣。截止前先看一下 outline。",
