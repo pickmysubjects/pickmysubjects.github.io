@@ -44,7 +44,7 @@ import { careerTargets, graduateCareers } from '../src/engine/careerPaths'
 import { componentCareers } from '../src/engine/careers'
 import { URLS } from '../src/utils/guideLinks'
 import { termSegments } from '../src/utils/termLinks'
-import { ADMISSION_STEPS, ADMISSION_YEAR, ATAR_GUARANTEES_URL, UNIMELB_VTAC_URL, VTAC_DATES_SOURCE } from '../src/content/admissions'
+import { ADMISSION_STEPS, ADMISSION_YEAR, ATAR_GUARANTEES_URL, ENGLISH_REQS_URL, GET_STARTED_URL, UNIMELB_VTAC_URL, VCE_PREREQS, VTAC_DATES_SOURCE, handbookEntryUrl } from '../src/content/admissions'
 import type { FirstYearSlot } from '../src/engine/firstYear'
 import { CLUB_CATEGORIES, CLUBS, CLUBS_LISTING, type Club } from '../src/content/clubs'
 import { clubSubjects, similarClubs } from '../src/engine/clubs'
@@ -790,6 +790,16 @@ function guideBody(code: LocaleCode, t: Translate, page: GuideCategory | 'overvi
       `<h2 id="after-atar">${esc(t('guide.ns.timelineTitle'))}</h2>`, `<p>${esc(t('guide.ns.timelineShort'))}</p>`,
       `<ol>${nsSteps.map((x) => `<li><strong>${esc(t(`guide.ns.step.${x.id}`))}</strong>${x.when ? ` · ${esc(x.when)}` : ''}: ${esc(t(`guide.ns.stepText.${x.id}`))}</li>`).join('')}</ol>`,
       `<p><a href="${VTAC_DATES_SOURCE}">${esc(t('guide.ns.vtacDates'))}</a></p>`,
+    ].join('\n'),
+    'vce-prereqs': [
+      `<h2 id="vce-prereqs">${esc(t('guide.ns.preTitle'))}</h2>`, `<p>${esc(t('guide.ns.preShort'))}</p>`,
+      `<table><thead><tr><th>${esc(t('guide.ns.degree'))}</th><th>${esc(t('guide.ns.preCol'))}</th></tr></thead><tbody>${VCE_PREREQS.map((r) => `<tr><td><a href="${handbookEntryUrl(r.code)}">${esc(r.degree)}</a></td><td>${esc(t(`guide.ns.pre.${r.key}`))}</td></tr>`).join('')}</tbody></table>`,
+      `<p>${esc(t('guide.ns.preEnglish'))}</p>`, `<p>${esc(t('guide.ns.preIntl'))}</p>`, `<p><a href="${ENGLISH_REQS_URL}">${esc(t('guide.ns.englishLink'))}</a></p>`,
+    ].join('\n'),
+    'accept-enrol': [
+      `<h2 id="accept-enrol">${esc(t('guide.ns.acceptTitle'))}</h2>`, `<p>${esc(t('guide.ns.acceptShort'))}</p>`,
+      `<ol>${['accept1', 'accept2', 'accept3'].map((k) => `<li>${esc(t(`guide.ns.${k}`))}</li>`).join('')}</ol>`,
+      `<p><a href="${href(code, 'plan')}">${esc(t('guide.ns.planIt'))}</a> · <a href="${GET_STARTED_URL.domestic}">${esc(t('guide.ns.startDomestic'))}</a> · <a href="${GET_STARTED_URL.international}">${esc(t('guide.ns.startIntl'))}</a></p>`,
     ].join('\n'),
     'atar-offers': [
       `<h2 id="atar-offers">${esc(t('guide.ns.offersTitle'))}</h2>`, `<p>${esc(t('guide.ns.offersShort'))}</p>`,
