@@ -1953,7 +1953,9 @@ function pickElective(ctx: PickCtx): { code: string; why: string; ruleId: string
         category: rule.category,
         level,
         term: { year: term.year, period: term.period },
-        planned: [...ctx.placed, ...ctx.reserved, ...(input.priorStudy ?? [])],
+        // A specialisation's assumed background (MC-SCIMAT's major) is done too: filling the total
+        // with one of its subjects plans it twice (MAST30013 for Operations Research).
+        planned: [...ctx.placed, ...ctx.reserved, ...(input.priorStudy ?? []), ...(course.assumedDone ?? []), ...planComponentIds(input).flatMap((id) => findComponent(data, id)?.assumedDone ?? [])],
         eligibleWith: [...ctx.before],
       })
       const loadsUp = (c: string) => heavierWith(term.subjects, c, data, input.profile, input.course)
