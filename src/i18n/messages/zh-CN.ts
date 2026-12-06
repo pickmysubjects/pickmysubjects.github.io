@@ -2165,6 +2165,7 @@ export const zhCN: Messages = {
       preCol: "另外还要",
       preEnglish: "每个学位都还要求 English、English Language 或 Literature 至少 25 分（EAL 至少 30 分）。IB 等其他高中证书的对应要求见各学位的 Handbook 页面。",
       preIntl: "国际学生还要有英语成绩：大多数学位要求雅思学术类总分 6.5、单项不低于 6.0；口腔健康（Oral Health）要求每项 7.0。",
+      preTry: "还在挑学位？报名之前就可以在这里排完整个学位：选好学位和专业，每个学期都能看到。不用注册，计划会留在这个浏览器里，入学后接着用。",
       englishLink: "墨大：英语要求",
       acceptTitle: "从拿到 offer 到选好第一批课",
       acceptShort: "学校给本科新生的三个步骤。",

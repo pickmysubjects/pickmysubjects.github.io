@@ -76,6 +76,7 @@ const { isMaster } = useStudyLevel()
     <p class="note">{{ t('guide.ns.preEnglish') }}</p>
     <p class="note">{{ t('guide.ns.preIntl') }}</p>
     <GuideLinks :links="[{ href: ENGLISH_REQS_URL, label: t('guide.ns.englishLink') }]" />
+    <p>{{ t('guide.ns.preTry') }} <a :href="link('plan/')">{{ t('guide.ns.planIt') }}</a></p>
   </GuideItem>
 
   <GuideItem v-if="!isMaster" id="atar-offers" :title="t('guide.ns.offersTitle')" :short="t('guide.ns.offersShort')">

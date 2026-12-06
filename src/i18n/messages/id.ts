@@ -2164,6 +2164,7 @@ export const id: Messages = {
       preCol: "Juga perlu",
       preEnglish: "Setiap gelar juga mensyaratkan skor minimal 25 di English, English Language atau Literature (atau 30 di EAL). Padanan untuk IB dan ijazah sekolah lain ada di halaman Handbook tiap gelar.",
       preIntl: "Mahasiswa internasional juga perlu skor tes bahasa Inggris: kebanyakan gelar IELTS Academic 6.5 tanpa band di bawah 6.0; Oral Health 7.0 di setiap band.",
+      preTry: "Masih memilih? Kamu bisa merencanakan seluruh gelar di sini sebelum mendaftar: pilih gelar dan major, lalu lihat setiap semester. Tidak perlu akun; rencananya tersimpan di browser ini untuk dipakai saat kamu mulai kuliah.",
       englishLink: "UniMelb: persyaratan bahasa Inggris",
       acceptTitle: "Dari offer sampai mata kuliah pertama",
       acceptShort: "Tiga langkah dari universitas untuk mahasiswa sarjana baru.",

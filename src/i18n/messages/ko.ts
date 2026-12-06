@@ -2164,6 +2164,7 @@ export const ko: Messages = {
       preCol: "추가로 필요한 것",
       preEnglish: "모든 학위는 English, English Language, Literature 중 하나에서 25 이상(EAL은 30 이상)도 요구해요. IB 등 다른 고교 과정의 기준은 각 학위의 Handbook 페이지에 있어요.",
       preIntl: "국제학생은 영어 시험 점수도 필요해요. 대부분의 학위는 IELTS Academic 6.5(각 영역 6.0 이상), Oral Health는 모든 영역 7.0이에요.",
+      preTry: "아직 고민 중이에요? 지원하기 전에도 여기서 학위 전체를 짜 볼 수 있어요. 학위와 전공을 고르면 모든 학기가 보여요. 가입은 필요 없고, 계획은 이 브라우저에 남아서 입학 후에도 이어서 쓸 수 있어요.",
       englishLink: "멜번대: 영어 요건",
       acceptTitle: "오퍼부터 첫 수강 신청까지",
       acceptShort: "학교가 안내하는 학부 신입생의 세 단계.",

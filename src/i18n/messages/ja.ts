@@ -2164,6 +2164,7 @@ export const ja: Messages = {
       preCol: "ほかに必要なもの",
       preEnglish: "どの学位でも、English・English Language・Literatureのいずれかで25以上（EALは30以上）が必要です。IBなど他の修了資格の条件は各学位のHandbookページにあります。",
       preIntl: "留学生は英語試験のスコアも必要です。ほとんどの学位はIELTSアカデミック6.5（各セクション6.0以上）、Oral Healthは全セクション7.0です。",
+      preTry: "まだ迷っていますか？出願前でも、ここで学位全体のプランを作れます。学位と専攻を選ぶと、全学期が見られます。登録は不要で、プランはこのブラウザに残るので入学後もそのまま使えます。",
       englishLink: "メルボルン大学：英語要件",
       acceptTitle: "オファーから最初の履修登録まで",
       acceptShort: "大学が示す、学部新入生の3つのステップ。",

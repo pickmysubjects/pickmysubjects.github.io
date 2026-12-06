@@ -2164,6 +2164,7 @@ export const vi: Messages = {
       preCol: "Cần thêm",
       preEnglish: "Mọi bằng đều cần thêm điểm ít nhất 25 ở English, English Language hoặc Literature (hoặc 30 ở EAL). Yêu cầu tương đương cho IB và các chứng chỉ khác có trên trang Handbook của từng bằng.",
       preIntl: "Sinh viên quốc tế cần thêm điểm tiếng Anh: hầu hết các bằng yêu cầu IELTS Academic 6.5, không kỹ năng nào dưới 6.0; Oral Health yêu cầu 7.0 mọi kỹ năng.",
+      preTry: "Vẫn đang chọn? Bạn có thể lập kế hoạch cả bằng ở đây trước khi nộp đơn: chọn bằng và chuyên ngành là thấy từng học kỳ. Không cần tài khoản; kế hoạch được lưu trong trình duyệt này để dùng khi bạn nhập học.",
       englishLink: "UniMelb: yêu cầu tiếng Anh",
       acceptTitle: "Từ lúc nhận offer đến khi đăng ký môn đầu tiên",
       acceptShort: "Ba bước trường hướng dẫn cho sinh viên đại học mới.",

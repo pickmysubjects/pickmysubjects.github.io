@@ -794,7 +794,7 @@ function guideBody(code: LocaleCode, t: Translate, page: GuideCategory | 'overvi
     'vce-prereqs': [
       `<h2 id="vce-prereqs">${esc(t('guide.ns.preTitle'))}</h2>`, `<p>${esc(t('guide.ns.preShort'))}</p>`,
       `<table><thead><tr><th>${esc(t('guide.ns.degree'))}</th><th>${esc(t('guide.ns.preCol'))}</th></tr></thead><tbody>${VCE_PREREQS.map((r) => `<tr><td><a href="${handbookEntryUrl(r.code)}">${esc(r.degree)}</a></td><td>${esc(t(`guide.ns.pre.${r.key}`))}</td></tr>`).join('')}</tbody></table>`,
-      `<p>${esc(t('guide.ns.preEnglish'))}</p>`, `<p>${esc(t('guide.ns.preIntl'))}</p>`, `<p><a href="${ENGLISH_REQS_URL}">${esc(t('guide.ns.englishLink'))}</a></p>`,
+      `<p>${esc(t('guide.ns.preEnglish'))}</p>`, `<p>${esc(t('guide.ns.preIntl'))}</p>`, `<p><a href="${ENGLISH_REQS_URL}">${esc(t('guide.ns.englishLink'))}</a></p>`, `<p>${esc(t('guide.ns.preTry'))}</p>`,
     ].join('\n'),
     'accept-enrol': [
       `<h2 id="accept-enrol">${esc(t('guide.ns.acceptTitle'))}</h2>`, `<p>${esc(t('guide.ns.acceptShort'))}</p>`,

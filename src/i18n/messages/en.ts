@@ -2171,6 +2171,7 @@ export const en = {
       preCol: "Also needs",
       preEnglish: "Every degree also needs a study score of at least 25 in English, English Language or Literature (or 30 in English as an Additional Language). IB and other school certificates have their own equivalents on each Handbook page.",
       preIntl: "International students also need English test scores: for most degrees IELTS Academic 6.5 with no band below 6.0; Oral Health asks for 7.0 in every band.",
+      preTry: "Still choosing? You can plan a whole degree here before you apply: pick the degree and a major and see every semester. No account needed; the plan stays in this browser for when you start.",
       englishLink: "UniMelb: English language requirements",
       acceptTitle: "From your offer to your first subjects",
       acceptShort: "The University's three steps for a new undergraduate.",

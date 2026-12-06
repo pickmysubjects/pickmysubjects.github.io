@@ -2164,6 +2164,7 @@ export const ms: Messages = {
       preCol: "Turut perlu",
       preEnglish: "Setiap ijazah juga memerlukan skor sekurang-kurangnya 25 dalam English, English Language atau Literature (atau 30 dalam EAL). Setara bagi IB dan sijil lain ada di halaman Handbook setiap ijazah.",
       preIntl: "Pelajar antarabangsa juga perlu skor ujian bahasa Inggeris: kebanyakan ijazah IELTS Academic 6.5 tanpa band di bawah 6.0; Oral Health 7.0 bagi setiap band.",
+      preTry: "Masih memilih? Anda boleh merancang seluruh ijazah di sini sebelum memohon: pilih ijazah dan major, dan lihat setiap semester. Tiada akaun diperlukan; pelan kekal dalam pelayar ini untuk digunakan apabila anda mula belajar.",
       englishLink: "UniMelb: keperluan bahasa Inggeris",
       acceptTitle: "Daripada tawaran hingga subjek pertama",
       acceptShort: "Tiga langkah universiti untuk pelajar sarjana muda baharu.",

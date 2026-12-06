@@ -2164,6 +2164,7 @@ export const zhTW: Messages = {
       preCol: "另外還要",
       preEnglish: "每個學位都還要求 English、English Language 或 Literature 至少 25 分（EAL 至少 30 分）。IB 等其他高中證書的對應要求見各學位的 Handbook 頁面。",
       preIntl: "國際學生還要有英語成績：大多數學位要求雅思學術類總分 6.5、單項不低於 6.0；口腔健康（Oral Health）要求每項 7.0。",
+      preTry: "還在挑學位？申請之前就可以在這裡排完整個學位：選好學位和主修，每個學期都看得到。不用註冊，計畫會留在這個瀏覽器裡，入學後接著用。",
       englishLink: "墨大：英語要求",
       acceptTitle: "從拿到 offer 到選好第一批課",
       acceptShort: "學校給大學部新生的三個步驟。",
