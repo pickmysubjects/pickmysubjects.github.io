@@ -11,6 +11,7 @@ import { useDataset } from '@/composables/useDataset'
 import { isCourseCard, withCourseCards } from '@/engine/courseCards'
 import { usePlan } from '@/composables/usePlan'
 import { useI18n } from '@/i18n'
+import { FACULTIES, facultyOf, type Faculty } from '@/content/faculties'
 import { groupMajors, majorGroupOf } from '@/utils/majorGroups'
 import { MAJOR_KINDS, majorsAddress, majorsFromQuery, rememberMajorsList, type MajorKind as Kind, type MajorsChoice } from '@/utils/majorsAddress'
 
@@ -57,11 +58,23 @@ const degreeGroups = computed(() => {
   return [...groups.values()]
 })
 const chosenGroup = computed(() => degreeGroups.value.find((g) => g.codes.includes(degree.value)))
+// Master's courses can be narrowed to one faculty ('' = all); the chosen course always stays.
+const faculty = shallowRef<Faculty | ''>('')
+const facultiesShown = computed(() => (isMaster.value ? FACULTIES.filter((f) => degreeGroups.value.some((g) => facultyOf(g.codes[0]!) === f)) : []))
+const facultyGroups = computed(() =>
+  !faculty.value || !isMaster.value ? degreeGroups.value : degreeGroups.value.filter((g) => facultyOf(g.codes[0]!) === faculty.value || g === chosenGroup.value),
+)
 // The first courses and the chosen one, until the student asks for all.
 const DEGREE_PREVIEW = 12
 const allDegrees = shallowRef(false)
+function pickFaculty(f: Faculty) {
+  faculty.value = f
+  if (facultyOf(degree.value) === f) return
+  const first = degreeGroups.value.find((g) => facultyOf(g.codes[0]!) === f)
+  if (first) setDegree(first.codes[0]!)
+}
 const shownGroups = computed(() =>
-  allDegrees.value || degreeGroups.value.length <= DEGREE_PREVIEW + 4 ? degreeGroups.value : degreeGroups.value.filter((g, i) => i < DEGREE_PREVIEW || g === chosenGroup.value),
+  allDegrees.value || facultyGroups.value.length <= DEGREE_PREVIEW + 4 ? facultyGroups.value : facultyGroups.value.filter((g, i) => i < DEGREE_PREVIEW || g === chosenGroup.value),
 )
 // A program's button: its points, and its letter or code when two programs share them.
 const programLabel = (code: string, g: { codes: string[]; points: number[] }) => {
@@ -169,12 +182,17 @@ const { isMaster } = useStudyLevel()
 
     <!-- Which degree, which kind, which field: one glass bar (a search looks everywhere). -->
     <div v-if="!q" class="pick surface">
+      <div v-if="facultiesShown.length > 1" class="pick-row" role="group" :aria-label="t('majors.faculty')">
+        <span class="pick-label">{{ t('majors.faculty') }}</span>
+        <button type="button" class="opt" :aria-pressed="!faculty" @click="faculty = ''">{{ t('majors.allFaculties') }}</button>
+        <button v-for="f in facultiesShown" :key="f" type="button" class="opt" :aria-pressed="faculty === f" @click="pickFaculty(f)">{{ t(`majors.faculties.${f}`) }}</button>
+      </div>
       <div class="pick-row" role="group" :aria-label="t('majors.degree')">
         <span class="pick-label">{{ t('majors.degree') }}</span>
         <button v-for="g in shownGroups" :key="g.codes[0]" type="button" class="opt" :aria-pressed="g.codes.includes(degree)" @click="g.codes.includes(degree) || setDegree(g.codes[0]!)">
           {{ g.title.replace(/^(Bachelor|Master) of /, '') }}
         </button>
-        <button v-if="shownGroups.length < degreeGroups.length" type="button" class="opt opt-more" @click="allDegrees = true">{{ t('wizard.showAllCourses', { n: degreeGroups.length }) }}</button>
+        <button v-if="shownGroups.length < facultyGroups.length" type="button" class="opt opt-more" @click="allDegrees = true">{{ t('wizard.showAllCourses', { n: facultyGroups.length }) }}</button>
       </div>
       <div v-if="chosenGroup && chosenGroup.codes.length > 1" class="pick-row" role="group" :aria-label="t('majors.program')">
         <span class="pick-label">{{ t('majors.program') }}</span>

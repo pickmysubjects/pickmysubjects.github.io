@@ -12,6 +12,7 @@
  * Also writes 404.html (so any other address still opens the app), sitemap.xml,
  * robots.txt and llms.txt. Everything is static: GitHub Pages serves it for free.
  */
+import { FACULTIES, facultyOf } from '../src/content/faculties'
 import './releaseGlobals'
 import { isGraduateCode, registerGraduateCourses } from '../src/engine/graduateCourses'
 import { masterRoles, subjectRoles, type SubjectRole } from '../src/engine/roles'
@@ -553,9 +554,15 @@ function masterSection(code: LocaleCode, t: Translate): string {
     .map((c) => latestCourse(data, c))
     .filter((c): c is NonNullable<typeof c> => !!c)
     .sort((a, b) => a.title.localeCompare(b.title) || b.totalPoints - a.totalPoints)
-  const items = courses.map((c) => {
+  const course = (c: (typeof courses)[number]) => {
     const own = masterSpecs.filter((m) => m.course === c.code).sort((a, b) => a.title.localeCompare(b.title))
-    return `<h3>${esc(c.title)}</h3><ul>${own.map((m) => `<li><a href="${href(code, `majors/${m.id}`)}">${esc(isCourseCard(m.id) ? t('majors.courseKind') : m.title)}</a></li>`).join('')}</ul>`
+    return `<h4>${esc(c.title)}</h4><ul>${own.map((m) => `<li><a href="${href(code, `majors/${m.id}`)}">${esc(isCourseCard(m.id) ? t('majors.courseKind') : m.title)}</a></li>`).join('')}</ul>`
+  }
+  // Grouped by faculty, as the Handbook's own search groups them; a course with no known faculty goes last.
+  const items = [...FACULTIES, undefined].flatMap((f) => {
+    const own = courses.filter((c) => facultyOf(c.code) === f)
+    if (!own.length) return []
+    return [`<h3>${esc(f ? t(`majors.faculties.${f}`) : t('majors.allFaculties'))}</h3>${own.map(course).join('')}`]
   })
   return items.length ? `<h2>${esc(`${t('level.master')} · ${t('majors.navMaster')}`)}</h2>${items.join('')}` : ''
 }
