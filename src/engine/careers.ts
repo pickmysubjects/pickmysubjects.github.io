@@ -213,6 +213,8 @@ export interface Careers {
   courses: Record<string, CourseFurtherStudy>
   /** Graduate-entry routes, by job id. */
   graduate: Record<string, GraduateRoute>
+  /** What a master's course's Handbook overview says it leads to, by course code (masters.yaml). */
+  masters?: Record<string, CourseFurtherStudy>
   /**
    * For each skill an occupation lists, the subjects that teach it (lowest level first), worked
    * out at build time from every subject's skills and outcomes, which the browser loads lazily.
@@ -240,6 +242,8 @@ export function assembleCareers(
     /** Translations of industries, further study and via phrases; none = all English (tests). */
     terms?: z.output<typeof careerTermsFileSchema>
     graduate?: z.output<typeof graduateFileSchema>
+    /** Master's course outcomes, same shape as courses.yaml. */
+    masters?: z.output<typeof courseFurtherStudyFileSchema>
   },
   known: { subjects: Set<string>; components: Map<string, string /* course */>; courses: Set<string> },
 ): { careers: Careers; errors: string[]; warnings: string[] } {
@@ -333,6 +337,16 @@ export function assembleCareers(
     allLangs(g.entry, `${where} entry`)
     if (g.prerequisites) allLangs(g.prerequisites, `${where} prerequisites`)
     careers.graduate[g.job] = { job: g.job, course: g.course, title: g.title, source: g.source, checked: g.checked, entry: g.entry, prerequisites: g.prerequisites, required: g.required, covers: g.covers }
+  }
+  if (files.masters) {
+    careers.masters = {}
+    for (const c of files.masters) {
+      // Keyed by the base code: MC-ARCH covers its entry programs MC-ARCH-300, MC-ARCH-200…
+      if (![...known.courses].some((k) => k === c.course || k.startsWith(`${c.course}-`))) warnings.push(`careers/masters: course ${c.course} not entered yet`)
+      if (careers.masters[c.course]) errors.push(`careers/masters: ${c.course} twice`)
+      if (c.summary) allLangs(c.summary, `careers/masters: ${c.course}`)
+      careers.masters[c.course] = { source: c.source, checked: c.checked, summary: c.summary }
+    }
   }
   for (const en of terms.keys()) if (!used.has(en)) warnings.push(`careers/terms: "${en}" isn't used`)
   return { careers, errors, warnings }

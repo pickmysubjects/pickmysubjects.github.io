@@ -579,7 +579,10 @@ function masterFacts(code: LocaleCode, t: Translate, m: (typeof majors)[number])
     `<li><strong>${esc(t('majors.mStarts'))}</strong> ${esc(starts)}</li>`,
   ]
   const jobs = graduateCareers(data, m.course)
-  if (jobs.length) rows.push(`<li><strong>${esc(t('majors.mCareers'))}</strong> ${jobs.map((j) => `<a href="${href(code, `careers/${j.id}`)}">${esc(careerLabel(j.names, code))}</a>`).join(esc(t('listSep')))}</li>`)
+  const outcome = data.careers?.masters?.[m.course.replace(/-(\d+[A-Z]?|MY)$/, '')]?.summary
+  const jobLinks = jobs.map((j) => `<a href="${href(code, `careers/${j.id}`)}">${esc(careerLabel(j.names, code))}</a>`).join(esc(t('listSep')))
+  // One "Leads to" row: the Handbook overview's words, then the careers we have pages for.
+  if (outcome || jobs.length) rows.push(`<li><strong>${esc(t('majors.mCareers'))}</strong> ${[outcome ? esc(pickLocalized(outcome, code)) : '', jobLinks].filter(Boolean).join(' ')}</li>`)
   const siblings = masterSpecs.filter((x) => x.course === m.course && x.id !== m.id && !isCourseCard(x.id))
   const others = siblings.length ? `<p>${esc(t('majors.mOthers', { course: c.title }))} ${siblings.map((x) => `<a href="${href(code, `majors/${x.id}`)}">${esc(x.title)}</a>`).join(', ')}</p>` : ''
   return `<ul>${rows.join('')}</ul>${others}<p><a href="${href(code, 'plan')}">${esc(t('majors.mPlan', { course: c.title }))}</a></p>`

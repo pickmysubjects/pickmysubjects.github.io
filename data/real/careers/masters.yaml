@@ -1,0 +1,334 @@
+# What a master's course's Handbook overview says it leads to, only where it names careers, jobs or
+# registration (or says it doesn't lead to registration). Read from the 2027 Handbook overview pages.
+- course: MC-ACTSCRA
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-actscra
+  checked: 2026-12-07
+  summary: { en: "Actuarial and data careers in insurance and superannuation, banking and investment, risk and consulting, and data science. Accredited by the Actuaries Institute.", zh: "保险与养老金、银行与投资、风险与咨询、数据科学等领域的精算和数据类工作。课程获澳大利亚精算师协会（Actuaries Institute）认证。", zh-TW: "保險與退休金、銀行與投資、風險與顧問、資料科學等領域的精算和資料類工作。課程獲澳洲精算師協會（Actuaries Institute）認證。", ja: "保険・年金、銀行・投資、リスク・コンサルティング、データサイエンスなどでのアクチュアリー・データ系の仕事。Actuaries Institute（豪州アクチュアリー会）認定課程です。", ko: "보험·연금, 은행·투자, 리스크·컨설팅, 데이터 과학 분야의 계리·데이터 직무. Actuaries Institute(호주 계리사회) 인증 과정입니다.", vi: "Công việc định phí bảo hiểm và dữ liệu trong bảo hiểm và hưu trí, ngân hàng và đầu tư, rủi ro và tư vấn, khoa học dữ liệu. Được Actuaries Institute công nhận.", ms: "Kerjaya aktuari dan data dalam insurans dan persaraan, perbankan dan pelaburan, risiko dan perundingan, serta sains data. Diiktiraf oleh Actuaries Institute.", id: "Karier aktuaria dan data di asuransi dan dana pensiun, perbankan dan investasi, risiko dan konsultasi, serta ilmu data. Terakreditasi oleh Actuaries Institute.", hi: "बीमा और सुपरएन्युएशन, बैंकिंग और निवेश, रिस्क और कंसल्टिंग, और डेटा साइंस में एक्चुरियल और डेटा से जुड़े काम। Actuaries Institute से मान्यता प्राप्त।" }
+- course: MC-ACTSC
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-actsc
+  checked: 2026-12-07
+  summary: { en: "The fastest graduate route into the actuarial profession.", zh: "进入精算行业最快的研究生途径。", zh-TW: "進入精算業最快的研究所途徑。", ja: "アクチュアリーの職に就く最短の大学院ルート。", ko: "계리사 직업으로 가는 가장 빠른 대학원 경로.", vi: "Con đường sau đại học nhanh nhất để vào nghề định phí bảo hiểm (actuary).", ms: "Laluan siswazah terpantas ke profesion aktuari.", id: "Jalur pascasarjana tercepat menuju profesi aktuaris.", hi: "एक्चुरियल पेशे में जाने का सबसे तेज़ स्नातकोत्तर रास्ता।" }
+- course: MC-AP
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-ap
+  checked: 2026-12-07
+  summary: { en: "Psychology applied in business, government and non-profits. It doesn't lead to registration as a psychologist.", zh: "把心理学用在企业、政府和非营利机构的工作中。这门课不能让你注册成为心理学家。", zh-TW: "把心理學用在企業、政府和非營利機構的工作中。這門課不能讓你註冊成為心理師。", ja: "ビジネス・行政・非営利団体で心理学を活かす仕事。心理士（psychologist）の登録にはつながりません。", ko: "기업·정부·비영리 단체에서 심리학을 활용하는 일. 심리학자(psychologist) 등록으로 이어지지 않습니다.", vi: "Ứng dụng tâm lý học trong doanh nghiệp, chính phủ và tổ chức phi lợi nhuận. Khóa học không dẫn tới đăng ký hành nghề nhà tâm lý học.", ms: "Psikologi gunaan dalam perniagaan, kerajaan dan badan bukan untung. Kursus ini tidak membawa kepada pendaftaran sebagai ahli psikologi.", id: "Psikologi terapan di bisnis, pemerintahan dan organisasi nirlaba. Program ini tidak mengarah ke registrasi sebagai psikolog.", hi: "बिज़नेस, सरकार और नॉन-प्रॉफ़िट में मनोविज्ञान का इस्तेमाल। इससे साइकोलॉजिस्ट के रूप में रजिस्ट्रेशन नहीं मिलता।" }
+- course: MC-ANP
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-anp
+  checked: 2026-12-07
+  summary: { en: "Clinical leadership roles in nursing and healthcare.", zh: "护理和医疗领域的临床领导岗位。", zh-TW: "護理和醫療領域的臨床領導職位。", ja: "看護・医療の臨床リーダー職。", ko: "간호·의료 분야의 임상 리더 역할.", vi: "Vị trí lãnh đạo lâm sàng trong điều dưỡng và y tế.", ms: "Peranan kepimpinan klinikal dalam kejururawatan dan penjagaan kesihatan.", id: "Peran kepemimpinan klinis di keperawatan dan layanan kesehatan.", hi: "नर्सिंग और हेल्थकेयर में क्लिनिकल लीडरशिप की भूमिकाएँ।" }
+- course: MC-ARCH
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-arch
+  checked: 2026-12-07
+  summary: { en: "Work as an architect. Recognised by the Architects Registration Board of Victoria and the Australian Institute of Architects.", zh: "成为建筑师。课程获维多利亚州建筑师注册委员会和澳大利亚建筑师协会认可。", zh-TW: "成為建築師。課程獲維多利亞州建築師註冊委員會和澳洲建築師協會認可。", ja: "建築家として働く。ビクトリア州建築家登録委員会と豪州建築家協会に認められた課程です。", ko: "건축가로 일하기. 빅토리아주 건축사 등록위원회와 호주 건축가협회가 인정하는 과정입니다.", vi: "Làm kiến trúc sư. Được Hội đồng Đăng ký Kiến trúc sư bang Victoria và Viện Kiến trúc sư Úc công nhận.", ms: "Bekerja sebagai arkitek. Diiktiraf oleh Architects Registration Board of Victoria dan Australian Institute of Architects.", id: "Bekerja sebagai arsitek. Diakui oleh Architects Registration Board of Victoria dan Australian Institute of Architects.", hi: "आर्किटेक्ट के रूप में काम। Architects Registration Board of Victoria और Australian Institute of Architects से मान्य।" }
+- course: MC-ARCHCM
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-archcm
+  checked: 2026-12-07
+  summary: { en: "Work as an architect, or in the construction industry.", zh: "成为建筑师，或在建筑施工行业工作。", zh-TW: "成為建築師，或在營建業工作。", ja: "建築家として、または建設業界で働く。", ko: "건축가로 일하거나 건설 업계에서 일하기.", vi: "Làm kiến trúc sư hoặc làm trong ngành xây dựng.", ms: "Bekerja sebagai arkitek atau dalam industri pembinaan.", id: "Bekerja sebagai arsitek atau di industri konstruksi.", hi: "आर्किटेक्ट के रूप में या कंस्ट्रक्शन इंडस्ट्री में काम।" }
+- course: MC-ARCHUCH
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-archuch
+  checked: 2026-12-07
+  summary: { en: "Work as an architect or a heritage professional.", zh: "成为建筑师或文化遗产保护专业人员。", zh-TW: "成為建築師或文化資產保存專業人員。", ja: "建築家または文化遺産の専門家として働く。", ko: "건축가 또는 문화유산 전문가로 일하기.", vi: "Làm kiến trúc sư hoặc chuyên gia di sản.", ms: "Bekerja sebagai arkitek atau profesional warisan.", id: "Bekerja sebagai arsitek atau profesional warisan budaya.", hi: "आर्किटेक्ट या हेरिटेज प्रोफ़ेशनल के रूप में काम।" }
+- course: MC-ARCHUD
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-archud
+  checked: 2026-12-07
+  summary: { en: "Work as an architect or an urban designer.", zh: "成为建筑师或城市设计师。", zh-TW: "成為建築師或都市設計師。", ja: "建築家または都市デザイナーとして働く。", ko: "건축가 또는 도시 설계가로 일하기.", vi: "Làm kiến trúc sư hoặc nhà thiết kế đô thị.", ms: "Bekerja sebagai arkitek atau pereka bandar.", id: "Bekerja sebagai arsitek atau perancang kota.", hi: "आर्किटेक्ट या अर्बन डिज़ाइनर के रूप में काम।" }
+- course: MC-ARCHUP
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-archup
+  checked: 2026-12-07
+  summary: { en: "Work as an architect, with a second degree in urban planning.", zh: "成为建筑师，并同时拿到城市规划学位。", zh-TW: "成為建築師，並同時取得都市計畫學位。", ja: "建築家として働く（都市計画の学位も取得）。", ko: "건축가로 일하기(도시계획 학위도 함께 취득).", vi: "Làm kiến trúc sư, kèm bằng thứ hai về quy hoạch đô thị.", ms: "Bekerja sebagai arkitek, dengan ijazah kedua dalam perancangan bandar.", id: "Bekerja sebagai arsitek, dengan gelar kedua di perencanaan kota.", hi: "आर्किटेक्ट के रूप में काम, साथ में अर्बन प्लानिंग की दूसरी डिग्री।" }
+- course: MC-ARCLARC
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-arclarc
+  checked: 2026-12-07
+  summary: { en: "Work as an architect, with a second degree in landscape architecture.", zh: "成为建筑师，并同时拿到景观建筑学位。", zh-TW: "成為建築師，並同時取得景觀建築學位。", ja: "建築家として働く（ランドスケープ・アーキテクチャーの学位も取得）。", ko: "건축가로 일하기(조경 건축 학위도 함께 취득).", vi: "Làm kiến trúc sư, kèm bằng thứ hai về kiến trúc cảnh quan.", ms: "Bekerja sebagai arkitek, dengan ijazah kedua dalam seni bina landskap.", id: "Bekerja sebagai arsitek, dengan gelar kedua di arsitektur lanskap.", hi: "आर्किटेक्ट के रूप में काम, साथ में लैंडस्केप आर्किटेक्चर की दूसरी डिग्री।" }
+- course: MC-ARCPROP
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-arcprop
+  checked: 2026-12-07
+  summary: { en: "Work as an architect, or in the property industry.", zh: "成为建筑师，或在房地产行业工作。", zh-TW: "成為建築師，或在不動產業工作。", ja: "建築家として、または不動産業界で働く。", ko: "건축가로 일하거나 부동산 업계에서 일하기.", vi: "Làm kiến trúc sư hoặc làm trong ngành bất động sản.", ms: "Bekerja sebagai arkitek atau dalam industri hartanah.", id: "Bekerja sebagai arsitek atau di industri properti.", hi: "आर्किटेक्ट के रूप में या प्रॉपर्टी इंडस्ट्री में काम।" }
+- course: MC-CM
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-cm
+  checked: 2026-12-07
+  summary: { en: "Jobs in the construction industry, in building, cost management or project management.", zh: "建筑施工行业的工作，方向包括建造、造价管理和项目管理。", zh-TW: "營建業的工作，方向包括營造、成本管理和專案管理。", ja: "建設業界の仕事（施工、コスト管理、プロジェクト管理）。", ko: "건설 업계의 일(시공, 원가 관리, 프로젝트 관리).", vi: "Việc làm trong ngành xây dựng: thi công, quản lý chi phí hoặc quản lý dự án.", ms: "Pekerjaan dalam industri pembinaan: pembinaan, pengurusan kos atau pengurusan projek.", id: "Pekerjaan di industri konstruksi: bangunan, manajemen biaya atau manajemen proyek.", hi: "कंस्ट्रक्शन इंडस्ट्री में काम: बिल्डिंग, कॉस्ट मैनेजमेंट या प्रोजेक्ट मैनेजमेंट।" }
+- course: MC-CMPROP
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-cmprop
+  checked: 2026-12-07
+  summary: { en: "Jobs in the construction or property industry; two professionally accredited degrees.", zh: "建筑施工或房地产行业的工作；两个学位都有行业认证。", zh-TW: "營建或不動產業的工作；兩個學位都有專業認證。", ja: "建設業界または不動産業界の仕事。2つとも専門団体の認定を受けた学位です。", ko: "건설 또는 부동산 업계의 일. 두 학위 모두 전문 인증을 받았습니다.", vi: "Việc làm trong ngành xây dựng hoặc bất động sản; cả hai bằng đều được công nhận nghề nghiệp.", ms: "Pekerjaan dalam industri pembinaan atau hartanah; kedua-dua ijazah diiktiraf secara profesional.", id: "Pekerjaan di industri konstruksi atau properti; kedua gelar terakreditasi profesional.", hi: "कंस्ट्रक्शन या प्रॉपर्टी इंडस्ट्री में काम; दोनों डिग्रियाँ प्रोफ़ेशनल रूप से मान्य।" }
+- course: MC-CLIND
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-clind
+  checked: 2026-12-07
+  summary: { en: "Further clinical training for dentists. It isn't a direct pathway to specialist registration.", zh: "牙医的进一步临床培训。这门课不能直接让你注册为专科牙医。", zh-TW: "牙醫的進一步臨床訓練。這門課不能直接讓你註冊為專科牙醫。", ja: "歯科医師向けの臨床研修。専門医登録への直接のルートではありません。", ko: "치과의사를 위한 추가 임상 교육. 전문의 등록으로 바로 이어지지 않습니다.", vi: "Đào tạo lâm sàng thêm cho nha sĩ. Không phải con đường trực tiếp để đăng ký nha sĩ chuyên khoa.", ms: "Latihan klinikal lanjut untuk doktor gigi. Bukan laluan terus ke pendaftaran pakar.", id: "Pelatihan klinis lanjutan untuk dokter gigi. Bukan jalur langsung ke registrasi spesialis.", hi: "डेंटिस्ट के लिए आगे की क्लिनिकल ट्रेनिंग। यह स्पेशलिस्ट रजिस्ट्रेशन का सीधा रास्ता नहीं है।" }
+- course: MC-CONTCS
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-contcs
+  checked: 2026-12-07
+  summary: { en: "Careers that deal with China: business, media, government and NGOs.", zh: "与中国打交道的工作：商业、媒体、政府和非政府组织。", zh-TW: "與中國打交道的工作：商業、媒體、政府和非政府組織。", ja: "中国と関わる仕事：ビジネス、メディア、政府、NGO。", ko: "중국과 관련된 일: 비즈니스, 미디어, 정부, NGO.", vi: "Công việc liên quan đến Trung Quốc: kinh doanh, truyền thông, chính phủ và tổ chức phi chính phủ.", ms: "Kerjaya berkaitan China: perniagaan, media, kerajaan dan NGO.", id: "Karier yang berurusan dengan Tiongkok: bisnis, media, pemerintahan dan LSM.", hi: "चीन से जुड़े काम: बिज़नेस, मीडिया, सरकार और NGO।" }
+- course: MC-CS
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-cs
+  checked: 2026-12-07
+  summary: { en: "A PhD, or careers in high-level tech companies and R&D labs.", zh: "读博士，或到高端科技公司和研发实验室工作。", zh-TW: "讀博士，或到頂尖科技公司和研發實驗室工作。", ja: "博士課程への進学、または先端テック企業や研究開発ラボでの仕事。", ko: "박사 진학, 또는 첨단 테크 기업과 R&D 연구소에서의 일.", vi: "Học tiến sĩ, hoặc làm việc tại các công ty công nghệ hàng đầu và phòng R&D.", ms: "PhD, atau kerjaya di syarikat teknologi tinggi dan makmal R&D.", id: "Lanjut PhD, atau karier di perusahaan teknologi papan atas dan lab R&D.", hi: "PhD, या बड़ी टेक कंपनियों और R&D लैब में करियर।" }
+- course: MC-CTPYART
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-ctpyart
+  checked: 2026-12-07
+  summary: { en: "Independent art practice.", zh: "独立艺术创作。", zh-TW: "獨立藝術創作。", ja: "独立したアーティストとしての活動。", ko: "독립 예술 활동.", vi: "Hành nghề nghệ thuật độc lập.", ms: "Amalan seni secara bebas.", id: "Praktik seni mandiri.", hi: "स्वतंत्र आर्ट प्रैक्टिस।" }
+- course: MC-CYBSCMO
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-cybscmo
+  checked: 2026-12-07
+  summary: { en: "Leadership roles in cyber security.", zh: "网络安全领域的领导岗位。", zh-TW: "資安領域的領導職位。", ja: "サイバーセキュリティのリーダー職。", ko: "사이버 보안 분야의 리더 역할.", vi: "Vị trí lãnh đạo trong an ninh mạng.", ms: "Peranan kepimpinan dalam keselamatan siber.", id: "Peran kepemimpinan di keamanan siber.", hi: "साइबर सिक्योरिटी में लीडरशिप की भूमिकाएँ।" }
+- course: MC-DESPROD
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-desprod
+  checked: 2026-12-07
+  summary: { en: "Design for film, TV, theatre, dance, music and the visual arts: graphic, production or costume design.", zh: "为电影、电视、戏剧、舞蹈、音乐和视觉艺术做设计：平面设计、美术设计或服装设计。", zh-TW: "為電影、電視、戲劇、舞蹈、音樂和視覺藝術做設計：平面設計、美術設計或服裝設計。", ja: "映画・テレビ・演劇・ダンス・音楽・視覚芸術のデザイン（グラフィック、美術、衣装）。", ko: "영화·TV·연극·무용·음악·시각 예술을 위한 디자인(그래픽, 프로덕션, 의상).", vi: "Thiết kế cho điện ảnh, truyền hình, sân khấu, múa, âm nhạc và nghệ thuật thị giác: đồ họa, dàn dựng hoặc trang phục.", ms: "Reka bentuk untuk filem, TV, teater, tarian, muzik dan seni visual: grafik, produksi atau kostum.", id: "Desain untuk film, TV, teater, tari, musik dan seni rupa: grafis, produksi atau kostum.", hi: "फ़िल्म, TV, थिएटर, डांस, म्यूज़िक और विज़ुअल आर्ट्स के लिए डिज़ाइन: ग्राफ़िक, प्रोडक्शन या कॉस्ट्यूम डिज़ाइन।" }
+- course: MC-DINFENG
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-dinfeng
+  checked: 2026-12-07
+  summary: { en: "Work in digital infrastructure and surveying. The Land stream is accredited by the Surveyors Registration Board of Victoria.", zh: "数字基础设施和测绘方面的工作。Land 方向获维多利亚州测量师注册委员会认证。", zh-TW: "數位基礎建設和測量方面的工作。Land 方向獲維多利亞州測量師註冊委員會認證。", ja: "デジタルインフラと測量の仕事。Land コースはビクトリア州測量士登録委員会の認定を受けています。", ko: "디지털 인프라와 측량 분야의 일. Land 과정은 빅토리아주 측량사 등록위원회 인증을 받았습니다.", vi: "Công việc về hạ tầng số và trắc địa. Hướng Land được Hội đồng Đăng ký Trắc địa viên bang Victoria công nhận.", ms: "Kerja dalam infrastruktur digital dan ukur. Aliran Land diiktiraf oleh Surveyors Registration Board of Victoria.", id: "Pekerjaan di infrastruktur digital dan survei. Jalur Land terakreditasi oleh Surveyors Registration Board of Victoria.", hi: "डिजिटल इंफ्रास्ट्रक्चर और सर्वेइंग का काम। Land स्ट्रीम Surveyors Registration Board of Victoria से मान्य है।" }
+- course: MC-DMKTG
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-dmktg
+  checked: 2026-12-07
+  summary: { en: "A career in digital marketing.", zh: "数字营销方面的工作。", zh-TW: "數位行銷方面的工作。", ja: "デジタルマーケティングの仕事。", ko: "디지털 마케팅 분야의 일.", vi: "Sự nghiệp trong marketing kỹ thuật số.", ms: "Kerjaya dalam pemasaran digital.", id: "Karier di pemasaran digital.", hi: "डिजिटल मार्केटिंग में करियर।" }
+- course: MC-ECO
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-eco
+  checked: 2026-12-07
+  summary: { en: "Work as a professional economist in the public or private sector.", zh: "在政府或企业担任专业经济学家。", zh-TW: "在政府或企業擔任專業經濟學家。", ja: "官民どちらかでプロのエコノミストとして働く。", ko: "공공 또는 민간 부문의 전문 경제학자.", vi: "Làm nhà kinh tế học chuyên nghiệp ở khu vực công hoặc tư.", ms: "Bekerja sebagai ahli ekonomi profesional dalam sektor awam atau swasta.", id: "Bekerja sebagai ekonom profesional di sektor publik atau swasta.", hi: "पब्लिक या प्राइवेट सेक्टर में प्रोफ़ेशनल इकोनॉमिस्ट के रूप में काम।" }
+- course: MC-ECOSMC
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-ecosmc
+  checked: 2026-12-07
+  summary: { en: "Careers in forest, landscape, ecosystem and conservation management.", zh: "森林、景观、生态系统和自然保护管理方面的工作。", zh-TW: "森林、景觀、生態系統和自然保育管理方面的工作。", ja: "森林・景観・生態系・自然保護の管理の仕事。", ko: "산림·경관·생태계·보전 관리 분야의 일.", vi: "Công việc quản lý rừng, cảnh quan, hệ sinh thái và bảo tồn.", ms: "Kerjaya dalam pengurusan hutan, landskap, ekosistem dan pemuliharaan.", id: "Karier di pengelolaan hutan, lanskap, ekosistem dan konservasi.", hi: "जंगल, लैंडस्केप, इकोसिस्टम और संरक्षण प्रबंधन में करियर।" }
+- course: MC-ED
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-ed
+  checked: 2026-12-07
+  summary: { en: "For people already in education. It doesn't qualify you to register as a school teacher.", zh: "面向已在教育领域工作的人。这门课不能让你注册成为中小学教师。", zh-TW: "面向已在教育領域工作的人。這門課不能讓你註冊成為中小學教師。", ja: "教育関係者向け。学校教員として登録する資格にはなりません。", ko: "이미 교육 분야에서 일하는 사람을 위한 과정. 학교 교사로 등록할 자격은 주어지지 않습니다.", vi: "Dành cho người đã làm trong giáo dục. Không đủ điều kiện đăng ký làm giáo viên phổ thông.", ms: "Untuk mereka yang sudah dalam bidang pendidikan. Tidak melayakkan anda berdaftar sebagai guru sekolah.", id: "Untuk yang sudah bekerja di pendidikan. Tidak memenuhi syarat registrasi sebagai guru sekolah.", hi: "जो पहले से शिक्षा क्षेत्र में हैं उनके लिए। इससे स्कूल टीचर के रूप में रजिस्ट्रेशन नहीं मिलता।" }
+- course: MC-EDMO
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-edmo
+  checked: 2026-12-07
+  summary: { en: "For people already in education. It doesn't qualify you to register as a school teacher.", zh: "面向已在教育领域工作的人。这门课不能让你注册成为中小学教师。", zh-TW: "面向已在教育領域工作的人。這門課不能讓你註冊成為中小學教師。", ja: "教育関係者向け。学校教員として登録する資格にはなりません。", ko: "이미 교육 분야에서 일하는 사람을 위한 과정. 학교 교사로 등록할 자격은 주어지지 않습니다.", vi: "Dành cho người đã làm trong giáo dục. Không đủ điều kiện đăng ký làm giáo viên phổ thông.", ms: "Untuk mereka yang sudah dalam bidang pendidikan. Tidak melayakkan anda berdaftar sebagai guru sekolah.", id: "Untuk yang sudah bekerja di pendidikan. Tidak memenuhi syarat registrasi sebagai guru sekolah.", hi: "जो पहले से शिक्षा क्षेत्र में हैं उनके लिए। इससे स्कूल टीचर के रूप में रजिस्ट्रेशन नहीं मिलता।" }
+- course: MC-ELECENG
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-eleceng
+  checked: 2026-12-07
+  summary: { en: "Electrical engineering jobs in many industries, from research and development to project management and finance.", zh: "各行业的电气工程工作，从研发到项目管理和金融都有。", zh-TW: "各產業的電機工程工作，從研發到專案管理和金融都有。", ja: "さまざまな業界の電気エンジニア職（研究開発からプロジェクト管理、金融まで）。", ko: "여러 산업의 전기공학 직무(연구개발부터 프로젝트 관리, 금융까지).", vi: "Kỹ sư điện trong nhiều ngành, từ nghiên cứu phát triển đến quản lý dự án và tài chính.", ms: "Kerja kejuruteraan elektrik dalam pelbagai industri, daripada R&D hingga pengurusan projek dan kewangan.", id: "Pekerjaan teknik elektro di berbagai industri, dari R&D hingga manajemen proyek dan keuangan.", hi: "कई इंडस्ट्री में इलेक्ट्रिकल इंजीनियरिंग का काम, R&D से लेकर प्रोजेक्ट मैनेजमेंट और फ़ाइनेंस तक।" }
+- course: MC-ENGYSYS
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-engysys
+  checked: 2026-12-07
+  summary: { en: "Energy specialist in government or industry, including technical and business consulting and accounting or audit.", zh: "在政府或企业担任能源专家，包括技术和商业咨询、会计或审计。", zh-TW: "在政府或企業擔任能源專家，包括技術和商業顧問、會計或稽核。", ja: "政府や企業のエネルギー専門家（技術・ビジネスコンサル、会計・監査を含む）。", ko: "정부나 기업의 에너지 전문가(기술·비즈니스 컨설팅, 회계·감사 포함).", vi: "Chuyên gia năng lượng trong chính phủ hoặc doanh nghiệp, gồm tư vấn kỹ thuật, kinh doanh và kế toán, kiểm toán.", ms: "Pakar tenaga dalam kerajaan atau industri, termasuk perundingan teknikal dan perniagaan serta perakaunan atau audit.", id: "Spesialis energi di pemerintahan atau industri, termasuk konsultasi teknis dan bisnis serta akuntansi atau audit.", hi: "सरकार या इंडस्ट्री में एनर्जी स्पेशलिस्ट, जिसमें टेक्निकल और बिज़नेस कंसल्टिंग और अकाउंटिंग या ऑडिट शामिल है।" }
+- course: MC-ENTRPSP
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-entrpsp
+  checked: 2026-12-07
+  summary: { en: "Start your own business, bring new ideas into established companies, or work in venture capital and consulting.", zh: "自己创业、在成熟企业里推动创新，或从事风险投资和咨询。", zh-TW: "自行創業、在成熟企業裡推動創新，或從事創投和顧問。", ja: "起業する、既存企業でイノベーションを担う、またはベンチャーキャピタルやコンサルで働く。", ko: "창업하기, 기존 기업에서 혁신 이끌기, 또는 벤처캐피털·컨설팅에서 일하기.", vi: "Tự khởi nghiệp, đưa ý tưởng mới vào doanh nghiệp lâu năm, hoặc làm quỹ đầu tư mạo hiểm và tư vấn.", ms: "Mulakan perniagaan sendiri, bawa idea baharu ke syarikat sedia ada, atau bekerja dalam modal teroka dan perundingan.", id: "Memulai bisnis sendiri, membawa inovasi ke perusahaan mapan, atau bekerja di modal ventura dan konsultasi.", hi: "अपना बिज़नेस शुरू करना, बड़ी कंपनियों में नए आइडिया लाना, या वेंचर कैपिटल और कंसल्टिंग में काम।" }
+- course: MC-ENVENG
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-enveng
+  checked: 2026-12-07
+  summary: { en: "Conservation, natural resource and environmental protection agencies, sustainability consultancies, and international sustainable development.", zh: "自然保护、自然资源管理和环保机构，可持续发展咨询公司，以及国际可持续发展工作。", zh-TW: "自然保育、自然資源管理和環保機構，永續發展顧問公司，以及國際永續發展工作。", ja: "自然保護・天然資源管理・環境保護の機関、サステナビリティ系コンサル、国際的な持続可能な開発の仕事。", ko: "자연 보전·자원 관리·환경 보호 기관, 지속가능성 컨설팅, 국제 지속가능 개발 분야.", vi: "Cơ quan bảo tồn, quản lý tài nguyên thiên nhiên và bảo vệ môi trường, công ty tư vấn bền vững, và phát triển bền vững quốc tế.", ms: "Agensi pemuliharaan, sumber asli dan perlindungan alam sekitar, firma perundingan kelestarian, dan pembangunan mampan antarabangsa.", id: "Lembaga konservasi, pengelolaan sumber daya alam dan perlindungan lingkungan, konsultan keberlanjutan, dan pembangunan berkelanjutan internasional.", hi: "संरक्षण, प्राकृतिक संसाधन और पर्यावरण सुरक्षा एजेंसियाँ, सस्टेनेबिलिटी कंसल्टेंसी, और अंतरराष्ट्रीय सतत विकास।" }
+- course: MC-FILMTV
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-filmtv
+  checked: 2026-12-07
+  summary: { en: "Film, television, streaming and digital media.", zh: "电影、电视、流媒体和数字媒体行业。", zh-TW: "電影、電視、串流和數位媒體產業。", ja: "映画、テレビ、配信、デジタルメディア業界。", ko: "영화·TV·스트리밍·디지털 미디어 업계.", vi: "Điện ảnh, truyền hình, nền tảng phát trực tuyến và truyền thông số.", ms: "Filem, televisyen, penstriman dan media digital.", id: "Film, televisi, streaming dan media digital.", hi: "फ़िल्म, टेलीविज़न, स्ट्रीमिंग और डिजिटल मीडिया।" }
+- course: MC-FINANCE
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-finance
+  checked: 2026-12-07
+  summary: { en: "A professional career in the finance industry.", zh: "金融行业的专业工作。", zh-TW: "金融業的專業工作。", ja: "金融業界での専門職。", ko: "금융 업계의 전문직.", vi: "Sự nghiệp chuyên môn trong ngành tài chính.", ms: "Kerjaya profesional dalam industri kewangan.", id: "Karier profesional di industri keuangan.", hi: "फ़ाइनेंस इंडस्ट्री में प्रोफ़ेशनल करियर।" }
+- course: MC-FINENH
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-finenh
+  checked: 2026-12-07
+  summary: { en: "A professional career in the finance industry.", zh: "金融行业的专业工作。", zh-TW: "金融業的專業工作。", ja: "金融業界での専門職。", ko: "금융 업계의 전문직.", vi: "Sự nghiệp chuyên môn trong ngành tài chính.", ms: "Kerjaya profesional dalam industri kewangan.", id: "Karier profesional di industri keuangan.", hi: "फ़ाइनेंस इंडस्ट्री में प्रोफ़ेशनल करियर।" }
+- course: MC-GEOSC
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-geosc
+  checked: 2026-12-07
+  summary: { en: "The geoscience sector: environmental remediation, mining and mineral exploration, and geophysical or geochemical analysis.", zh: "地球科学行业：环境修复、采矿与矿产勘探、地球物理或地球化学分析。", zh-TW: "地球科學產業：環境整治、採礦與礦產探勘、地球物理或地球化學分析。", ja: "地球科学の分野：環境修復、鉱業・資源探査、地球物理・地球化学の分析。", ko: "지구과학 분야: 환경 복원, 광업·광물 탐사, 지구물리·지구화학 분석.", vi: "Ngành địa chất: phục hồi môi trường, khai khoáng và thăm dò khoáng sản, phân tích địa vật lý hoặc địa hóa.", ms: "Sektor geosains: pemulihan alam sekitar, perlombongan dan penerokaan mineral, serta analisis geofizik atau geokimia.", id: "Sektor geosains: remediasi lingkungan, pertambangan dan eksplorasi mineral, serta analisis geofisika atau geokimia.", hi: "जियोसाइंस सेक्टर: पर्यावरण सुधार, माइनिंग और खनिज खोज, और जियोफ़िज़िकल या जियोकेमिकल एनालिसिस।" }
+- course: MC-GMCOM
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-gmcom
+  checked: 2026-12-07
+  summary: { en: "Work in the media and communication sectors.", zh: "媒体和传播行业的工作。", zh-TW: "媒體和傳播產業的工作。", ja: "メディア・コミュニケーション業界の仕事。", ko: "미디어·커뮤니케이션 업계의 일.", vi: "Làm việc trong ngành truyền thông và báo chí.", ms: "Bekerja dalam sektor media dan komunikasi.", id: "Bekerja di sektor media dan komunikasi.", hi: "मीडिया और कम्युनिकेशन सेक्टर में काम।" }
+- course: MC-HRMMO
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-hrmmo
+  checked: 2026-12-07
+  summary: { en: "Human resources work. Accredited by the Australian Human Resources Institute (AHRI).", zh: "人力资源工作。课程获澳大利亚人力资源协会（AHRI）认证。", zh-TW: "人力資源工作。課程獲澳洲人力資源協會（AHRI）認證。", ja: "人事の仕事。豪州人事協会（AHRI）の認定課程です。", ko: "인사(HR) 업무. 호주 인사협회(AHRI) 인증 과정입니다.", vi: "Công việc nhân sự. Được Viện Nhân sự Úc (AHRI) công nhận.", ms: "Kerja sumber manusia. Diiktiraf oleh Australian Human Resources Institute (AHRI).", id: "Pekerjaan SDM. Terakreditasi oleh Australian Human Resources Institute (AHRI).", hi: "ह्यूमन रिसोर्स का काम। Australian Human Resources Institute (AHRI) से मान्य।" }
+- course: MC-INDENG
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-indeng
+  checked: 2026-12-07
+  summary: { en: "Industries from manufacturing and processing to healthcare, banking and consulting.", zh: "从制造、加工到医疗、银行和咨询等各个行业。", zh-TW: "從製造、加工到醫療、銀行和顧問等各個產業。", ja: "製造・加工から医療、銀行、コンサルまで幅広い業界。", ko: "제조·가공부터 의료, 은행, 컨설팅까지 다양한 산업.", vi: "Các ngành từ sản xuất, chế biến đến y tế, ngân hàng và tư vấn.", ms: "Industri daripada pembuatan dan pemprosesan hingga penjagaan kesihatan, perbankan dan perundingan.", id: "Industri dari manufaktur dan pengolahan hingga kesehatan, perbankan dan konsultasi.", hi: "मैन्युफ़ैक्चरिंग और प्रोसेसिंग से लेकर हेल्थकेयर, बैंकिंग और कंसल्टिंग तक की इंडस्ट्री।" }
+- course: MC-INSLEAD
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-inslead
+  checked: 2026-12-07
+  summary: { en: "For school leaders. It doesn't qualify you to register as a teacher.", zh: "面向学校领导者。这门课不能让你注册成为教师。", zh-TW: "面向學校領導者。這門課不能讓你註冊成為教師。", ja: "学校のリーダー向け。教員登録の資格にはなりません。", ko: "학교 리더를 위한 과정. 교사 등록 자격은 주어지지 않습니다.", vi: "Dành cho lãnh đạo trường học. Không đủ điều kiện đăng ký làm giáo viên.", ms: "Untuk pemimpin sekolah. Tidak melayakkan anda berdaftar sebagai guru.", id: "Untuk pemimpin sekolah. Tidak memenuhi syarat registrasi sebagai guru.", hi: "स्कूल लीडर्स के लिए। इससे टीचर के रूप में रजिस्ट्रेशन नहीं मिलता।" }
+- course: MC-INTJOUR
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-intjour
+  checked: 2026-12-07
+  summary: { en: "An international career in journalism.", zh: "国际新闻工作。", zh-TW: "國際新聞工作。", ja: "国際的なジャーナリストの仕事。", ko: "국제 저널리즘 분야의 일.", vi: "Sự nghiệp báo chí quốc tế.", ms: "Kerjaya kewartawanan antarabangsa.", id: "Karier jurnalistik internasional.", hi: "अंतरराष्ट्रीय पत्रकारिता में करियर।" }
+- course: MC-IR
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-ir
+  checked: 2026-12-07
+  summary: { en: "International affairs, government, diplomacy, international business, NGOs, international organisations and the media.", zh: "国际事务、政府、外交、国际商务、非政府组织、国际组织和媒体。", zh-TW: "國際事務、政府、外交、國際商務、非政府組織、國際組織和媒體。", ja: "国際関係、政府、外交、国際ビジネス、NGO、国際機関、メディア。", ko: "국제 문제, 정부, 외교, 국제 비즈니스, NGO, 국제기구, 미디어.", vi: "Quan hệ quốc tế, chính phủ, ngoại giao, kinh doanh quốc tế, NGO, tổ chức quốc tế và truyền thông.", ms: "Hal ehwal antarabangsa, kerajaan, diplomasi, perniagaan antarabangsa, NGO, pertubuhan antarabangsa dan media.", id: "Urusan internasional, pemerintahan, diplomasi, bisnis internasional, LSM, organisasi internasional dan media.", hi: "अंतरराष्ट्रीय मामले, सरकार, कूटनीति, अंतरराष्ट्रीय बिज़नेस, NGO, अंतरराष्ट्रीय संगठन और मीडिया।" }
+- course: MC-IS
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-is
+  checked: 2026-12-07
+  summary: { en: "IT leadership and consulting, business analysis, enterprise architecture, business analytics, cyber security management and project management.", zh: "IT 管理与咨询、业务分析、企业架构、商业分析、网络安全管理和项目管理。", zh-TW: "IT 管理與顧問、業務分析、企業架構、商業分析、資安管理和專案管理。", ja: "ITリーダー・コンサル、ビジネスアナリスト、エンタープライズアーキテクチャ、ビジネス分析、サイバーセキュリティ管理、プロジェクト管理。", ko: "IT 리더십·컨설팅, 비즈니스 분석가, 엔터프라이즈 아키텍처, 비즈니스 분석, 사이버 보안 관리, 프로젝트 관리.", vi: "Lãnh đạo và tư vấn CNTT, phân tích nghiệp vụ, kiến trúc doanh nghiệp, phân tích kinh doanh, quản lý an ninh mạng và quản lý dự án.", ms: "Kepimpinan dan perundingan IT, analisis perniagaan, seni bina perusahaan, analitik perniagaan, pengurusan keselamatan siber dan pengurusan projek.", id: "Kepemimpinan dan konsultasi TI, analis bisnis, arsitektur enterprise, analitik bisnis, manajemen keamanan siber dan manajemen proyek.", hi: "IT लीडरशिप और कंसल्टिंग, बिज़नेस एनालिसिस, एंटरप्राइज़ आर्किटेक्चर, बिज़नेस एनालिटिक्स, साइबर सिक्योरिटी मैनेजमेंट और प्रोजेक्ट मैनेजमेंट।" }
+- course: MC-IT
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-it
+  checked: 2026-12-07
+  summary: { en: "A career in technical IT.", zh: "技术类 IT 工作。", zh-TW: "技術類 IT 工作。", ja: "技術系のIT職。", ko: "기술 IT 분야의 일.", vi: "Sự nghiệp CNTT kỹ thuật.", ms: "Kerjaya IT teknikal.", id: "Karier TI teknis.", hi: "टेक्निकल IT में करियर।" }
+- course: MC-JOURN
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-journ
+  checked: 2026-12-07
+  summary: { en: "Journalism and related fields.", zh: "新闻及相关行业。", zh-TW: "新聞及相關產業。", ja: "ジャーナリズムと関連分野。", ko: "저널리즘 및 관련 분야.", vi: "Báo chí và các lĩnh vực liên quan.", ms: "Kewartawanan dan bidang berkaitan.", id: "Jurnalistik dan bidang terkait.", hi: "पत्रकारिता और उससे जुड़े क्षेत्र।" }
+- course: MC-LI
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-li
+  checked: 2026-12-07
+  summary: { en: "For teachers and health professionals already working with these students. It doesn't qualify you to register as a teacher.", zh: "面向已在从事相关工作的教师和医疗专业人员。这门课不能让你注册成为教师。", zh-TW: "面向已在從事相關工作的教師和醫療專業人員。這門課不能讓你註冊成為教師。", ja: "すでに現場で働く教員や医療専門職向け。教員登録の資格にはなりません。", ko: "이미 현장에서 일하는 교사·보건 전문가를 위한 과정. 교사 등록 자격은 주어지지 않습니다.", vi: "Dành cho giáo viên và chuyên gia y tế đang làm việc với nhóm học sinh này. Không đủ điều kiện đăng ký làm giáo viên.", ms: "Untuk guru dan profesional kesihatan yang sudah bekerja dengan pelajar ini. Tidak melayakkan anda berdaftar sebagai guru.", id: "Untuk guru dan tenaga kesehatan yang sudah bekerja dengan siswa ini. Tidak memenuhi syarat registrasi sebagai guru.", hi: "इन छात्रों के साथ पहले से काम कर रहे टीचर्स और हेल्थ प्रोफ़ेशनल्स के लिए। इससे टीचर के रूप में रजिस्ट्रेशन नहीं मिलता।" }
+- course: MC-MGMT
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-mgmt
+  checked: 2026-12-07
+  summary: { en: "General management.", zh: "综合管理岗位。", zh-TW: "綜合管理職位。", ja: "ゼネラルマネジメント。", ko: "일반 경영·관리 직무.", vi: "Quản lý tổng hợp.", ms: "Pengurusan am.", id: "Manajemen umum.", hi: "जनरल मैनेजमेंट।" }
+- course: MC-MGMTACT
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-mgmtact
+  checked: 2026-12-07
+  summary: { en: "Accounting. Accredited by CPA Australia and CA ANZ; you can then apply for their professional programs.", zh: "会计。课程获澳洲会计师公会（CPA Australia）和澳新特许会计师协会（CA ANZ）认证，毕业后可申请它们的专业资格课程。", zh-TW: "會計。課程獲澳洲會計師公會（CPA Australia）和澳紐特許會計師協會（CA ANZ）認證，畢業後可申請它們的專業資格課程。", ja: "会計。CPA Australia と CA ANZ の認定課程で、修了後に両団体の資格プログラムに申し込めます。", ko: "회계. CPA Australia와 CA ANZ 인증 과정으로, 졸업 후 두 단체의 자격 과정에 지원할 수 있습니다.", vi: "Kế toán. Được CPA Australia và CA ANZ công nhận; sau đó có thể đăng ký chương trình nghề nghiệp của họ.", ms: "Perakaunan. Diiktiraf oleh CPA Australia dan CA ANZ; selepas itu anda boleh memohon program profesional mereka.", id: "Akuntansi. Terakreditasi CPA Australia dan CA ANZ; setelah lulus bisa mendaftar program profesional mereka.", hi: "अकाउंटिंग। CPA Australia और CA ANZ से मान्य; इसके बाद उनके प्रोफ़ेशनल प्रोग्राम में आवेदन कर सकते हैं।" }
+- course: MC-MGMTAFN
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-mgmtafn
+  checked: 2026-12-07
+  summary: { en: "Accounting and finance. With the right subjects you meet the entry rules of CPA Australia and CA ANZ.", zh: "会计与金融。选对科目就能满足澳洲会计师公会（CPA Australia）和澳新特许会计师协会（CA ANZ）的入会要求。", zh-TW: "會計與金融。選對科目就能滿足澳洲會計師公會（CPA Australia）和澳紐特許會計師協會（CA ANZ）的入會要求。", ja: "会計・金融。科目を正しく選べば CPA Australia と CA ANZ の入会要件を満たせます。", ko: "회계·금융. 과목을 맞게 고르면 CPA Australia와 CA ANZ 입회 요건을 충족합니다.", vi: "Kế toán và tài chính. Chọn đúng môn sẽ đáp ứng điều kiện của CPA Australia và CA ANZ.", ms: "Perakaunan dan kewangan. Dengan subjek yang betul anda memenuhi syarat kemasukan CPA Australia dan CA ANZ.", id: "Akuntansi dan keuangan. Dengan mata kuliah yang tepat Anda memenuhi syarat masuk CPA Australia dan CA ANZ.", hi: "अकाउंटिंग और फ़ाइनेंस। सही विषय लेने पर CPA Australia और CA ANZ की एंट्री शर्तें पूरी होती हैं।" }
+- course: MC-MGMTEIN
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-mgmtein
+  checked: 2026-12-07
+  summary: { en: "Driving change in a new venture or an established organisation.", zh: "在新创企业或成熟机构里推动变革。", zh-TW: "在新創企業或成熟機構裡推動變革。", ja: "新しいベンチャーや既存の組織で変革を担う。", ko: "신생 기업이나 기존 조직에서 변화를 이끄는 일.", vi: "Thúc đẩy đổi mới trong doanh nghiệp mới hoặc tổ chức lâu năm.", ms: "Memacu perubahan dalam usaha baharu atau organisasi sedia ada.", id: "Mendorong perubahan di usaha baru atau organisasi mapan.", hi: "नए वेंचर या स्थापित संगठन में बदलाव लाना।" }
+- course: MC-MGMTHRE
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-mgmthre
+  checked: 2026-12-07
+  summary: { en: "Human resource management, leadership development or organisational development. Accredited by AHRI.", zh: "人力资源管理、领导力发展或组织发展方面的工作。课程获澳大利亚人力资源协会（AHRI）认证。", zh-TW: "人力資源管理、領導力發展或組織發展方面的工作。課程獲澳洲人力資源協會（AHRI）認證。", ja: "人事管理、リーダーシップ開発、組織開発の仕事。AHRI の認定課程です。", ko: "인사 관리, 리더십 개발, 조직 개발 분야의 일. AHRI 인증 과정입니다.", vi: "Quản trị nhân sự, phát triển lãnh đạo hoặc phát triển tổ chức. Được AHRI công nhận.", ms: "Pengurusan sumber manusia, pembangunan kepimpinan atau pembangunan organisasi. Diiktiraf oleh AHRI.", id: "Manajemen SDM, pengembangan kepemimpinan atau pengembangan organisasi. Terakreditasi AHRI.", hi: "ह्यूमन रिसोर्स मैनेजमेंट, लीडरशिप डेवलपमेंट या ऑर्गनाइज़ेशनल डेवलपमेंट। AHRI से मान्य।" }
+- course: MC-MGMTMKT
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-mgmtmkt
+  checked: 2026-12-07
+  summary: { en: "Marketing management.", zh: "市场营销管理。", zh-TW: "行銷管理。", ja: "マーケティング管理。", ko: "마케팅 관리.", vi: "Quản trị marketing.", ms: "Pengurusan pemasaran.", id: "Manajemen pemasaran.", hi: "मार्केटिंग मैनेजमेंट।" }
+- course: MC-MGMTSCM
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-mgmtscm
+  checked: 2026-12-07
+  summary: { en: "Supply chain work in manufacturing and services.", zh: "制造业和服务业的供应链工作。", zh-TW: "製造業和服務業的供應鏈工作。", ja: "製造業・サービス業のサプライチェーンの仕事。", ko: "제조·서비스업의 공급망 업무.", vi: "Công việc chuỗi cung ứng trong sản xuất và dịch vụ.", ms: "Kerja rantaian bekalan dalam pembuatan dan perkhidmatan.", id: "Pekerjaan rantai pasok di manufaktur dan jasa.", hi: "मैन्युफ़ैक्चरिंग और सर्विस सेक्टर में सप्लाई चेन का काम।" }
+- course: MC-MKTCOMM
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-mktcomm
+  checked: 2026-12-07
+  summary: { en: "Advertising, public relations, brand management and strategic political communication.", zh: "广告、公关、品牌管理和政治传播策略。", zh-TW: "廣告、公關、品牌管理和政治傳播策略。", ja: "広告、PR、ブランド管理、政治コミュニケーション戦略。", ko: "광고, 홍보, 브랜드 관리, 전략적 정치 커뮤니케이션.", vi: "Quảng cáo, quan hệ công chúng, quản lý thương hiệu và truyền thông chính trị chiến lược.", ms: "Pengiklanan, perhubungan awam, pengurusan jenama dan komunikasi politik strategik.", id: "Periklanan, humas, manajemen merek dan komunikasi politik strategis.", hi: "विज्ञापन, पब्लिक रिलेशंस, ब्रांड मैनेजमेंट और रणनीतिक राजनीतिक संचार।" }
+- course: MC-MLED
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-mled
+  checked: 2026-12-07
+  summary: { en: "For registered teachers. It doesn't qualify you to register as a teacher.", zh: "面向已注册的教师。这门课不能让你注册成为教师。", zh-TW: "面向已註冊的教師。這門課不能讓你註冊成為教師。", ja: "登録済みの教員向け。教員登録の資格にはなりません。", ko: "등록된 교사를 위한 과정. 교사 등록 자격은 주어지지 않습니다.", vi: "Dành cho giáo viên đã đăng ký. Không đủ điều kiện đăng ký làm giáo viên.", ms: "Untuk guru berdaftar. Tidak melayakkan anda berdaftar sebagai guru.", id: "Untuk guru teregistrasi. Tidak memenuhi syarat registrasi sebagai guru.", hi: "रजिस्टर्ड टीचर्स के लिए। इससे टीचर के रूप में रजिस्ट्रेशन नहीं मिलता।" }
+- course: MC-MUSORP
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-musorp
+  checked: 2026-12-07
+  summary: { en: "Careers in instrumental performance, including orchestral.", zh: "器乐演奏方面的工作，包括管弦乐团。", zh-TW: "器樂演奏方面的工作，包括管弦樂團。", ja: "オーケストラを含む器楽演奏の仕事。", ko: "오케스트라를 포함한 기악 연주 분야의 일.", vi: "Biểu diễn nhạc cụ, kể cả dàn nhạc giao hưởng.", ms: "Kerjaya persembahan instrumental, termasuk orkestra.", id: "Karier pertunjukan instrumen, termasuk orkestra.", hi: "इंस्ट्रुमेंटल परफ़ॉर्मेंस में करियर, ऑर्केस्ट्रा सहित।" }
+- course: MC-MUSPT
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-muspt
+  checked: 2026-12-07
+  summary: { en: "Instrumental or vocal teacher in schools, studios, community programs and further education, in Australia and overseas.", zh: "在中小学、音乐工作室、社区项目和继续教育机构当器乐或声乐老师，澳大利亚和海外都可以。", zh-TW: "在中小學、音樂工作室、社區計畫和進修教育機構當器樂或聲樂老師，澳洲和海外都可以。", ja: "学校、スタジオ、地域プログラム、継続教育での器楽・声楽の講師（国内外）。", ko: "학교, 스튜디오, 지역 프로그램, 평생교육 기관의 기악·성악 강사(호주와 해외).", vi: "Giáo viên nhạc cụ hoặc thanh nhạc ở trường học, phòng dạy, chương trình cộng đồng và giáo dục thường xuyên, ở Úc và nước ngoài.", ms: "Guru instrumen atau vokal di sekolah, studio, program komuniti dan pendidikan lanjutan, di Australia dan luar negara.", id: "Pengajar instrumen atau vokal di sekolah, studio, program komunitas dan pendidikan lanjutan, di Australia dan luar negeri.", hi: "स्कूल, स्टूडियो, कम्युनिटी प्रोग्राम और आगे की शिक्षा में वाद्य या गायन शिक्षक, ऑस्ट्रेलिया और विदेश में।" }
+- course: MC-PHMO
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-phmo
+  checked: 2026-12-07
+  summary: { en: "A career in public health practice.", zh: "公共卫生实务工作。", zh-TW: "公共衛生實務工作。", ja: "公衆衛生の実務の仕事。", ko: "공중보건 실무 분야의 일.", vi: "Sự nghiệp trong thực hành y tế công cộng.", ms: "Kerjaya dalam amalan kesihatan awam.", id: "Karier dalam praktik kesehatan masyarakat.", hi: "पब्लिक हेल्थ प्रैक्टिस में करियर।" }
+- course: 244CW
+  source: https://handbook.unimelb.edu.au/2027/courses/244cw
+  checked: 2026-12-07
+  summary: { en: "A career in public health practice.", zh: "公共卫生实务工作。", zh-TW: "公共衛生實務工作。", ja: "公衆衛生の実務の仕事。", ko: "공중보건 실무 분야의 일.", vi: "Sự nghiệp trong thực hành y tế công cộng.", ms: "Kerjaya dalam amalan kesihatan awam.", id: "Karier dalam praktik kesehatan masyarakat.", hi: "पब्लिक हेल्थ प्रैक्टिस में करियर।" }
+- course: MC-PROP
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-prop
+  checked: 2026-12-07
+  summary: { en: "Jobs in the property industry.", zh: "房地产行业的工作。", zh-TW: "不動產業的工作。", ja: "不動産業界の仕事。", ko: "부동산 업계의 일.", vi: "Việc làm trong ngành bất động sản.", ms: "Pekerjaan dalam industri hartanah.", id: "Pekerjaan di industri properti.", hi: "प्रॉपर्टी इंडस्ट्री में काम।" }
+- course: MC-PROPUP
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-propup
+  checked: 2026-12-07
+  summary: { en: "Jobs in property or urban planning; two professionally accredited degrees.", zh: "房地产或城市规划方面的工作；两个学位都有行业认证。", zh-TW: "不動產或都市計畫方面的工作；兩個學位都有專業認證。", ja: "不動産または都市計画の仕事。2つとも専門団体の認定を受けた学位です。", ko: "부동산 또는 도시계획 분야의 일. 두 학위 모두 전문 인증을 받았습니다.", vi: "Việc làm trong bất động sản hoặc quy hoạch đô thị; cả hai bằng đều được công nhận nghề nghiệp.", ms: "Pekerjaan dalam hartanah atau perancangan bandar; kedua-dua ijazah diiktiraf secara profesional.", id: "Pekerjaan di properti atau perencanaan kota; kedua gelar terakreditasi profesional.", hi: "प्रॉपर्टी या अर्बन प्लानिंग में काम; दोनों डिग्रियाँ प्रोफ़ेशनल रूप से मान्य।" }
+- course: MC-PSYCHED
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-psyched
+  checked: 2026-12-07
+  summary: { en: "Registered psychologist working on development and learning. Accredited by APAC; leads to general registration and the registrar program for the Educational and Developmental endorsement.", zh: "注册心理学家，专注发展与学习问题。课程获澳大利亚心理学认证委员会（APAC）认证，毕业可获普通注册，并可进入教育与发展心理学方向的注册实习项目。", zh-TW: "註冊心理師，專注發展與學習問題。課程獲澳洲心理學認證委員會（APAC）認證，畢業可獲一般註冊，並可進入教育與發展心理學方向的註冊實習計畫。", ja: "発達・学習を支援する登録心理士。APAC 認定課程で、一般登録と、教育・発達心理の専門認定に向けたレジストラー制度につながります。", ko: "발달·학습 문제를 다루는 등록 심리학자. APAC 인증 과정으로, 일반 등록과 교육·발달 심리 전문 인정을 위한 레지스트라 과정으로 이어집니다.", vi: "Nhà tâm lý học có đăng ký về phát triển và học tập. Được APAC công nhận; dẫn tới đăng ký hành nghề chung và chương trình registrar cho chuyên ngành Giáo dục và Phát triển.", ms: "Ahli psikologi berdaftar dalam perkembangan dan pembelajaran. Diiktiraf APAC; membawa kepada pendaftaran am dan program registrar untuk pengendorsan Pendidikan dan Perkembangan.", id: "Psikolog teregistrasi untuk perkembangan dan belajar. Terakreditasi APAC; mengarah ke registrasi umum dan program registrar untuk endorsemen Pendidikan dan Perkembangan.", hi: "विकास और सीखने पर काम करने वाले रजिस्टर्ड साइकोलॉजिस्ट। APAC से मान्य; जनरल रजिस्ट्रेशन और Educational and Developmental एंडोर्समेंट के रजिस्ट्रार प्रोग्राम तक ले जाता है।" }
+- course: MC-PUBCOM
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-pubcom
+  checked: 2026-12-07
+  summary: { en: "Publishing and communication.", zh: "出版和传播行业。", zh-TW: "出版和傳播產業。", ja: "出版・コミュニケーション業界。", ko: "출판·커뮤니케이션 업계.", vi: "Xuất bản và truyền thông.", ms: "Penerbitan dan komunikasi.", id: "Penerbitan dan komunikasi.", hi: "पब्लिशिंग और कम्युनिकेशन।" }
+- course: MC-SOCW
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-socw
+  checked: 2026-12-07
+  summary: { en: "Social worker: an entry qualification into the profession, accredited by the Australian Association of Social Workers (AASW).", zh: "社工：进入社工行业的资格，获澳大利亚社工协会（AASW）认证。", zh-TW: "社工：進入社工專業的資格，獲澳洲社工協會（AASW）認證。", ja: "ソーシャルワーカー：職業に就くための資格で、豪州ソーシャルワーカー協会（AASW）の認定課程です。", ko: "사회복지사: 직업 진입 자격이며 호주 사회복지사협회(AASW) 인증 과정입니다.", vi: "Nhân viên công tác xã hội: bằng cấp đầu vào của nghề, được Hiệp hội Công tác Xã hội Úc (AASW) công nhận.", ms: "Pekerja sosial: kelayakan kemasukan ke profesion, diiktiraf oleh Australian Association of Social Workers (AASW).", id: "Pekerja sosial: kualifikasi masuk profesi, terakreditasi Australian Association of Social Workers (AASW).", hi: "सोशल वर्कर: इस पेशे में आने की योग्यता, Australian Association of Social Workers (AASW) से मान्य।" }
+- course: MC-SPCHPTH
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-spchpth
+  checked: 2026-12-07
+  summary: { en: "Speech pathologist, ready to enter the profession.", zh: "言语病理师，毕业即可入行。", zh-TW: "語言治療師，畢業即可入行。", ja: "言語聴覚士（スピーチ・パソロジスト）として職に就けます。", ko: "언어치료사로 바로 일할 수 있습니다.", vi: "Chuyên viên âm ngữ trị liệu, sẵn sàng hành nghề.", ms: "Ahli patologi pertuturan, sedia memasuki profesion.", id: "Terapis wicara, siap masuk profesi.", hi: "स्पीच पैथोलॉजिस्ट, पेशे में आने के लिए तैयार।" }
+- course: MC-TCHECP
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-tchecp
+  checked: 2026-12-07
+  summary: { en: "Teaching in early childhood and primary schools.", zh: "幼儿教育和小学教师。", zh-TW: "幼兒教育和小學教師。", ja: "幼児教育と小学校の教員。", ko: "유아 교육과 초등학교 교사.", vi: "Giáo viên mầm non và tiểu học.", ms: "Mengajar di pendidikan awal kanak-kanak dan sekolah rendah.", id: "Mengajar di PAUD dan sekolah dasar.", hi: "अर्ली चाइल्डहुड और प्राइमरी स्कूल में पढ़ाना।" }
+- course: MC-TEACHEC
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-teachec
+  checked: 2026-12-07
+  summary: { en: "Registered early childhood teacher (children from birth to eight).", zh: "注册幼教老师（0 到 8 岁儿童）。", zh-TW: "註冊幼教老師（0 到 8 歲兒童）。", ja: "登録幼児教育教員（0〜8歳）。", ko: "등록 유아 교사(0~8세).", vi: "Giáo viên mầm non có đăng ký (trẻ từ sơ sinh đến 8 tuổi).", ms: "Guru pendidikan awal kanak-kanak berdaftar (kanak-kanak 0 hingga 8 tahun).", id: "Guru PAUD teregistrasi (anak usia 0 sampai 8 tahun).", hi: "रजिस्टर्ड अर्ली चाइल्डहुड टीचर (जन्म से 8 साल तक के बच्चे)।" }
+- course: MC-TEACHPR
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-teachpr
+  checked: 2026-12-07
+  summary: { en: "Primary school teacher (children aged 5 to 12).", zh: "小学教师（5 到 12 岁儿童）。", zh-TW: "小學教師（5 到 12 歲兒童）。", ja: "小学校教員（5〜12歳）。", ko: "초등학교 교사(5~12세).", vi: "Giáo viên tiểu học (trẻ 5 đến 12 tuổi).", ms: "Guru sekolah rendah (kanak-kanak 5 hingga 12 tahun).", id: "Guru sekolah dasar (anak usia 5 sampai 12 tahun).", hi: "प्राइमरी स्कूल टीचर (5 से 12 साल के बच्चे)।" }
+- course: MC-TEACHSA
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-teachsa
+  checked: 2026-12-07
+  summary: { en: "Secondary school teacher, qualified in two learning areas.", zh: "中学教师，可教两个学科领域。", zh-TW: "中學教師，可教兩個學科領域。", ja: "中等学校の教員（2つの教科を担当可能）。", ko: "중등학교 교사(두 과목 영역 지도 자격).", vi: "Giáo viên trung học, đủ chuẩn dạy hai lĩnh vực.", ms: "Guru sekolah menengah, layak mengajar dua bidang pembelajaran.", id: "Guru sekolah menengah, berkualifikasi di dua bidang pelajaran.", hi: "सेकेंडरी स्कूल टीचर, दो विषयों में योग्य।" }
+- course: MC-TEACHSI
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-teachsi
+  checked: 2026-12-07
+  summary: { en: "Secondary school teacher, employed in a school while you study.", zh: "中学教师，读书期间就在学校受聘工作。", zh-TW: "中學教師，就讀期間就在學校受聘工作。", ja: "在学中から学校に雇用される中等学校教員。", ko: "재학 중 학교에 고용되어 일하는 중등학교 교사.", vi: "Giáo viên trung học, được trường tuyển dụng ngay trong lúc học.", ms: "Guru sekolah menengah, bekerja di sekolah sambil belajar.", id: "Guru sekolah menengah, sudah dipekerjakan di sekolah selama kuliah.", hi: "सेकेंडरी स्कूल टीचर, पढ़ाई के दौरान ही स्कूल में नौकरी।" }
+- course: MC-TESOL
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-tesol
+  checked: 2026-12-07
+  summary: { en: "For registered teachers. It doesn't qualify you to register as a teacher.", zh: "面向已注册的教师。这门课不能让你注册成为教师。", zh-TW: "面向已註冊的教師。這門課不能讓你註冊成為教師。", ja: "登録済みの教員向け。教員登録の資格にはなりません。", ko: "등록된 교사를 위한 과정. 교사 등록 자격은 주어지지 않습니다.", vi: "Dành cho giáo viên đã đăng ký. Không đủ điều kiện đăng ký làm giáo viên.", ms: "Untuk guru berdaftar. Tidak melayakkan anda berdaftar sebagai guru.", id: "Untuk guru teregistrasi. Tidak memenuhi syarat registrasi sebagai guru.", hi: "रजिस्टर्ड टीचर्स के लिए। इससे टीचर के रूप में रजिस्ट्रेशन नहीं मिलता।" }
+- course: MC-TRANINT
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-tranint
+  checked: 2026-12-07
+  summary: { en: "Professional translator and interpreter in government, business, law, international relations or technical fields.", zh: "在政府、商业、法律、国际关系或技术领域担任专业笔译和口译。", zh-TW: "在政府、商業、法律、國際關係或技術領域擔任專業筆譯和口譯。", ja: "政府・ビジネス・法律・国際関係・技術分野のプロ翻訳者・通訳者。", ko: "정부·비즈니스·법률·국제 관계·기술 분야의 전문 번역가·통역사.", vi: "Biên dịch và phiên dịch chuyên nghiệp trong chính phủ, kinh doanh, luật, quan hệ quốc tế hoặc kỹ thuật.", ms: "Penterjemah dan jurubahasa profesional dalam kerajaan, perniagaan, undang-undang, hubungan antarabangsa atau bidang teknikal.", id: "Penerjemah dan juru bahasa profesional di pemerintahan, bisnis, hukum, hubungan internasional atau bidang teknis.", hi: "सरकार, बिज़नेस, क़ानून, अंतरराष्ट्रीय संबंध या तकनीकी क्षेत्रों में प्रोफ़ेशनल अनुवादक और दुभाषिया।" }
+- course: MC-URBHORT
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-urbhort
+  checked: 2026-12-07
+  summary: { en: "Tree management, urban parks, revegetation, landscape design and construction, and nursery management.", zh: "树木管理、城市公园、植被恢复、景观设计与施工、苗圃管理。", zh-TW: "樹木管理、都市公園、植被復育、景觀設計與施工、苗圃管理。", ja: "樹木管理、都市公園、植生回復、ランドスケープの設計・施工、苗圃管理。", ko: "수목 관리, 도시 공원, 식생 복원, 조경 설계·시공, 묘포 관리.", vi: "Quản lý cây xanh, công viên đô thị, phục hồi thảm thực vật, thiết kế và thi công cảnh quan, quản lý vườn ươm.", ms: "Pengurusan pokok, taman bandar, penanaman semula, reka bentuk dan pembinaan landskap, serta pengurusan tapak semaian.", id: "Manajemen pohon, taman kota, revegetasi, desain dan konstruksi lanskap, dan manajemen pembibitan.", hi: "पेड़ प्रबंधन, शहरी पार्क, हरियाली बहाली, लैंडस्केप डिज़ाइन और निर्माण, और नर्सरी प्रबंधन।" }
+- course: 038AB
+  source: https://handbook.unimelb.edu.au/2027/courses/038ab
+  checked: 2026-12-07
+  summary: { en: "A career in art museums and galleries.", zh: "美术馆和画廊方面的工作。", zh-TW: "美術館和畫廊方面的工作。", ja: "美術館・ギャラリーの仕事。", ko: "미술관·갤러리 분야의 일.", vi: "Làm việc trong bảo tàng nghệ thuật và phòng tranh.", ms: "Kerjaya di muzium seni dan galeri.", id: "Karier di museum seni dan galeri.", hi: "आर्ट म्यूज़ियम और गैलरी में करियर।" }
+- course: 175AA
+  source: https://handbook.unimelb.edu.au/2027/courses/175aa
+  checked: 2026-12-07
+  summary: { en: "Management in the arts, entertainment and cultural industries, and cultural policy in government or peak bodies.", zh: "艺术、娱乐和文化行业的管理工作，以及政府或行业机构的文化政策工作。", zh-TW: "藝術、娛樂和文化產業的管理工作，以及政府或產業組織的文化政策工作。", ja: "芸術・エンタメ・文化産業のマネジメント、政府や業界団体での文化政策。", ko: "예술·엔터테인먼트·문화 산업의 관리 직무, 정부나 업계 단체의 문화 정책.", vi: "Quản lý trong ngành nghệ thuật, giải trí và văn hóa, và chính sách văn hóa tại chính phủ hoặc hiệp hội ngành.", ms: "Pengurusan dalam industri seni, hiburan dan budaya, serta dasar budaya di kerajaan atau badan induk.", id: "Manajemen di industri seni, hiburan dan budaya, serta kebijakan budaya di pemerintahan atau asosiasi.", hi: "आर्ट्स, एंटरटेनमेंट और सांस्कृतिक उद्योगों में मैनेजमेंट, और सरकार या उद्योग संस्थाओं में सांस्कृतिक नीति।" }
+- course: 277AA
+  source: https://handbook.unimelb.edu.au/2027/courses/277aa
+  checked: 2026-12-07
+  summary: { en: "Patent or trade marks attorney in Australia and New Zealand; many subjects are accredited by the Trans-Tasman IP Attorneys Board.", zh: "澳大利亚和新西兰的专利或商标代理人；很多科目获跨塔斯曼知识产权代理人委员会认证。", zh-TW: "澳洲和紐西蘭的專利或商標代理人；很多科目獲跨塔斯曼智慧財產代理人委員會認證。", ja: "豪州・NZの弁理士（特許・商標）。多くの科目が Trans-Tasman IP Attorneys Board の認定を受けています。", ko: "호주·뉴질랜드의 특허·상표 변리사. 많은 과목이 Trans-Tasman IP Attorneys Board 인증을 받았습니다.", vi: "Đại diện sáng chế hoặc nhãn hiệu tại Úc và New Zealand; nhiều môn được Trans-Tasman IP Attorneys Board công nhận.", ms: "Peguam paten atau cap dagangan di Australia dan New Zealand; banyak subjek diiktiraf oleh Trans-Tasman IP Attorneys Board.", id: "Konsultan paten atau merek di Australia dan Selandia Baru; banyak mata kuliah terakreditasi Trans-Tasman IP Attorneys Board.", hi: "ऑस्ट्रेलिया और न्यूज़ीलैंड में पेटेंट या ट्रेडमार्क अटॉर्नी; कई विषय Trans-Tasman IP Attorneys Board से मान्य।" }
+- course: 305BB
+  source: https://handbook.unimelb.edu.au/2027/courses/305bb
+  checked: 2026-12-07
+  summary: { en: "Audiologist: diagnosing and managing hearing and balance disorders.", zh: "听力师：诊断和处理听力与平衡障碍。", zh-TW: "聽力師：診斷和處理聽力與平衡障礙。", ja: "オーディオロジスト：聴覚・平衡障害の診断と管理。", ko: "청각사: 청각·평형 장애의 진단과 관리.", vi: "Chuyên viên thính học: chẩn đoán và xử lý rối loạn thính giác và thăng bằng.", ms: "Audiologis: mendiagnosis dan mengurus gangguan pendengaran dan keseimbangan.", id: "Audiolog: mendiagnosis dan menangani gangguan pendengaran dan keseimbangan.", hi: "ऑडियोलॉजिस्ट: सुनने और संतुलन की समस्याओं का निदान और इलाज।" }
+- course: 439FS
+  source: https://handbook.unimelb.edu.au/2027/courses/439fs
+  checked: 2026-12-07
+  summary: { en: "The food industry: research and technical roles in food companies, and managing food production.", zh: "食品行业：食品公司的研发和技术岗位，以及食品生产管理。", zh-TW: "食品產業：食品公司的研發和技術職位，以及食品生產管理。", ja: "食品業界：食品企業の研究・技術職、食品生産の管理。", ko: "식품 업계: 식품 기업의 연구·기술 직무, 식품 생산 관리.", vi: "Ngành thực phẩm: vị trí nghiên cứu và kỹ thuật ở công ty thực phẩm, và quản lý sản xuất thực phẩm.", ms: "Industri makanan: peranan penyelidikan dan teknikal di syarikat makanan, serta pengurusan pengeluaran makanan.", id: "Industri pangan: peran riset dan teknis di perusahaan pangan, dan manajemen produksi pangan.", hi: "फ़ूड इंडस्ट्री: फ़ूड कंपनियों में रिसर्च और टेक्निकल भूमिकाएँ, और फ़ूड प्रोडक्शन का प्रबंधन।" }
+- course: 991AA
+  source: https://handbook.unimelb.edu.au/2027/courses/991aa
+  checked: 2026-12-07
+  summary: { en: "Professional biostatistician, or a research degree.", zh: "专业生物统计师，或继续读研究型学位。", zh-TW: "專業生物統計師，或繼續讀研究型學位。", ja: "プロの生物統計家、または研究学位への進学。", ko: "전문 생물통계학자, 또는 연구 학위 진학.", vi: "Chuyên gia thống kê sinh học, hoặc học tiếp bậc nghiên cứu.", ms: "Ahli biostatistik profesional, atau ijazah penyelidikan.", id: "Biostatistikawan profesional, atau lanjut ke gelar riset.", hi: "प्रोफ़ेशनल बायोस्टैटिस्टिशियन, या रिसर्च डिग्री।" }
+- course: MC-BIOSENH
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-biosenh
+  checked: 2026-12-07
+  summary: { en: "Professional biostatistician, or a research degree.", zh: "专业生物统计师，或继续读研究型学位。", zh-TW: "專業生物統計師，或繼續讀研究型學位。", ja: "プロの生物統計家、または研究学位への進学。", ko: "전문 생물통계학자, 또는 연구 학위 진학.", vi: "Chuyên gia thống kê sinh học, hoặc học tiếp bậc nghiên cứu.", ms: "Ahli biostatistik profesional, atau ijazah penyelidikan.", id: "Biostatistikawan profesional, atau lanjut ke gelar riset.", hi: "प्रोफ़ेशनल बायोस्टैटिस्टिशियन, या रिसर्च डिग्री।" }
+- course: 527CL
+  source: https://handbook.unimelb.edu.au/2027/courses/527cl
+  checked: 2026-12-07
+  summary: { en: "Registered psychologist in clinical psychology. Accredited by APAC for general registration.", zh: "临床心理方向的注册心理学家。课程获澳大利亚心理学认证委员会（APAC）认证，可获普通注册。", zh-TW: "臨床心理方向的註冊心理師。課程獲澳洲心理學認證委員會（APAC）認證，可獲一般註冊。", ja: "臨床心理の登録心理士。一般登録のための APAC 認定課程です。", ko: "임상 심리 분야의 등록 심리학자. 일반 등록을 위한 APAC 인증 과정입니다.", vi: "Nhà tâm lý học lâm sàng có đăng ký. Được APAC công nhận để đăng ký hành nghề chung.", ms: "Ahli psikologi klinikal berdaftar. Diiktiraf APAC untuk pendaftaran am.", id: "Psikolog klinis teregistrasi. Terakreditasi APAC untuk registrasi umum.", hi: "क्लिनिकल साइकोलॉजी में रजिस्टर्ड साइकोलॉजिस्ट। जनरल रजिस्ट्रेशन के लिए APAC से मान्य।" }
+- course: 527CN
+  source: https://handbook.unimelb.edu.au/2027/courses/527cn
+  checked: 2026-12-07
+  summary: { en: "Registered psychologist in clinical neuropsychology. Accredited by APAC for general registration.", zh: "临床神经心理方向的注册心理学家。课程获澳大利亚心理学认证委员会（APAC）认证，可获普通注册。", zh-TW: "臨床神經心理方向的註冊心理師。課程獲澳洲心理學認證委員會（APAC）認證，可獲一般註冊。", ja: "臨床神経心理の登録心理士。一般登録のための APAC 認定課程です。", ko: "임상 신경심리 분야의 등록 심리학자. 일반 등록을 위한 APAC 인증 과정입니다.", vi: "Nhà tâm lý học thần kinh lâm sàng có đăng ký. Được APAC công nhận để đăng ký hành nghề chung.", ms: "Ahli psikologi neuropsikologi klinikal berdaftar. Diiktiraf APAC untuk pendaftaran am.", id: "Psikolog neuropsikologi klinis teregistrasi. Terakreditasi APAC untuk registrasi umum.", hi: "क्लिनिकल न्यूरोसाइकोलॉजी में रजिस्टर्ड साइकोलॉजिस्ट। जनरल रजिस्ट्रेशन के लिए APAC से मान्य।" }
+- course: M04AA
+  source: https://handbook.unimelb.edu.au/2027/courses/m04aa
+  checked: 2026-12-07
+  summary: { en: "Registered music therapist with the Australian Music Therapy Association.", zh: "在澳大利亚音乐治疗协会注册的音乐治疗师。", zh-TW: "在澳洲音樂治療協會註冊的音樂治療師。", ja: "豪州音楽療法協会に登録する音楽療法士。", ko: "호주 음악치료협회에 등록하는 음악치료사.", vi: "Nhà trị liệu âm nhạc đăng ký với Hiệp hội Trị liệu Âm nhạc Úc.", ms: "Ahli terapi muzik berdaftar dengan Australian Music Therapy Association.", id: "Terapis musik teregistrasi di Australian Music Therapy Association.", hi: "Australian Music Therapy Association में रजिस्टर्ड म्यूज़िक थेरेपिस्ट।" }
+- course: MC-DATASC
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-datasc
+  checked: 2026-12-07
+  summary: { en: "A career in data analytics.", zh: "数据分析方面的工作。", zh-TW: "資料分析方面的工作。", ja: "データ分析の仕事。", ko: "데이터 분석 분야의 일.", vi: "Sự nghiệp trong phân tích dữ liệu.", ms: "Kerjaya dalam analitik data.", id: "Karier di analitik data.", hi: "डेटा एनालिटिक्स में करियर।" }
+- course: MC-AGSC
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-agsc
+  checked: 2026-12-07
+  summary: { en: "Public or private sector work in agricultural production, environmental, economic and bioresearch services, and community organisations.", zh: "在政府或企业从事农业生产、环境、经济、生物研究服务以及社区组织方面的工作。", zh-TW: "在政府或企業從事農業生產、環境、經濟、生物研究服務以及社區組織方面的工作。", ja: "官民の農業生産、環境、経済、バイオ研究サービス、地域団体での仕事。", ko: "공공·민간 부문의 농업 생산, 환경, 경제, 생물 연구 서비스, 지역 단체 분야의 일.", vi: "Làm việc ở khu vực công hoặc tư trong sản xuất nông nghiệp, môi trường, kinh tế, dịch vụ nghiên cứu sinh học và tổ chức cộng đồng.", ms: "Kerja sektor awam atau swasta dalam pengeluaran pertanian, alam sekitar, ekonomi, perkhidmatan biopenyelidikan dan pertubuhan komuniti.", id: "Bekerja di sektor publik atau swasta dalam produksi pertanian, lingkungan, ekonomi, layanan riset hayati dan organisasi masyarakat.", hi: "पब्लिक या प्राइवेट सेक्टर में कृषि उत्पादन, पर्यावरण, अर्थशास्त्र, बायो-रिसर्च सेवाओं और सामुदायिक संगठनों में काम।" }
+- course: MC-AGSCDA
+  source: https://handbook.unimelb.edu.au/2027/courses/mc-agscda
+  checked: 2026-12-07
+  summary: { en: "Public or private sector work in agribusiness, agricultural production, environmental and bioresearch services, and community organisations.", zh: "在政府或企业从事农业经营、农业生产、环境、生物研究服务以及社区组织方面的工作。", zh-TW: "在政府或企業從事農企業、農業生產、環境、生物研究服務以及社區組織方面的工作。", ja: "官民のアグリビジネス、農業生産、環境、バイオ研究サービス、地域団体での仕事。", ko: "공공·민간 부문의 농업 비즈니스, 농업 생산, 환경, 생물 연구 서비스, 지역 단체 분야의 일.", vi: "Làm việc ở khu vực công hoặc tư trong kinh doanh nông nghiệp, sản xuất nông nghiệp, dịch vụ môi trường và nghiên cứu sinh học, và tổ chức cộng đồng.", ms: "Kerja sektor awam atau swasta dalam agroperniagaan, pengeluaran pertanian, perkhidmatan alam sekitar dan biopenyelidikan, serta pertubuhan komuniti.", id: "Bekerja di sektor publik atau swasta dalam agribisnis, produksi pertanian, layanan lingkungan dan riset hayati, dan organisasi masyarakat.", hi: "पब्लिक या प्राइवेट सेक्टर में एग्रीबिज़नेस, कृषि उत्पादन, पर्यावरण और बायो-रिसर्च सेवाओं, और सामुदायिक संगठनों में काम।" }
