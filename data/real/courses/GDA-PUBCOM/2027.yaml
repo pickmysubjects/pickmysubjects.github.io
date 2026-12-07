@@ -1,0 +1,33 @@
+# Graduate Diploma in Publishing and Communications (Advanced), 2027 Handbook. Facts re-expressed in our own words.
+# Two compulsory subjects, at least 50 points of electives, and up to 25 points of additional electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GDA-PUBCOM
+title: Graduate Diploma in Publishing and Communications (Advanced)
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gda-pubcom/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [PUBL90001, PUBL90002]
+    description: The 2 compulsory subjects
+  - id: electives-1
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [MULT90019, PUBL90003, PUBL90004, PUBL90006, PUBL90009, PUBL90010, PUBL90014, PUBL90015, PUBL90019] }
+    description: Electives (50 points)
+  - id: electives-2
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [MULT90019, PUBL90003, PUBL90004, PUBL90006, PUBL90009, PUBL90010, PUBL90014, PUBL90015, PUBL90019, MECM90046, MECM90048, JOUR90029] }
+    description: Electives (25 points)

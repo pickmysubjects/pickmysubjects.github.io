@@ -1,0 +1,28 @@
+# Graduate Diploma in Journalism (Advanced), 2027 Handbook. Facts re-expressed in our own words.
+# Three compulsory subjects (50 points; JOUR90001 recommended first) and 50 points of electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GDA-JOURN
+title: Graduate Diploma in Journalism (Advanced)
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gda-journ/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [JOUR90001, JOUR90005, JOUR90006]
+    description: The 3 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [JOUR90004, JOUR90008, JOUR90009, JOUR90013, MECM90007, JOUR90028] }
+    description: Electives (50 points)
