@@ -1,0 +1,19 @@
+code: ANAT90028
+title: Prosection Project
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  all:
+    - subject: ANAT90017
+      concurrent: true
+    - subject: ANAT90018
+      concurrent: true
+    - manual: "To be considered eligible for enrolment into Prosection Project: students must have completed at least 25 points of elective subjects with an average of 85% or higher, with all enrolments determined at the course coordinator's discretion."
+corequisites: none
+non_allowed: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/anat90028
+source_year: 2027
+verified_on: 2026-12-08

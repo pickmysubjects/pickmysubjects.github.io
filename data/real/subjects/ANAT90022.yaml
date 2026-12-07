@@ -1,0 +1,15 @@
+code: ANAT90022
+title: Thoracic Dissection
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  subject: ANAT90017
+  concurrent: true
+corequisites: none
+non_allowed: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/anat90022
+source_year: 2027
+verified_on: 2026-12-08

@@ -1,0 +1,15 @@
+code: DENT90035
+title: Advanced Clinical Practice 1
+level: 9
+points: 25
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/dent90035
+source_year: 2027
+verified_on: 2026-12-08

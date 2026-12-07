@@ -1,0 +1,24 @@
+code: ANAT90018
+title: Topographic Anatomy II
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: test
+    weight: 15
+  - kind: test
+    weight: 15
+  - kind: test
+    weight: 15
+  - kind: test
+    weight: 15
+  - kind: assignment
+    weight: 40
+handbook: https://handbook.unimelb.edu.au/2027/subjects/anat90018
+source_year: 2027
+verified_on: 2026-12-08
