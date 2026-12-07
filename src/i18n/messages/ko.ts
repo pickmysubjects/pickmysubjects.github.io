@@ -189,6 +189,7 @@ export const ko: Messages = {
     scholarLink: "대학원 연구 장학금",
     psychLink: "심리학자가 되는 방법",
     streamTitle: "이 분야의 Honours",
+    streamsOn: "Honours 분야별 조건은 이 전공 페이지에 있어요:",
     streamWam: "그리고 학위 전체 WAM이 최소 {min}이어야 해요.",
     stream: { geography: "지리학 Honours(이학부)는 지리학 전공과 2·3학년 지리학 과목 평균 70 이상을 요구해요.", chemistry: "화학 Honours(이학부)는 화학 전공을 요구해요.", pathology: "병리학 Honours(이학부)는 병리학 전공, 또는 다른 관련 전공과 PATH30001, PATH30002 이수를 요구해요.", accounting: "회계 Honours(상경대)는 이 전공의 3학년 과목 각각 70 이상, 그리고 BUSA20001 또는 ECOM30002(또는 동등 과목)를 요구해요.", actuarial: "보험계리 Honours(상경대)는 3학년 보험계리 과목 중 아무 네 과목에서 70 이상을 요구해요.", economics: "경제학 Honours(상경대)는 3학년 거시경제학, 미시경제학, Econometrics 2 각각 70 이상과 연구하고 싶은 분야를 한 쪽으로 설명한 글을 요구해요. 정원이 있어요.", finance: "금융 Honours(상경대)는 이 전공의 3학년 과목 각각과 Econometrics 2에서 70 이상을 요구해요. 정원이 있어요." },
   },

@@ -189,6 +189,7 @@ export const id: Messages = {
     scholarLink: "Beasiswa riset pascasarjana",
     psychLink: "Cara menjadi psikolog",
     streamTitle: "Honours di bidang ini",
+    streamsOn: "Syarat tiap aliran Honours ada di halaman major berikut:",
     streamWam: "Selain itu, WAM minimum gelar adalah {min}.",
     stream: { geography: "Honours Geografi (Sains) mensyaratkan major Geografi dan rata-rata minimal 70 di mata kuliah Geografi level 2 dan 3.", chemistry: "Honours Kimia (Sains) mensyaratkan major Kimia.", pathology: "Honours Patologi (Sains) mensyaratkan major Patologi, atau major lain yang relevan ditambah PATH30001 dan PATH30002.", accounting: "Honours Akuntansi (Commerce) mensyaratkan minimal 70 di setiap mata kuliah level 3 major ini, ditambah BUSA20001 atau ECOM30002 (atau yang setara).", actuarial: "Honours Aktuaria (Commerce) mensyaratkan minimal 70 di empat mata kuliah aktuaria level 3 mana pun.", economics: "Honours Ekonomi (Commerce) mensyaratkan minimal 70 di Makroekonomi dan Mikroekonomi level 3 serta Econometrics 2, ditambah deskripsi satu halaman tentang bidang yang ingin diteliti. Kuota terbatas.", finance: "Honours Keuangan (Commerce) mensyaratkan minimal 70 di setiap mata kuliah level 3 major ini dan di Econometrics 2. Kuota terbatas." },
   },

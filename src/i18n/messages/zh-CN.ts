@@ -189,6 +189,7 @@ export const zhCN: Messages = {
     scholarLink: "研究生研究奖学金",
     psychLink: "怎样成为心理学家",
     streamTitle: "这个方向的 Honours",
+    streamsOn: "具体某个 Honours 方向的要求，写在这些专业页上：",
     streamWam: "另外，整个学位的 WAM 至少要 {min}。",
     stream: { geography: "地理学 Honours（理学院）要求修完地理学 major，并且 2、3 年级地理课的平均分至少 70。", chemistry: "化学 Honours（理学院）要求修完化学 major。", pathology: "病理学 Honours（理学院）要求修完病理学 major，或者修其他相关 major 并修过 PATH30001 和 PATH30002。", accounting: "会计 Honours（商学院）要求这个 major 的每门 3 年级课至少 70 分，另外修过 BUSA20001 或 ECOM30002（或同等课程）。", actuarial: "精算 Honours（商学院）要求任意四门 3 年级精算课都至少 70 分。", economics: "经济学 Honours（商学院）要求 3 年级宏观经济学、微观经济学和 Econometrics 2 都至少 70 分，另外交一页想研究方向的说明。名额有限。", finance: "金融 Honours（商学院）要求这个 major 的每门 3 年级课和 Econometrics 2 都至少 70 分。名额有限。" },
   },

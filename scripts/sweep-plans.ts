@@ -9,11 +9,12 @@
  *
  * Prints one line per plan with a problem, then a count. Run `npm run data` first.
  */
-import { checkCourse, diplomaClash, findDiploma } from '../src/engine/courseRules'
+import { cannotCombine, checkCourse, diplomaClash, findComponent, findDiploma } from '../src/engine/courseRules'
 import { generatePlan, type GenerateInput } from '../src/engine/generate'
 import { checkTerms } from '../src/engine/planCheck'
 import { realData } from '../tests/realData'
 import { latestDataYear } from '../src/engine/dataYear'
+import { isGraduateCode } from '../src/engine/graduateCourses'
 
 const data = realData()
 // The newest Handbook year in the data, so the sweep follows the import (2027 and on).
@@ -49,7 +50,18 @@ for (const course of [...new Set(data.courses.map((c) => c.code))]) {
   if (majorsOnly) continue
   const first = majors[0]
   for (const minor of of(course, 'minor')) run(`${course} ${first} + minor ${minor}`, { course, major: first, minors: [minor] })
-  for (const spec of of(course, 'specialisation')) for (const major of majors) run(`${course} ${major} + ${spec}`, { course, major, specialisation: spec })
+  // Only the pairs the planner's setup offers: the specialisation's own major limits, and none the
+  // Handbook rules out or that can't both be completed.
+  const offered = (major: string | undefined, spec: string) => {
+    const s = findComponent(data, spec)
+    if (!s || !major) return !!s
+    if (s.requiresMajor.length && !s.requiresMajor.includes(major)) return false
+    if ((s.notWith ?? []).includes(major) || (findComponent(data, major)?.notWith ?? []).includes(spec)) return false
+    return !cannotCombine(data, major, spec)
+  }
+  for (const spec of of(course, 'specialisation')) for (const major of majors) if (offered(major, spec)) run(`${course} ${major} + ${spec}`, { course, major, specialisation: spec })
+  // Concurrent diplomas go with a bachelor's only; the planner never offers one with a master's.
+  if (isGraduateCode(course)) continue
   for (const d of data.diplomas ?? []) {
     for (const stream of d.streams?.length ? d.streams : [undefined]) {
       if (diplomaClash(data, findDiploma(data, d.code)!, { course, major: first, diplomaStream: stream })) continue

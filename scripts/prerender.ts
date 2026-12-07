@@ -15,7 +15,7 @@
 import './releaseGlobals'
 import { isGraduateCode, registerGraduateCourses } from '../src/engine/graduateCourses'
 import { isCourseCard, withCourseCards } from '../src/engine/courseCards'
-import { HONOURS_TABLE, honoursEntryUrl, honoursStream } from '../src/content/honours'
+import { HONOURS_STREAMS, HONOURS_TABLE, honoursEntryUrl, honoursStream } from '../src/content/honours'
 import { APP_VERSION, copyright, releaseDate } from '../src/release'
 import { localTitle, pickLocalized, withLocalTitle } from '../src/i18n/localized'
 import { degreeCourses, latestCourse } from '../src/engine/courseRules'
@@ -766,7 +766,7 @@ function guideBody(code: LocaleCode, t: Translate, page: GuideCategory | 'overvi
       `<h3>${esc(t('honours.qWhat'))}</h3>`, `<p>${linked(t('honours.what'))}</p>`, `<p>${linked(t('honours.whatLeads'))}</p>`,
       `<h3>${esc(t('honours.qWhich'))}</h3>`,
       `<table><thead><tr><th>${esc(t('honours.colDegree'))}</th><th>${esc(t('honours.colWam'))}</th><th>${esc(t('honours.colRecent'))}</th><th>${esc(t('honours.colExtra'))}</th></tr></thead><tbody>${HONOURS_TABLE.map((r) => `<tr><td>${esc(r.degree)}</td><td>${r.minWam}</td><td>${r.withinYears ? esc(t('honours.within', { n: r.withinYears })) : '—'}</td><td>${r.extra ? esc(t(`honours.extra.${r.extra}`)) : '—'}</td></tr>`).join('')}</tbody></table>`,
-      `<ul>${['major', 'notPromise', 'overseas', 'medsci'].map((k) => `<li>${linked(t(`honours.${k}`))}</li>`).join('')}</ul>`,
+      `<ul>${['major', 'notPromise', 'overseas', 'medsci'].map((k) => `<li>${linked(t(`honours.${k}`))}${k === 'major' ? ` ${esc(t('honours.streamsOn'))} ${Object.entries(HONOURS_STREAMS).map(([id, s]) => `<a href="${href(code, `majors/${id}`)}">${esc(s.title)}</a>`).join(', ')}` : ''}</li>`).join('')}</ul>`,
       `<h3>${esc(t('honours.qApply'))}</h3>`, `<ol>${['step1', 'step2', 'step3'].map((k) => `<li>${linked(t(`honours.${k}`))}</li>`).join('')}</ol>`, `<p>${linked(t('honours.artsDates'))}</p>`,
       `<h3>${esc(t('honours.qCost'))}</h3>`, `<p>${linked(t('honours.cost'))}</p>`,
       `<h3>${esc(t('honours.qPhd'))}</h3>`, `<p>${linked(t('honours.phd'))}</p>`, `<p>${linked(t('honours.phdArts'))} ${esc(t('honours.researchMasters'))}</p>`, `<p>${esc(t('honours.mastersThesis'))}</p>`,

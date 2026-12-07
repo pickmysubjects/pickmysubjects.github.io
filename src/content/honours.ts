@@ -59,14 +59,14 @@ export const HONOURS_TABLE: readonly { degree: string; minWam: number; withinYea
  * Only where an official rule exists; every other major gets nothing here. The value is a message
  * key under honours.stream.
  */
-export const HONOURS_STREAMS: Readonly<Record<string, { course: string; key: 'geography' | 'chemistry' | 'pathology' | 'accounting' | 'actuarial' | 'economics' | 'finance' }>> = {
-  geography: { course: 'B-SCI', key: 'geography' },
-  chemistry: { course: 'B-SCI', key: 'chemistry' },
-  pathology: { course: 'B-SCI', key: 'pathology' },
-  accounting: { course: 'B-COM', key: 'accounting' },
-  'actuarial-studies': { course: 'B-COM', key: 'actuarial' },
-  economics: { course: 'B-COM', key: 'economics' },
-  finance: { course: 'B-COM', key: 'finance' },
+export const HONOURS_STREAMS: Readonly<Record<string, { course: string; title: string; key: 'geography' | 'chemistry' | 'pathology' | 'accounting' | 'actuarial' | 'economics' | 'finance' }>> = {
+  geography: { title: 'Geography', course: 'B-SCI', key: 'geography' },
+  chemistry: { title: 'Chemistry', course: 'B-SCI', key: 'chemistry' },
+  pathology: { title: 'Pathology', course: 'B-SCI', key: 'pathology' },
+  accounting: { title: 'Accounting', course: 'B-COM', key: 'accounting' },
+  'actuarial-studies': { title: 'Actuarial Studies', course: 'B-COM', key: 'actuarial' },
+  economics: { title: 'Economics', course: 'B-COM', key: 'economics' },
+  finance: { title: 'Finance', course: 'B-COM', key: 'finance' },
 }
 
 /** The Honours stream rule shown on a major's page, or null (only the majors above, in their own degree). */

@@ -189,6 +189,7 @@ export const vi: Messages = {
     scholarLink: "Học bổng nghiên cứu sau đại học",
     psychLink: "Làm sao để trở thành nhà tâm lý học",
     streamTitle: "Honours trong lĩnh vực này",
+    streamsOn: "Điều kiện cho từng hướng Honours có trên các trang chuyên ngành này:",
     streamWam: "Ngoài ra WAM của cả bằng phải đạt tối thiểu {min}.",
     stream: { geography: "Honours Địa lý (Khoa học) yêu cầu major Địa lý và điểm trung bình các môn Địa lý cấp 2 và 3 ít nhất 70.", chemistry: "Honours Hóa học (Khoa học) yêu cầu major Hóa học.", pathology: "Honours Bệnh học (Khoa học) yêu cầu major Bệnh học, hoặc một major liên quan khác cùng PATH30001 và PATH30002.", accounting: "Honours Kế toán (Thương mại) yêu cầu ít nhất 70 ở mỗi môn cấp 3 của major này, cùng BUSA20001 hoặc ECOM30002 (hoặc môn tương đương).", actuarial: "Honours Định phí bảo hiểm (Thương mại) yêu cầu ít nhất 70 ở bốn môn định phí cấp 3 bất kỳ.", economics: "Honours Kinh tế (Thương mại) yêu cầu ít nhất 70 ở Kinh tế vĩ mô và vi mô cấp 3 và Econometrics 2, cùng một trang mô tả lĩnh vực bạn muốn nghiên cứu. Số chỗ có hạn.", finance: "Honours Tài chính (Thương mại) yêu cầu ít nhất 70 ở mỗi môn cấp 3 của major này và ở Econometrics 2. Số chỗ có hạn." },
   },

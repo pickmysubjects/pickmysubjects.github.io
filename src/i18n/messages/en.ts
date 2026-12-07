@@ -194,6 +194,7 @@ export const en = {
     scholarLink: "Graduate research scholarships",
     psychLink: "How to become a psychologist",
     streamTitle: "Honours in this area",
+    streamsOn: "Requirements for a specific Honours stream are on these major pages:",
     streamWam: "Plus the degree's minimum WAM of {min}.",
     stream: { geography: "Geography Honours (Science) asks for the Geography major and an average of at least 70 in your level-2 and level-3 Geography subjects.", chemistry: "Chemistry Honours (Science) asks for the Chemistry major.", pathology: "Pathology Honours (Science) asks for the Pathology major, or another relevant major plus PATH30001 and PATH30002.", accounting: "Accounting Honours (Commerce) asks for at least 70 in each level-3 subject of this major, plus BUSA20001 or ECOM30002 (or an equivalent).", actuarial: "Actuarial Honours (Commerce) asks for at least 70 in any four level-3 actuarial subjects.", economics: "Economics Honours (Commerce) asks for at least 70 in level-3 Macroeconomics and Microeconomics and in Econometrics 2, plus a one-page description of the area you want to research. Places are limited.", finance: "Finance Honours (Commerce) asks for at least 70 in each level-3 subject of this major and in Econometrics 2. Places are limited." },
   },

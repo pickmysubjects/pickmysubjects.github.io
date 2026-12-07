@@ -189,6 +189,7 @@ export const ms: Messages = {
     scholarLink: "Biasiswa penyelidikan siswazah",
     psychLink: "Cara menjadi ahli psikologi",
     streamTitle: "Honours dalam bidang ini",
+    streamsOn: "Syarat bagi aliran Honours tertentu ada di halaman major ini:",
     streamWam: "Selain itu, WAM minimum ijazah ialah {min}.",
     stream: { geography: "Honours Geografi (Sains) memerlukan major Geografi dan purata sekurang-kurangnya 70 dalam subjek Geografi tahap 2 dan 3.", chemistry: "Honours Kimia (Sains) memerlukan major Kimia.", pathology: "Honours Patologi (Sains) memerlukan major Patologi, atau major lain yang berkaitan serta PATH30001 dan PATH30002.", accounting: "Honours Perakaunan (Perdagangan) memerlukan sekurang-kurangnya 70 dalam setiap subjek tahap 3 major ini, serta BUSA20001 atau ECOM30002 (atau setara).", actuarial: "Honours Aktuari (Perdagangan) memerlukan sekurang-kurangnya 70 dalam mana-mana empat subjek aktuari tahap 3.", economics: "Honours Ekonomi (Perdagangan) memerlukan sekurang-kurangnya 70 dalam Makroekonomi dan Mikroekonomi tahap 3 serta Econometrics 2, dan penerangan satu halaman tentang bidang yang ingin dikaji. Tempat terhad.", finance: "Honours Kewangan (Perdagangan) memerlukan sekurang-kurangnya 70 dalam setiap subjek tahap 3 major ini dan dalam Econometrics 2. Tempat terhad." },
   },
