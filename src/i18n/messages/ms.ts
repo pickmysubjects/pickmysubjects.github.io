@@ -2098,6 +2098,7 @@ export const ms: Messages = {
       specStream: "Dalam Master of Data Science, latar belakang anda meletakkan anda dalam satu stream semasa diterima masuk, dan stream itu menentukan pengkhususan yang terbuka. Stream Foundation hanya boleh ambil Foundational Data Science.",
       specExempt: "Subjek asas yang anda sudah pelajari boleh jadi pengecualian tanpa kredit: anda ambil subjek lain sebagai ganti, jadi kursus tidak jadi lebih pendek.",
       specChange: "Untuk tukar pengkhususan Data Science, tunjukkan anda sudah ambil subjek asas yang diperlukan (atau ada pengecualian untuknya) dan hantar surat tawaran, transkrip dan cadangan pelan kepada penyelaras kursus.",
+      specFaculty: "Di halaman Kursus, kursus sarjana boleh ditapis mengikut fakulti, sama seperti dalam Handbook.",
       specLink: "Pengkhususan Master of Data Science",
       capTitle: "Capstone, penyelidikan dan hurdle",
       capShort: "Projek akhir dan perkara lain yang mesti anda selesaikan",

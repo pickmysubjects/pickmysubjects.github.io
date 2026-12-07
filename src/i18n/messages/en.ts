@@ -2105,6 +2105,7 @@ export const en = {
       specStream: "In the Master of Data Science, your background puts you in a stream when you're admitted, and the stream decides which specialisations are open. The Foundation stream can only do Foundational Data Science.",
       specExempt: "Foundation subjects you've already covered can become non-credit exemptions: you take other subjects instead, so the course doesn't get shorter.",
       specChange: "To change Data Science specialisation, show you've done the foundation subjects it needs (or have exemptions for them) and send the course coordinators your offer letter, transcript and a proposed plan.",
+      specFaculty: "On the Courses page, master's courses can be narrowed by faculty, as in the Handbook.",
       specLink: "Master of Data Science specialisations",
       capTitle: "Capstone, research and hurdles",
       capShort: "The final project and other things you must finish",

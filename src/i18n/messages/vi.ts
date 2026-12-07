@@ -2098,6 +2098,7 @@ export const vi: Messages = {
       specStream: "Ở Master of Data Science, nền tảng của bạn sẽ xếp bạn vào một stream khi nhập học, và stream quyết định những chuyên ngành hẹp nào được mở cho bạn. Stream Foundation chỉ học được Foundational Data Science.",
       specExempt: "Các môn nền tảng bạn đã học có thể thành miễn môn không tính tín chỉ: bạn học môn khác thay thế, nên khóa học không ngắn lại.",
       specChange: "Muốn đổi chuyên ngành hẹp trong Data Science, bạn cần chứng minh đã học các môn nền tảng mà nó yêu cầu (hoặc được miễn các môn đó) và gửi cho điều phối viên khóa học thư offer, bảng điểm và một kế hoạch đề xuất.",
+      specFaculty: "Trên trang Khóa học, bạn có thể lọc các khóa thạc sĩ theo khoa, giống như trong Handbook.",
       specLink: "Chuyên ngành hẹp của Master of Data Science",
       capTitle: "Capstone, nghiên cứu và hurdle",
       capShort: "Dự án cuối khóa và những thứ khác bạn phải hoàn thành",

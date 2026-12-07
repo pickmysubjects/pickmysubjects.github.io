@@ -2098,6 +2098,7 @@ export const ja: Messages = {
       specStream: "Master of Data Science では、入学時にバックグラウンドでストリームが決まり、ストリームによって選べる専攻分野が決まります。Foundation ストリームは Foundational Data Science しか選べません。",
       specExempt: "すでに学んだ基礎科目は、単位にならない免除にできます。代わりに他の科目を取るので、コースは短くなりません。",
       specChange: "Data Science の専攻分野を変えるには、必要な基礎科目を修了している（または免除がある）ことを示し、オファーレター、成績証明書、履修計画案をコースコーディネーターに送ります。",
+      specFaculty: "「コース」ページでは、Handbook と同じ学部ごとに修士課程を絞り込めます。",
       specLink: "Master of Data Science の専攻分野",
       capTitle: "キャップストーン、研究、ハードル",
       capShort: "最後のプロジェクトと、ほかに終える必要があるもの",

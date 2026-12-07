@@ -2099,6 +2099,7 @@ export const zhCN: Messages = {
       specStream: "在 Master of Data Science，录取时会按你的背景分到一个 背景分流，背景分流 决定哪些专业方向对你开放。Foundation 背景分流 只能读 Foundational Data Science。",
       specExempt: "已经学过的基础课可以变成不计学分的免修：你改修别的课，所以课程不会变短。",
       specChange: "想换 Data Science 的专业方向，要证明你修过这个方向需要的基础课（或者有这些课的免修），并把 offer、成绩单和一份计划草案发给课程协调人。",
+      specFaculty: "在“课程”页面可以按学院筛选硕士课程，分法和 Handbook 一样。",
       specLink: "Master of Data Science 专业方向",
       capTitle: "毕业项目、研究和必过要求",
       capShort: "最后的项目，以及其他必须完成的要求",

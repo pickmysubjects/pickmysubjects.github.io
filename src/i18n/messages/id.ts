@@ -2098,6 +2098,7 @@ export const id: Messages = {
       specStream: "Di Master of Data Science, latar belakangmu menempatkanmu di satu stream saat diterima, dan stream itu menentukan peminatan yang terbuka. Stream Foundation hanya bisa mengambil Foundational Data Science.",
       specExempt: "Mata kuliah dasar yang sudah kamu pelajari bisa menjadi pembebasan tanpa kredit: kamu mengambil mata kuliah lain sebagai gantinya, jadi programnya tidak lebih pendek.",
       specChange: "Untuk ganti peminatan Data Science, tunjukkan bahwa kamu sudah mengambil mata kuliah dasar yang dibutuhkan (atau punya pembebasan untuknya) dan kirim surat offer, transkrip, dan usulan rencana ke koordinator program.",
+      specFaculty: "Di halaman Kursus, program magister bisa disaring per fakultas, sama seperti di Handbook.",
       specLink: "Peminatan Master of Data Science",
       capTitle: "Capstone, riset, dan hurdle",
       capShort: "Proyek akhir dan hal lain yang wajib kamu selesaikan",

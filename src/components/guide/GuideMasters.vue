@@ -35,6 +35,7 @@ const { t } = useI18n()
       <p><TermText :text="t('guide.m.specStream')" /></p>
       <p><TermText :text="t('guide.m.specExempt')" /></p>
       <p><TermText :text="t('guide.m.specChange')" /></p>
+      <p><a :href="link('majors/')">{{ t('guide.m.specFaculty') }}</a></p>
       <p><a :href="URLS.MDS_SPECS" target="_blank" rel="noopener">{{ t('guide.m.specLink') }}<ExternalLink :size="13" aria-hidden="true" /></a></p>
     </GuideItem>
 

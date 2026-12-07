@@ -826,7 +826,7 @@ function guideBody(code: LocaleCode, t: Translate, page: GuideCategory | 'overvi
       `<p><a href="https://study.unimelb.edu.au/how-to-apply/advanced-standing">${esc(t('guide.m.entryLink'))}</a></p>`,
     ].join('\n'),
     'master-specs': [
-      `<h2 id="master-specs">${esc(t('guide.m.specTitle'))}</h2>`, p('m.specShort'), p('m.specOne'), p('m.specStream'), p('m.specExempt'), p('m.specChange'),
+      `<h2 id="master-specs">${esc(t('guide.m.specTitle'))}</h2>`, p('m.specShort'), p('m.specOne'), p('m.specStream'), p('m.specExempt'), p('m.specChange'), `<p><a href="${href(code, 'majors/')}">${esc(t('guide.m.specFaculty'))}</a></p>`,
       `<p><a href="https://ms.unimelb.edu.au/study/masters-studies/master-of-data-science-specialisations">${esc(t('guide.m.specLink'))}</a></p>`,
     ].join('\n'),
     'master-capstone': [

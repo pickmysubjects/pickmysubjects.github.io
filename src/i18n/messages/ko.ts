@@ -2098,6 +2098,7 @@ export const ko: Messages = {
       specStream: "Master of Data Science에서는 입학할 때 배경에 따라 스트림이 정해지고, 스트림이 열리는 세부 전공을 정해요. Foundation 스트림은 Foundational Data Science만 할 수 있어요.",
       specExempt: "이미 배운 기초 과목은 학점이 없는 면제가 될 수 있어요. 대신 다른 과목을 들으니까 과정이 짧아지지는 않아요.",
       specChange: "Data Science 세부 전공을 바꾸려면 필요한 기초 과목을 이수했다는 것(또는 면제가 있다는 것)을 보여 주고, 오퍼 레터, 성적표, 계획안을 과정 코디네이터에게 보내야 해요.",
+      specFaculty: "'과정' 페이지에서 Handbook과 같은 기준으로 단과대학별 석사 과정을 골라 볼 수 있습니다.",
       specLink: "Master of Data Science 세부 전공",
       capTitle: "캡스톤, 연구, 허들",
       capShort: "마지막 프로젝트와 꼭 끝내야 하는 다른 것들",
