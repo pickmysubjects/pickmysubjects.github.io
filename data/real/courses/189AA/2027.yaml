@@ -1,0 +1,29 @@
+# Graduate Diploma in Construction Law, 2027 Handbook. Facts re-expressed in our own words.
+# At least 37.5 points from the construction law lists with at most one foundation subject. Our reading keeps it simple: 37.5 from the construction subjects and capstone, the last 12.5 from the foundation or related subjects, so a plan never takes two foundation subjects.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: 189AA
+title: Graduate Diploma in Construction Law
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/189aa/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives-1
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [LAWS90363, LAWS90267, LAWS70270, LAWS70133, LAWS90014, LAWS70149, LAWS70139, LAWS90208, LAWS90099, LAWS70441, LAWS70239, LAWS90029, LAWS70113, LAWS70112, LAWS90229, LAWS70436, LAWS70128] }
+    description: Electives (37.5 points)
+  - id: electives-2
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [LAWS70176, LAWS70314, LAWS90331, LAWS70380, LAWS70206, LAWS70135, LAWS90062, LAWS70335, LAWS70444, LAWS90172, LAWS70229, LAWS90088, LAWS70100, LAWS70389, LAWS70362, LAWS70121, LAWS70304, LAWS70197, LAWS90119, LAWS90113, LAWS90043, LAWS90080, LAWS70371, LAWS70205, LAWS70404, LAWS70053, LAWS90277, LAWS90318, LAWS90295, LAWS90342, LAWS90226, LAWS90364] }
+    description: Electives (12.5 points)

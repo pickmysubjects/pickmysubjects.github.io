@@ -1,0 +1,24 @@
+# Graduate Diploma in Banking and Finance Law, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points from the banking and finance law list (17 offered in 2027). The two-day preliminary subject for students without a common-law degree is not modelled.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: 968AB
+title: Graduate Diploma in Banking and Finance Law
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/968ab/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [LAWS70380, LAWS70206, LAWS90062, LAWS70011, LAWS90112, LAWS90216, LAWS90237, LAWS70013, LAWS90254, LAWS70392, LAWS70308, LAWS70110, LAWS90144, LAWS90226, LAWS70205, LAWS90295, LAWS90343] }
+    description: Electives (50 points)

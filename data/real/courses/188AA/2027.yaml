@@ -1,0 +1,24 @@
+# Graduate Diploma in Employment and Labour Relations Law, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points from the employment and labour relations law list (7 offered in 2027); students without a common-law degree must include Principles of Employment Law, which a plan can't tell.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: 188AA
+title: Graduate Diploma in Employment and Labour Relations Law
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/188aa/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [LAWS70135, LAWS90086, LAWS70200, LAWS70197, LAWS70391, LAWS70371, LAWS70053] }
+    description: Electives (50 points)

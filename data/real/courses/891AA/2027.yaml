@@ -1,0 +1,24 @@
+# Graduate Diploma in International Economic Law, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points from the international economic law list (24 offered in 2027). The two-day preliminary subject for students without a common-law degree is not modelled.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: 891AA
+title: Graduate Diploma in International Economic Law
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/891aa/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [LAWS90267, LAWS90290, LAWS90216, LAWS90266, LAWS70169, LAWS90126, LAWS70389, LAWS70013, LAWS70392, LAWS70121, LAWS70308, LAWS70304, LAWS90094, LAWS70173, LAWS90095, LAWS70028, LAWS90181, LAWS90288, LAWS90251, LAWS70322, LAWS90296, LAWS90297, LAWS90295, LAWS90361] }
+    description: Electives (50 points)

@@ -1,0 +1,24 @@
+# Graduate Diploma in International Law, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points from the international law lists (57 offered in 2027). International Law (LAWS70173) is compulsory for most students; a plan can't tell who, so it stays a choice.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: 323AA
+title: Graduate Diploma in International Law
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/323aa/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [LAWS90127, LAWS90149, LAWS70033, LAWS70234, LAWS70173, LAWS70093, LAWS90270, LAWS90316, LAWS90297, LAWS90295, LAWS90349, LAWS90367, LAWS70169, LAWS90124, LAWS70389, LAWS70013, LAWS70186, LAWS70452, LAWS70391, LAWS90174, LAWS70392, LAWS70121, LAWS70308, LAWS70264, LAWS70304, LAWS70120, LAWS70366, LAWS70028, LAWS70322, LAWS90181, LAWS90283, LAWS90368, LAWS90126, LAWS90290, LAWS90361, LAWS90251, LAWS70353, LAWS90158, LAWS70323, LAWS70006, LAWS70146, LAWS70203, LAWS90365, LAWS90167, LAWS90147, LAWS90112, LAWS70139, LAWS70219, LAWS70110, LAWS70242, LAWS90144, LAWS90119, LAWS90115, LAWS90334, LAWS90360, LAWS90328, LAWS90369] }
+    description: Electives (50 points)

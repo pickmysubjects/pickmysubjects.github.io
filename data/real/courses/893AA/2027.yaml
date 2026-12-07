@@ -1,0 +1,24 @@
+# Graduate Diploma in Sports Law, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points from the sports law list (7 offered in 2027). The two-day preliminary subject for students without a common-law degree is not modelled.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: 893AA
+title: Graduate Diploma in Sports Law
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/893aa/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [LAWS70135, LAWS70335, LAWS70444, LAWS70229, LAWS70200, LAWS90226, LAWS70371] }
+    description: Electives (50 points)
