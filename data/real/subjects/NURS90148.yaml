@@ -1,0 +1,19 @@
+code: NURS90148
+title: Emergency Nursing Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - NURS90076
+    - admission: GC-CCNEM
+      note: Admission into the GC-CCNEM Graduate Certificate in Critical Care Nursing (Emergency)
+corequisites: none
+non_allowed:
+  - NURS90159
+  - NURS90160
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90148
+source_year: 2027
+verified_on: 2026-12-07

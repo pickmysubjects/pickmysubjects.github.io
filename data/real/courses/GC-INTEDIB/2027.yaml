@@ -1,0 +1,30 @@
+# Graduate Certificate in International Education (IB), 2027 Handbook. Facts re-expressed in our own words.
+# One specialisation (Primary Years, Middle Years or Diploma Programme) of four core subjects; EDUC90333 and EDUC90331 are in all three.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-INTEDIB
+title: Graduate Certificate in International Education (IB)
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-intedib/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [EDUC90333, EDUC90331]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - all: [EDUC90261, EDUC90260]
+      - - all: [EDUC90968, EDUC90969]
+      - - all: [EDUC90332, EDUC90330]
+    description: "One specialisation: Primary Years (EDUC90261, EDUC90260), Middle Years (EDUC90968, EDUC90969) or Diploma Programme (EDUC90332, EDUC90330)"

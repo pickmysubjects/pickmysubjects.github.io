@@ -1,0 +1,22 @@
+code: ABPL90426
+title: Applied Design Thinking
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: assignment
+    weight: 15
+  - kind: assignment
+    weight: 15
+  - kind: assignment
+    weight: 20
+  - kind: project
+    weight: 50
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90426
+source_year: 2027
+verified_on: 2026-12-07

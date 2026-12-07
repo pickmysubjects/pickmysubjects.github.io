@@ -1,0 +1,27 @@
+code: NURS90159
+title: Emergency Nursing Practice 1
+level: 9
+points: 6.25
+offerings:
+  "2027":
+    - semester-2
+prerequisites: NURS90076
+corequisites: NURS90122
+non_allowed:
+  - NURS90148
+assessment:
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: early
+      text: First half of the teaching period
+  - kind: assignment
+    weight: 50
+    hurdle: true
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90159
+source_year: 2027
+verified_on: 2026-12-07

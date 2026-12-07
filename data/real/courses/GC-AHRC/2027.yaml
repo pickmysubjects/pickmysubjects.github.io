@@ -1,0 +1,28 @@
+# Graduate Certificate in Aboriginal Health in Rural Communities, 2027 Handbook. Facts re-expressed in our own words.
+# Two compulsory subjects in order, one a semester (Shepparton intensives), and two Master of Public Health electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-AHRC
+title: Graduate Certificate in Aboriginal Health in Rural Communities
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-ahrc/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [RURA90008, RURA90009]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [POPH90199, POPH90291, POPH90205, POPH90231, POPH90217, POPH90300, SOCI90018] }
+    description: Electives (25 points)

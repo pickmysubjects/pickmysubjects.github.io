@@ -30,6 +30,12 @@ const LONGER: Record<string, Longer | Longer[]> = {
   // 2026-12-07: EDUC91192 runs Semester 1 only and needs EDUC91191, so it waits for the second
   // Semester 1 (the Handbook course is part-time only, one or two years).
   'GC-EDLD': ['semester-1', 50, 3, 'EDUC91191 first, then Semester 1-only EDUC91192'],
+  // 2026-12-07: NURS90076 runs in January and June (summer, winter) only, NURS90122 follows it,
+  // and NURS90148 runs from April (Semester 1) only, so from a Semester 1 start it waits for the
+  // second Semester 1 and NURS90149 for the second Semester 2.
+  'GC-CCNEM': ['semester-1', 50, 3, 'Winter NURS90076 → NURS90122 → Semester 1-only NURS90148'],
+  // 2026-12-07: RURA90008 runs Semester 1 only and RURA90009 (taken after it) Semester 2 only.
+  'GC-AHRC': ['semester-2', 50, 3, 'Semester 1-only RURA90008 → Semester 2-only RURA90009'],
   'MC-CYBSCMO': ['semester-2', 50, 5, 'Term 4-only chain COMP90095 → COMP90096 → COMP90098'],
   // 2026-12-02: NURS90134 runs Semester 1 only, NURS90163 (needs it) Semester 2 only, and the Year
   // Long NURS90132 needs both, so from a mid-year start it begins in the third calendar year's
