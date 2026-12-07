@@ -1852,6 +1852,8 @@ export const hi: Messages = {
     degree: "डिग्री",
     faculty: "फ़ैकल्टी",
     allFaculties: "सभी फ़ैकल्टी",
+    award: "डिग्री का प्रकार",
+    awards: { master: "मास्टर", diploma: "ग्रेजुएट डिप्लोमा", certificate: "ग्रेजुएट सर्टिफ़िकेट" },
     faculties: { abp: "आर्किटेक्चर, बिल्डिंग और प्लानिंग", arts: "आर्ट्स", fbe: "बिज़नेस और इकोनॉमिक्स", education: "एजुकेशन", eng: "इंजीनियरिंग और IT", fineArts: "फ़ाइन आर्ट्स और म्यूज़िक", law: "लॉ", mdhs: "मेडिसिन, डेंटिस्ट्री और हेल्थ साइंसेज़", science: "साइंस" },
     kind: "प्रकार",
     field: "क्षेत्र",

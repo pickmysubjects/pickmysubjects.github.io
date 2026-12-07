@@ -42,6 +42,7 @@ const COURSE_FACULTY: Readonly<Record<string, Faculty>> = {
   'MC-AEMTRCS': 'fbe',
   'MC-AGSC': 'science',
   'MC-AGSCDA': 'science',
+  'GC-AIMO': 'eng',
   'MC-AIMO': 'eng',
   'MC-ANP': 'mdhs',
   'MC-ANPNP': 'mdhs',

@@ -1852,6 +1852,8 @@ export const vi: Messages = {
     degree: "Bằng",
     faculty: "Khoa",
     allFaculties: "Tất cả các khoa",
+    award: "Loại bằng",
+    awards: { master: "Thạc sĩ", diploma: "Graduate Diploma", certificate: "Graduate Certificate" },
     faculties: { abp: "Kiến trúc, Xây dựng và Quy hoạch", arts: "Nghệ thuật và Nhân văn", fbe: "Kinh doanh và Kinh tế", education: "Giáo dục", eng: "Kỹ thuật và CNTT", fineArts: "Mỹ thuật và Âm nhạc", law: "Luật", mdhs: "Y khoa, Nha khoa và Khoa học Sức khỏe", science: "Khoa học" },
     kind: "Loại",
     field: "Lĩnh vực",

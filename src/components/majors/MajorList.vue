@@ -36,10 +36,12 @@ const open = computed(() => data.value.components.filter((c) => (c.closedFrom ==
 const baseOf = (code: string) => latestCourse(data.value, code)?.basedOn ?? code
 const courseTitle = (code: string) => latestCourse(data.value, code)?.title ?? code
 // A master's entry programs (MC-IT 200/150/100) from the longest down, as in the setup.
+const rank = (title: string) => (/^Graduate Diploma/.test(title) ? 1 : /^Graduate Certificate/.test(title) ? 2 : 0)
 const degrees = computed(() =>
   [...new Set(open.value.map((c) => c.course))]
     .map((code) => ({ code, title: courseTitle(code), points: latestCourse(data.value, code)?.totalPoints ?? 0 }))
-    .sort((a, b) => a.title.replace(/\s*\(.*\)$/, '').localeCompare(b.title.replace(/\s*\(.*\)$/, ''), 'en') || b.points - a.points),
+    // Master's degrees first, so the default pick is one; then graduate diplomas and certificates.
+    .sort((a, b) => rank(a.title) - rank(b.title) || a.title.replace(/\s*\(.*\)$/, '').localeCompare(b.title.replace(/\s*\(.*\)$/, ''), 'en') || b.points - a.points),
 )
 
 // A master's course is one chip whatever its entry programs (MC-IT 200/150/100, or a course with
@@ -58,11 +60,24 @@ const degreeGroups = computed(() => {
   return [...groups.values()]
 })
 const chosenGroup = computed(() => degreeGroups.value.find((g) => g.codes.includes(degree.value)))
+// Master's degrees, graduate diplomas and graduate certificates, told apart by their title.
+type Award = 'master' | 'diploma' | 'certificate'
+const awardOf = (title: string): Award => (/^Graduate Diploma/.test(title) ? 'diploma' : /^Graduate Certificate/.test(title) ? 'certificate' : 'master')
+const AWARDS: Award[] = ['master', 'diploma', 'certificate']
+const award = shallowRef<Award>('master')
+const awardsShown = computed(() => (isMaster.value ? AWARDS.filter((a) => degreeGroups.value.some((g) => awardOf(g.title) === a)) : []))
+function pickAward(a: Award) {
+  award.value = a
+  faculty.value = ''
+  const first = degreeGroups.value.find((g) => awardOf(g.title) === a)
+  if (first && chosenGroup.value && awardOf(chosenGroup.value.title) !== a) setDegree(first.codes[0]!)
+}
 // Master's courses can be narrowed to one faculty ('' = all); the chosen course always stays.
 const faculty = shallowRef<Faculty | ''>('')
-const facultiesShown = computed(() => (isMaster.value ? FACULTIES.filter((f) => degreeGroups.value.some((g) => facultyOf(g.codes[0]!) === f)) : []))
+const facultiesShown = computed(() => (isMaster.value ? FACULTIES.filter((f) => awardGroups.value.some((g) => facultyOf(g.codes[0]!) === f)) : []))
+const awardGroups = computed(() => (isMaster.value ? degreeGroups.value.filter((g) => awardOf(g.title) === award.value || g === chosenGroup.value) : degreeGroups.value))
 const facultyGroups = computed(() =>
-  !faculty.value || !isMaster.value ? degreeGroups.value : degreeGroups.value.filter((g) => facultyOf(g.codes[0]!) === faculty.value || g === chosenGroup.value),
+  !faculty.value || !isMaster.value ? awardGroups.value : awardGroups.value.filter((g) => facultyOf(g.codes[0]!) === faculty.value || g === chosenGroup.value),
 )
 // The first courses and the chosen one, until the student asks for all.
 const DEGREE_PREVIEW = 12
@@ -70,7 +85,7 @@ const allDegrees = shallowRef(false)
 function pickFaculty(f: Faculty) {
   faculty.value = f
   if (facultyOf(degree.value) === f) return
-  const first = degreeGroups.value.find((g) => facultyOf(g.codes[0]!) === f)
+  const first = awardGroups.value.find((g) => facultyOf(g.codes[0]!) === f)
   if (first) setDegree(first.codes[0]!)
 }
 const shownGroups = computed(() =>
@@ -169,6 +184,8 @@ const factsOf = computed(() => {
 })
 const accredited = computed(() => new Set(data.value.components.filter((c) => componentCareers(data.value.careers, c.id)?.accreditation).map((c) => c.id)))
 const { isMaster } = useStudyLevel()
+// Follow the chosen course: a certificate picked elsewhere shows the certificates.
+watch(chosenGroup, (g) => { if (g && isMaster.value) award.value = awardOf(g.title) }, { immediate: true })
 </script>
 
 <template>
@@ -182,6 +199,10 @@ const { isMaster } = useStudyLevel()
 
     <!-- Which degree, which kind, which field: one glass bar (a search looks everywhere). -->
     <div v-if="!q" class="pick surface">
+      <div v-if="awardsShown.length > 1" class="pick-row" role="group" :aria-label="t('majors.award')">
+        <span class="pick-label">{{ t('majors.award') }}</span>
+        <button v-for="a in awardsShown" :key="a" type="button" class="opt" :aria-pressed="award === a" @click="pickAward(a)">{{ t(`majors.awards.${a}`) }}</button>
+      </div>
       <div v-if="facultiesShown.length > 1" class="pick-row" role="group" :aria-label="t('majors.faculty')">
         <span class="pick-label">{{ t('majors.faculty') }}</span>
         <button type="button" class="opt" :aria-pressed="!faculty" @click="faculty = ''">{{ t('majors.allFaculties') }}</button>
@@ -190,7 +211,7 @@ const { isMaster } = useStudyLevel()
       <div class="pick-row" role="group" :aria-label="t('majors.degree')">
         <span class="pick-label">{{ t('majors.degree') }}</span>
         <button v-for="g in shownGroups" :key="g.codes[0]" type="button" class="opt" :aria-pressed="g.codes.includes(degree)" @click="g.codes.includes(degree) || setDegree(g.codes[0]!)">
-          {{ g.title.replace(/^(Bachelor|Master) of /, '') }}
+          {{ g.title.replace(/^(Bachelor|Master) of |^Graduate (Certificate|Diploma) in /, '') }}
         </button>
         <button v-if="shownGroups.length < facultyGroups.length" type="button" class="opt opt-more" @click="allDegrees = true">{{ t('wizard.showAllCourses', { n: facultyGroups.length }) }}</button>
       </div>

@@ -1852,6 +1852,8 @@ export const id: Messages = {
     degree: "Gelar",
     faculty: "Fakultas",
     allFaculties: "Semua fakultas",
+    award: "Jenis gelar",
+    awards: { master: "Magister", diploma: "Diploma pascasarjana", certificate: "Sertifikat pascasarjana" },
     faculties: { abp: "Arsitektur, Bangunan dan Perencanaan", arts: "Seni dan Humaniora", fbe: "Bisnis dan Ekonomi", education: "Pendidikan", eng: "Teknik dan TI", fineArts: "Seni Rupa dan Musik", law: "Hukum", mdhs: "Kedokteran, Kedokteran Gigi dan Ilmu Kesehatan", science: "Sains" },
     kind: "Jenis",
     field: "Bidang",
