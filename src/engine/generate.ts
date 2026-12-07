@@ -566,7 +566,8 @@ function buildPlan(given: GenerateInput): GenerateResult {
     now = termIndex
     const before = doneBefore(completed, terms, termIndex, data)
     let used = preload(term) + termLoad(terms, termIndex, data)
-    // A summer or winter term only takes a required subject that can't wait for the next semester.
+    // A summer or winter term only takes a required subject that can't wait for the next semester,
+    // or one that never runs in a semester (waiting for a later short term gains nothing).
     const limit = isShort(term) ? SHORT_TERM_POINTS : load
 
     // Required subjects first. Corequisites go in together or not at all; a one-way corequisite
@@ -585,7 +586,7 @@ function buildPlan(given: GenerateInput): GenerateResult {
     for (let placedAny = true; placedAny; ) {
       placedAny = false
       const ready = pending
-        .filter((c) => !term.subjects.includes(c) && fits(c, groupOf(c)) && (!isShort(term) || urgency(c) === 1))
+        .filter((c) => !term.subjects.includes(c) && fits(c, groupOf(c)) && (!isShort(term) || urgency(c) === 1 || (!!data.subjects[c] && semesterless(data.subjects[c]!))))
         .sort((a, b) => Number(firstYear.has(b)) - Number(firstYear.has(a)) || urgency(b) - urgency(a) || Math.min(dueYear(a), yearAt(termIndex) + 1) - Math.min(dueYear(b), yearAt(termIndex) + 1) || priority(b, early, depth, data, term.year) - priority(a, early, depth, data, term.year))
       for (const code of ready) {
         if (term.subjects.includes(code)) continue
