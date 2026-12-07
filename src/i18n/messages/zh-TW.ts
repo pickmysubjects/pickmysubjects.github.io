@@ -1460,6 +1460,7 @@ export const zhTW: Messages = {
     subjects: '課程',
     ratings: '同學評分：難度 {d}/5，作業量 {w}/5，給分 {g}/5（{n} 份評價）。',
     reviewsTitle: "同學評價和評分",
+    countsTitle: "這門課計入哪些主修和課程",
     rateCta: "修過這門課？匿名幫它評分（難度、作業量、給分、推不推薦），再給明年的同學留一則建議。",
     rateLink: "幫 {code} 評分",
     noReviews: "還沒有同學評價，來當第一個評分的人吧。",

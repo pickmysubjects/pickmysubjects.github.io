@@ -1460,6 +1460,7 @@ export const ko: Messages = {
     subjects: '과목',
     ratings: '학생 평가: 난이도 {d}/5, 학습량 {w}/5, 채점 {g}/5 ({n}건).',
     reviewsTitle: "학생 후기와 평점",
+    countsTitle: "이 과목이 인정되는 전공과 과정",
     rateCta: "이 과목을 들었나요? 익명으로 평가하고(난이도, 학습량, 채점, 추천 여부) 내년 학생들을 위한 팁을 남겨 주세요.",
     rateLink: "{code} 평가하기",
     noReviews: "아직 학생 후기가 없습니다. 첫 번째로 평가해 주세요.",

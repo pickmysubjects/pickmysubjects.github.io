@@ -1460,6 +1460,7 @@ export const ja: Messages = {
     subjects: '科目',
     ratings: '学生の評価：難しさ {d}/5、負担 {w}/5、採点 {g}/5（{n} 件）。',
     reviewsTitle: "学生のレビューと評価",
+    countsTitle: "この科目が単位になる専攻・課程",
     rateCta: "この科目を履修しましたか？匿名で評価して（難しさ、課題の量、採点、おすすめか）、来年の学生へのアドバイスを残せます。",
     rateLink: "{code} を評価する",
     noReviews: "まだ学生のレビューはありません。最初に評価してみませんか。",

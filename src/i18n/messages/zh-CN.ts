@@ -1461,6 +1461,7 @@ export const zhCN: Messages = {
     subjects: '课程',
     ratings: '同学评分：难度 {d}/5，作业量 {w}/5，给分 {g}/5（{n} 份评价）。',
     reviewsTitle: "同学评价和评分",
+    countsTitle: "这门课计入哪些专业和课程",
     rateCta: "修过这门课？匿名给它打分（难度、作业量、给分、推不推荐），再给明年的同学留一条建议。",
     rateLink: "给 {code} 评分",
     noReviews: "还没有同学评价，来做第一个评分的人吧。",

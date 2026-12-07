@@ -14,6 +14,7 @@
  */
 import './releaseGlobals'
 import { isGraduateCode, registerGraduateCourses } from '../src/engine/graduateCourses'
+import { masterRoles, subjectRoles, type SubjectRole } from '../src/engine/roles'
 import { isCourseCard, withCourseCards } from '../src/engine/courseCards'
 import { HONOURS_STREAMS, HONOURS_TABLE, honoursEntryUrl, honoursStream } from '../src/content/honours'
 import { APP_VERSION, copyright, releaseDate } from '../src/release'
@@ -316,6 +317,40 @@ function difficultyLine(t: Translate, code: LocaleCode, s: Subject, d: Difficult
     .join(sentenceSep(code))
 }
 
+const COUNTS = new Map<string, { bachelor: SubjectRole[]; master: SubjectRole[] }>()
+// Each listed bachelor's course once (the newest entry of a code), for its majors and specialisations.
+const bachelorCourses = [...new Map(data.courses.filter((c) => c.listed && !isGraduateCode(c.code)).map((c) => [c.code, c])).values()]
+const ROLE_ORDER = { core: 0, option: 1, pathway: 2, route: 3 } as const
+function countsHtml(t: Translate, subject: string, code: LocaleCode): string {
+  let hit = COUNTS.get(subject)
+  if (!hit) {
+    // A master's subject has no place in a bachelor's major: skip the costly prerequisite walk.
+    const found = (data.subjects[subject]?.level ?? 9) > 3 ? [] : bachelorCourses.flatMap((c) => subjectRoles(data, subject, c.code).map((r) => ({ ...r, course: c.title })))
+    // The same major in several degrees (Science and Science (Extended)) the same way: one line.
+    const merged = new Map<string, SubjectRole & { courses: string[] }>()
+    for (const r of found) {
+      const key = `${r.title}|${r.role}|${r.via ?? ''}`
+      const had = merged.get(key)
+      if (had) had.courses.push(r.course)
+      else merged.set(key, { ...r, courses: [r.course] })
+    }
+    const bachelor = [...merged.values()].map(({ courses, ...r }) => ({ ...r, title: `${r.title} (${courses.join(', ')})` }))
+    COUNTS.set(subject, (hit = { bachelor, master: masterRoles(data, subject) }))
+  }
+  const list = (roles: SubjectRole[]) => {
+    const sorted = [...roles].sort((a, b) => ROLE_ORDER[a.role] - ROLE_ORDER[b.role] || a.title.localeCompare(b.title))
+    const li = (rs: SubjectRole[]) => rs.map((r) => `<li><a href="${href(code, `majors/${r.component}`)}">${esc(r.title)}</a> · ${esc(t(`subject.roleLine.${r.role}`, { via: r.via ?? '' }))}</li>`).join('')
+    const rest = sorted.slice(RELATED_SHOWN)
+    return `<ul>${li(sorted.slice(0, RELATED_SHOWN))}</ul>${rest.length ? `<details><summary>${esc(t('subject.relatedMore', { n: rest.length }))}</summary><ul>${li(rest)}</ul></details>` : ''}`
+  }
+  if (!hit.bachelor.length && !hit.master.length) return ''
+  return [
+    `<h2>${esc(t('seo.countsTitle'))}</h2>`,
+    hit.bachelor.length ? `<h3>${esc(t('subject.rolesTitle'))}</h3>${list(hit.bachelor)}` : '',
+    hit.master.length ? `<h3>${esc(t('subject.rolesTitleMaster'))}</h3>${list(hit.master)}` : '',
+  ].join('')
+}
+
 function subjectPage(code: LocaleCode, s: Subject): Page {
   const t = translator(code)
   const facts = { code: s.code, title: withLocalTitle(s.title, localTitle(s, code)), level: s.level, points: s.points }
@@ -375,6 +410,10 @@ function subjectPage(code: LocaleCode, s: Subject): Page {
   // How it relates to careers (nothing when it isn't tied to one), linking to the career pages.
   const careers = subjectCareersHtml(data, s.code, t, code, (id, major) => `${href(code, `careers/${id}`)}${major ? `?major=${encodeURIComponent(major)}` : ''}`)
   if (careers) parts.push(careers)
+  // Where it counts outright (compulsory, or one of a choice): each bachelor's major and
+  // specialisation, then each master's course's, as the app lists them. Worked out once per subject.
+  const counts = countsHtml(t, s.code, code)
+  if (counts) parts.push(counts)
   if (assess) parts.push(`<h2>${esc(t('assess.title'))}</h2><p>${esc(assess)}</p>`)
   // Class hours are in the gist lines above, as on the app's page.
   // One visible section for what students think: public review summaries, our own ratings (3+),

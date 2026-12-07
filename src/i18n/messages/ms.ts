@@ -1460,6 +1460,7 @@ export const ms: Messages = {
     subjects: 'Subjek',
     ratings: 'Penilaian pelajar: kesukaran {d}/5, beban {w}/5, pemarkahan {g}/5 ({n} penilaian).',
     reviewsTitle: "Ulasan dan rating pelajar",
+    countsTitle: "Major dan kursus yang dikira oleh subjek ini",
     rateCta: "Pernah ambil subjek ini? Beri rating tanpa nama (kesukaran, beban kerja, pemarkahan, adakah anda mengesyorkannya) dan tinggalkan tip untuk pelajar tahun depan.",
     rateLink: "Beri rating {code}",
     noReviews: "Belum ada ulasan pelajar. Jadilah yang pertama memberi rating.",

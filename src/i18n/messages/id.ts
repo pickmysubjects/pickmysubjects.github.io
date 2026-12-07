@@ -1460,6 +1460,7 @@ export const id: Messages = {
     subjects: 'Mata kuliah',
     ratings: 'Penilaian mahasiswa: kesulitan {d}/5, beban {w}/5, penilaian dosen {g}/5 ({n} rating).',
     reviewsTitle: "Ulasan dan rating mahasiswa",
+    countsTitle: "Major dan program yang menghitung mata kuliah ini",
     rateCta: "Sudah mengambil mata kuliah ini? Beri rating secara anonim (kesulitan, beban, cara penilaian, apakah kamu merekomendasikannya) dan tinggalkan tips untuk mahasiswa tahun depan.",
     rateLink: "Beri rating {code}",
     noReviews: "Belum ada ulasan mahasiswa. Jadilah yang pertama memberi rating.",

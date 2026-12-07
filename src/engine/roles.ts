@@ -1,5 +1,6 @@
 import { evaluateField, referencedSubjects } from './expr'
 import { componentCourse, findCourse } from './courseRules'
+import { isGraduateCode } from './graduateCourses'
 import type { Dataset } from './schema'
 
 /** How a subject matters to a major or specialisation. */
@@ -26,6 +27,33 @@ export function subjectRoles(data: Dataset, code: string, course: string): Subje
     if (role) out.push(role)
   }
   return out
+}
+
+/** Majors and specialisations of `course` that list this subject outright: compulsory, or one of a choice. */
+export function directRoles(data: Dataset, code: string, course: string): SubjectRole[] {
+  return componentSets(data, course).flatMap(({ c, core, options }): SubjectRole[] => {
+    const base = { component: c.id, title: c.title, kind: c.kind }
+    return core.has(code) ? [{ ...base, role: 'core' as const }] : options.has(code) ? [{ ...base, role: 'option' as const }] : []
+  })
+}
+
+/**
+ * Every master's course's specialisations that take this subject outright, an entry program's
+ * copies (MC-IT 200/150/100) once, named with their course ("Information Technology: Artificial
+ * Intelligence"). Compulsory wins over a choice when the copies differ.
+ */
+export function masterRoles(data: Dataset, code: string): SubjectRole[] {
+  const seen = new Map<string, SubjectRole>()
+  const courses = [...new Set(data.courses.map((c) => c.code).filter(isGraduateCode))].sort((a, b) => b.localeCompare(a))
+  for (const course of courses) {
+    const name = (data.courses.find((c) => c.code === course)?.title ?? course).replace(/\s*\(.*\)$/, '').replace(/^Master of /, '')
+    for (const role of directRoles(data, code, course)) {
+      const title = `${name}: ${role.title}`
+      const had = seen.get(title)
+      if (!had || (had.role === 'option' && role.role === 'core')) seen.set(title, { ...role, title })
+    }
+  }
+  return [...seen.values()]
 }
 
 /** The subject's role in one component (as subjectRoles gives it), if any. */

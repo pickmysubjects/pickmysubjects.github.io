@@ -1467,6 +1467,7 @@ export const en = {
     subjects: 'Subjects',
     ratings: 'Students rate it: difficulty {d}/5, workload {w}/5, marking {g}/5 ({n} ratings).',
     reviewsTitle: "Student reviews and ratings",
+    countsTitle: "Which majors and courses it counts towards",
     rateCta: "Taken this subject? Rate it anonymously (difficulty, workload, marking, would you recommend it) and leave a tip for next year's students.",
     rateLink: "Rate {code}",
     noReviews: "No student reviews yet — be the first to rate it.",

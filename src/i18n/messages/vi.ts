@@ -1460,6 +1460,7 @@ export const vi: Messages = {
     subjects: 'Môn học',
     ratings: 'Sinh viên đánh giá: độ khó {d}/5, khối lượng {w}/5, chấm điểm {g}/5 ({n} đánh giá).',
     reviewsTitle: "Review và đánh giá của sinh viên",
+    countsTitle: "Môn này được tính cho chuyên ngành và khóa học nào",
     rateCta: "Bạn đã học môn này? Đánh giá ẩn danh (độ khó, khối lượng, cách chấm điểm, có nên học không) và để lại lời khuyên cho sinh viên năm sau.",
     rateLink: "Đánh giá {code}",
     noReviews: "Chưa có review nào của sinh viên. Hãy là người đầu tiên đánh giá.",
