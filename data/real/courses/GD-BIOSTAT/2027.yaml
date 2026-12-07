@@ -1,0 +1,28 @@
+# Graduate Diploma in Biostatistics, 2027 Handbook. Facts re-expressed in our own words.
+# Five core subjects and three electives (MAST90027 not offered in 2027).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-BIOSTAT
+title: Graduate Diploma in Biostatistics
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-biostat/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [MAST90100, POPH90014, MAST90101, MAST90102, MAST90099]
+    description: The 5 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [POPH90118, POPH90117, POPH90123, ISYS90069, MAST90140, MAST90083, POPH90119, POPH90242, INFO90002, COMP90041, POPH90139, POPH90094, SCIE90013, MAST90141, POPH90112] }
+    description: Electives (37.5 points)

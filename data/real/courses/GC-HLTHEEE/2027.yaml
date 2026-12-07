@@ -1,0 +1,28 @@
+# Graduate Certificate in Health Economics and Economic Evaluation, 2027 Handbook. Facts re-expressed in our own words.
+# Three compulsory subjects and one of two electives (POPH90094 before POPH90229, POPH90093 before POPH90095).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-HLTHEEE
+title: Graduate Certificate in Health Economics and Economic Evaluation
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-hltheee/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [POPH90094, POPH90093, POPH90095]
+    description: The 3 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [POPH90229, POPH90302] }
+    description: Electives (12.5 points)

@@ -1,0 +1,23 @@
+# Graduate Diploma in Youth Mental Health, 2027 Handbook. Facts re-expressed in our own words.
+# Eight compulsory subjects: six in year 1 and two in year 2 (part-time, online).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-YMHMO
+title: Graduate Diploma in Youth Mental Health
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-ymhmo/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [PSYT90121, PSYT90122, PSYT90123, PSYT90124, PSYT90125, PSYT90126, PSYT90127, PSYT90128]
+    description: The 8 compulsory subjects

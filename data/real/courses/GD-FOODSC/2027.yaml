@@ -1,0 +1,28 @@
+# Graduate Diploma in Food Science, 2027 Handbook. Facts re-expressed in our own words.
+# Six core subjects and two electives (other subjects need coordinator approval, not listed).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-FOODSC
+title: Graduate Diploma in Food Science
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-foodsc/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [FOOD90007, FOOD90022, FOOD90010, FOOD90023, FOOD90008, FOOD90035]
+    description: The 6 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [FOOD90028, FOOD90012, AGRI90089, MGMT90018, AGRI90077, AGRI90075, NRMT90003, AGRI90057, AGRI90014, AGRI90012, FOOD90040, FOOD90033, FOOD90034] }
+    description: Electives (25 points)

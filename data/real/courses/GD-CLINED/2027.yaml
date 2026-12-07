@@ -1,0 +1,23 @@
+# Graduate Diploma in Clinical Education, 2027 Handbook. Facts re-expressed in our own words.
+# Nine compulsory subjects.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-CLINED
+title: Graduate Diploma in Clinical Education
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-clined/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [EDUC90741, EDUC90742, EDUC90744, EDUC91354, EDUC90803, EDUC90804, EDUC91355, EDUC91375, EDUC91374]
+    description: The 9 compulsory subjects

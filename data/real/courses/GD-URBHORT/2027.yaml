@@ -1,0 +1,28 @@
+# Graduate Diploma in Urban Horticulture, 2027 Handbook. Facts re-expressed in our own words.
+# Four core subjects and 50 points of electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-URBHORT
+title: Graduate Diploma in Urban Horticulture
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-urbhort/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [ERTH90028, HORT90008, HORT90004, HORT90033]
+    description: The 4 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [ABPL90337, EVSC90025, FRST90034, HORT90034, HORT90035, HORT90038, ENST90048, HORT90042, HORT90044, HORT90048, HORT90041, FRST90015, ENST90045, BOTA90005, ENST90043, NRMT90007] }
+    description: Electives (50 points)

@@ -36,6 +36,20 @@ const LONGER: Record<string, Longer | Longer[]> = {
   'GC-CCNEM': ['semester-1', 50, 3, 'Winter NURS90076 → NURS90122 → Semester 1-only NURS90148'],
   // 2026-12-07: RURA90008 runs Semester 1 only and RURA90009 (taken after it) Semester 2 only.
   'GC-AHRC': ['semester-2', 50, 3, 'Semester 1-only RURA90008 → Semester 2-only RURA90009'],
+  // 2026-12-07: MEDI90109 (Semester 2 only) needs MEDI90107, which runs in summer only, and
+  // MEDI90108 runs Semester 1 only, so either start takes three semesters.
+  'GC-DTM': [
+    ['semester-1', 50, 3, 'Summer-only MEDI90107 → Semester 2-only MEDI90109'],
+    ['semester-2', 50, 3, 'Summer-only MEDI90107 → Semester 2-only MEDI90109'],
+  ],
+  // 2026-12-07: POPH90095 (Semester 1 only) needs POPH90093, which runs Semester 2 only.
+  'GC-HLTHEEE': ['semester-1', 50, 3, 'Semester 2-only POPH90093 → Semester 1-only POPH90095'],
+  // 2026-12-07: the year-2 subjects need PSYT90121-90124, two of which run only in online terms
+  // stored as summer and winter; the Handbook course is two years part-time.
+  'GD-YMHMO': [
+    ['semester-1', 50, 4, 'Year 1 subjects in summer/winter terms → year 2 PSYT90127/PSYT90128'],
+    ['semester-2', 50, 4, 'Year 1 subjects in summer/winter terms → year 2 PSYT90127/PSYT90128'],
+  ],
   'MC-CYBSCMO': ['semester-2', 50, 5, 'Term 4-only chain COMP90095 → COMP90096 → COMP90098'],
   // 2026-12-02: NURS90134 runs Semester 1 only, NURS90163 (needs it) Semester 2 only, and the Year
   // Long NURS90132 needs both, so from a mid-year start it begins in the third calendar year's

@@ -1,0 +1,28 @@
+# Graduate Diploma in Adolescent Health and Wellbeing, 2027 Handbook. Facts re-expressed in our own words.
+# Four core subjects and four electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-ADOLHW
+title: Graduate Diploma in Adolescent Health and Wellbeing
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-adolhw/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [POPH90167, PAED90007, POPH90172, POPH90173]
+    description: The 4 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [PSYC90062, POPH90170, POPH90171, PAED90026, POPH90169, POPH90168] }
+    description: Electives (50 points)
