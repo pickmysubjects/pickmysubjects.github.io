@@ -1,0 +1,24 @@
+code: PSYC40002
+title: Current Topics in Social Psychology
+level: 4
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: presentation
+    weight: 25
+    group: true
+  - kind: report
+    weight: 25
+  - kind: test
+    weight: 25
+  - kind: report
+    weight: 25
+weekly_contact_hours: 6
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc40002
+source_year: 2027
+verified_on: 2026-12-08

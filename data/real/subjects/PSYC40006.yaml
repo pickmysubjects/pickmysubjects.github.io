@@ -1,0 +1,21 @@
+code: PSYC40006
+title: Ethics and Evidence-Based Practice
+level: 4
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: assignment
+    weight: 40
+  - kind: assignment
+    weight: 40
+weekly_contact_hours: 2
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc40006
+source_year: 2027
+verified_on: 2026-12-08

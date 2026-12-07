@@ -14,6 +14,8 @@ const COURSE_FACULTY: Readonly<Record<string, Faculty>> = {
   'GD-PHTYPAE': 'mdhs',
   'GD-DISMED': 'mdhs',
   'GD-PERIMED': 'mdhs',
+  'GDA-ACM': 'arts',
+  'GDA-PSYCH': 'mdhs',
   'GDA-PUBCOM': 'arts',
   'GDA-JOURN': 'arts',
   'GD-SPMED': 'mdhs',

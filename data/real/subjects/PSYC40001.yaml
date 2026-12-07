@@ -1,0 +1,25 @@
+code: PSYC40001
+title: Current Topics in Developmental Psych.
+level: 4
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: none
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: assignment
+    weight: 10
+  - kind: exam
+    weight: 20
+  - kind: exam
+    weight: 20
+  - kind: exam
+    weight: 20
+  - kind: assignment
+    weight: 30
+weekly_contact_hours: 3.5
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc40001
+source_year: 2027
+verified_on: 2026-12-08

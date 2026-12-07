@@ -1,0 +1,28 @@
+code: ENGL40020
+title: Australian Theatre and Performance
+level: 4
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: GC-ARTS
+      note: "Admission into or selection of one of the following: English and Theatre specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours) English and Theatre Studies specialisation (formal) in the GC-ARTS Graduate Certificate in Arts English and Theatre Studies specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced) English and Theatre Studies specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) English and Theatre Studies specialisation (formal) in the GD-ARTS Graduate Diploma in Arts Students in the Master of Arts and Cultural Management may enrol in this subject with the permission of the coordinator."
+    - admission: GCA-ARTS
+      note: "Admission into or selection of one of the following: English and Theatre specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours) English and Theatre Studies specialisation (formal) in the GC-ARTS Graduate Certificate in Arts English and Theatre Studies specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced) English and Theatre Studies specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) English and Theatre Studies specialisation (formal) in the GD-ARTS Graduate Diploma in Arts Students in the Master of Arts and Cultural Management may enrol in this subject with the permission of the coordinator."
+    - admission: GDA-ARTS
+      note: "Admission into or selection of one of the following: English and Theatre specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours) English and Theatre Studies specialisation (formal) in the GC-ARTS Graduate Certificate in Arts English and Theatre Studies specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced) English and Theatre Studies specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) English and Theatre Studies specialisation (formal) in the GD-ARTS Graduate Diploma in Arts Students in the Master of Arts and Cultural Management may enrol in this subject with the permission of the coordinator."
+    - admission: GD-ARTS
+      note: "Admission into or selection of one of the following: English and Theatre specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours) English and Theatre Studies specialisation (formal) in the GC-ARTS Graduate Certificate in Arts English and Theatre Studies specialisation (formal) in the GCA-ARTS Graduate Certificate in Arts (Advanced) English and Theatre Studies specialisation (formal) in the GDA-ARTS Graduate Diploma in Arts (Advanced) English and Theatre Studies specialisation (formal) in the GD-ARTS Graduate Diploma in Arts Students in the Master of Arts and Cultural Management may enrol in this subject with the permission of the coordinator."
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: report
+    weight: 30
+  - kind: report
+    weight: 70
+weekly_contact_hours: 2
+handbook: https://handbook.unimelb.edu.au/2027/subjects/engl40020
+source_year: 2027
+verified_on: 2026-12-08

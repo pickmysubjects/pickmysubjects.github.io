@@ -1,0 +1,19 @@
+code: PSYC40012
+title: Models of Psychological Processes
+level: 4
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: test
+    weight: 40
+  - kind: report
+    weight: 60
+weekly_contact_hours: 3
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc40012
+source_year: 2027
+verified_on: 2026-12-08
