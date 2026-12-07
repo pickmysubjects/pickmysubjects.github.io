@@ -1,6 +1,7 @@
 /// <reference types="vitest/config" />
 import { createHash } from 'node:crypto'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig, type Plugin } from 'vite'
 import vue from '@vitejs/plugin-vue'
@@ -55,24 +56,36 @@ const preloadCoreData = (): Plugin => ({
  * CSS file except other languages' messages, the core subject data, icons and the manifest.
  * Language chunks, fonts, per-area detail data and visited pages are cached when first used.
  */
+let precached: string[] = []
 const serviceWorker = (): Plugin => ({
   name: 'service-worker',
   apply: 'build',
-  generateBundle(_options, bundle) {
-    const files = Object.values(bundle)
-    const isMessages = (f: (typeof files)[number]) => f.type === 'chunk' && !!f.facadeModuleId && /\/i18n\/messages\/(?!en\.ts)/.test(f.facadeModuleId)
-    const precache = files
-      .filter((f) => !isMessages(f) && (/\.(js|css)$/.test(f.fileName) || (f.type === 'asset' && f.originalFileNames.some((n) => n.endsWith('real-core.json')))))
-      .map((f) => `/${f.fileName}`)
-      .sort()
-    const shell = ['/404.html', '/manifest.webmanifest', '/favicon.svg', '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png']
-    const known = files.map((f) => `/${f.fileName}`).filter((f) => f.startsWith('/assets/')).sort()
-    const version = createHash('sha256').update(known.join('\n')).digest('hex').slice(0, 12)
-    const source = readFileSync(fileURLToPath(new URL('./scripts/sw.js', import.meta.url)), 'utf8')
-      .replace('__VERSION__', JSON.stringify(version))
-      .replace('__PRECACHE__', JSON.stringify([...shell, ...precache]))
-      .replace('__KNOWN__', JSON.stringify(known))
-    this.emitFile({ type: 'asset', fileName: 'sw.js', source })
+  // After every other plugin's generateBundle: Vite drops the empty JS chunks of CSS-only modules
+  // there, and a precached file that no longer exists makes the whole install fail.
+  generateBundle: {
+    order: 'post',
+    handler(_options, bundle) {
+      const files = Object.values(bundle)
+      const isMessages = (f: (typeof files)[number]) => f.type === 'chunk' && !!f.facadeModuleId && /\/i18n\/messages\/(?!en\.ts)/.test(f.facadeModuleId)
+      const precache = files
+        .filter((f) => !isMessages(f) && (/\.(js|css)$/.test(f.fileName) || (f.type === 'asset' && f.originalFileNames.some((n) => n.endsWith('real-core.json')))))
+        .map((f) => `/${f.fileName}`)
+        .sort()
+      const shell = ['/404.html', '/manifest.webmanifest', '/favicon.svg', '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png']
+      const known = files.map((f) => `/${f.fileName}`).filter((f) => f.startsWith('/assets/')).sort()
+      const version = createHash('sha256').update(known.join('\n')).digest('hex').slice(0, 12)
+      const source = readFileSync(fileURLToPath(new URL('./scripts/sw.js', import.meta.url)), 'utf8')
+        .replace('__VERSION__', JSON.stringify(version))
+        .replace('__PRECACHE__', JSON.stringify([...shell, ...precache]))
+        .replace('__KNOWN__', JSON.stringify(known))
+      this.emitFile({ type: 'asset', fileName: 'sw.js', source })
+      precached = precache // the shell files are written later, by the prerender
+    },
+  },
+  // Every precached file must be in the output: one missing file and the worker never installs.
+  writeBundle(options) {
+    const missing = precached.filter((f) => !existsSync(join(options.dir ?? 'dist', f)))
+    if (missing.length) throw new Error(`sw.js precaches files the build didn't write: ${missing.join(', ')}`)
   },
 })
 
