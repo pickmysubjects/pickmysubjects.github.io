@@ -1,0 +1,29 @@
+# Graduate Diploma in Clinical Dentistry (Implants), 2027 Handbook. Facts re-expressed in our own words.
+# Part time over two years. Year 1: DENT90031, DENT90032 and the year-long DENT90035. Year 2: the year-long DENT90033 and DENT90037 (DENT90037 starts in late November of Year 1).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-CDIMPL
+title: Graduate Diploma in Clinical Dentistry (Implants)
+year: 2027
+total_points: 100
+standard_load: 25
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-cdimpl/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: year1
+    kind: compulsory
+    subjects: [DENT90031, DENT90032, DENT90035]
+    year: 1
+    description: The three Year 1 compulsory subjects (50 points)
+  - id: year2
+    kind: compulsory
+    subjects: [DENT90033, DENT90037]
+    year: 2
+    description: The two Year 2 year-long compulsory subjects (50 points)
