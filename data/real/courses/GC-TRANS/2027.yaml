@@ -1,0 +1,28 @@
+# Graduate Certificate in Translation, 2027 Handbook. Facts re-expressed in our own words.
+# TRAN90023 and TRAN90011, plus 25 points of translation electives; all offered in Semester 2.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-TRANS
+title: Graduate Certificate in Translation
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-trans/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [TRAN90023, TRAN90011]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [ARTS30002, TRAN90024, CHIN30005, FREN20004, FREN30006, INDO20016, INDO30019] }
+    description: Electives (25 points)

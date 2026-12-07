@@ -1,0 +1,30 @@
+code: HORT90043
+title: Tree Identification and Selection
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: test
+    weight: 10
+  - kind: test
+    weight: 20
+    timing:
+      kind: end
+      text: End of the teaching period
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: afterTeaching
+      weeks: 3
+      text: 3 Weeks after the end of teaching
+  - kind: assignment
+    weight: 45
+weekly_contact_hours: 3
+handbook: https://handbook.unimelb.edu.au/2027/subjects/hort90043
+source_year: 2027
+verified_on: 2026-12-07

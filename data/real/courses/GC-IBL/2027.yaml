@@ -1,0 +1,28 @@
+# Graduate Certificate in Indigenous Business Leadership, 2027 Handbook. Facts re-expressed in our own words.
+# Three online core subjects (one a term) and one online elective; the MURRA program can stand in as an elective.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-IBL
+title: Graduate Certificate in Indigenous Business Leadership
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-ibl/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [MGMT90288, MGMT90287, MGMT90254]
+    description: The 3 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ACCT90040, MGMT90239, ECON90077, ECON90076, FNCE90075, MKTG90038] }
+    description: Electives (12.5 points)

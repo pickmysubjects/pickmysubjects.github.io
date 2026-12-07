@@ -1,0 +1,15 @@
+code: EDUC90002
+title: Enhancing Learning in Higher Education
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+    - semester-1
+prerequisites: none
+corequisites: none
+non_allowed: []
+weekly_contact_hours: 1.5
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90002
+source_year: 2027
+verified_on: 2026-12-07

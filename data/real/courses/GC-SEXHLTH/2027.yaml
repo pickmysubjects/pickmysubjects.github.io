@@ -1,0 +1,25 @@
+# Graduate Certificate in Sexual Health, 2027 Handbook. Facts re-expressed in our own words.
+# At least two of three core subjects; the rest from the third core subject or the listed electives (other MDHS subjects need coordinator approval, not listed here).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-SEXHLTH
+title: Graduate Certificate in Sexual Health
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-sexhlth/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [POPH90070, POPH90069, POPH90068] }
+        - choose: { points: 25, from: [POPH90070, POPH90069, POPH90068, POPH90169, GENP90017] }
+    description: Two of the three core subjects, then 25 more points from the core or electives

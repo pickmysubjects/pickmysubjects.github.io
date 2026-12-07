@@ -1,0 +1,25 @@
+# Graduate Certificate in Food Science, 2027 Handbook. Facts re-expressed in our own words.
+# Two of four core subjects, then two more from the core or elective list.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-FOODSC
+title: Graduate Certificate in Food Science
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-foodsc/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [FOOD90007, FOOD90023, FOOD90008, FOOD90022] }
+        - choose: { points: 25, from: [FOOD90007, FOOD90023, FOOD90008, FOOD90022, FOOD90028, AGRI90089, FOOD90012, AGRI90057, AGRI90012, AGRI90014, FOOD90035, FOOD90010, FOOD90040, FOOD90033, FOOD90034] }
+    description: Two of the four core subjects, then two more from the core or elective list

@@ -1,0 +1,45 @@
+code: PADM90026
+title: Understanding Australian Healthcare
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  admission: GC-HTHLEAD
+  note: Admission into the GC-HTHLEAD Graduate Certificate in Health Leadership
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: presentation
+    weight: 40
+    group: true
+    timing:
+      kind: week
+      from: 2
+      to: 3
+      text: From Week 2 to Week 3
+  - kind: assignment
+    weight: 20
+    group: true
+    timing:
+      kind: week
+      from: 4
+      to: 5
+      text: From Week 4 to Week 5
+  - kind: participation
+    weight: 20
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+  - kind: assignment
+    weight: 20
+    timing:
+      kind: afterTeaching
+      weeks: 4
+      text: 4 Weeks after the end of teaching
+weekly_contact_hours: 3
+handbook: https://handbook.unimelb.edu.au/2027/subjects/padm90026
+source_year: 2027
+verified_on: 2026-12-07

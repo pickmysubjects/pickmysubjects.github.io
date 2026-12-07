@@ -1,0 +1,34 @@
+code: EDUC90517
+title: Project on Teaching and Learning
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+    - semester-2
+prerequisites:
+  all:
+    - EDUC90002
+    - EDUC90516
+corequisites: EDUC90001
+non_allowed: []
+assessment:
+  - kind: project
+    weight: 25
+    timing:
+      kind: early
+      text: Early in the teaching period
+  - kind: presentation
+    weight: 35
+    timing:
+      kind: late
+      text: Late in the teaching period
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: assessmentPeriod
+      text: End of the assessment period
+weekly_contact_hours: 1.5
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90517
+source_year: 2027
+verified_on: 2026-12-07

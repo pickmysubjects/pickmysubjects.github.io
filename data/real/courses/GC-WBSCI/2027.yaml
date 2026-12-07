@@ -1,0 +1,28 @@
+# Graduate Certificate in Wellbeing Science, 2027 Handbook. Facts re-expressed in our own words.
+# Two compulsory subjects (taken in the first semester) and two of four electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-WBSCI
+title: Graduate Certificate in Wellbeing Science
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-wbsci/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [EDUC91041, EDUC91042]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [EDUC91043, EDUC91044, EDUC91045, EDUC91046] }
+    description: Electives (25 points)

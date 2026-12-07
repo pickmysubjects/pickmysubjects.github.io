@@ -1,0 +1,28 @@
+# Graduate Certificate in Biosecurity, 2027 Handbook. Facts re-expressed in our own words.
+# SCIE90037 and NRMT90002, plus 25 points from BIOL90045/BIOL90046 or the Master of Biosecurity elective list (SCIE90017 has no 2027 page, left out).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-BIOSEC
+title: Graduate Certificate in Biosecurity
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-biosec/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [SCIE90037, NRMT90002]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [BIOL90046, BIOL90045, ACCT90041, BUSA90403, FNCE90065, LAWS90003, MGMT90018, MGMT90031, MGMT90037, MGMT90140, MGMT90171, MKTG90022, MKTG90037, SKIL90004, EDUC90929, EDUC91190, LING90002, SCIE90012, SCIE90013, AGRI90075, CHEM90055, COMP90059, MAST90007, MAST90044, MAST90072, NRMT90003, SCIE90011, SCIE90038, BOTA90005, BTCH90005, EVSC90017, FOOD90008, FRST90015, FRST90032, FRST90033, GEOG90003, HORT90042, MULT90004, ABPL90341, ANSC90001, ATOC90002, EVSC90014, EVSC90015, POPH90093, POPH90206, POPH90301, BINF90002, BIOL90041, EVSC90020, GEOM90006, INFO90002, MAST90101, POPH90013, BIOL90040, EVSC90019, ENEN90028, ENST90034, ENST90043, ENST90045] }
+    description: Electives (25 points)

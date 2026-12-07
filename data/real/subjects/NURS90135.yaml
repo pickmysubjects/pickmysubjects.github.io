@@ -1,0 +1,13 @@
+code: NURS90135
+title: Cancer Nursing Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: NURS90076
+corequisites: NURS90121
+non_allowed: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90135
+source_year: 2027
+verified_on: 2026-12-07

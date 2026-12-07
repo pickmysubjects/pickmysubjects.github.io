@@ -1,0 +1,28 @@
+# Graduate Certificate in Public Health, 2027 Handbook. Facts re-expressed in our own words.
+# Two compulsory subjects and 25 points from four electives (online).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-PHMO
+title: Graduate Certificate in Public Health
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-phmo/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [POPH90312, POPH90313]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [POPH90314, POPH90315, POPH90316, POPH90317] }
+    description: Electives (25 points)

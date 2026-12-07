@@ -1,0 +1,38 @@
+code: INDG90015
+title: Indigenous Systems and Leadership
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  any:
+    - admission: MC-SCL
+      note: "Admission into one of the following: MC-SCL Master of Social Change Leadership, GC-SCL Graduate Certificate in Social Change Leadership"
+    - admission: GC-SCL
+      note: "Admission into one of the following: MC-SCL Master of Social Change Leadership, GC-SCL Graduate Certificate in Social Change Leadership"
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: presentation
+    weight: 25
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: week
+      from: 3
+      text: Week 3
+  - kind: report
+    weight: 25
+    timing:
+      kind: week
+      from: 5
+      text: Week 5
+  - kind: assignment
+    weight: 25
+    timing:
+      kind: assessmentPeriod
+      text: During the assessment period
+handbook: https://handbook.unimelb.edu.au/2027/subjects/indg90015
+source_year: 2027
+verified_on: 2026-12-07

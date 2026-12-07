@@ -1,0 +1,28 @@
+# Graduate Certificate in Primary Care Nursing, 2027 Handbook. Facts re-expressed in our own words.
+# Three core subjects and one elective.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-PCN
+title: Graduate Certificate in Primary Care Nursing
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-pcn/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [NURS90104, NURS90105, GENP90021]
+    description: The 3 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [NURS90142, NURS90076, POPH90257, ISYS90069, HLTH90007, HLTH90001, MEDI90085, GENP90017, POPH90070, POPH90169, POPH90167, NURS90077, NURS90078, NURS90086, POPH90069, POPH90068] }
+    description: Electives (12.5 points)
