@@ -1,0 +1,23 @@
+# Graduate Certificate in Urban Horticulture, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points: four compulsory core subjects, two in semester 1 and two in semester 2.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-URBHORT
+title: Graduate Certificate in Urban Horticulture
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-urbhort/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [HORT90008, HORT90033, ERTH90028, HORT90004]
+    description: The 4 compulsory subjects

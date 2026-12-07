@@ -19,6 +19,9 @@ const LONGER: Record<string, Longer | Longer[]> = {
   // COMP90096 needs COMP90095, so they sit a year apart; COMP90098 needs COMP90096. From a
   // semester-2 start the first winter is after Semester 1 of year 2, so COMP90096 falls in the
   // winter of year 3 and COMP90098 in the fifth semester.
+  // 2026-12-07: HORT90035 (Semester 2 only) needs HORT90033 and HORT90034, both Semester 1 only,
+  // so from a mid-year start it waits for the second Semester 2: three semesters for 50 points.
+  'GC-GARDES': ['semester-2', 50, 3, 'Semester 1-only HORT90033 + HORT90034 → Semester 2-only HORT90035'],
   'MC-CYBSCMO': ['semester-2', 50, 5, 'Term 4-only chain COMP90095 → COMP90096 → COMP90098'],
   // 2026-12-02: NURS90134 runs Semester 1 only, NURS90163 (needs it) Semester 2 only, and the Year
   // Long NURS90132 needs both, so from a mid-year start it begins in the third calendar year's
