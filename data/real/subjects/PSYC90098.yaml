@@ -1,0 +1,27 @@
+code: PSYC90098
+title: Mind, Brain & Behaviour 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - summer
+prerequisites: none
+corequisites: none
+non_allowed:
+  - PSYC10004
+  - PSYC10007
+assessment:
+  - kind: report
+    weight: 21
+  - kind: assignment
+    weight: 21
+  - kind: test
+    weight: 21
+  - kind: test
+    weight: 21
+  - kind: test
+    weight: 16
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc90098
+source_year: 2027
+verified_on: 2026-12-08

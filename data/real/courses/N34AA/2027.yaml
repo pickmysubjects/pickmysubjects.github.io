@@ -1,0 +1,28 @@
+# Graduate Diploma in Clinical Research, 2027 Handbook. Facts re-expressed in our own words.
+# Five core subjects (75 points) and 25 points of electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: N34AA
+title: Graduate Diploma in Clinical Research
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/n34aa/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [CLRS90011, CLRS90013, CLRS90010, CLRS90027, CLRS90029]
+    description: The 5 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [MEDI90019, CLRS90028, INFO90011, ISYS90069, COMP90094, PADM90013, PADM90014] }
+    description: Electives (25 points)

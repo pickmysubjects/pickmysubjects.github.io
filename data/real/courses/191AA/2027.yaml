@@ -1,0 +1,28 @@
+# Graduate Diploma in International Tax, 2027 Handbook. Facts re-expressed in our own words.
+# Foundations of Tax Law (LAWS70323) and the rest of 50 points from the international tax list (9 others offered in 2027).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: 191AA
+title: Graduate Diploma in International Tax
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/191aa/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [LAWS70323]
+    description: The compulsory subject
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [LAWS70006, LAWS70146, LAWS70203, LAWS70353, LAWS90158, LAWS90365, LAWS90167, LAWS70319, LAWS90336] }
+    description: Electives (37.5 points)
