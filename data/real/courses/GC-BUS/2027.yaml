@@ -1,0 +1,24 @@
+# Graduate Certificate in Business, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points: any four of six intensive online subjects, any order; can lead on to the Master of Management programs or the Master of International Business.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-BUS
+title: Graduate Certificate in Business
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-bus/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [ACCT90040, ECON90077, ECON90076, FNCE90075, MGMT90239, MKTG90038] }
+    description: Electives (50 points)

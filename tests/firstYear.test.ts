@@ -30,8 +30,12 @@ describe("a degree's first year", () => {
     const years = firstYears as unknown as Record<string, { code?: string }[][]>
     expect(Object.keys(years).sort()).toEqual([...new Set(data.courses.map((c) => c.code))].sort())
     for (const [course, sems] of Object.entries(years)) {
-      expect(sems[0]!.length, course).toBeGreaterThan(0)
-      if (!sems[1]!.length) expect(sems[0]!.some((s) => s.code && data.subjects[s.code]?.yearLong), course).toBe(true)
+      const c = data.courses.find((x) => x.code === course)
+      // A graduate course whose subjects all run in semester 2 (GC-ENTR) starts there.
+      expect(sems[0]!.length || (c?.graduate ? sems[1]!.length : 0), course).toBeGreaterThan(0)
+      // A course that fits in one semester (a 50-point graduate certificate) can end there.
+      const oneSemester = !!c && c.totalPoints <= c.standardLoad
+      if (!sems[1]!.length && !oneSemester) expect(sems[0]!.some((s) => s.code && data.subjects[s.code]?.yearLong), course).toBe(true)
     }
   })
 })

@@ -7,6 +7,15 @@ export const FACULTIES = ['abp', 'arts', 'fbe', 'education', 'eng', 'fineArts', 
 export type Faculty = (typeof FACULTIES)[number]
 
 const COURSE_FACULTY: Readonly<Record<string, Faculty>> = {
+  'GC-SUSTBUS': 'fbe',
+  'GC-PHTYPAE': 'mdhs',
+  'GC-BUS': 'fbe',
+  'GC-EVALO': 'education',
+  'GC-DISMED': 'mdhs',
+  'GC-COUNSMO': 'mdhs',
+  'GC-TESOL': 'education',
+  'GC-ENTR': 'fbe',
+  'GC-CYBSCMO': 'eng',
   '038AB': 'arts',
   '097AB': 'arts',
   '175AA': 'arts',

@@ -1,0 +1,23 @@
+# Graduate Certificate in Entrepreneurship, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points: four compulsory subjects, one of them an intensive winter subject; any order.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-ENTR
+title: Graduate Certificate in Entrepreneurship
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-entr/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [MGMT90201, MGMT90227, MGMT90030, BUSA90529]
+    description: The 4 compulsory subjects
