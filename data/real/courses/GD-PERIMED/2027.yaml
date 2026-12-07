@@ -1,0 +1,28 @@
+# Graduate Diploma in Perioperative Medicine, 2027 Handbook. Facts re-expressed in our own words.
+# First set: MEDI90049 plus three ultrasound electives (50 points), needed before the second set of four core subjects.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-PERIMED
+title: Graduate Diploma in Perioperative Medicine
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-perimed/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [MEDI90049, MEDI90103, MEDI90104, MEDI90105, MEDI90106]
+    description: The 5 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [MEDI90050, MEDI90051, MEDI90054, MEDI90100, MEDI90101, MEDI90102] }
+    description: First-year electives (37.5 points)
