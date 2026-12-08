@@ -74,6 +74,9 @@ export const id: Messages = {
     bachelorWords: "sarjana|S1",
     masterWords: "magister|pascasarjana|S2",
     empty: "Tidak ada hasil untuk “{q}”",
+    emptyTry: "Coba kata lain, atau bahasa Inggris: jurusan dan program dicari dengan nama Inggrisnya.",
+    emptyGuide: "Lihat semua topik panduan",
+    emptyAsk: "Masih belum ketemu? Beri tahu kami apa yang kamu cari",
     hint: "Coba “WAM”, “census” atau kode matkul",
     keys: "↑↓ pindah · Enter buka · Esc tutup",
     syn: {

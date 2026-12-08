@@ -74,6 +74,9 @@ export const ms: Messages = {
     bachelorWords: "sarjana muda|prasiswazah",
     masterWords: "sarjana|pascasiswazah|siswazah",
     empty: "Tiada hasil untuk “{q}”",
+    emptyTry: "Cuba perkataan lain, atau bahasa Inggeris: major dan kursus dicari dengan nama Inggerisnya.",
+    emptyGuide: "Lihat semua topik panduan",
+    emptyAsk: "Masih tidak jumpa? Beritahu kami apa yang anda cari",
     hint: "Cuba “WAM”, “census” atau kod subjek",
     keys: "↑↓ gerak · Enter buka · Esc tutup",
     syn: {

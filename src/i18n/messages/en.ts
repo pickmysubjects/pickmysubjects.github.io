@@ -79,6 +79,9 @@ export const en = {
     bachelorWords: "bachelor|bachelor's|undergraduate|undergrad",
     masterWords: "master|master's|masters|postgraduate|postgrad|graduate|coursework",
     empty: "Nothing found for “{q}”",
+    emptyTry: "Try other words, or English: majors and courses go by their English names.",
+    emptyGuide: "Browse every guide topic",
+    emptyAsk: "Still can't find it? Tell us what you're looking for",
     hint: "Try “WAM”, “census” or a subject code",
     keys: "↑↓ to move · Enter to open · Esc to close",
     syn: {

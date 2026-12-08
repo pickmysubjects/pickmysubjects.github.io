@@ -74,6 +74,9 @@ export const zhCN: Messages = {
     bachelorWords: "本科|本科生|学士",
     masterWords: "硕士|研究生|授课型|读研",
     empty: "没找到“{q}”",
+    emptyTry: "换个说法试试，或者用英文：专业和课程都按英文名搜。",
+    emptyGuide: "看看墨大入门的全部话题",
+    emptyAsk: "还是找不到？告诉我们你在找什么",
     hint: "试试 “WAM”、“census” 或课程代码",
     keys: "↑↓ 选择 · Enter 打开 · Esc 关闭",
     syn: {

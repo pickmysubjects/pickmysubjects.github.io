@@ -74,6 +74,9 @@ export const ja: Messages = {
     bachelorWords: "学士|学部",
     masterWords: "修士|大学院",
     empty: "「{q}」は見つかりません",
+    emptyTry: "別の言葉か英語で試してください。専攻やコースは英語名で探せます。",
+    emptyGuide: "入門ガイドの話題をすべて見る",
+    emptyAsk: "それでも見つからない？探しているものを教えてください",
     hint: "「WAM」「census」や科目コードで検索",
     keys: "↑↓ で選択 · Enter で開く · Esc で閉じる",
     syn: {

@@ -300,7 +300,14 @@ const { isMaster, level: side } = useStudyLevel()
             <CornerDownLeft v-if="indexOf(r) === active" class="row-enter" :size="15" aria-hidden="true" />
           </a>
         </div>
-        <p v-if="query.trim() && !rows.length" class="empty">{{ t('search.empty', { q: query.trim() }) }}</p>
+        <div v-if="query.trim() && !rows.length" class="empty">
+          <p class="empty-title">{{ t('search.empty', { q: query.trim() }) }}</p>
+          <p>{{ t('search.emptyTry') }}</p>
+          <p class="empty-links">
+            <a :href="link('guide/')" @click="close">{{ t('search.emptyGuide') }}</a>
+            <a :href="link('feedback/?topic=idea')" @click="close">{{ t('search.emptyAsk') }}</a>
+          </p>
+        </div>
       </div>
       <p class="keys" aria-hidden="true">{{ t('search.keys') }}</p>
     </div>
@@ -468,6 +475,27 @@ const { isMaster, level: side } = useStudyLevel()
   margin: 8px 12px 4px;
   font-size: var(--fs-small);
   color: var(--ink-soft);
+}
+
+.empty p {
+  margin: 0 0 6px;
+}
+
+.empty-title {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Where to go next: the guide's topics, or asking for what's missing. */
+.empty-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.empty-links a {
+  color: var(--accent);
+  font-weight: 500;
 }
 
 .group + .group {

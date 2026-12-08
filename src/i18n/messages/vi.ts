@@ -74,6 +74,9 @@ export const vi: Messages = {
     bachelorWords: "cử nhân|đại học",
     masterWords: "thạc sĩ|sau đại học|cao học",
     empty: "Không tìm thấy “{q}”",
+    emptyTry: "Thử từ khác, hoặc tiếng Anh: ngành và khóa học tìm theo tên tiếng Anh.",
+    emptyGuide: "Xem tất cả chủ đề hướng dẫn",
+    emptyAsk: "Vẫn không thấy? Cho chúng tôi biết bạn đang tìm gì",
     hint: "Thử “WAM”, “census” hoặc mã môn",
     keys: "↑↓ di chuyển · Enter mở · Esc đóng",
     syn: {

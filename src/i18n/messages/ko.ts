@@ -74,6 +74,9 @@ export const ko: Messages = {
     bachelorWords: "학부|학사",
     masterWords: "석사|대학원",
     empty: "“{q}” 검색 결과 없음",
+    emptyTry: "다른 말이나 영어로 검색해 보세요. 전공과 과정은 영어 이름으로 찾을 수 있어요.",
+    emptyGuide: "입문 가이드의 모든 주제 보기",
+    emptyAsk: "그래도 못 찾겠다면 무엇을 찾는지 알려 주세요",
     hint: "“WAM”, “census” 또는 과목 코드로 검색",
     keys: "↑↓ 이동 · Enter 열기 · Esc 닫기",
     syn: {

@@ -74,6 +74,9 @@ export const zhTW: Messages = {
     bachelorWords: "大學部|學士|大學",
     masterWords: "碩士|研究所|研究生|授課型",
     empty: "找不到「{q}」",
+    emptyTry: "換個說法試試，或者用英文：主修和課程都按英文名搜。",
+    emptyGuide: "看看墨大入門的全部話題",
+    emptyAsk: "還是找不到？告訴我們你在找什麼",
     hint: "試試「WAM」、「census」或課程代碼",
     keys: "↑↓ 選擇 · Enter 開啟 · Esc 關閉",
     syn: {
