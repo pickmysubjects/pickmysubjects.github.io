@@ -260,7 +260,7 @@ export const id: Messages = {
     extraTermsVisa: 'Rencana ini lebih lama dari masa studi biasa. Dengan visa pelajar mungkin perlu CoE baru — tanyakan ke Stop 1 dulu.',
     openDetails: 'Detail {code}',
     title: "Kuliah S1-mu dalam satu peta rute",
-    titleMaster: 'Gelar mastermu, sebagai satu rute',
+    titleMaster: 'Programmu, sebagai satu rute',
     masterSoon: "Perencanaan master hadir tanggal 15 Desember. Sebelum itu kamu bisa melihat peminatan dan mata kuliah tiap program.",
     lede: "Rencana per semester yang mengikuti aturan gelarmu; seret kartu untuk mengubahnya.",
     addTerm: 'Tambah semester',

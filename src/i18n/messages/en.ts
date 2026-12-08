@@ -266,7 +266,7 @@ export const en = {
     extraTermsVisa: 'This plan takes longer than the usual length. On a student visa that may need a new CoE — talk to Stop 1 first.',
     openDetails: 'Details for {code}',
     title: "Your bachelor's degree, as a route",
-    titleMaster: "Your master's degree, as a route",
+    titleMaster: "Your course, as a route",
     masterSoon: "Planning a master's arrives on 15 December. Until then you can look at each course's specialisations and subjects.",
     lede: "A semester-by-semester plan that follows your degree’s rules; drag cards to change it.",
     addTerm: 'Add a term',
