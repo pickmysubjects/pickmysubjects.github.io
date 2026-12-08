@@ -1,11 +1,11 @@
 name: Deploy site
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
-  # Pushes made with GITHUB_TOKEN (the weekly ratings commit) don't trigger workflows, so redeploy after it.
+  # A push to main deploys only after CI has passed on it, so the tests run once and a failing
+  # commit never goes live. Pushes made with GITHUB_TOKEN (the weekly ratings commit) don't
+  # trigger workflows, so redeploy after that job too; it has already validated the data.
   workflow_run:
-    workflows: [Aggregate ratings]
+    workflows: [CI, Aggregate ratings]
     types: [completed]
     branches: [main]
 permissions:
@@ -17,11 +17,17 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    # After CI: only a passing run on a push to main (not a pull request's run).
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       (github.event.workflow_run.name != 'CI' || github.event.workflow_run.event == 'push'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
+          # The commit CI tested; after the ratings job (which pushes a new commit) and by hand, main.
+          ref: ${{ github.event.workflow_run.name == 'CI' && github.event.workflow_run.head_sha || 'main' }}
           # Full history: the sitemap dates each subject page from when its data last changed.
           fetch-depth: 0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
@@ -29,7 +35,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npm test
+      # No tests here: CI has run them on this commit (and the ratings job validated its data).
       - run: npm run build
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:

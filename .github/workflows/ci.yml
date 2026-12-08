@@ -6,6 +6,23 @@ on:
 permissions:
   contents: read
 jobs:
+  # The full suite split across four runners (vitest --shard): about a quarter of the wait.
+  # The site deploys only once every job here has passed (pages.yml runs after CI).
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run data
+      - run: npx vitest run --shard=${{ matrix.shard }}/4
   check:
     runs-on: ubuntu-latest
     steps:
@@ -16,6 +33,5 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run data
-      - run: npm test
       - run: npm run typecheck
       - run: npx vite build
