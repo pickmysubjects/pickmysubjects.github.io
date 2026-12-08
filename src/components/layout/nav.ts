@@ -38,6 +38,7 @@ import {
   Snowflake,
   Sparkles,
   Sprout,
+  Star,
   TriangleAlert,
   User,
   Users,
@@ -170,6 +171,7 @@ export const MENUS: MenuArea[] = [
     searchOnly: [
       { key: 'menu.backup', desc: 'menu.d.backup', to: 'record/#sec-backup', icon: Save },
       { key: 'menu.gradeShare', desc: 'menu.d.gradeShare', to: 'record/#share-title', icon: Share2 },
+      { key: 'menu.rateSubjects', desc: 'menu.d.rateSubjects', to: 'record/#sec-results', icon: Star },
     ],
   },
   {

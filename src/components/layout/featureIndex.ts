@@ -52,6 +52,7 @@ const MENU_SYN: Record<string, string> = {
   'shortlist/': 'shortlist',
   'record/#sec-backup': 'backup',
   'record/#share-title': 'gradeShare',
+  'record/#sec-results': 'rate',
   'news/': 'news',
   'about/': 'about',
   'feedback/': 'feedback',
@@ -65,6 +66,7 @@ const MENU_SYN: Record<string, string> = {
 /** Extra words for guide topics, by topic anchor (search.syn.<key>). */
 const TOPIC_SYN: Record<string, string> = {
   points: 'points',
+  majors: 'majorsTopic',
   grades: 'grades',
   wam: 'wamTopic',
   enrol: 'enrol',

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { sideKey, useStudyLevel } from '@/composables/useStudyLevel'
+import { isMasterCourse, sideKey, useStudyLevel } from '@/composables/useStudyLevel'
 import { useImeGuard } from '@/utils/ime'
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useId, useTemplateRef, watch } from 'vue'
-import { ArrowLeft, BookOpen, CornerDownLeft, Search, X } from 'lucide-vue-next'
+import { ArrowLeft, BookOpen, CornerDownLeft, GraduationCap, Search, X } from 'lucide-vue-next'
 import { go, link, useView } from '@/composables/useView'
 import { useDataset } from '@/composables/useDataset'
 import { useI18n } from '@/i18n'
@@ -14,6 +14,11 @@ import { BACHELOR_ONLY, MENUS } from './nav'
 import { BACHELOR_TOPICS, MASTER_TOPICS } from '@/utils/guideSections'
 import { searchFeatures, type FeatureGroup } from './featureIndex'
 import { registerSiteSearch, searchShortcut } from '@/composables/useSiteSearch'
+import { withCourseCards } from '@/engine/courseCards'
+import { latestCourse } from '@/engine'
+import { starterYear } from '@/engine/dataYear'
+import { awardOf } from '@/utils/award'
+import { searchCourses, type CourseItem } from '@/utils/courseSearch'
 
 /**
  * The site search: a field-like button in the header (an icon when the bar is tight, and on
@@ -47,7 +52,7 @@ const texts = (key: string): string[] => {
   return english && english !== here ? [here, english] : [here]
 }
 
-type Group = FeatureGroup | 'subject'
+type Group = FeatureGroup | 'course' | 'subject'
 interface Row {
   key: string
   group: Group
@@ -60,6 +65,34 @@ interface Row {
 }
 
 const year = computed(() => latestDataYear(data.value.subjects))
+
+// Majors, minors, specialisations and courses open to new students, both sides: each with words
+// for what it is (bachelor's or master's, major or minor, graduate certificate…), so a student
+// finds their course by name or by kind. A page on the other side switches the site to it.
+const courseItems = computed<CourseItem[]>(() => {
+  const all = withCourseCards(data.value)
+  const say = (key: string) => texts(key).flatMap((s) => s.split('|'))
+  return all.components
+    .filter((c) => c.closedFrom === undefined || starterYear() < c.closedFrom)
+    .map((c) => {
+      const master = isMasterCourse(c.course)
+      const courseTitle = latestCourse(all, c.course)?.title ?? c.course
+      const card = c.id.startsWith('course-')
+      return {
+        id: c.id,
+        name: c.title,
+        // The course without its entry program ("Master of IT", not "… (200 points)").
+        line: card ? '' : courseTitle.replace(/\s*\(\d+[-\s]point.*\)\s*$/i, ''),
+        side: master ? 'master' : 'bachelor',
+        extra: [
+          ...say(master ? 'search.masterWords' : 'search.bachelorWords'),
+          ...(master ? say(`majors.awards.${awardOf(courseTitle)}`) : []),
+          ...(card ? [] : say(`majors.kinds.${c.informal ? 'informal' : c.kind}`)),
+        ],
+      }
+    })
+})
+
 const localFirst = computed(() => locale.value === 'zh-CN' || locale.value === 'zh-TW')
 
 const rows = computed<Row[]>(() => {
@@ -104,12 +137,15 @@ const rows = computed<Row[]>(() => {
       line: localFirst.value && local ? s.title : local || undefined,
     }
   })
-  return [...take('feature', 5), ...take('guide', 5), ...subjects]
+  const courses = searchCourses(courseItems.value, q, side.value).map(
+    (c): Row => ({ key: `course:${c.id}`, group: 'course', to: `majors/${c.id}`, href: link(`majors/${c.id}`), name: c.name, line: c.line || undefined, icon: GraduationCap }),
+  )
+  return [...take('feature', 5), ...take('guide', 5), ...courses, ...subjects]
 })
 
-const GROUP_TITLES: Record<Group, string> = { feature: 'search.features', guide: 'guide.nav', subject: 'search.subjects' }
+const GROUP_TITLES: Record<Group, string> = { feature: 'search.features', guide: 'guide.nav', course: 'search.courses', subject: 'search.subjects' }
 const groups = computed(() =>
-  (['feature', 'guide', 'subject'] as Group[])
+  (['feature', 'guide', 'course', 'subject'] as Group[])
     .map((g) => ({ group: g, title: GROUP_TITLES[g], rows: rows.value.filter((r) => r.group === g) }))
     .filter((g) => g.rows.length),
 )
