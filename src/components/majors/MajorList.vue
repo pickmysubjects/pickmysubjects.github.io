@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { AWARDS, awardOf, type Award } from '@/utils/award'
 import { isMasterCourse, useStudyLevel } from '@/composables/useStudyLevel'
 import { pickText } from '@/utils/majorPick'
 import { starterYear } from '@/engine/dataYear'
@@ -61,9 +62,6 @@ const degreeGroups = computed(() => {
 })
 const chosenGroup = computed(() => degreeGroups.value.find((g) => g.codes.includes(degree.value)))
 // Master's degrees, graduate diplomas and graduate certificates, told apart by their title.
-type Award = 'master' | 'diploma' | 'certificate'
-const awardOf = (title: string): Award => (/^Graduate Diploma/.test(title) ? 'diploma' : /^Graduate Certificate/.test(title) ? 'certificate' : 'master')
-const AWARDS: Award[] = ['master', 'diploma', 'certificate']
 const award = shallowRef<Award>('master')
 const awardsShown = computed(() => (isMaster.value ? AWARDS.filter((a) => degreeGroups.value.some((g) => awardOf(g.title) === a)) : []))
 function pickAward(a: Award) {
