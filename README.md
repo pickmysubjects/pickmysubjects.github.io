@@ -14,9 +14,10 @@ From the 2027 Handbook:
 
 - **Bachelor's:** 18 degrees (Agriculture, Arts, Biomedicine, Commerce, Design, Fine Arts in nine streams, Music, Oral Health, Science and Science Extended), with 126 majors, 43 minors and 31 specialisations.
 - **Master's:** 169 coursework master's courses with 206 specialisations, each with its entry programs (such as 200, 150 or 100 points). Switch between Bachelor's and Master's at the top of any page.
-- **Subjects:** 5,182.
+- **Graduate certificates and diplomas:** 105 of them, planned on the Master's side.
+- **Subjects:** 5,231.
 
-Research degrees (PhD, MPhil), graduate certificates and graduate diplomas aren't planned yet. The exact list and counts come from `data/` and are printed in the site's `llms.txt` on every build.
+Research degrees (PhD, MPhil) aren't planned, and a few graduate certificates and diplomas (month-block business courses, term-based courses, and ones with no set subject list) aren't in yet. The exact list and counts come from `data/` and are printed in the site's `llms.txt` on every build.
 
 ## What you can do
 
@@ -71,7 +72,7 @@ These are the problems PickMySubjects exists for, with honest status. The same l
 | Which subjects are known to be very hard? | Works | Review summaries, ratings once a subject has 3, heavy-semester warnings |
 | What skills does a subject need, and do I have them? | Works | Skill tags on subjects, your strengths shape suggestions and plans |
 | Which subjects suit *me*? | Works | Ranked from your results, skills, interests and goals, with every score explained |
-| Rules differ by year, degree, major and level | Partly | Rules stored per Handbook year; 18 bachelor's degrees and 169 master's courses for 2027 so far |
+| Rules differ by year, degree, major and level | Partly | Rules stored per Handbook year; 18 bachelor's degrees, 169 master's courses and 105 graduate certificates and diplomas for 2027 |
 | Where do subjects lead after uni? | Works | Career pages: majors, subjects and accreditation routes for each job |
 
 ## Languages
@@ -109,7 +110,7 @@ npm run indexnow   # tell Bing/IndexNow about every URL in the live sitemap (sen
 
 There are two datasets:
 - **Demo**: a fictional "Example University" that shows every feature.
-- **UniMelb**: the real data from the 2027 Handbook: 18 bachelor's degrees, 169 master's courses and 5,182 subjects.
+- **UniMelb**: the real data from the 2027 Handbook: 18 bachelor's degrees, 169 master's courses, 105 graduate certificates and diplomas, and 5,231 subjects.
 
 ## How it's built
 
