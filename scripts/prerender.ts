@@ -835,6 +835,10 @@ function guideBody(code: LocaleCode, t: Translate, page: GuideCategory | 'overvi
     'master-capstone': [
       `<h2 id="master-capstone">${esc(t('guide.m.capTitle'))}</h2>`, p('m.capShort'), li(['m.capEnd', 'm.capResearch', 'm.capHurdle', 'm.capYear']),
     ].join('\n'),
+    'master-graduate': [
+      `<h2 id="master-graduate">${esc(t('guide.m.gradTitle'))}</h2>`, p('m.gradShort'), p('m.gradPoints'), p('m.gradCredit'),
+      `<p><a href="${href(code, 'majors/')}">${esc(t('guide.m.gradPlan'))}</a></p>`,
+    ].join('\n'),
     'after-atar': [
       `<h2 id="after-atar">${esc(t('guide.ns.timelineTitle'))}</h2>`, `<p>${esc(t('guide.ns.timelineShort'))}</p>`,
       `<ol>${nsSteps.map((x) => `<li><strong>${esc(t(`guide.ns.step.${x.id}`))}</strong>${x.when ? ` · ${esc(x.when)}` : ''}: ${esc(t(`guide.ns.stepText.${x.id}`))}</li>`).join('')}</ol>`,

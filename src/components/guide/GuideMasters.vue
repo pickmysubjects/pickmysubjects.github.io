@@ -47,6 +47,12 @@ const { t } = useI18n()
         <li><TermText :text="t('guide.m.capYear')" /></li>
       </ul>
     </GuideItem>
+
+    <GuideItem id="master-graduate" :title="t('guide.m.gradTitle')" :short="t('guide.m.gradShort')">
+      <p><TermText :text="t('guide.m.gradPoints')" /></p>
+      <p><TermText :text="t('guide.m.gradCredit')" /></p>
+      <GuideCallout v-if="MASTER_PLANNING"><p><a :href="link('majors/')">{{ t('guide.m.gradPlan') }}</a></p></GuideCallout>
+    </GuideItem>
   </template>
 
   <GuideItem v-else id="master-from-bachelor" :title="t('guide.m.fromTitle')" :short="t('guide.m.fromShort')">

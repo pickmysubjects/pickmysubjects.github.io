@@ -21,7 +21,7 @@ export type GuidePageSlug = (typeof GUIDE_PAGES)[number]
  */
 export const GUIDE_TOPICS: Record<GuidePageSlug, readonly string[]> = {
   'new-students': ['master-from-bachelor', 'after-atar', 'vce-prereqs', 'atar-offers', 'accept-enrol', 'first-year', 'first-tips'],
-  basics: ['first', 'points', 'master-entry', 'master-specs', 'master-capstone', 'majors', 'caps', 'rules', 'grades', 'wam', 'honours'],
+  basics: ['first', 'points', 'master-entry', 'master-specs', 'master-capstone', 'master-graduate', 'majors', 'caps', 'rules', 'grades', 'wam', 'honours'],
   systems: ['systems', 'systems-class', 'systems-lookup'],
   enrolling: ['enrol', 'plans', 'change-major', 'load', 'check', 'waiver', 'timetable', 'late-enrol', 'cross-institutional', 'exchange', 'fees'],
   semester: ['first-week', 'special-consideration', 'hurdles', 'late', 'integrity', 'exams', 'drop', 'fail'],
@@ -32,7 +32,7 @@ export const GUIDE_TOPICS: Record<GuidePageSlug, readonly string[]> = {
 }
 
 /** Topics only the master's side shows, and the bachelor's-only ones it leaves out. */
-export const MASTER_TOPICS = new Set(['master-from-bachelor', 'master-entry', 'master-specs', 'master-capstone'])
+export const MASTER_TOPICS = new Set(['master-from-bachelor', 'master-entry', 'master-specs', 'master-capstone', 'master-graduate'])
 export const BACHELOR_TOPICS = new Set(['first', 'points', 'after-atar', 'vce-prereqs', 'atar-offers', 'accept-enrol', 'first-year', 'first-tips', 'majors', 'caps', 'rules', 'change-major', 'accreditation', 'honours'])
 
 /** The message key of each topic's title (the topic's h2 and its line in "On this page"). */
@@ -47,6 +47,7 @@ const TITLE_KEYS: Record<string, string> = {
   'master-entry': 'guide.m.entryTitle',
   'master-specs': 'guide.m.specTitle',
   'master-capstone': 'guide.m.capTitle',
+  'master-graduate': 'guide.m.gradTitle',
   first: 'guide.firstTitle',
   points: 'guide.pointsTitle',
   majors: 'guide.majorsTitle',
