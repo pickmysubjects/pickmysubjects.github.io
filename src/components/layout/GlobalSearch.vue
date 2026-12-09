@@ -572,12 +572,15 @@ const { isMaster, level: side } = useStudyLevel()
 }
 
 .row-name {
+  display: -webkit-box;
   overflow: hidden;
   font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.3;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  /* A long subject name takes a second line on phones rather than losing its end. */
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
 }
 
 .row-line {
