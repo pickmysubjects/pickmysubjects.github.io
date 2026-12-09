@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { anchorTitleKey, categoryOfTopic, GUIDE_CATEGORIES, GUIDE_FEATURED, GUIDE_PAGES, GUIDE_TOPICS, guidePageOf, movedGuideAnchor, neighbours, pageOfTopic, showToc, topicPath, topicTitleKey } from '@/utils/guideSections'
+import { anchorTitleKey, BACHELOR_TOPICS, categoryOfTopic, GUIDE_CATEGORIES, GUIDE_FEATURED, GUIDE_PAGES, GUIDE_TOPICS, guidePageOf, MASTER_TOPICS, movedGuideAnchor, neighbours, pageOfTopic, showToc, topicPath, topicTitleKey } from '@/utils/guideSections'
 import { MENUS } from '@/components/layout/nav'
 import { SERVICE_TOPICS, SYSTEM_TOPICS, SYSTEMS, type GuideService } from '@/utils/guideServices'
 import { en } from '@/i18n/messages/en'
@@ -166,7 +166,12 @@ describe('guide overview: the places linked from each page card', () => {
   const get = (m: unknown, key: string): unknown => key.split('.').reduce<unknown>((n, k) => (n && typeof n === 'object' ? (n as Record<string, unknown>)[k] : undefined), m)
   it('links only to places that exist on that page, with a name in all nine languages', () => {
     for (const p of GUIDE_PAGES) {
-      expect(GUIDE_FEATURED[p].length, p).toBeLessThanOrEqual(4)
+      // Each side sees its own and the shared ones (the card hides the other side's): at most four, at least one.
+      for (const other of [BACHELOR_TOPICS, MASTER_TOPICS]) {
+        const shown = GUIDE_FEATURED[p].filter((a) => !other.has(a)).length
+        expect(shown, p).toBeLessThanOrEqual(4)
+        if (GUIDE_FEATURED[p].length) expect(shown, p).toBeGreaterThan(0)
+      }
       for (const a of GUIDE_FEATURED[p]) {
         const ok = a.startsWith('svc-') ? p === 'systems' && SYSTEMS.some((s) => `svc-${s.id}` === a) : GUIDE_TOPICS[p].includes(a)
         expect(ok, `${p} ${a}`).toBe(true)

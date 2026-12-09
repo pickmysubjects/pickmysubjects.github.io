@@ -3,16 +3,27 @@ import { computed } from 'vue'
 import { ArrowRight } from 'lucide-vue-next'
 import { link } from '@/composables/useView'
 import { useI18n } from '@/i18n'
+import { useStudyLevel } from '@/composables/useStudyLevel'
+import { BACHELOR_TOPICS, MASTER_TOPICS } from '@/utils/guideSections'
 import type { GuidePageCardData } from './guidePages'
 
 /**
  * One guide page as a card: its small illustration in the top right, its short name (a link to the
- * page) and direct links to the places students look for most. On the guide overview and the home
+ * page) and direct links to the places students look for most (this side's only). On the guide overview and the home
  * page; `big` is a start page's larger card, `limit` shows only the first few links.
  */
 const props = defineProps<{ page: GuidePageCardData; big?: boolean; limit?: number }>()
 const { t } = useI18n()
-const links = computed(() => (props.limit ? props.page.links.slice(0, props.limit) : props.page.links))
+const { isMaster } = useStudyLevel()
+// Only this side's topics: the other side's are hidden on the page, so a link to one leads nowhere.
+const onThisSide = (to: string) => {
+  const anchor = to.split('#')[1] ?? ''
+  return !(isMaster.value ? BACHELOR_TOPICS : MASTER_TOPICS).has(anchor)
+}
+const links = computed(() => {
+  const mine = props.page.links.filter((l) => onThisSide(l.to))
+  return props.limit ? mine.slice(0, props.limit) : mine
+})
 </script>
 
 <template>

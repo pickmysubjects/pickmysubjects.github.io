@@ -94,8 +94,8 @@ const TITLE_KEYS: Record<string, string> = {
  * Key dates has none: the overview shows the next dates themselves.
  */
 export const GUIDE_FEATURED: Record<GuidePageSlug, readonly string[]> = {
-  'new-students': ['new-checklist', 'after-atar', 'vce-prereqs', 'accept-enrol'],
-  basics: ['points', 'rules', 'grades', 'wam'],
+  'new-students': ['new-checklist', 'master-checklist', 'master-from-bachelor', 'after-atar', 'vce-prereqs', 'accept-enrol'],
+  basics: ['points', 'master-entry', 'rules', 'master-specs', 'grades', 'wam'],
   systems: ['svc-myUnimelb', 'svc-canvas', 'svc-email', 'svc-myTimetable'],
   enrolling: ['load', 'timetable', 'waiver', 'fees'],
   semester: ['special-consideration', 'hurdles', 'drop', 'fail'],
