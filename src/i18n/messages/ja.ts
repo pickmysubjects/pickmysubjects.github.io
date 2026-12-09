@@ -2818,6 +2818,7 @@ export const ja: Messages = {
     step1DoneOneInterest: '{results} 科目と 1 個の興味を入力済み',
     step1DoneOne: '1 科目と 1 個の興味を入力済み',
     step2Text: "専攻を選ぶと自動で作成",
+    step2TextMaster: "コースを選ぶと自動で作成",
     step2Done: 'プランに {n} 科目',
     step3Text: "興味と得意で並べ替え",
     step3Done: "{n} 科目を保存済み",

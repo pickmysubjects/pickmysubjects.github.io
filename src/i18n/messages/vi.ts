@@ -2818,6 +2818,7 @@ export const vi: Messages = {
     step1DoneOneInterest: 'Đã thêm {results} môn và 1 sở thích',
     step1DoneOne: 'Đã thêm 1 môn và 1 sở thích',
     step2Text: "Chọn ngành, tự xếp và kiểm tra",
+    step2TextMaster: "Chọn khóa học, tự xếp và kiểm tra",
     step2Done: '{n} môn trong kế hoạch',
     step3Text: "Theo sở thích và thế mạnh",
     step3Done: "Đã lưu {n} môn",

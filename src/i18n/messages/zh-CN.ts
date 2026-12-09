@@ -2819,6 +2819,7 @@ export const zhCN: Messages = {
     step1DoneOneInterest: '已填 {results} 门课、1 个兴趣',
     step1DoneOne: '已填 1 门课、1 个兴趣',
     step2Text: "选专业，自动排好并检查",
+    step2TextMaster: "选课程，自动排好并检查",
     step2Done: '计划里有 {n} 门课',
     step3Text: "按兴趣和强项排序",
     step3Done: "已收藏 {n} 门课",

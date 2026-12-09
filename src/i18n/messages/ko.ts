@@ -2818,6 +2818,7 @@ export const ko: Messages = {
     step1DoneOneInterest: '과목 {results}개, 관심사 1개 입력함',
     step1DoneOne: '과목 1개, 관심사 1개 입력함',
     step2Text: "전공을 고르면 자동 배치·확인",
+    step2TextMaster: "과정을 고르면 자동 배치·확인",
     step2Done: '계획에 {n}개 과목',
     step3Text: "관심사와 강점 순으로",
     step3Done: "과목 {n}개 저장함",
