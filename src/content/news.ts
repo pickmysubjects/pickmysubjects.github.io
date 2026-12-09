@@ -20,7 +20,7 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
-    date: '2026-12-11',
+    date: '2026-12-09',
     title: {
       en: "Version 1.4.0: a checklist for new students, and postgraduate study",
       'zh-CN': "1.4.0 上线：新生清单和研究生",
