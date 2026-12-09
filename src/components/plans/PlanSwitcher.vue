@@ -233,8 +233,7 @@ const { level: side } = useStudyLevel()
   display: inline-flex;
   flex: 0 1 auto;
   /* Plan names stay whole: the text buttons go to the next line first (long languages on a
-     phone), and only more plans than the row holds scroll. */
-  min-width: min-content;
+     phone), and only more plans than the row holds scroll, inside the row's width. */
   max-width: 100%;
   padding: 3px;
   overflow-x: auto;

@@ -116,15 +116,16 @@ function onDocKey(e: KeyboardEvent): void {
 
 /*
  * One row at every width and in every language: when the bar's contents don't fit, it gives up
- * room step by step (fit-1 … fit-7, each keeping the ones before): the search becomes an icon,
+ * room step by step (fit-1 … fit-8, each keeping the ones before): the search becomes an icon,
  * the menu icons go, the language name goes, the site name goes, everything tightens, then the
- * last two areas and finally all areas show their icon instead of their name. Measured, not
+ * last two areas and then all areas show their icon instead of their name; last, the level
+ * switch and the gaps tighten (a long language on a narrow phone). Measured, not
  * guessed per language, so a long translation can never push the bar onto two lines.
  */
 const headerEl = useTemplateRef<HTMLElement>('headerEl')
 const innerEl = useTemplateRef<HTMLElement>('innerEl')
 const navEl = useTemplateRef<HTMLElement>('navEl')
-const FIT_STEPS = 7
+const FIT_STEPS = 8
 function overflows(): boolean {
   const inner = innerEl.value
   const nav = navEl.value
@@ -607,6 +608,15 @@ const { level: side } = useStudyLevel()
   overflow: hidden;
   clip: rect(0 0 0 0);
   white-space: nowrap;
+}
+
+/* Last: a long language on a narrow phone (Malay's level names at 360px). */
+.fit-8 .header-inner {
+  gap: 6px;
+}
+
+.fit-8 :deep(.level .seg) {
+  padding: 0 8px;
 }
 
 @media (max-width: 720px) {
