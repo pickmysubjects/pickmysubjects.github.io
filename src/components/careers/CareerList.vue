@@ -8,9 +8,12 @@ import { careerLabel } from '@/utils/careersHtml'
 import { link, replaceAddress, useView } from '@/composables/useView'
 import { useDataset } from '@/composables/useDataset'
 import { useI18n } from '@/i18n'
+import { useStudyLevel } from '@/composables/useStudyLevel'
 
 const { data } = useDataset()
 const { t, locale } = useI18n()
+// The major count is a bachelor's fact; on the postgraduate side only graduate routes get a line.
+const { isMaster } = useStudyLevel()
 // The search lives in the address (/careers/?q=…), so Back from a career keeps it.
 const { query: address } = useView()
 const query = shallowRef(address.value.get('q') ?? '')
@@ -55,7 +58,8 @@ const groups = computed(() =>
           <span class="card-icon"><component :is="c.graduate ? GraduationCap : Briefcase" :size="18" aria-hidden="true" /></span>
           <span class="card-main">
             <span class="card-title">{{ c.label }}</span>
-            <span class="card-meta">{{ c.graduate ? t('careerPath.graduateMeta', { course: c.graduate.title }) : t('careerPath.majorCount', { n: c.majors }) }}</span>
+            <span v-if="c.graduate" class="card-meta">{{ t('careerPath.graduateMeta', { course: c.graduate.title }) }}</span>
+            <span v-else-if="!isMaster" class="card-meta">{{ t('careerPath.majorCount', { n: c.majors }) }}</span>
           </span>
           <ChevronRight :size="18" aria-hidden="true" class="go" />
         </a>
