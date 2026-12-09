@@ -1,0 +1,28 @@
+# Graduate Certificate in Digital Transformation of Health, 2027 Handbook. Facts re-expressed in our own words.
+# Two compulsory subjects and two electives (several listed electives are no longer available).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-DTHLTH
+title: Graduate Certificate in Digital Transformation of Health
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-dthlth/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [ISYS90069, INFO90011]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [POPH90013, PADM90014, COMP90059, LAWS70421, COMP90090, COMP90089] }
+    description: Electives (25 points)

@@ -1,0 +1,14 @@
+code: EDUC90001
+title: Teaching in Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - winter
+prerequisites: EDUC90002
+corequisites: none
+non_allowed: []
+weekly_contact_hours: 2
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ90001
+source_year: 2027
+verified_on: 2026-12-07

@@ -1,0 +1,29 @@
+# Graduate Certificate in Agricultural Sciences, 2027 Handbook. Facts re-expressed in our own words.
+# AGRI90097, one discipline core subject, then 25 points of electives (ANSC90005 and ANSC90009 not offered in 2027).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-AGSC
+title: Graduate Certificate in Agricultural Sciences
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-agsc/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [AGRI90097]
+    description: The compulsory subject
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [ANSC90004, AGRI90012, AGRI90092, AGRI90066] }
+        - choose: { points: 25, from: [AGRI90066, ANSC90004, FOOD90041, ANSC90006, FOOD90012, ENST90032, AGRI90014, FOOD90040, FOOD90034, ANSC90002, FOOD90010, AGRI90057, NRMT90002, FRST90033, FOOD90033, FOOD90035, AGRI90012, ANSC90007, AGRI90092, AGRI90093, AGRI90089] }
+    description: One discipline core subject, then 25 points of electives

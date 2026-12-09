@@ -12,6 +12,8 @@ prerequisites:
       note: Students outside the 200-point Master of Education, Master of TESOL and Master of Modern Languages Education programs have no prerequisites
     - admission: MC-INTEDIB
       note: Students outside the 200-point Master of Education, Master of TESOL and Master of Modern Languages Education programs have no prerequisites
+    - admission: GC-EVALO
+      note: Students outside the 200-point Master of Education, Master of TESOL and Master of Modern Languages Education programs have no prerequisites
     - all:
         - EDUC90929
         - EDUC90930

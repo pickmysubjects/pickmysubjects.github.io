@@ -1,0 +1,29 @@
+# Graduate Certificate in Critical Care Nursing (Emergency), 2027 Handbook. Facts re-expressed in our own words.
+# NURS90076, then NURS90122, then NURS90149 and NURS90148 (winter intake takes NURS90159 + NURS90160 in place of NURS90148).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-CCNEM
+title: Graduate Certificate in Critical Care Nursing (Emergency)
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-ccnem/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [NURS90076, NURS90122, NURS90149]
+    description: The 3 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - all: [NURS90148]
+      - - all: [NURS90159, NURS90160]
+    description: NURS90148, or NURS90159 and NURS90160 for the winter intake

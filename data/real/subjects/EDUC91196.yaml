@@ -1,0 +1,28 @@
+code: EDUC91196
+title: Doing Early Childhood Research
+level: 9
+points: 25
+offerings:
+  "2027":
+    - semester-2
+prerequisites: EDUC91195
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: assignment
+    weight: 20
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 10
+      text: Week 10
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: afterTeaching
+      weeks: 2
+      text: 2 Weeks after the end of teaching
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91196
+source_year: 2027
+verified_on: 2026-12-07

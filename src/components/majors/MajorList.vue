@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { AWARDS, awardOf, type Award } from '@/utils/award'
 import { isMasterCourse, useStudyLevel } from '@/composables/useStudyLevel'
 import { pickText } from '@/utils/majorPick'
 import { starterYear } from '@/engine/dataYear'
@@ -11,6 +12,7 @@ import { useDataset } from '@/composables/useDataset'
 import { isCourseCard, withCourseCards } from '@/engine/courseCards'
 import { usePlan } from '@/composables/usePlan'
 import { useI18n } from '@/i18n'
+import { FACULTIES, facultyOf, type Faculty } from '@/content/faculties'
 import { groupMajors, majorGroupOf } from '@/utils/majorGroups'
 import { MAJOR_KINDS, majorsAddress, majorsFromQuery, rememberMajorsList, type MajorKind as Kind, type MajorsChoice } from '@/utils/majorsAddress'
 
@@ -35,10 +37,12 @@ const open = computed(() => data.value.components.filter((c) => (c.closedFrom ==
 const baseOf = (code: string) => latestCourse(data.value, code)?.basedOn ?? code
 const courseTitle = (code: string) => latestCourse(data.value, code)?.title ?? code
 // A master's entry programs (MC-IT 200/150/100) from the longest down, as in the setup.
+const rank = (title: string) => (/^Graduate Diploma/.test(title) ? 1 : /^Graduate Certificate/.test(title) ? 2 : 0)
 const degrees = computed(() =>
   [...new Set(open.value.map((c) => c.course))]
     .map((code) => ({ code, title: courseTitle(code), points: latestCourse(data.value, code)?.totalPoints ?? 0 }))
-    .sort((a, b) => a.title.replace(/\s*\(.*\)$/, '').localeCompare(b.title.replace(/\s*\(.*\)$/, ''), 'en') || b.points - a.points),
+    // Master's degrees first, so the default pick is one; then graduate diplomas and certificates.
+    .sort((a, b) => rank(a.title) - rank(b.title) || a.title.replace(/\s*\(.*\)$/, '').localeCompare(b.title.replace(/\s*\(.*\)$/, ''), 'en') || b.points - a.points),
 )
 
 // A master's course is one chip whatever its entry programs (MC-IT 200/150/100, or a course with
@@ -57,11 +61,35 @@ const degreeGroups = computed(() => {
   return [...groups.values()]
 })
 const chosenGroup = computed(() => degreeGroups.value.find((g) => g.codes.includes(degree.value)))
+// Master's degrees, graduate diplomas and graduate certificates, told apart by their title.
+const award = shallowRef<Award>('master')
+const awardsShown = computed(() => (isMaster.value ? AWARDS.filter((a) => degreeGroups.value.some((g) => awardOf(g.title) === a)) : []))
+function pickAward(a: Award) {
+  award.value = a
+  browseAll.value = true
+  faculty.value = ''
+  const first = degreeGroups.value.find((g) => awardOf(g.title) === a)
+  if (first && chosenGroup.value && awardOf(chosenGroup.value.title) !== a) setDegree(first.codes[0]!)
+}
+// Master's courses can be narrowed to one faculty ('' = all); the chosen course always stays.
+const faculty = shallowRef<Faculty | ''>('')
+const facultiesShown = computed(() => (isMaster.value ? FACULTIES.filter((f) => awardGroups.value.some((g) => facultyOf(g.codes[0]!) === f)) : []))
+const awardGroups = computed(() => (isMaster.value ? degreeGroups.value.filter((g) => awardOf(g.title) === award.value || g === chosenGroup.value) : degreeGroups.value))
+const facultyGroups = computed(() =>
+  !faculty.value || !isMaster.value ? awardGroups.value : awardGroups.value.filter((g) => facultyOf(g.codes[0]!) === faculty.value || g === chosenGroup.value),
+)
 // The first courses and the chosen one, until the student asks for all.
 const DEGREE_PREVIEW = 12
 const allDegrees = shallowRef(false)
+function pickFaculty(f: Faculty) {
+  faculty.value = f
+  browseAll.value = true
+  if (facultyOf(degree.value) === f) return
+  const first = awardGroups.value.find((g) => facultyOf(g.codes[0]!) === f)
+  if (first) setDegree(first.codes[0]!)
+}
 const shownGroups = computed(() =>
-  allDegrees.value || degreeGroups.value.length <= DEGREE_PREVIEW + 4 ? degreeGroups.value : degreeGroups.value.filter((g, i) => i < DEGREE_PREVIEW || g === chosenGroup.value),
+  allDegrees.value || facultyGroups.value.length <= DEGREE_PREVIEW + 4 ? facultyGroups.value : facultyGroups.value.filter((g, i) => i < DEGREE_PREVIEW || g === chosenGroup.value),
 )
 // A program's button: its points, and its letter or code when two programs share them.
 const programLabel = (code: string, g: { codes: string[]; points: number[] }) => {
@@ -123,8 +151,44 @@ const setField = (f: string) => choose({ field: f })
 // kind and field.
 const q = computed(() => query.value.trim().toLowerCase())
 const matches = (c: Major) => c.title.toLowerCase().includes(q.value) || t.value(`majorGroup.${majorGroupOf(c.id)}`).toLowerCase().includes(q.value)
-const pool = computed(() => (q.value ? open.value.filter(matches) : inDegree.value.filter((c) => kindOf(c) === kind.value)))
-const byField = computed(() => !q.value && kind.value === 'major')
+// Postgraduate courses are listed whole (the chosen award and faculty) until the student picks one:
+// most have no specialisations, so picking one first would show a single card and hide the rest.
+// A course with specialisations is one card that opens them. Certificates and diplomas never have
+// any, so they are always listed. A course named in the address opens straight away.
+const browseAll = shallowRef(!wanted.value.degree)
+const listAll = computed(() => isMaster.value && (award.value !== 'master' || browseAll.value))
+const listGroups = computed(() => degreeGroups.value.filter((g) => awardOf(g.title) === award.value && (!faculty.value || facultyOf(g.codes[0]!) === faculty.value)))
+const listCodes = computed(() => new Set(listGroups.value.flatMap((g) => g.codes)))
+const hasSpecs = (code: string) => open.value.some((c) => c.course === code && !isCourseCard(c.id))
+const specCourses = computed(() =>
+  !listAll.value || q.value
+    ? []
+    : listGroups.value
+        .filter((g) => hasSpecs(g.codes[0]!))
+        .map((g) => ({ title: g.title, code: g.codes[0]!, n: open.value.filter((c) => c.course === g.codes[0] && !isCourseCard(c.id)).length }))
+        .sort((a, b) => a.title.localeCompare(b.title, 'en')),
+)
+// By name without "Master of" or "Graduate Certificate in", the same order as the course chips.
+const sortName = (title: string) => title.replace(/^(Bachelor|Master) of |^Graduate (Certificate|Diploma) in /, '')
+// The browse-all view: course cards and courses with specialisations in one list, by name.
+type ListItem = { kind: 'card'; m: Major; title: string } | { kind: 'specs'; code: string; n: number; title: string }
+const listItems = computed<ListItem[]>(() =>
+  [...pool.value.map((m): ListItem => ({ kind: 'card', m, title: m.title })), ...specCourses.value.map((c): ListItem => ({ kind: 'specs', ...c }))].sort((a, b) =>
+    sortName(a.title).localeCompare(sortName(b.title), 'en'),
+  ),
+)
+function openCourse(code: string): void {
+  browseAll.value = false
+  setDegree(code)
+}
+const pool = computed(() =>
+  q.value
+    ? open.value.filter(matches)
+    : listAll.value
+      ? open.value.filter((c) => listCodes.value.has(c.course) && isCourseCard(c.id))
+      : inDegree.value.filter((c) => kindOf(c) === kind.value),
+)
+const byField = computed(() => !q.value && !listAll.value && kind.value === 'major')
 const fields = computed(() => (byField.value ? groupMajors(pool.value) : []))
 const field = computed(() => (fields.value.some((g) => g.id === wanted.value.field) ? wanted.value.field : ''))
 const shown = computed(() => {
@@ -156,6 +220,8 @@ const factsOf = computed(() => {
 })
 const accredited = computed(() => new Set(data.value.components.filter((c) => componentCareers(data.value.careers, c.id)?.accreditation).map((c) => c.id)))
 const { isMaster } = useStudyLevel()
+// Follow the chosen course: a certificate picked elsewhere shows the certificates.
+watch(chosenGroup, (g) => { if (g && isMaster.value) award.value = awardOf(g.title) }, { immediate: true })
 </script>
 
 <template>
@@ -169,18 +235,28 @@ const { isMaster } = useStudyLevel()
 
     <!-- Which degree, which kind, which field: one glass bar (a search looks everywhere). -->
     <div v-if="!q" class="pick surface">
-      <div class="pick-row" role="group" :aria-label="t('majors.degree')">
-        <span class="pick-label">{{ t('majors.degree') }}</span>
-        <button v-for="g in shownGroups" :key="g.codes[0]" type="button" class="opt" :aria-pressed="g.codes.includes(degree)" @click="g.codes.includes(degree) || setDegree(g.codes[0]!)">
-          {{ g.title.replace(/^(Bachelor|Master) of /, '') }}
-        </button>
-        <button v-if="shownGroups.length < degreeGroups.length" type="button" class="opt opt-more" @click="allDegrees = true">{{ t('wizard.showAllCourses', { n: degreeGroups.length }) }}</button>
+      <div v-if="awardsShown.length > 1" class="pick-row" role="group" :aria-label="t('majors.award')">
+        <span class="pick-label">{{ t('majors.award') }}</span>
+        <button v-for="a in awardsShown" :key="a" type="button" class="opt" :aria-pressed="award === a" @click="pickAward(a)">{{ t(`majors.awards.${a}`) }}</button>
       </div>
-      <div v-if="chosenGroup && chosenGroup.codes.length > 1" class="pick-row" role="group" :aria-label="t('majors.program')">
+      <div v-if="facultiesShown.length > 1" class="pick-row" role="group" :aria-label="t('majors.faculty')">
+        <span class="pick-label">{{ t('majors.faculty') }}</span>
+        <button type="button" class="opt" :aria-pressed="!faculty" @click="faculty = ''">{{ t('majors.allFaculties') }}</button>
+        <button v-for="f in facultiesShown" :key="f" type="button" class="opt" :aria-pressed="faculty === f" @click="pickFaculty(f)">{{ t(`majors.faculties.${f}`) }}</button>
+      </div>
+      <div v-if="!listAll || (isMaster && award === 'master')" class="pick-row" role="group" :aria-label="t('majors.degree')">
+        <span class="pick-label">{{ t('majors.degree') }}</span>
+        <button v-if="isMaster" type="button" class="opt" :aria-pressed="listAll" @click="browseAll = true">{{ t('browse.any') }}</button>
+        <button v-for="g in shownGroups" :key="g.codes[0]" type="button" class="opt" :aria-pressed="!listAll && g.codes.includes(degree)" @click="openCourse(g.codes[0]!)">
+          {{ g.title.replace(/^(Bachelor|Master) of |^Graduate (Certificate|Diploma) in /, '') }}
+        </button>
+        <button v-if="shownGroups.length < facultyGroups.length" type="button" class="opt opt-more" @click="allDegrees = true">{{ t('wizard.showAllCourses', { n: facultyGroups.length }) }}</button>
+      </div>
+      <div v-if="!listAll && chosenGroup && chosenGroup.codes.length > 1" class="pick-row" role="group" :aria-label="t('majors.program')">
         <span class="pick-label">{{ t('majors.program') }}</span>
         <button v-for="c in chosenGroup.codes" :key="c" type="button" class="opt" :aria-pressed="degree === c" @click="setDegree(c)">{{ programLabel(c, chosenGroup) }}</button>
       </div>
-      <div class="pick-row" role="group" :aria-label="t('majors.kind')">
+      <div v-if="!listAll" class="pick-row" role="group" :aria-label="t('majors.kind')">
         <span class="pick-label">{{ t('majors.kind') }}</span>
         <button v-for="x in kinds" :key="x.k" type="button" class="opt" :aria-pressed="kind === x.k" @click="setKind(x.k)">
           {{ kindName(x.k) }} <span class="opt-n">{{ x.n }}</span>
@@ -196,36 +272,64 @@ const { isMaster } = useStudyLevel()
     </div>
     <p v-else class="found surface" role="status">{{ t('majors.found', { n: count }) }}</p>
 
-    <div v-if="!count" class="empty surface">
+    <div v-if="!count && !specCourses.length" class="empty surface">
       <SearchX :size="28" aria-hidden="true" class="empty-icon" />
       <p>{{ t('wizard.noMajorMatch') }}</p>
       <button type="button" class="button button-quiet" @click="query = ''">{{ t('browse.clearSearch') }}</button>
     </div>
 
-    <section v-for="g in shown" :key="g.id || 'all'" class="group" :aria-label="g.id ? t(`majorGroup.${g.id}`) : undefined">
-      <h2 v-if="g.id && !field" class="group-title">{{ t(`majorGroup.${g.id}`) }} <span class="group-count">{{ g.majors.length }}</span></h2>
+    <section v-if="listAll && !q" class="group" :aria-label="t('majors.degree')">
       <ul class="cards">
-        <li v-for="m in g.majors" :key="m.id">
-          <a class="card" :href="link(`majors/${m.id}`)">
+        <li v-for="x in listItems" :key="x.kind === 'card' ? x.m.id : x.code">
+          <button v-if="x.kind === 'specs'" type="button" class="card card-button" @click="openCourse(x.code)">
             <span class="card-top">
-              <span class="card-kind">{{ cardKind(m) }}<template v-if="q"> · {{ courseTitle(m.course) }}</template></span>
-              <span v-if="accredited.has(m.id)" class="acc-chip" :title="t('careers.accTitle')"><BadgeCheck :size="13" aria-hidden="true" /> {{ t('majors.accChip') }}</span>
+              <span class="card-kind">{{ t('majors.specCount', { n: x.n }) }}</span>
             </span>
-            <span class="card-title">{{ m.title }}</span>
+            <span class="card-title">{{ x.title }}</span>
+            <ChevronRight :size="18" aria-hidden="true" class="go" />
+          </button>
+          <a v-else class="card" :href="link(`majors/${x.m.id}`)">
+            <span class="card-top">
+              <span class="card-kind">{{ cardKind(x.m) }}</span>
+            </span>
+            <span class="card-title">{{ x.m.title }}</span>
             <span class="card-facts">
-              <span>{{ t('majors.points', { n: m.points }) }}</span>
-              <span v-if="factsOf.get(m.id)?.core">{{ t('majors.sumCore', { n: factsOf.get(m.id)!.core }) }}</span>
-              <span v-for="(p, i) in factsOf.get(m.id)?.picks ?? []" :key="i">{{ p }}</span>
-              <span v-if="factsOf.get(m.id)?.levels">{{ t('majors.levels', { x: factsOf.get(m.id)!.levels }) }}</span>
-            </span>
-            <span v-if="factsOf.get(m.id)?.key.length" class="card-key">
-              <span v-for="c in factsOf.get(m.id)!.key" :key="c" class="code">{{ c }}</span>
+              <span>{{ t('majors.points', { n: x.m.points }) }}</span>
+              <span v-if="factsOf.get(x.m.id)?.core">{{ t('majors.sumCore', { n: factsOf.get(x.m.id)!.core }) }}</span>
+              <span v-if="factsOf.get(x.m.id)?.levels">{{ t('majors.levels', { x: factsOf.get(x.m.id)!.levels }) }}</span>
             </span>
             <ChevronRight :size="18" aria-hidden="true" class="go" />
           </a>
         </li>
       </ul>
     </section>
+
+    <template v-else>
+      <section v-for="g in shown" :key="g.id || 'all'" class="group" :aria-label="g.id ? t(`majorGroup.${g.id}`) : undefined">
+        <h2 v-if="g.id && !field" class="group-title">{{ t(`majorGroup.${g.id}`) }} <span class="group-count">{{ g.majors.length }}</span></h2>
+        <ul class="cards">
+          <li v-for="m in g.majors" :key="m.id">
+            <a class="card" :href="link(`majors/${m.id}`)">
+              <span class="card-top">
+                <span class="card-kind">{{ cardKind(m) }}<template v-if="q"> · {{ courseTitle(m.course) }}</template></span>
+                <span v-if="accredited.has(m.id)" class="acc-chip" :title="t('careers.accTitle')"><BadgeCheck :size="13" aria-hidden="true" /> {{ t('majors.accChip') }}</span>
+              </span>
+              <span class="card-title">{{ m.title }}</span>
+              <span class="card-facts">
+                <span>{{ t('majors.points', { n: m.points }) }}</span>
+                <span v-if="factsOf.get(m.id)?.core">{{ t('majors.sumCore', { n: factsOf.get(m.id)!.core }) }}</span>
+                <span v-for="(p, i) in factsOf.get(m.id)?.picks ?? []" :key="i">{{ p }}</span>
+                <span v-if="factsOf.get(m.id)?.levels">{{ t('majors.levels', { x: factsOf.get(m.id)!.levels }) }}</span>
+              </span>
+              <span v-if="factsOf.get(m.id)?.key.length" class="card-key">
+                <span v-for="c in factsOf.get(m.id)!.key" :key="c" class="code">{{ c }}</span>
+              </span>
+              <ChevronRight :size="18" aria-hidden="true" class="go" />
+            </a>
+          </li>
+        </ul>
+      </section>
+    </template>
   </div>
 </template>
 
@@ -392,6 +496,13 @@ const { isMaster } = useStudyLevel()
 }
 
 /* A card: kind and badges, the name, its numbers, a few compulsory subjects; same parts, same places. */
+.card-button {
+  width: 100%;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
 .card {
   position: relative;
   display: grid;

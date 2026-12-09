@@ -1,0 +1,20 @@
+code: PSYC40010
+title: Research Project
+level: 4
+points: 50
+year_long: true
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  admission: GDA-PSYCH
+  note: "Admission into or selection of one of the following: GDA-PSYCH Graduate Diploma in Psychology (Advanced) Psychology specialisation (formal) in the BH-ARTS Bachelor of Arts (Degree with Honours) Psychology informal specialisation in the BH-SCI Bachelor of Science (Degree with Honours) Psychology informal specialisation in the BH-BMED Bachelor of Biomedicine (Degree with Honours)"
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: report
+    weight: 100
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc40010
+source_year: 2027
+verified_on: 2026-12-08

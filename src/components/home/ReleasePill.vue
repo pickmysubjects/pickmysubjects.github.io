@@ -1,14 +1,14 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useId, useTemplateRef, watch } from 'vue'
 import { useI18n } from '@/i18n'
-import { APP_VERSION, IS_BETA, releaseDate, versionLabel } from '@/release'
+import { APP_VERSION, IS_BETA, versionLabel } from '@/release'
 import { link } from '@/composables/useView'
 import { SITE_RELEASES } from '@/content/updates'
 
 /**
  * The home page's one release line, a small glass pill at the top of the hero. During the beta
  * it carries the announcement too (home.notice.*: when the full version comes); after 1.0 it
- * says the version and when it last changed. Tapping it shows what's new in this release
+ * says the version. Tapping it shows what's new in this release
  * (the newest SITE_RELEASES entry). The panel floats over the page, so opening it never moves anything.
  */
 const { t, locale } = useI18n()
@@ -16,7 +16,8 @@ const open = shallowRef(false)
 const id = useId()
 // This release's points: the newest entry of the update log.
 const points = computed(() => SITE_RELEASES[0]!.points.map((p) => p[locale.value]))
-const updated = computed(() => t.value('home.release.label', { v: versionLabel(), date: releaseDate(locale.value) }))
+// The version only: a date reads as stale between releases.
+const updated = computed(() => versionLabel())
 
 /*
  * One line, as much as fits: 0 everything, 1 without the sub-line, 2 also without the version

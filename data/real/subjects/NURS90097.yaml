@@ -1,0 +1,18 @@
+code: NURS90097
+title: Paediatric Nursing Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - admission: GC-PAEN
+      note: Admission into the GC-PAEN Graduate Certificate in Paediatric Nursing
+    - NURS90076
+corequisites: none
+non_allowed: []
+weekly_contact_hours: 2
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90097
+source_year: 2027
+verified_on: 2026-12-07

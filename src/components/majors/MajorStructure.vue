@@ -10,6 +10,7 @@ import { withCourseCards } from '@/engine/courseCards'
 import { useDataYear } from '@/composables/useDataYear'
 import { useI18n } from '@/i18n'
 import { localTitle } from '@/i18n/localized'
+import { awardOf } from '@/utils/award'
 
 /**
  * A major in one view: one column per level, left to right, each subject once. In a column: the
@@ -27,6 +28,8 @@ const { handbookFor } = useDataYear()
 const { t, locale } = useI18n()
 
 const route = computed(() => majorRoute(data.value, props.overview, props.course))
+// A graduate column is headed by what the course awards: Master's, Graduate certificate or diploma.
+const awardLabel = computed(() => t.value(`majors.awards.${awardOf(data.value.courses.find((c) => c.code === props.course)?.title ?? '')}`))
 
 /** At most this many codes in a line of text; the rest are counted. */
 const MAX_CODES = 3
@@ -202,7 +205,7 @@ const dense = computed(() => route.value.edges.length > 40)
       </svg>
       <ol class="path">
         <li v-for="(col, ci) in columns" :key="col.level" class="col">
-          <h3 class="col-title">{{ col.master ? t('level.master') : t('majors.level', { n: col.level }) }}</h3>
+          <h3 class="col-title">{{ col.master ? awardLabel : t('majors.level', { n: col.level }) }}</h3>
           <div v-for="p in col.parts" :key="p.key" class="part">
             <p class="part-label"><span class="dot" :class="`dot-${p.kind}`" aria-hidden="true" />{{ p.label }}</p>
             <p v-for="x in p.elsewhere" :key="x" class="part-note">{{ x }}</p>

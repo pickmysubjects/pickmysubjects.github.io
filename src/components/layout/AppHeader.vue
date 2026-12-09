@@ -7,7 +7,7 @@ import LevelMenu from './LevelMenu.vue'
 import AppLogo from '../AppLogo.vue'
 import GlobalSearch from './GlobalSearch.vue'
 import { IS_BETA } from '@/release'
-import { MENUS, areaOf, isHere, pageTitleKey, type Area } from './nav'
+import { BACHELOR_ONLY, MENUS, areaOf, isHere, pageTitleKey, type Area, type MenuItem } from './nav'
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
 import type { View } from '@/composables/useView'
 import { useI18n } from '@/i18n'
@@ -116,15 +116,16 @@ function onDocKey(e: KeyboardEvent): void {
 
 /*
  * One row at every width and in every language: when the bar's contents don't fit, it gives up
- * room step by step (fit-1 … fit-7, each keeping the ones before): the search becomes an icon,
+ * room step by step (fit-1 … fit-8, each keeping the ones before): the search becomes an icon,
  * the menu icons go, the language name goes, the site name goes, everything tightens, then the
- * last two areas and finally all areas show their icon instead of their name. Measured, not
+ * last two areas and then all areas show their icon instead of their name; last, the level
+ * switch and the gaps tighten (a long language on a narrow phone). Measured, not
  * guessed per language, so a long translation can never push the bar onto two lines.
  */
 const headerEl = useTemplateRef<HTMLElement>('headerEl')
 const innerEl = useTemplateRef<HTMLElement>('innerEl')
 const navEl = useTemplateRef<HTMLElement>('navEl')
-const FIT_STEPS = 7
+const FIT_STEPS = 8
 function overflows(): boolean {
   const inner = innerEl.value
   const nav = navEl.value
@@ -136,6 +137,10 @@ function fit(): void {
   if (!h) return
   for (let i = 1; i <= FIT_STEPS; i++) h.classList.remove(`fit-${i}`)
   for (let i = 1; i <= FIT_STEPS && overflows(); i++) h.classList.add(`fit-${i}`)
+  // Phones: a page name cut short ("Bro…") says nothing, so it goes; the tab bar shows the place.
+  h.classList.remove('title-cut')
+  const title = h.querySelector<HTMLElement>('.phone-title')
+  if (title && title.scrollWidth > title.clientWidth + 1) h.classList.add('title-cut')
 }
 let resize: ResizeObserver | undefined
 
@@ -154,9 +159,11 @@ onBeforeUnmount(() => {
   clearTimeout(timer)
 })
 watch(() => [props.view, param.value], close)
-// A new language (or a page with/without the beta chip) changes the widths.
-watch([locale, () => props.view === 'home', t], () => void nextTick(fit))
+// A new language or page (its name in the phone bar, the beta chip) changes the widths.
+watch([locale, () => props.view, t], () => void nextTick(fit))
 const { level: side } = useStudyLevel()
+// The master's side leaves out what only a bachelor's student has (it would lead nowhere there).
+const sideItems = (items: MenuItem[]) => (side.value === 'master' ? items.filter((i) => !BACHELOR_ONLY.has(i.to)) : items)
 </script>
 
 <template>
@@ -207,7 +214,7 @@ const { level: side } = useStudyLevel()
               @keydown="onMenuKey(m.area, $event)"
             >
               <ul class="menu-list">
-                <li v-for="item in m.items" :key="item.to">
+                <li v-for="item in sideItems(m.items)" :key="item.to">
                   <a
                     class="menu-item"
                     :href="link(item.to)"
@@ -605,6 +612,15 @@ const { level: side } = useStudyLevel()
   white-space: nowrap;
 }
 
+/* Last: a long language on a narrow phone (Malay's level names at 360px). */
+.fit-8 .header-inner {
+  gap: 6px;
+}
+
+.fit-8 :deep(.level .seg) {
+  padding: 0 8px;
+}
+
 @media (max-width: 720px) {
   .nav {
     display: none;
@@ -623,6 +639,10 @@ const { level: side } = useStudyLevel()
     font-size: 1rem;
     white-space: nowrap;
     text-overflow: ellipsis;
+  }
+
+  .title-cut .phone-title {
+    visibility: hidden;
   }
 
   /* With a page name beside it, the logo alone is enough. */

@@ -1,0 +1,14 @@
+code: DENT90032
+title: Research Design 2
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites: DENT90031
+corequisites: none
+non_allowed: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/dent90032
+source_year: 2027
+verified_on: 2026-12-08

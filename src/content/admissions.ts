@@ -40,3 +40,24 @@ export const ADMISSION_STEPS: readonly AdmissionStep[] = [
   { id: 'january2', date: '2027-01-27', time: '14:00' },
   { id: 'february', date: '2027-02-03', end: '2027-02-16' },
 ]
+
+/**
+ * The VCE prerequisites (Units 3 and 4 study scores) of each bachelor's, for the new-students
+ * guide. From the 2027 Handbook entry pages, read 2026-12-05 (subject-compass-inbox/future-students/
+ * entry-facts-2026-12-05.md). `key` is a message key under guide.ns.pre; every one also takes
+ * English 25 (or EAL 30). Fine Arts read from the Visual Art stream (every stream shares it).
+ */
+export const VCE_PREREQS: readonly { degree: string; code: string; key: 'english' | 'com' | 'bmed' | 'sci' | 'agr' | 'folio' | 'audition' }[] = [
+  { degree: 'Agriculture', code: 'B-AGR', key: 'agr' },
+  { degree: 'Arts', code: 'B-ARTS', key: 'english' },
+  { degree: 'Biomedicine', code: 'B-BMED', key: 'bmed' },
+  { degree: 'Commerce', code: 'B-COM', key: 'com' },
+  { degree: 'Design', code: 'B-DES', key: 'english' },
+  { degree: 'Fine Arts', code: 'B-FAVISART', key: 'folio' },
+  { degree: 'Music', code: 'B-MUS', key: 'audition' },
+  { degree: 'Science', code: 'B-SCI', key: 'sci' },
+]
+export const handbookEntryUrl = (code: string) => `https://handbook.unimelb.edu.au/2027/courses/${code.toLowerCase()}/entry-participation-requirements`
+export const ENGLISH_REQS_URL = 'https://study.unimelb.edu.au/how-to-apply/english-language-requirements/undergraduate-english-language-requirements'
+/** The University's step-by-step for a new undergraduate: accept the offer, plan the course, enrol. */
+export const GET_STARTED_URL = { domestic: 'https://students.unimelb.edu.au/new-students/get-started/undergraduate-domestic', international: 'https://students.unimelb.edu.au/new-students/get-started/undergraduate-international' }

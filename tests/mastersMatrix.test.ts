@@ -19,6 +19,37 @@ const LONGER: Record<string, Longer | Longer[]> = {
   // COMP90096 needs COMP90095, so they sit a year apart; COMP90098 needs COMP90096. From a
   // semester-2 start the first winter is after Semester 1 of year 2, so COMP90096 falls in the
   // winter of year 3 and COMP90098 in the fifth semester.
+  // 2026-12-07: HORT90035 (Semester 2 only) needs HORT90033 and HORT90034, both Semester 1 only,
+  // so from a mid-year start it waits for the second Semester 2: three semesters for 50 points.
+  'GC-GARDES': ['semester-2', 50, 3, 'Semester 1-only HORT90033 + HORT90034 → Semester 2-only HORT90035'],
+  // 2026-12-07: POPH90305 runs Semester 1 only and POPH90306 (needs it) Semester 2 only, so from a
+  // mid-year start POPH90306 waits for the second Semester 2.
+  'GC-DPHLTH': ['semester-2', 50, 3, 'Semester 1-only POPH90305 → Semester 2-only POPH90306'],
+  // 2026-12-07: POPH90271 (Semester 2 only) needs POPH90112, which runs Semester 1 only.
+  'GC-IDEPI': ['semester-2', 50, 3, 'Semester 1-only POPH90112 → Semester 2-only POPH90271'],
+  // 2026-12-07: EDUC91192 runs Semester 1 only and needs EDUC91191, so it waits for the second
+  // Semester 1 (the Handbook course is part-time only, one or two years).
+  'GC-EDLD': ['semester-1', 50, 3, 'EDUC91191 first, then Semester 1-only EDUC91192'],
+  // 2026-12-07: NURS90076 runs in January and June (summer, winter) only, NURS90122 follows it,
+  // and NURS90148 runs from April (Semester 1) only, so from a Semester 1 start it waits for the
+  // second Semester 1 and NURS90149 for the second Semester 2.
+  'GC-CCNEM': ['semester-1', 50, 3, 'Winter NURS90076 → NURS90122 → Semester 1-only NURS90148'],
+  // 2026-12-07: RURA90008 runs Semester 1 only and RURA90009 (taken after it) Semester 2 only.
+  'GC-AHRC': ['semester-2', 50, 3, 'Semester 1-only RURA90008 → Semester 2-only RURA90009'],
+  // 2026-12-07: MEDI90109 (Semester 2 only) needs MEDI90107, which runs in summer only, and
+  // MEDI90108 runs Semester 1 only, so either start takes three semesters.
+  'GC-DTM': [
+    ['semester-1', 50, 3, 'Summer-only MEDI90107 → Semester 2-only MEDI90109'],
+    ['semester-2', 50, 3, 'Summer-only MEDI90107 → Semester 2-only MEDI90109'],
+  ],
+  // 2026-12-07: POPH90095 (Semester 1 only) needs POPH90093, which runs Semester 2 only.
+  'GC-HLTHEEE': ['semester-1', 50, 3, 'Semester 2-only POPH90093 → Semester 1-only POPH90095'],
+  // 2026-12-07: the year-2 subjects need PSYT90121-90124, two of which run only in online terms
+  // stored as summer and winter; the Handbook course is two years part-time.
+  'GD-YMHMO': [
+    ['semester-1', 50, 4, 'Year 1 subjects in summer/winter terms → year 2 PSYT90127/PSYT90128'],
+    ['semester-2', 50, 4, 'Year 1 subjects in summer/winter terms → year 2 PSYT90127/PSYT90128'],
+  ],
   'MC-CYBSCMO': ['semester-2', 50, 5, 'Term 4-only chain COMP90095 → COMP90096 → COMP90098'],
   // 2026-12-02: NURS90134 runs Semester 1 only, NURS90163 (needs it) Semester 2 only, and the Year
   // Long NURS90132 needs both, so from a mid-year start it begins in the third calendar year's

@@ -20,6 +20,67 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    date: '2026-12-11',
+    title: {
+      en: "Version 1.4.0: a checklist for new students, and postgraduate study",
+      'zh-CN': "1.4.0 上线：新生清单和研究生",
+      'zh-TW': "1.4.0 上線：新生清單和研究所",
+      ja: "バージョン 1.4.0：新入生チェックリストと大学院",
+      ko: "1.4.0 버전: 신입생 체크리스트와 대학원",
+      vi: "Bản 1.4.0: danh sách cho tân sinh viên và sau đại học",
+      ms: "Versi 1.4.0: senarai semak pelajar baharu dan pascasiswazah",
+      id: "Versi 1.4.0: daftar periksa mahasiswa baru dan pascasarjana",
+      hi: "वर्ज़न 1.4.0: नए छात्रों की चेकलिस्ट और स्नातकोत्तर",
+    },
+    body: {
+      en: [
+        "New students: a checklist from results day to your first week, with a link for each step.",
+        "Postgraduate: plan graduate certificates and diplomas like a master's, and see every course in one list.",
+        "Lost a page? Back now returns to where you were, and the search lists what you viewed lately.",
+      ],
+      'zh-CN': [
+        "新生：从出分到开学第一周的清单，每一步都能直接点过去。",
+        "研究生：研究生证书和文凭也能像硕士一样排，所有课程一个列表就能看全。",
+        "找不到刚才的页面？现在按返回会回到原来的位置，搜索框里也会列出最近看过的。",
+      ],
+      'zh-TW': [
+        "新生：從出分到開學第一週的清單，每一步都能直接點過去。",
+        "研究所：研究生證書和文憑也能像碩士一樣排，所有課程一個列表就能看全。",
+        "找不到剛才的頁面？現在按返回會回到原來的位置，搜尋框裡也會列出最近看過的。",
+      ],
+      ja: [
+        "新入生へ：結果発表から最初の週までのチェックリスト。各ステップからそのページへ移動できます。",
+        "大学院：Graduate Certificate と Graduate Diploma も修士と同じように計画でき、全コースを一つの一覧で見られます。",
+        "さっきのページが見つからない？戻るで元の位置に戻り、検索には最近見たページが並びます。",
+      ],
+      ko: [
+        "신입생: 결과 발표부터 첫 주까지의 체크리스트, 단계마다 바로 가는 링크가 있어요.",
+        "대학원: 수료증과 디플로마도 석사처럼 계획하고, 모든 과정을 한 목록에서 볼 수 있어요.",
+        "보던 페이지를 못 찾겠나요? 이제 뒤로 가면 보던 위치로 돌아가고, 검색에 최근 본 페이지가 나와요.",
+      ],
+      vi: [
+        "Tân sinh viên: danh sách từ ngày có kết quả đến tuần đầu, mỗi bước có liên kết.",
+        "Sau đại học: lập kế hoạch Graduate Certificate và Diploma như thạc sĩ, xem mọi khóa học trong một danh sách.",
+        "Lạc trang? Giờ nút quay lại đưa bạn về đúng chỗ cũ, và ô tìm kiếm liệt kê những gì bạn vừa xem.",
+      ],
+      ms: [
+        "Pelajar baharu: senarai semak dari hari keputusan hingga minggu pertama, dengan pautan untuk setiap langkah.",
+        "Pascasiswazah: rancang sijil dan diploma siswazah seperti sarjana, dan lihat semua kursus dalam satu senarai.",
+        "Hilang halaman? Butang kembali kini membawa anda ke tempat tadi, dan carian menyenaraikan yang baru dilihat.",
+      ],
+      id: [
+        "Mahasiswa baru: daftar periksa dari hari pengumuman hasil sampai minggu pertama, dengan tautan di tiap langkah.",
+        "Pascasarjana: rencanakan sertifikat dan diploma pascasarjana seperti magister, dan lihat semua program dalam satu daftar.",
+        "Kehilangan halaman? Tombol kembali kini membawamu ke posisi tadi, dan pencarian menampilkan yang baru dilihat.",
+      ],
+      hi: [
+        "नए छात्र: रिज़ल्ट के दिन से पहले हफ़्ते तक की चेकलिस्ट, हर कदम का लिंक साथ में।",
+        "स्नातकोत्तर: ग्रेजुएट सर्टिफ़िकेट और डिप्लोमा भी मास्टर्स की तरह प्लान करें, और सारे कोर्स एक लिस्ट में देखें।",
+        "पेज खो गया? अब वापस जाने पर वहीं पहुँचते हैं जहाँ थे, और सर्च में हाल में देखे पेज दिखते हैं।",
+      ],
+    },
+  },
+  {
     date: '2026-11-25',
     title: {
       en: "Version 1.1.0: the This semester page",

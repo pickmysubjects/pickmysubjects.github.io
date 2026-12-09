@@ -6,7 +6,7 @@ import SubjectSection from '@/components/subject/SubjectSection.vue'
 import GuideToc from '@/components/guide/GuideToc.vue'
 import { CLUBS, CLUBS_CHECKED } from '@/content/clubs'
 import { clubSubjects, similarClubs } from '@/engine/clubs'
-import { link } from '@/composables/useView'
+import { lastList, link } from '@/composables/useView'
 import { useDataset } from '@/composables/useDataset'
 import { CLUB_LINKS, useClubInfo } from '@/composables/useClubInfo'
 import { useI18n } from '@/i18n'
@@ -51,7 +51,7 @@ const sections = computed(() =>
 
 <template>
   <div v-if="club" class="detail">
-    <DetailHero :back="{ href: link('clubs'), label: t('clubsPage.back') }" :eyebrow="t(`clubsPage.cat.${club.category}`)" :title="club.name" :art="heroArt">
+    <DetailHero :back="{ href: link(lastList('clubs')), label: t('clubsPage.back') }" :eyebrow="t(`clubsPage.cat.${club.category}`)" :title="club.name" :art="heroArt">
       <p v-if="text?.summary" class="hero-summary">{{ text.summary }}</p>
       <p v-if="degree" class="hero-line">{{ t('clubsPage.degreeSociety', { degree }) }}</p>
       <div class="hero-actions">
@@ -111,7 +111,7 @@ const sections = computed(() =>
   </div>
 
   <div v-else class="detail">
-    <DetailHero :back="{ href: link('clubs'), label: t('clubsPage.back') }" :title="t('clubsPage.notFound')" :art="heroArt" />
+    <DetailHero :back="{ href: link(lastList('clubs')), label: t('clubsPage.back') }" :title="t('clubsPage.notFound')" :art="heroArt" />
   </div>
 </template>
 

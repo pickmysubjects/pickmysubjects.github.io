@@ -1,0 +1,23 @@
+# Graduate Certificate in University Teaching, 2027 Handbook. Facts re-expressed in our own words.
+# Four compulsory subjects; usually taken part-time over two years.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: 697AA
+title: Graduate Certificate in University Teaching
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/697aa/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [EDUC90002, EDUC90516, EDUC90001, EDUC90517]
+    description: The 4 compulsory subjects

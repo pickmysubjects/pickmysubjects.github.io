@@ -1,0 +1,28 @@
+# Graduate Certificate in Dental Public Health, 2027 Handbook. Facts re-expressed in our own words.
+# Three compulsory subjects and one elective, over a year.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-DPHLTH
+title: Graduate Certificate in Dental Public Health
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-dphlth/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [POPH90014, POPH90305, POPH90306]
+    description: The 3 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [POPH90013, POPH90218, POPH90231, POPH90274, POPH90094] }
+    description: Electives (12.5 points)

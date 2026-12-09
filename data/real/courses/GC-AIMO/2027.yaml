@@ -1,0 +1,23 @@
+# Graduate Certificate in Artificial Intelligence (online), 2027 Handbook. Facts re-expressed in our
+# own words. 50 points: the four compulsory subjects, which are also the first four of the Master of
+# Artificial Intelligence (MC-AIMO). Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-AIMO
+title: Graduate Certificate in Artificial Intelligence
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-aimo/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [COMP90100, COMP90101, COMP90102, COMP90103]
+    description: The four compulsory subjects

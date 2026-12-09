@@ -4,7 +4,7 @@ import { MASTER_PLANNING } from '@/release'
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
 import { ArrowLeft, BookOpen, ChartNoAxesColumn, Check, Link2, MapPin, Plus, Share2, Star } from 'lucide-vue-next'
 import { isDone, isFail, isQuotaSubject, passedCodes, knownNotRunning, listPlace, periodsFor, prereqStatus, prerequisiteRoute, referencedSubjects, simplifyFor, standingOf, RANK_SLUGS, type Period, type Subject } from '@/engine'
-import { link } from '@/composables/useView'
+import { lastList, link } from '@/composables/useView'
 import { useDataset } from '@/composables/useDataset'
 import { usePlan } from '@/composables/usePlan'
 import CountsAsControl from '@/components/planner/CountsAsControl.vue'
@@ -222,7 +222,7 @@ watch(level, () => {
 
 <template>
   <header class="hero surface">
-    <a class="hero-back" :href="link('')"><ArrowLeft :size="15" aria-hidden="true" />{{ t('subject.back') }}</a>
+    <a class="hero-back" :href="link(lastList('subjects'))" data-back><ArrowLeft :size="15" aria-hidden="true" />{{ t('nav.browse') }}</a>
 
     <div class="hero-top">
       <div class="hero-name">

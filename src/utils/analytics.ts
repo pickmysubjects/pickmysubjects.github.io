@@ -219,23 +219,34 @@ function send(path: string, title?: string): void {
   // referrer list, so they made both look about three times bigger than they were (seen
   // 2026-12-01). The source is the referrer itself; the language is in the path.
   counter()?.({ path, title, referrer: first ? referrerFallback() : 'in-site' })
-  if (first && firstVisitEver()) counter()?.({ path: 'visitor-new', title: 'first visit in this browser', event: true, referrer: 'action' })
+  if (!first) return
+  const kind = visitKind()
+  if (kind === 'new') counter()?.({ path: 'visitor-new', title: 'first visit in this browser', event: true, referrer: 'action' })
+  if (kind === 'return') counter()?.({ path: 'visitor-return', title: 'back on another day', event: true, referrer: 'action' })
 }
 
 const SEEN_KEY = 'pms-seen'
 
+/** Today as YYYY-MM-DD in the visitor's own time zone. */
+function localDay(now: Date): string {
+  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`
+}
+
 /**
- * True on this browser's first counted visit ever; a flag in localStorage remembers it (no
- * cookie, nothing sent but the event). Visits minus 'visitor-new' = returning visits. Storage
- * blocked: counted as not new, so new visitors are never overstated.
+ * What this visit is for this browser: 'new' the first time ever, 'return' the first time on a
+ * later day, null otherwise (same day again). Only the last day seen is kept, in localStorage
+ * (no cookie, nothing sent but the event), so 'visitor-return' counts returning browsers per
+ * day. The old flag ('1') counts as an earlier day. Storage blocked: null, never overstated.
  */
-export function firstVisitEver(): boolean {
+export function visitKind(now: Date = new Date()): 'new' | 'return' | null {
   try {
-    if (localStorage.getItem(SEEN_KEY)) return false
-    localStorage.setItem(SEEN_KEY, '1')
-    return true
+    const last = localStorage.getItem(SEEN_KEY)
+    const today = localDay(now)
+    if (last === today) return null
+    localStorage.setItem(SEEN_KEY, today)
+    return last ? 'return' : 'new'
   } catch {
-    return false
+    return null
   }
 }
 

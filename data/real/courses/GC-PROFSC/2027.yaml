@@ -1,0 +1,28 @@
+# Graduate Certificate in Professional Skills for Scientists, 2027 Handbook. Facts re-expressed in our own words.
+# MULT20011 is left out: it needs 25 points at level 2, which this plan can't assume.
+# At least one subject from each of management, quantitative and communication skills; the fourth from any of them.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-PROFSC
+title: Graduate Certificate in Professional Skills for Scientists
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-profsc/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [MKTG90022, SKIL90004, MGMT90171, BUSA90403] }
+        - choose: { points: 12.5, from: [MAST90072, MAST90044, MAST90007] }
+        - choose: { points: 12.5, from: [SCIE90012, SCIE90013] }
+        - choose: { points: 12.5, from: [MKTG90022, SKIL90004, MGMT90171, BUSA90403, MAST90072, MAST90044, MAST90007, SCIE90012, SCIE90013] }
+    description: One management, one quantitative and one communication skills subject, and a fourth from any of them

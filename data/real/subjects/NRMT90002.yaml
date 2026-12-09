@@ -24,7 +24,8 @@ prerequisites:
     - admission: GC-AGSC
       note: "Admission into or selection of one of the following: MC-ENV Master of Environment MC-AGSC Master of Agricultural Sciences MC-ENVSC Master of Environmental Science MC-SCIBIO Master of Science (BioSciences) MC-SCIECO Master of Science (Ecosystem Science) GD-URBHORT Graduate Diploma in Urban Horticulture GD-AGSC Graduate Diploma in Agricultural Sciences GC-AGSC Graduate Certificate in Agricultural Sciences"
     - admission: MC-BIOSEC
-      note: "Hand fix (2027): the Master of Biosecurity's course page makes this subject core, though its admission list leaves the course out"
+    - admission: GC-BIOSEC
+    - admission: SC-BIOSEC
 corequisites: none
 non_allowed: []
 skills:

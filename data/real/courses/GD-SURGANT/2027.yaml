@@ -1,0 +1,28 @@
+# Graduate Diploma in Surgical Anatomy, 2027 Handbook. Facts re-expressed in our own words.
+# Core ANAT90017 and ANAT90018 (25 points each) and 50 points of dissection electives. ANAT90028 needs 25 points of electives averaging 85% or more, at the coordinator's discretion.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-SURGANT
+title: Graduate Diploma in Surgical Anatomy
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-surgant/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [ANAT90017, ANAT90018]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [ANAT90019, ANAT90020, ANAT90021, ANAT90022, ANAT90023, ANAT90024, ANAT90025, ANAT90026, ANAT90027, ANAT90028] }
+    description: Electives (50 points)

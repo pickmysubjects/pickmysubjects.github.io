@@ -1,0 +1,28 @@
+# Graduate Certificate in Cancer Sciences, 2027 Handbook. Facts re-expressed in our own words.
+# MEDI90084 and three electives from the Cancer Sciences suite or the extended suite (MGMT90264 not offered in 2027); online terms.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-CNCRSC
+title: Graduate Certificate in Cancer Sciences
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-cncrsc/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [MEDI90084]
+    description: The compulsory subject
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [MEDI90085, MEDI90086, MEDI90087, MEDI90093, MEDI90094, MEDI90095, MEDI90097, MEDI90096, EDUC90716] }
+    description: Electives (37.5 points)

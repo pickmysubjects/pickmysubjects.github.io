@@ -7,11 +7,12 @@ import { isCourseCard, withCourseCards } from '@/engine/courseCards'
 import { useDataset } from '@/composables/useDataset'
 import { link } from '@/composables/useView'
 import { useI18n } from '@/i18n'
+import { pickLocalized } from '@/i18n/localized'
 
 /**
  * A master's course in a few lines, for its course and specialisation pages: entry (the
  * Handbook's, in our words), length, when it takes new students, the careers it leads to
- * (careers/graduate.yaml), and its other specialisations.
+ * (careers/graduate.yaml, and the overview's words in careers/masters.yaml), and its other specialisations.
  * The prerendered page (scripts/prerender.ts masterFacts) says the same.
  */
 const props = defineProps<{ id: string; course: string }>()
@@ -22,6 +23,11 @@ const course = computed(() => latestCourse(data.value, props.course))
 const years = computed(() => (course.value ? Math.ceil(course.value.totalPoints / course.value.standardLoad) / 2 : 0))
 const starts = computed(() => ((course.value as { entryPeriods?: string[] } | undefined)?.entryPeriods ?? ['semester-1', 'semester-2']).map((p) => t.value(`period.${p}`)).join(t.value('listSep')))
 const careers = computed(() => graduateCareers(data.value, props.course))
+// What the Handbook overview says the course leads to (careers/masters.yaml), when it names careers.
+const outcome = computed(() => {
+  const s = data.value.careers?.masters?.[props.course.replace(/-(\d+[A-Z]?|MY)$/, '')]?.summary
+  return s ? pickLocalized(s, locale.value) : ''
+})
 const siblings = computed(() => withCourseCards(data.value).components.filter((c) => c.course === props.course && c.id !== props.id && !isCourseCard(c.id)))
 </script>
 
@@ -40,9 +46,10 @@ const siblings = computed(() => withCourseCards(data.value).components.filter((c
         <dt>{{ t('majors.mStarts') }}</dt>
         <dd>{{ starts }}</dd>
       </div>
-      <div v-if="careers.length">
+      <div v-if="careers.length || outcome">
         <dt>{{ t('majors.mCareers') }}</dt>
         <dd>
+          <template v-if="outcome">{{ outcome }}<br v-if="careers.length" /></template>
           <template v-for="(c, i) in careers" :key="c.id"><a :href="link(`careers/${c.id}`)">{{ careerLabel(c.names, locale) }}</a><template v-if="i < careers.length - 1">{{ t('listSep') }}</template></template>
         </dd>
       </div>

@@ -1,0 +1,28 @@
+# Graduate Certificate in Clinical Ultrasound, 2027 Handbook. Facts re-expressed in our own words.
+# Core option 1 (MEDI90049) and 37.5 points of electives. Option 2 (MEDI90112 + MEDI90125) and the 6.25-point electives MEDI90113/90115/90117/90121/90122/90126 are not in our subject data yet.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-CLINUS
+title: Graduate Certificate in Clinical Ultrasound
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-clinus/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [MEDI90049]
+    description: The compulsory subject
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [MEDI90050, MEDI90051, MEDI90054, MEDI90100, MEDI90101, MEDI90102] }
+    description: Electives (37.5 points)

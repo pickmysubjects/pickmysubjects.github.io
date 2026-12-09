@@ -1,0 +1,28 @@
+# Graduate Diploma in Mental Health Nursing Practice, 2027 Handbook. Facts re-expressed in our own words.
+# Six 12.5-point core specialty subjects, two 6.25-point practice subjects and one 12.5-point elective.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-MHNP
+title: Graduate Diploma in Mental Health Nursing Practice
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-mhnp/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [NURS90077, NURS90078, NURS90012, NURS90018, NURS90093, NURS90101, NURS90119, NURS90120]
+    description: The 8 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [NURS90067, NURS90076, SCWK90027, HLTH90007, NURS90142, NURS90070, POPH90302] }
+    description: Electives (12.5 points)

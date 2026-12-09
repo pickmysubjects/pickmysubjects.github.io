@@ -612,6 +612,12 @@ const linkLabel = computed(() => {
 }
 
 @media (max-width: 720px) {
+  /* Phones stack the terms in one column, so equal heights line nothing up: each card is as
+     tall as what it says, and a year of subjects fits in far less scrolling. */
+  .row {
+    height: auto;
+  }
+
   .sheet {
     width: calc(100% - 24px);
     margin: auto auto calc(12px + env(safe-area-inset-bottom));

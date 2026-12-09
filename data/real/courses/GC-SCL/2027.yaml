@@ -1,0 +1,24 @@
+# Graduate Certificate in Social Change Leadership, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points from four listed subjects, over one year.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-SCL
+title: Graduate Certificate in Social Change Leadership
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-scl/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [INDG90015, INDG90004, INDG90005, INDG90006] }
+    description: Electives (50 points)

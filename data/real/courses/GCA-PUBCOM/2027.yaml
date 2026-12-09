@@ -1,0 +1,24 @@
+# Graduate Certificate in Publishing and Communications (Advanced), 2027 Handbook. Facts re-expressed in our own words.
+# 50 points of publishing electives (PUBL90027 is not offered in 2027).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GCA-PUBCOM
+title: Graduate Certificate in Publishing and Communications (Advanced)
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gca-pubcom/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [PUBL90001, PUBL90002, PUBL90003, PUBL90004, PUBL90006, PUBL90009, PUBL90010, PUBL90019] }
+    description: Electives (50 points)

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { sideKey, useStudyLevel } from '@/composables/useStudyLevel'
+import { isMasterCourse, sideKey, useStudyLevel } from '@/composables/useStudyLevel'
 import { useImeGuard } from '@/utils/ime'
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useId, useTemplateRef, watch } from 'vue'
-import { ArrowLeft, BookOpen, CornerDownLeft, Search, X } from 'lucide-vue-next'
+import { ArrowLeft, BookOpen, CornerDownLeft, GraduationCap, Search, X } from 'lucide-vue-next'
 import { go, link, useView } from '@/composables/useView'
 import { useDataset } from '@/composables/useDataset'
 import { useI18n } from '@/i18n'
@@ -14,6 +14,12 @@ import { BACHELOR_ONLY, MENUS } from './nav'
 import { BACHELOR_TOPICS, MASTER_TOPICS } from '@/utils/guideSections'
 import { searchFeatures, type FeatureGroup } from './featureIndex'
 import { registerSiteSearch, searchShortcut } from '@/composables/useSiteSearch'
+import { withCourseCards } from '@/engine/courseCards'
+import { latestCourse } from '@/engine'
+import { starterYear } from '@/engine/dataYear'
+import { awardOf } from '@/utils/award'
+import { searchCourses, type CourseItem } from '@/utils/courseSearch'
+import { useRecentPages } from '@/composables/useRecentPages'
 
 /**
  * The site search: a field-like button in the header (an icon when the bar is tight, and on
@@ -47,7 +53,7 @@ const texts = (key: string): string[] => {
   return english && english !== here ? [here, english] : [here]
 }
 
-type Group = FeatureGroup | 'subject'
+type Group = 'recent' | FeatureGroup | 'course' | 'subject'
 interface Row {
   key: string
   group: Group
@@ -60,14 +66,58 @@ interface Row {
 }
 
 const year = computed(() => latestDataYear(data.value.subjects))
+
+// Majors, minors, specialisations and courses open to new students, both sides: each with words
+// for what it is (bachelor's or master's, major or minor, graduate certificate…), so a student
+// finds their course by name or by kind. A page on the other side switches the site to it.
+const courseItems = computed<CourseItem[]>(() => {
+  const all = withCourseCards(data.value)
+  const say = (key: string) => texts(key).flatMap((s) => s.split('|'))
+  return all.components
+    .filter((c) => c.closedFrom === undefined || starterYear() < c.closedFrom)
+    .map((c) => {
+      const master = isMasterCourse(c.course)
+      const courseTitle = latestCourse(all, c.course)?.title ?? c.course
+      const card = c.id.startsWith('course-')
+      return {
+        id: c.id,
+        name: c.title,
+        // The course without its entry program ("Master of IT", not "… (200 points)").
+        line: card ? '' : courseTitle.replace(/\s*\(\d+[-\s]point.*\)\s*$/i, ''),
+        side: master ? 'master' : 'bachelor',
+        extra: [
+          ...say(master ? 'search.masterWords' : 'search.bachelorWords'),
+          ...(master ? say(`majors.awards.${awardOf(courseTitle)}`) : []),
+          ...(card ? [] : say(`majors.kinds.${c.informal ? 'informal' : c.kind}`)),
+        ],
+      }
+    })
+})
+
 const localFirst = computed(() => locale.value === 'zh-CN' || locale.value === 'zh-TW')
+
+// Subject and course pages opened lately, newest first; a page that no longer exists is left out.
+const { recent, remember } = useRecentPages()
+const recentRows = computed<Row[]>(() =>
+  recent.value.flatMap((to): Row[] => {
+    if (to.startsWith('subject/')) {
+      const code = to.slice(8)
+      const s = subjectList.value.find((x) => x.code === code)
+      if (!s) return []
+      const local = localTitle(s, locale.value)
+      return [{ key: `recent:${to}`, group: 'recent', to, href: link(to), code, name: localFirst.value && local ? local : s.title }]
+    }
+    const c = courseItems.value.find((x) => x.id === to.slice(7))
+    return c ? [{ key: `recent:${to}`, group: 'recent', to, href: link(to), name: c.name, line: c.line || undefined, icon: GraduationCap }] : []
+  }),
+)
 
 const rows = computed<Row[]>(() => {
   const q = query.value.trim()
   if (!q) {
-    // Nothing typed yet: the six areas, as a start.
+    // Nothing typed yet: the pages opened lately (to get back to one), then the six areas.
     const sep = t.value('listSep')
-    return MENUS.map((m) => ({
+    return [...recentRows.value, ...MENUS.map((m) => ({
       key: `area:${m.area}`,
       group: 'feature' as const,
       to: m.to,
@@ -75,7 +125,7 @@ const rows = computed<Row[]>(() => {
       name: t.value(m.key),
       line: m.items.slice(0, 3).map((i) => t.value(sideKey(i.key, side.value))).join(sep),
       icon: m.icon,
-    }))
+    }))]
   }
   // Each side's own features and guide topics only.
   const topicOf = (id: string) => (id.startsWith('topic:') ? id.slice(6) : '')
@@ -104,12 +154,15 @@ const rows = computed<Row[]>(() => {
       line: localFirst.value && local ? s.title : local || undefined,
     }
   })
-  return [...take('feature', 5), ...take('guide', 5), ...subjects]
+  const courses = searchCourses(courseItems.value, q, side.value).map(
+    (c): Row => ({ key: `course:${c.id}`, group: 'course', to: `majors/${c.id}`, href: link(`majors/${c.id}`), name: c.name, line: c.line || undefined, icon: GraduationCap }),
+  )
+  return [...take('feature', 5), ...take('guide', 5), ...courses, ...subjects]
 })
 
-const GROUP_TITLES: Record<Group, string> = { feature: 'search.features', guide: 'guide.nav', subject: 'search.subjects' }
+const GROUP_TITLES: Record<Group, string> = { recent: 'search.recent', feature: 'search.features', guide: 'guide.nav', course: 'search.courses', subject: 'search.subjects' }
 const groups = computed(() =>
-  (['feature', 'guide', 'subject'] as Group[])
+  (['recent', 'feature', 'guide', 'course', 'subject'] as Group[])
     .map((g) => ({ group: g, title: GROUP_TITLES[g], rows: rows.value.filter((r) => r.group === g) }))
     .filter((g) => g.rows.length),
 )
@@ -190,6 +243,7 @@ onBeforeUnmount(() => {
   unregister?.()
 })
 watch(() => [view.value, param.value], close)
+watch(() => [view.value, param.value] as const, ([v, p]) => remember(v, p), { immediate: true })
 
 defineExpose({ open })
 const { isMaster, level: side } = useStudyLevel()
@@ -264,7 +318,14 @@ const { isMaster, level: side } = useStudyLevel()
             <CornerDownLeft v-if="indexOf(r) === active" class="row-enter" :size="15" aria-hidden="true" />
           </a>
         </div>
-        <p v-if="query.trim() && !rows.length" class="empty">{{ t('search.empty', { q: query.trim() }) }}</p>
+        <div v-if="query.trim() && !rows.length" class="empty">
+          <p class="empty-title">{{ t('search.empty', { q: query.trim() }) }}</p>
+          <p>{{ t('search.emptyTry') }}</p>
+          <p class="empty-links">
+            <a :href="link('guide/')" @click="close">{{ t('search.emptyGuide') }}</a>
+            <a :href="link('feedback/?topic=idea')" @click="close">{{ t('search.emptyAsk') }}</a>
+          </p>
+        </div>
       </div>
       <p class="keys" aria-hidden="true">{{ t('search.keys') }}</p>
     </div>
@@ -434,6 +495,27 @@ const { isMaster, level: side } = useStudyLevel()
   color: var(--ink-soft);
 }
 
+.empty p {
+  margin: 0 0 6px;
+}
+
+.empty-title {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Where to go next: the guide's topics, or asking for what's missing. */
+.empty-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.empty-links a {
+  color: var(--accent);
+  font-weight: 500;
+}
+
 .group + .group {
   margin-top: 6px;
 }
@@ -490,12 +572,15 @@ const { isMaster, level: side } = useStudyLevel()
 }
 
 .row-name {
+  display: -webkit-box;
   overflow: hidden;
   font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.3;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  /* A long subject name takes a second line on phones rather than losing its end. */
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
 }
 
 .row-line {

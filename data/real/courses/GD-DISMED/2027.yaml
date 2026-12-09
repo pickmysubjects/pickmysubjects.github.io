@@ -1,0 +1,28 @@
+# Graduate Diploma in Disaster Medicine, 2027 Handbook. Facts re-expressed in our own words.
+# Six compulsory subjects (four in year 1, two in year 2) and two electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-DISMED
+title: Graduate Diploma in Disaster Medicine
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-dismed/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [MEDI90107, MEDI90108, MEDI90109, MEDI90110, MEDI90111, PADM90024]
+    description: The 6 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [POPH90217, POPH90206, POPH90058, POPH90209, POPH90230, POPH90301, PADM90014, DEVT90058] }
+    description: Electives (25 points)

@@ -1,0 +1,28 @@
+# Graduate Certificate in Advanced Social Work, 2027 Handbook. Facts re-expressed in our own words.
+# HLTH90002 and any three listed electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-ASW
+title: Graduate Certificate in Advanced Social Work
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-asw/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [HLTH90002]
+    description: The compulsory subject
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [SCWK90027, HLTH90003, HLTH90007, HLTH90018] }
+    description: Electives (37.5 points)

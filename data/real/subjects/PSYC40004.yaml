@@ -1,0 +1,21 @@
+code: PSYC40004
+title: Behavioural & Cognitive Neuroscience
+level: 4
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: quiz
+    weight: 10
+  - kind: report
+    weight: 40
+  - kind: exam
+    weight: 50
+weekly_contact_hours: 6
+handbook: https://handbook.unimelb.edu.au/2027/subjects/psyc40004
+source_year: 2027
+verified_on: 2026-12-08

@@ -38,12 +38,14 @@ import {
   Snowflake,
   Sparkles,
   Sprout,
+  Star,
   TriangleAlert,
   User,
   Users,
   Wrench,
 } from 'lucide-vue-next'
 import type { View } from '@/composables/useView'
+import { BACHELOR_TOPICS } from '@/utils/guideSections'
 
 type Icon = typeof House
 
@@ -170,6 +172,7 @@ export const MENUS: MenuArea[] = [
     searchOnly: [
       { key: 'menu.backup', desc: 'menu.d.backup', to: 'record/#sec-backup', icon: Save },
       { key: 'menu.gradeShare', desc: 'menu.d.gradeShare', to: 'record/#share-title', icon: Share2 },
+      { key: 'menu.rateSubjects', desc: 'menu.d.rateSubjects', to: 'record/#sec-results', icon: Star },
     ],
   },
   {
@@ -222,5 +225,13 @@ export function pageTitleKey(view: View, param: string): string | null {
   return area ? (MENUS.find((m) => m.area === area)?.key ?? null) : null
 }
 
-/** Paths of the features only a bachelor's student has (see MenuItem.bachelorOnly). */
-export const BACHELOR_ONLY = new Set(MENUS.flatMap((m) => [...m.items, ...(m.searchOnly ?? [])]).filter((i) => i.bachelorOnly).map((i) => i.to))
+/**
+ * Paths of the features only a bachelor's student has: marked bachelorOnly, or a link to a guide
+ * topic the master's side doesn't show (it would lead nowhere there).
+ */
+const bachelorTopicLink = (to: string) => BACHELOR_TOPICS.has(to.split('#')[1] ?? '')
+export const BACHELOR_ONLY = new Set(
+  MENUS.flatMap((m) => [...m.items, ...(m.searchOnly ?? [])])
+    .filter((i) => i.bachelorOnly || bachelorTopicLink(i.to))
+    .map((i) => i.to),
+)

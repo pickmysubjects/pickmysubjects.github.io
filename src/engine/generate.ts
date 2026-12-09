@@ -566,7 +566,8 @@ function buildPlan(given: GenerateInput): GenerateResult {
     now = termIndex
     const before = doneBefore(completed, terms, termIndex, data)
     let used = preload(term) + termLoad(terms, termIndex, data)
-    // A summer or winter term only takes a required subject that can't wait for the next semester.
+    // A summer or winter term only takes a required subject that can't wait for the next semester,
+    // or one that never runs in a semester (waiting for a later short term gains nothing).
     const limit = isShort(term) ? SHORT_TERM_POINTS : load
 
     // Required subjects first. Corequisites go in together or not at all; a one-way corequisite
@@ -585,7 +586,7 @@ function buildPlan(given: GenerateInput): GenerateResult {
     for (let placedAny = true; placedAny; ) {
       placedAny = false
       const ready = pending
-        .filter((c) => !term.subjects.includes(c) && fits(c, groupOf(c)) && (!isShort(term) || urgency(c) === 1))
+        .filter((c) => !term.subjects.includes(c) && fits(c, groupOf(c)) && (!isShort(term) || urgency(c) === 1 || (!!data.subjects[c] && semesterless(data.subjects[c]!))))
         .sort((a, b) => Number(firstYear.has(b)) - Number(firstYear.has(a)) || urgency(b) - urgency(a) || Math.min(dueYear(a), yearAt(termIndex) + 1) - Math.min(dueYear(b), yearAt(termIndex) + 1) || priority(b, early, depth, data, term.year) - priority(a, early, depth, data, term.year))
       for (const code of ready) {
         if (term.subjects.includes(code)) continue
@@ -1025,21 +1026,33 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
   // Every option is scored as if its prerequisites were met: the plan adds them (closePrereqs),
   // and an empty list here left out every option that needs something first (most of a major's).
   const score = new Map(recommend(data, input.profile, { course: input.course, eligibleWith: Object.keys(data.subjects), year: input.startYear, goalComponents: goalMajors(input) }).map((r) => [r.code, r.score]))
-  // A load's subjects per semester: how many one-semester subjects a first-year choice can hold in each.
-  const perSemester = Math.max(1, Math.floor(loadOf(input, course) / 12.5))
+  // A load's points per semester: how much a first-year choice can hold in each first-year semester.
+  const perSemester = Math.max(12.5, loadOf(input, course))
+  // What the first year's compulsory one-semester subjects already take there (MC-GMCOM-200 part-time
+  // from Semester 1: MECM90039, 25 points, fills Semester 1, so the foundation elective must be one
+  // that also runs in Semester 2).
+  const pointsOf = (c: string) => data.subjects[c]?.points ?? 12.5
+  const onlyIn = (c: string) => {
+    const x = data.subjects[c]
+    const ps = x ? periodsFor(x, input.startYear).filter((p) => p === 'semester-1' || p === 'semester-2') : []
+    return ps.length === 1 ? ps[0]! : null
+  }
+  const compulsoryFirstYear = new Map<string, number>()
+  for (const r of course?.rules ?? [])
+    if (r.kind === 'compulsory' && r.firstYear)
+      for (const c of r.subjects) {
+        const p = done.has(c) ? null : onlyIn(c)
+        if (p) compulsoryFirstYear.set(p, (compulsoryFirstYear.get(p) ?? 0) + pointsOf(c))
+      }
   for (const { title, req, used, owner, limits = [], firstYear } of groups) {
     // A choice that must be done in the first year is spread over that year's two semesters: three
     // Semester 1-only foundation subjects can't all fit in a part-time first year (25 a semester)
     // when the list has Semester 2 ones too (038AB-200).
-    const firstYearIn = new Map<string, number>()
-    const oneSemester = (c: string) => {
-      const x = data.subjects[c]
-      const ps = x ? periodsFor(x, input.startYear).filter((p) => p === 'semester-1' || p === 'semester-2') : []
-      return ps.length === 1 ? ps[0]! : null
-    }
+    const firstYearIn = new Map<string, number>(firstYear ? compulsoryFirstYear : [])
+    const oneSemester = onlyIn
     const yearFull = (c: string) => {
       const p = firstYear ? oneSemester(c) : null
-      return p !== null && (firstYearIn.get(p) ?? 0) >= perSemester
+      return p !== null && (firstYearIn.get(p) ?? 0) + pointsOf(c) > perSemester
     }
     // Asked here, not when the group was listed: every component's compulsory subjects are claimed by now.
     const others = owner ? partnersOf(owner) : []
@@ -1191,7 +1204,7 @@ function collectRequired(input: GenerateInput, done: Set<string>, notes: Note[],
       required.add(c)
       used.add(c)
       const sem = firstYear ? oneSemester(c) : null
-      if (sem) firstYearIn.set(sem, (firstYearIn.get(sem) ?? 0) + 1)
+      if (sem) firstYearIn.set(sem, (firstYearIn.get(sem) ?? 0) + pointsOf(c))
       have += data.subjects[c]?.points ?? 12.5
       notes.push(note('chose', { code: c, title }, `Chose ${c} for ${title} (best match among its options).`))
     }
@@ -1941,7 +1954,9 @@ function pickElective(ctx: PickCtx): { code: string; why: string; ruleId: string
         category: rule.category,
         level,
         term: { year: term.year, period: term.period },
-        planned: [...ctx.placed, ...ctx.reserved, ...(input.priorStudy ?? [])],
+        // A specialisation's assumed background (MC-SCIMAT's major) is done too: filling the total
+        // with one of its subjects plans it twice (MAST30013 for Operations Research).
+        planned: [...ctx.placed, ...ctx.reserved, ...(input.priorStudy ?? []), ...(course.assumedDone ?? []), ...planComponentIds(input).flatMap((id) => findComponent(data, id)?.assumedDone ?? [])],
         eligibleWith: [...ctx.before],
       })
       const loadsUp = (c: string) => heavierWith(term.subjects, c, data, input.profile, input.course)

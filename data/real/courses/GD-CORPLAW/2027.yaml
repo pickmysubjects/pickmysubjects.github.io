@@ -1,0 +1,24 @@
+# Graduate Diploma in Corporate Law, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points from the corporate law list (23 offered in 2027). The two-day preliminary subject for students without a common-law degree is not modelled.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-CORPLAW
+title: Graduate Diploma in Corporate Law
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-corplaw/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [LAWS70336, LAWS70380, LAWS90287, LAWS70206, LAWS70011, LAWS70042, LAWS70134, LAWS90112, LAWS70335, LAWS70190, LAWS70024, LAWS90216, LAWS90254, LAWS70110, LAWS90144, LAWS90226, LAWS70107, LAWS70205, LAWS70316, LAWS70130, LAWS70002, LAWS70331, LAWS90295] }
+    description: Electives (50 points)

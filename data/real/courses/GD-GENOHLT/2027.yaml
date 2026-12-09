@@ -1,0 +1,28 @@
+# Graduate Diploma in Genomics and Health, 2027 Handbook. Facts re-expressed in our own words.
+# 75 points of compulsory subjects and 25 points of Semester 2 electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-GENOHLT
+title: Graduate Diploma in Genomics and Health
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-genohlt/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [GENE90001, POPH90226, WELF90004, HLTH90014, GENE90002, WELF90005, GENE90025, GENE90026]
+    description: The 8 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [HLTH90001, POPH90093, POPH90209, POPH90231, SCIE90012, SCIE90006] }
+    description: Electives (25 points)

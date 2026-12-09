@@ -1,0 +1,28 @@
+# Graduate Diploma in Psychology (Advanced), 2027 Handbook. Facts re-expressed in our own words.
+# Compulsory PSYC40005, PSYC40006 and the year-long PSYC40010 research project; two electives. Overall weighted average of at least 50 needed.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GDA-PSYCH
+title: Graduate Diploma in Psychology (Advanced)
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gda-psych/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [PSYC40005, PSYC40006, PSYC40010]
+    description: The 3 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [PSYC40001, PSYC40002, PSYC40004, PSYC40012] }
+    description: Electives (25 points)

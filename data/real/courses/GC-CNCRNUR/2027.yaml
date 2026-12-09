@@ -1,0 +1,28 @@
+# Graduate Certificate in Cancer Nursing, 2027 Handbook. Facts re-expressed in our own words.
+# Three core subjects and 12.5 points of selectives (NURS90146 has no 2027 offering, left out).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-CNCRNUR
+title: Graduate Certificate in Cancer Nursing
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-cncrnur/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [NURS90076, NURS90121, NURS90135]
+    description: The 3 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [NURS90137, NURS90139, NURS90138, NURS90147, MEDI90096] }
+    description: Electives (12.5 points)

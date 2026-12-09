@@ -9,6 +9,10 @@ import { NEWS } from '@/content/news'
 import { KEY_DATES } from '@/utils/keyDates'
 import { examWindow } from '@/utils/whatsNext'
 import { nextKeyDates } from '@/utils/semester'
+import { usePersisted } from '@/composables/usePersisted'
+import { useRated } from '@/composables/useRated'
+import { RATINGS_FORM } from '@/config'
+import { isFormReady } from '@/utils/googleForm'
 
 /**
  * The home page's one "now" card, a preview of /this-semester/ in at most four short lines: which
@@ -31,6 +35,16 @@ const exam = computed(() => {
   return t.value(subjects.value.length === 1 ? 'next.mineOne' : 'next.mine', { n: subjects.value.length, range: range(w.exams) })
 })
 
+// Results are out and the student has subjects from that term not rated yet: rating them is the
+// next thing (the same list, and the same "Not now", as the rate card on /this-semester/).
+const { rated } = useRated()
+const rateSeen = usePersisted<string[]>('sc:semRateSeen', [], (raw) => (Array.isArray(raw) ? raw.filter((x): x is string => typeof x === 'string') : []))
+const rateReady = isFormReady(RATINGS_FORM)
+const toRate = computed(() => {
+  const n = now.value
+  if (!n || n.phase !== 'results' || !rateReady || rateSeen.value.includes(`${n.sem.year}-${n.sem.term}`)) return false
+  return subjects.value.some((c) => !rated.value.has(c))
+})
 const nextLine = computed(() => {
   const i = next.value
   if (!i) return null
@@ -50,6 +64,10 @@ const nextLine = computed(() => {
       <span class="next-label">{{ t('sem.nextLabel') }}</span>
       <span class="next-what">{{ exam }}</span>
       <a class="next-act" :href="link('tools/revision/')">{{ t('next.revision') }}<ArrowRight :size="14" aria-hidden="true" /></a>
+    </p>
+    <p v-else-if="toRate" class="next-line">
+      <span class="next-label">{{ t('sem.nextLabel') }}</span>
+      <a class="next-what" :href="link('this-semester/#sem-rate')">{{ t('sem.rateTitle') }}<ArrowRight :size="14" aria-hidden="true" /></a>
     </p>
     <p v-else-if="nextLine" class="next-line">
       <span class="next-label">{{ t('sem.nextLabel') }}</span>

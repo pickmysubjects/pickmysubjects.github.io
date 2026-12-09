@@ -1,0 +1,28 @@
+# Graduate Diploma in Arts and Cultural Management (Advanced), 2027 Handbook. Facts re-expressed in our own words.
+# Five compulsory subjects (62.5 points) and 37.5 points of electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GDA-ACM
+title: Graduate Diploma in Arts and Cultural Management (Advanced)
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gda-acm/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [AMGT90001, AMGT90004, AMGT90006, AMGT90012, AMGT90013]
+    description: The 5 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [ACUR90005, AHIS90005, AHIS90007, AMGT90017, AMGT90018, AMGT90024, AMGT90029, AMGT90032, ENGL40020, MECM90007, MECM90037] }
+    description: Electives (37.5 points)

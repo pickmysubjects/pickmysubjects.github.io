@@ -1,0 +1,28 @@
+# Graduate Certificate in Evaluation, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points: two compulsory subjects and two electives (online).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-EVALO
+title: Graduate Certificate in Evaluation
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-evalo/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [EDUC90848, EDUC90850]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [EDUC90719, EDUC90716, EDUC90717, EDUC90715, EDUC90847, EDUC90849, EDUC90851, MAST90078] }
+    description: Electives (25 points)

@@ -1,0 +1,23 @@
+# Graduate Certificate in Supply Chain and Operations Management, 2027 Handbook. Facts re-expressed in our own words.
+# Four compulsory subjects.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-SCOM
+title: Graduate Certificate in Supply Chain and Operations Management
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-scom/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [MGMT90026, MGMT90031, MGMT90032, IBUS90008]
+    description: The 4 compulsory subjects

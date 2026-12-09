@@ -1,0 +1,29 @@
+# Graduate Certificate in Public Health, 2027 Handbook. Facts re-expressed in our own words.
+# POPH90217 and one of POPH90013/POPH90014, then 25 points of electives (the listed ones or the Master of Public Health elective list).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-PUBHLTH
+title: Graduate Certificate in Public Health
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-pubhlth/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [POPH90217]
+    description: The compulsory subject
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [POPH90013, POPH90014] }
+        - choose: { points: 25, from: [POPH90218, POPH90231, POPH90274, POPH90013, POPH90014, ABPL90022, COMP90094, ENST90004, ENST90033, ENST90034, FOOD90040, INFO90011, LING90002, MEDI90107, MULT90004, MULT90005, POPH90020, POPH90058, POPH90066, POPH90068, POPH90069, POPH90070, POPH90088, POPH90090, POPH90093, POPH90094, POPH90095, POPH90111, POPH90112, POPH90137, POPH90144, POPH90145, POPH90169, POPH90189, POPH90191, POPH90199, POPH90200, POPH90201, POPH90205, POPH90206, POPH90209, POPH90229, POPH90230, POPH90242, POPH90243, POPH90244, POPH90247, POPH90257, POPH90258, POPH90271, POPH90275, POPH90291, POPH90297, POPH90300, POPH90301, POPH90302, POPH90303, POPH90305, POPH90306, POPH90307, POPH90308, POPH90309, POPH90310, PAED90005] }
+    description: One of POPH90013 or POPH90014, then 25 points of electives

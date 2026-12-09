@@ -1,0 +1,17 @@
+code: NURS90096
+title: Paediatric Intensive Care Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites:
+  all:
+    - admission: GC-PAEICN
+      note: Admission into the GC-PAEICN Graduate Certificate in Paediatric Intensive Care Nursing
+    - NURS90076
+corequisites: none
+non_allowed: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/nurs90096
+source_year: 2027
+verified_on: 2026-12-07

@@ -1,0 +1,28 @@
+# Graduate Diploma in Sports Medicine, 2027 Handbook. Facts re-expressed in our own words.
+# Six core subjects (75 points) and two electives (25 points).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-SPMED
+title: Graduate Diploma in Sports Medicine
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-spmed/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [MEDI90092, REHB90007, MEDI90089, SMED90002, SMED90001, PSYC90108]
+    description: The 6 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [HLTH90001, REHB90003, REHB90006, REHB90005, RADI90024, REHB90010, HLTH90017, PHRM90022, PHTY90114, PHTY90126] }
+    description: Electives (25 points)

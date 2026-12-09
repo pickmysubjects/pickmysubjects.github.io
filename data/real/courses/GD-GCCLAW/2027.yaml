@@ -1,0 +1,24 @@
+# Graduate Diploma in Global Competition and Consumer Law, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points from the competition and consumer law list (8 offered in 2027); LAWS90065 is recommended first as some subjects need it.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-GCCLAW
+title: Graduate Diploma in Global Competition and Consumer Law
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-gcclaw/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [LAWS90065, LAWS90289, LAWS70380, LAWS90095, LAWS90372, LAWS90287, LAWS90064, LAWS90066] }
+    description: Electives (50 points)

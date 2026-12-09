@@ -1,0 +1,24 @@
+# Graduate Diploma in Tax, 2027 Handbook. Facts re-expressed in our own words.
+# 50 points from the tax subject list (18 offered in 2027). International students must include Foundations of Tax Law (LAWS70323); a plan can't tell, so it stays a choice.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: 187AA
+title: Graduate Diploma in Tax
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/187aa/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [LAWS70081, LAWS70024, LAWS70323, LAWS90130, LAWS70002, LAWS90167, LAWS70031, LAWS70130, LAWS70319, LAWS70331, LAWS90336, LAWS70333, LAWS70353, LAWS90158, LAWS70006, LAWS70146, LAWS70203, LAWS90365] }
+    description: Electives (50 points)

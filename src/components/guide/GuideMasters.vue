@@ -35,6 +35,7 @@ const { t } = useI18n()
       <p><TermText :text="t('guide.m.specStream')" /></p>
       <p><TermText :text="t('guide.m.specExempt')" /></p>
       <p><TermText :text="t('guide.m.specChange')" /></p>
+      <p><a :href="link('majors/')">{{ t('guide.m.specFaculty') }}</a></p>
       <p><a :href="URLS.MDS_SPECS" target="_blank" rel="noopener">{{ t('guide.m.specLink') }}<ExternalLink :size="13" aria-hidden="true" /></a></p>
     </GuideItem>
 
@@ -45,6 +46,12 @@ const { t } = useI18n()
         <li><TermText :text="t('guide.m.capHurdle')" /></li>
         <li><TermText :text="t('guide.m.capYear')" /></li>
       </ul>
+    </GuideItem>
+
+    <GuideItem id="master-graduate" :title="t('guide.m.gradTitle')" :short="t('guide.m.gradShort')">
+      <p><TermText :text="t('guide.m.gradPoints')" /></p>
+      <p><TermText :text="t('guide.m.gradCredit')" /></p>
+      <GuideCallout v-if="MASTER_PLANNING"><p><a :href="link('majors/')">{{ t('guide.m.gradPlan') }}</a></p></GuideCallout>
     </GuideItem>
   </template>
 

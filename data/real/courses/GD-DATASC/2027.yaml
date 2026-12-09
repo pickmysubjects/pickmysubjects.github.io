@@ -1,0 +1,23 @@
+# Graduate Diploma in Data Science, 2027 Handbook. Facts re-expressed in our own words.
+# The standard list of six subjects (100 points); exemptions for prior study and their replacement electives are not modelled.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-DATASC
+title: Graduate Diploma in Data Science
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-datasc/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [COMP90038, COMP90041, INFO90002, COMP20008, MAST90105, MAST90104]
+    description: The 6 compulsory subjects

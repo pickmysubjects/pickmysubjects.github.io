@@ -1,0 +1,37 @@
+code: ABPL90427
+title: UX Design for Health and Wellbeing
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites: none
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: teaching
+      text: Throughout the teaching period
+  - kind: assignment
+    weight: 15
+    timing:
+      kind: week
+      from: 2
+      text: Week 2
+  - kind: presentation
+    weight: 20
+    timing:
+      kind: week
+      from: 4
+      text: Week 4
+  - kind: project
+    weight: 50
+    timing:
+      kind: week
+      from: 8
+      text: Week 8
+handbook: https://handbook.unimelb.edu.au/2027/subjects/abpl90427
+source_year: 2027
+verified_on: 2026-12-07

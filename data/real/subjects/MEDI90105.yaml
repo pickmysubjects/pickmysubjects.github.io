@@ -1,0 +1,36 @@
+code: MEDI90105
+title: Perioperative Complications
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+    - semester-2
+prerequisites:
+  all:
+    - MEDI90049
+    # "A minimum of 37.5 credit points of first year elective subjects": the GD-PERIMED first-year electives.
+    - points:
+        min: 37.5
+        from: [ MEDI90050, MEDI90051, MEDI90054, MEDI90100, MEDI90101, MEDI90102 ]
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: assignment
+    weight: 20
+    hurdle: true
+  - kind: assignment
+    weight: 40
+    hurdle: true
+  - kind: report
+    weight: 20
+    group: true
+    hurdle: true
+  - kind: exam
+    weight: 20
+    hurdle: true
+weekly_contact_hours: 2.5
+breadth_for: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/medi90105
+source_year: 2027
+verified_on: 2026-12-08

@@ -1,0 +1,25 @@
+code: EDUC91192
+title: Guiding Change for Inclusive Practice
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-1
+prerequisites: EDUC91191
+corequisites: none
+non_allowed: []
+assessment:
+  - kind: assignment
+    weight: 40
+    timing:
+      kind: mid
+      text: Mid semester
+  - kind: assignment
+    weight: 60
+    timing:
+      kind: exam
+      text: During the examination period
+weekly_contact_hours: 2
+handbook: https://handbook.unimelb.edu.au/2027/subjects/educ91192
+source_year: 2027
+verified_on: 2026-12-07

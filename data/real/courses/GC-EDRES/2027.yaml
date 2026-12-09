@@ -1,0 +1,23 @@
+# Graduate Certificate in Educational Research, 2027 Handbook. Facts re-expressed in our own words.
+# EDUC90419 and the 37.5-point research project EDUC91197 (full-time route; the two-part part-time route EDUC91198/EDUC91199 is not planned here).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-EDRES
+title: Graduate Certificate in Educational Research
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-edres/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [EDUC90419, EDUC91197]
+    description: The 2 compulsory subjects

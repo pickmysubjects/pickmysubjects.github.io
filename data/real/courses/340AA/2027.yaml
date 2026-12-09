@@ -1,0 +1,38 @@
+# Graduate Diploma in Psychology, 2027 Handbook. Facts re-expressed in our own words.
+# One of each first-year pair (Mind, Brain & Behaviour 1 and 2, semester, Summer or online versions), six core subjects and 25 points of third-year electives (PSYC30012 is no longer available).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: 340AA
+title: Graduate Diploma in Psychology
+year: 2027
+total_points: 125
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/340aa/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 125
+    description: 125 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [PSYC20006, PSYC20008, PSYC20007, PSYC20009, PSYC40014, PSYC40013]
+    description: The 6 compulsory subjects
+  - id: electives-1
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [PSYC10003, PSYC90097, PSYC10006] }
+    description: Electives (12.5 points)
+  - id: electives-2
+    kind: requirement
+    paths:
+      - - choose: { points: 12.5, from: [PSYC10004, PSYC90098, PSYC10007] }
+    description: Electives (12.5 points)
+  - id: electives-3
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [PSYC30014, PSYC30016, PSYC30017, PSYC30018, PSYC30019, PSYC30020, PSYC30022, PSYC30023] }
+    description: Electives (25 points)

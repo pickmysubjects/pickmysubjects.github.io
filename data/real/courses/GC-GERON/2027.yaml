@@ -1,0 +1,24 @@
+# Graduate Certificate in Gerontology, 2027 Handbook. Facts re-expressed in our own words.
+# Any four subjects from the list (most listed ones are no longer available; the Nursing specialisation is NURS90076 + NURS90067 within these).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-GERON
+title: Graduate Certificate in Gerontology
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-geron/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 50, from: [POPH90258, POPH90257, NURS90076, NURS90067, POPH90270] }
+    description: Electives (50 points)

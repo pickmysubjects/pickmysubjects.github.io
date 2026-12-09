@@ -1,0 +1,23 @@
+# Graduate Diploma in Hearing Health Care, 2027 Handbook. Facts re-expressed in our own words.
+# Eight compulsory subjects.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-HHC
+title: Graduate Diploma in Hearing Health Care
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-hhc/course-structure
+verified_on: 2026-12-08 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [AUDI90053, AUDI90055, AUDI90058, AUDI90059, AUDI90054, AUDI90056, AUDI90057, AUDI90060]
+    description: The 8 compulsory subjects

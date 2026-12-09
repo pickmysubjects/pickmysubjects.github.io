@@ -1,12 +1,15 @@
 <script setup lang="ts">
 import { ExternalLink } from 'lucide-vue-next'
-import { HONOURS_TABLE } from '@/content/honours'
+import { HONOURS_STREAMS, HONOURS_TABLE } from '@/content/honours'
 import { useI18n } from '@/i18n'
 import { link } from '@/composables/useView'
 import { URLS } from '@/utils/guideLinks'
 import HonoursNote from '@/components/profile/HonoursNote.vue'
 import GuideCallout from './GuideCallout.vue'
 import TermText from './TermText.vue'
+
+// The majors whose pages carry their Honours stream's own rule.
+const streamMajors = Object.entries(HONOURS_STREAMS).map(([id, s]) => ({ id, title: s.title }))
 
 /**
  * The bachelor's guide topic on Honours, as the questions students ask, in order: what it is,
@@ -48,7 +51,10 @@ const { t } = useI18n()
         </table>
       </div>
       <ul class="plain small">
-        <li>{{ t('honours.major') }}</li>
+        <li>{{ t('honours.major') }}
+          {{ t('honours.streamsOn') }}
+          <span v-for="(m, i) in streamMajors" :key="m.id"><template v-if="i">, </template><a :href="link(`majors/${m.id}`)">{{ m.title }}</a></span>
+        </li>
         <li>{{ t('honours.notPromise') }}</li>
         <li>{{ t('honours.overseas') }}</li>
         <li>{{ t('honours.medsci') }}</li>

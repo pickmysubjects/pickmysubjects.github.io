@@ -21,6 +21,46 @@ export interface SiteRelease {
 
 export const SITE_RELEASES: SiteRelease[] = [
   {
+    version: '1.4.0',
+    date: '2026-12-11',
+    links: [['majors/'], ['this-semester/'], ['guide/']],
+    points: [
+      {
+        en: 'Honours on major pages: Geography, Chemistry, Pathology, Accounting, Actuarial Studies, Economics and Finance now show what their Honours stream asks for.',
+        'zh-CN': '专业页加了 Honours：地理、化学、病理、会计、精算、经济和金融专业页会写出读对应 Honours 要满足什么条件。',
+        'zh-TW': '主修頁加了 Honours：地理、化學、病理、會計、精算、經濟和金融主修頁會寫出讀對應 Honours 要符合什麼條件。',
+        ja: '専攻ページにHonours：地理・化学・病理・会計・アクチュアリー・経済・金融の各ページに、Honoursに進む条件を載せました。',
+        ko: '전공 페이지에 Honours 추가: 지리, 화학, 병리, 회계, 보험계리, 경제, 금융 전공 페이지에 Honours 진학 조건이 나와요.',
+        vi: 'Honours trên trang chuyên ngành: Địa lý, Hóa học, Bệnh học, Kế toán, Định phí bảo hiểm, Kinh tế và Tài chính giờ ghi rõ điều kiện vào Honours.',
+        ms: 'Honours di halaman major: Geografi, Kimia, Patologi, Perakaunan, Aktuari, Ekonomi dan Kewangan kini menunjukkan syarat aliran Honours masing-masing.',
+        id: 'Honours di halaman major: Geografi, Kimia, Patologi, Akuntansi, Aktuaria, Ekonomi dan Keuangan kini menampilkan syarat masuk Honours-nya.',
+        hi: 'मेजर पेजों पर Honours: भूगोल, रसायन, पैथोलॉजी, अकाउंटिंग, एक्चुअरियल, अर्थशास्त्र और फ़ाइनेंस के पेज अब बताते हैं कि Honours के लिए क्या चाहिए।',
+      },
+      {
+        en: 'After results come out, the home page reminds you to rate the subjects you just finished.',
+        'zh-CN': '出成绩后，首页会提醒你给刚修完的课打分。',
+        'zh-TW': '出成績後，首頁會提醒你幫剛修完的課評分。',
+        ja: '成績発表のあと、ホームで今学期の科目の評価をうながします。',
+        ko: '성적이 나오면 홈에서 방금 끝낸 과목을 평가하라고 알려 줘요.',
+        vi: 'Khi có điểm, trang chủ nhắc bạn đánh giá các môn vừa học xong.',
+        ms: 'Selepas keputusan keluar, halaman utama mengingatkan anda menilai subjek yang baru selesai.',
+        id: 'Setelah nilai keluar, beranda mengingatkan kamu menilai mata kuliah yang baru selesai.',
+        hi: 'रिज़ल्ट आने के बाद होम पेज याद दिलाता है कि अभी पूरे किए विषयों को रेट करें।',
+      },
+      {
+        en: "For new students: the VCE subjects each degree needs, the steps from your offer to enrolment, and planning a whole degree before you apply.",
+        'zh-CN': '给新生：各学位要哪些 VCE 科目、学校规定的从拿到 offer 到选课的步骤，以及报名前怎么先排完整个学位。',
+        'zh-TW': '給新生：各學位要哪些 VCE 科目、學校規定的從拿到 offer 到選課的步驟，以及申請前怎麼先排完整個學位。',
+        ja: '新入生向け：学位ごとに必要なVCE科目、オファーから最初の履修登録までの大学の手順、出願前に学位全体を計画する方法。',
+        ko: '신입생을 위해: 학위별로 필요한 VCE 과목, 오퍼부터 첫 수강 신청까지 학교가 안내하는 단계, 지원 전에 학위 전체를 짜 보는 방법.',
+        vi: 'Cho sinh viên mới: mỗi bằng cần môn VCE nào, các bước từ offer đến đăng ký môn, và lập kế hoạch cả bằng trước khi nộp đơn.',
+        ms: 'Untuk pelajar baharu: subjek VCE bagi setiap ijazah, langkah dari tawaran hingga pendaftaran, dan merancang seluruh ijazah sebelum memohon.',
+        id: 'Untuk mahasiswa baru: mapel VCE tiap gelar, langkah dari offer sampai pendaftaran, dan merencanakan seluruh gelar sebelum mendaftar.',
+        hi: 'नए छात्रों के लिए: हर डिग्री के VCE विषय, ऑफ़र से एनरोलमेंट तक के कदम, और आवेदन से पहले पूरी डिग्री की प्लान।',
+      },
+    ],
+  },
+  {
     version: '1.3.0',
     date: '2026-12-04',
     links: [['plan/'], ['plan/'], ['guide/', 'record/'], ['this-semester/'], ['changes/2027/'], ['majors/']],

@@ -1,0 +1,28 @@
+# Graduate Certificate in Urban and Cultural Heritage, 2027 Handbook. Facts re-expressed in our own words.
+# Two core subjects and 25 points of selectives (three listed ones not offered in 2027).
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-UCH
+title: Graduate Certificate in Urban and Cultural Heritage
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-uch/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [ABPL90282, ABPL90355]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 25, from: [ABPL90089, ABPL90146, ABPL90075] }
+    description: Electives (25 points)

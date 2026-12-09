@@ -1,0 +1,29 @@
+# Graduate Diploma in Agricultural Sciences, 2027 Handbook. Facts re-expressed in our own words.
+# Two course core subjects, three discipline core subjects from any discipline, and three electives.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GD-AGSC
+title: Graduate Diploma in Agricultural Sciences
+year: 2027
+total_points: 100
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gd-agsc/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 100
+    description: 100 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [AGRI90057, AGRI90097]
+    description: The 2 compulsory subjects
+  - id: electives
+    kind: requirement
+    paths:
+      - - choose: { points: 37.5, from: [AGRI90077, AGRI90014, AGRI90012, ANSC90002, ANSC90004, ANSC90006, AGRI90091, FOOD90034, AGRI90066, FOOD90033, AGRI90092, AGRI90093, AGRI90094] }
+        - choose: { points: 37.5, from: [FOOD90028, AGRI90066, ANSC90004, FOOD90041, AGRI90089, FOOD90012, ENST90032, AGRI90014, AGRI90012, FOOD90040, ANSC90002, FOOD90010, NRMT90002, FOOD90033, FRST90033, FOOD90035, AGRI90075, ANSC90007, AGRI90092, AGRI90093, AGRI90096, AGRI90077] }
+    description: Three discipline core subjects, then three electives

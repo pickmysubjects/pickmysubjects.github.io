@@ -1,0 +1,15 @@
+code: ANAT90025
+title: Lower Limb Dissection
+level: 9
+points: 12.5
+offerings:
+  "2027":
+    - semester-2
+prerequisites:
+  subject: ANAT90018
+  concurrent: true
+corequisites: none
+non_allowed: []
+handbook: https://handbook.unimelb.edu.au/2027/subjects/anat90025
+source_year: 2027
+verified_on: 2026-12-08

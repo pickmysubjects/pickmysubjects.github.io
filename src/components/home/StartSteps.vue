@@ -5,6 +5,7 @@ import { link } from '@/composables/useView'
 import { usePlan } from '@/composables/usePlan'
 import { useProfile } from '@/composables/useProfile'
 import { useShortlist } from '@/composables/useShortlist'
+import { sideKey, useStudyLevel } from '@/composables/useStudyLevel'
 import { useI18n } from '@/i18n'
 import { reducedMotion } from '@/utils/motion'
 
@@ -17,6 +18,7 @@ const { t } = useI18n()
 const { profile } = useProfile()
 const plan = usePlan()
 const { codes: saved } = useShortlist()
+const { level } = useStudyLevel()
 
 // Singular forms for one subject or one interest ("1 interest", not "1 interests").
 function step1Key(results: number, interests: number): string {
@@ -37,7 +39,7 @@ const steps = computed(() => {
     },
     {
       title: 'home.step2',
-      text: 'home.step2Text',
+      text: sideKey('home.step2Text', level.value),
       href: link('plan'),
       done: !plan.isEmpty.value,
       status: plan.isEmpty.value ? '' : t.value('home.step2Done', { n: plan.plannedCodes.value.length }),

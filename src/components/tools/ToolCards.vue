@@ -132,13 +132,36 @@ const ARTS = {
     gap: var(--space-3);
   }
 
+  /* Phones: a short row each, words left and a small scene right, so all five fit on about
+     one screen. The whole card is the link, so the Open button goes. */
+  .cards > li {
+    display: block;
+  }
+
   .card {
-    padding: 20px;
+    grid-template-columns: minmax(0, 1fr) 88px;
+    grid-template-rows: auto;
+    align-items: center;
+    gap: var(--space-3);
+    padding: 16px 18px;
     border-radius: 20px;
   }
 
+  .card-text {
+    grid-template-rows: auto auto;
+    gap: 4px;
+  }
+
+  .card-name {
+    font-size: var(--fs-h3);
+  }
+
+  .card-go {
+    display: none;
+  }
+
   .card-art {
-    height: 96px;
+    height: 64px;
   }
 }
 </style>

@@ -299,9 +299,10 @@ export function buildDataset(name: Dataset['name']): BuildResult {
     const courseStudy = file('courses.yaml', courseFurtherStudyFileSchema)
     const terms = file('terms.yaml', careerTermsFileSchema)
     const graduate = existsSync(join(careersDir, 'graduate.yaml')) ? file('graduate.yaml', graduateFileSchema) : []
-    if (occupations && jobs && majors && courseStudy && terms && graduate) {
+    const masters = existsSync(join(careersDir, 'masters.yaml')) ? file('masters.yaml', courseFurtherStudyFileSchema) : []
+    if (occupations && jobs && majors && courseStudy && terms && graduate && masters) {
       const r = assembleCareers(
-        { occupations, jobs, majors, courses: courseStudy, terms, graduate },
+        { occupations, jobs, majors, courses: courseStudy, terms, graduate, masters },
         { subjects: new Set(Object.keys(subjects)), components: new Map(components.map((c) => [c.id, c.course])), courses: new Set(courses.map((c) => c.code)) },
       )
       errors.push(...r.errors)

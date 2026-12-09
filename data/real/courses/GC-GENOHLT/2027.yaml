@@ -1,0 +1,23 @@
+# Graduate Certificate in Genomics and Health, 2027 Handbook. Facts re-expressed in our own words.
+# Five compulsory subjects.
+# Flagged `graduate` (graduateCourses.ts) so the master's side lists it.
+code: GC-GENOHLT
+title: Graduate Certificate in Genomics and Health
+year: 2027
+total_points: 50
+standard_load: 50
+graduate: true
+listed: false
+listed_only: true
+categories: [course]
+handbook: https://handbook.unimelb.edu.au/2027/courses/gc-genohlt/course-structure
+verified_on: 2026-12-07 # structure read from the 2027 Handbook course page
+rules:
+  - id: total
+    kind: points
+    min: 50
+    description: 50 points in total
+  - id: compulsory
+    kind: compulsory
+    subjects: [GENE90001, POPH90226, WELF90004, HLTH90014, GENE90026]
+    description: The 5 compulsory subjects

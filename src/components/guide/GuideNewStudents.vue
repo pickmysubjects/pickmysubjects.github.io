@@ -6,7 +6,8 @@ import GuideItem from './GuideItem.vue'
 import TermText from './TermText.vue'
 import GuideLinks from './GuideLinks.vue'
 import FirstYearPreview from './FirstYearPreview.vue'
-import { ADMISSION_STEPS, ADMISSION_YEAR, ATAR_GUARANTEES_URL, UNIMELB_VTAC_URL, VTAC_DATES_SOURCE } from '@/content/admissions'
+import NewStudentChecklist from './NewStudentChecklist.vue'
+import { ADMISSION_STEPS, ADMISSION_YEAR, ATAR_GUARANTEES_URL, ENGLISH_REQS_URL, GET_STARTED_URL, UNIMELB_VTAC_URL, VCE_PREREQS, VTAC_DATES_SOURCE, handbookEntryUrl } from '@/content/admissions'
 import { KEY_DATES, KEY_DATES_SOURCE, melbourneToday } from '@/utils/keyDates'
 import { link } from '@/composables/useView'
 import { useI18n } from '@/i18n'
@@ -40,7 +41,13 @@ const { isMaster } = useStudyLevel()
 </script>
 
 <template>
+  <GuideItem v-if="isMaster" id="master-checklist" :title="t('guide.ns.checkMTitle')" :short="t('guide.ns.checkMShort')">
+    <NewStudentChecklist master />
+  </GuideItem>
   <GuideMasters v-if="isMaster" part="new-students" />
+  <GuideItem v-if="!isMaster" id="new-checklist" :title="t('guide.ns.checkTitle')" :short="t('guide.ns.checkShort')">
+    <NewStudentChecklist />
+  </GuideItem>
   <GuideItem v-if="!isMaster" id="after-atar" :title="t('guide.ns.timelineTitle')" :short="t('guide.ns.timelineShort')">
     <ol class="steps">
       <li v-for="s in steps" :key="s.id" :class="{ past: s.past }">
@@ -58,6 +65,27 @@ const { isMaster } = useStudyLevel()
     />
   </GuideItem>
 
+  <GuideItem v-if="!isMaster" id="vce-prereqs" :title="t('guide.ns.preTitle')" :short="t('guide.ns.preShort')">
+    <table class="pre">
+      <thead>
+        <tr>
+          <th>{{ t('guide.ns.degree') }}</th>
+          <th>{{ t('guide.ns.preCol') }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr v-for="r in VCE_PREREQS" :key="r.code">
+          <td><a :href="handbookEntryUrl(r.code)" target="_blank" rel="noopener">{{ r.degree }}</a></td>
+          <td>{{ t(`guide.ns.pre.${r.key}`) }}</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">{{ t('guide.ns.preEnglish') }}</p>
+    <p class="note">{{ t('guide.ns.preIntl') }}</p>
+    <GuideLinks :links="[{ href: ENGLISH_REQS_URL, label: t('guide.ns.englishLink') }]" />
+    <p>{{ t('guide.ns.preTry') }} <a :href="link('plan/')">{{ t('guide.ns.planIt') }}</a></p>
+  </GuideItem>
+
   <GuideItem v-if="!isMaster" id="atar-offers" :title="t('guide.ns.offersTitle')" :short="t('guide.ns.offersShort')">
     <ul class="plain">
       <li><TermText :text="t('guide.ns.offerGuaranteed')" /></li>
@@ -69,6 +97,20 @@ const { isMaster } = useStudyLevel()
       :links="[
         { href: ATAR_GUARANTEES_URL, label: t('guide.ns.atarLink') },
         { href: UNIMELB_VTAC_URL, label: t('guide.ns.vtacInfoLink') },
+      ]"
+    />
+  </GuideItem>
+
+  <GuideItem v-if="!isMaster" id="accept-enrol" :title="t('guide.ns.acceptTitle')" :short="t('guide.ns.acceptShort')">
+    <ol class="plain-ol">
+      <li><TermText :text="t('guide.ns.accept1')" /></li>
+      <li><TermText :text="t('guide.ns.accept2')" /> <a :href="link('plan/')">{{ t('guide.ns.planIt') }}</a></li>
+      <li><TermText :text="t('guide.ns.accept3')" /></li>
+    </ol>
+    <GuideLinks
+      :links="[
+        { href: GET_STARTED_URL.domestic, label: t('guide.ns.startDomestic') },
+        { href: GET_STARTED_URL.international, label: t('guide.ns.startIntl') },
       ]"
     />
   </GuideItem>
@@ -102,6 +144,30 @@ const { isMaster } = useStudyLevel()
 /* A step already behind us stays readable, just quieter. */
 .past {
   opacity: 0.55;
+}
+
+.pre {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-small);
+}
+
+.pre th,
+.pre td {
+  padding: 8px 10px 8px 0;
+  text-align: start;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+.pre td:first-child {
+  white-space: nowrap;
+}
+
+.plain-ol {
+  display: grid;
+  gap: 8px;
+  padding-inline-start: 20px;
 }
 
 .actions {
