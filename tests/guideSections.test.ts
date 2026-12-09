@@ -180,3 +180,15 @@ describe('guide overview: the places linked from each page card', () => {
     }
   })
 })
+
+describe('menus on the master side', () => {
+  it('leave out every link to a topic only the bachelor side shows', async () => {
+    const { BACHELOR_ONLY, MENUS } = await import('@/components/layout/nav')
+    const links = MENUS.flatMap((m) => [...m.items, ...(m.searchOnly ?? [])]).map((i) => i.to)
+    for (const to of links) {
+      const anchor = to.split('#')[1] ?? ''
+      if (BACHELOR_TOPICS.has(anchor)) expect(BACHELOR_ONLY.has(to), to).toBe(true)
+    }
+    expect(BACHELOR_ONLY.has('guide/enrolling/#change-major')).toBe(true)
+  })
+})

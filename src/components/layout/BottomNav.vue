@@ -5,7 +5,7 @@ import type { View } from '@/composables/useView'
 import { useI18n } from '@/i18n'
 import { LayoutGrid, X } from 'lucide-vue-next'
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
-import { MENUS, TABS, areaOf, isHere } from './nav'
+import { BACHELOR_ONLY, MENUS, TABS, areaOf, isHere, type MenuItem } from './nav'
 
 const props = defineProps<{ view: View }>()
 const { param } = useView()
@@ -72,6 +72,8 @@ onBeforeUnmount(() => {
   resize?.disconnect()
 })
 const { level: side } = useStudyLevel()
+// The master's side leaves out what only a bachelor's student has (it would lead nowhere there).
+const sideItems = (items: MenuItem[]) => (side.value === 'master' ? items.filter((i) => !BACHELOR_ONLY.has(i.to)) : items)
 </script>
 
 <template>
@@ -117,7 +119,7 @@ const { level: side } = useStudyLevel()
             {{ t(g.key) }}
           </h3>
           <ul class="sheet-list">
-            <li v-for="item in g.items" :key="item.to">
+            <li v-for="item in sideItems(g.items)" :key="item.to">
               <a class="sheet-item" :href="link(item.to)" :aria-current="isHere(item, view, param) ? 'page' : undefined" @click="closeSheet">
                 <span class="sheet-icon"><component :is="item.icon" :size="17" aria-hidden="true" /></span>
                 <span class="sheet-text">

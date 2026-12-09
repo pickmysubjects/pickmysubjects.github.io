@@ -7,7 +7,7 @@ import LevelMenu from './LevelMenu.vue'
 import AppLogo from '../AppLogo.vue'
 import GlobalSearch from './GlobalSearch.vue'
 import { IS_BETA } from '@/release'
-import { MENUS, areaOf, isHere, pageTitleKey, type Area } from './nav'
+import { BACHELOR_ONLY, MENUS, areaOf, isHere, pageTitleKey, type Area, type MenuItem } from './nav'
 import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
 import type { View } from '@/composables/useView'
 import { useI18n } from '@/i18n'
@@ -162,6 +162,8 @@ watch(() => [props.view, param.value], close)
 // A new language or page (its name in the phone bar, the beta chip) changes the widths.
 watch([locale, () => props.view, t], () => void nextTick(fit))
 const { level: side } = useStudyLevel()
+// The master's side leaves out what only a bachelor's student has (it would lead nowhere there).
+const sideItems = (items: MenuItem[]) => (side.value === 'master' ? items.filter((i) => !BACHELOR_ONLY.has(i.to)) : items)
 </script>
 
 <template>
@@ -212,7 +214,7 @@ const { level: side } = useStudyLevel()
               @keydown="onMenuKey(m.area, $event)"
             >
               <ul class="menu-list">
-                <li v-for="item in m.items" :key="item.to">
+                <li v-for="item in sideItems(m.items)" :key="item.to">
                   <a
                     class="menu-item"
                     :href="link(item.to)"
