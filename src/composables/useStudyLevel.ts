@@ -81,6 +81,7 @@ const MASTER_LABELS: Record<string, string> = {
   'plan.title': 'plan.titleMaster',
   'browse.switchMajors': 'majors.navMaster',
   'guide.cat.new-students.title': 'guide.catMaster.newStudentsTitle',
+  'guide.cat.new-students.nav': 'guide.catMaster.newStudentsTitle',
   'guide.cat.basics.title': 'guide.catMaster.basicsTitle',
   'menu.d.new-students': 'guide.catMaster.newStudentsDesc',
   'menu.d.basics': 'guide.catMaster.basicsDesc',

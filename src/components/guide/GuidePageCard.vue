@@ -3,7 +3,7 @@ import { computed } from 'vue'
 import { ArrowRight } from 'lucide-vue-next'
 import { link } from '@/composables/useView'
 import { useI18n } from '@/i18n'
-import { useStudyLevel } from '@/composables/useStudyLevel'
+import { sideKey, useStudyLevel } from '@/composables/useStudyLevel'
 import { BACHELOR_TOPICS, MASTER_TOPICS } from '@/utils/guideSections'
 import type { GuidePageCardData } from './guidePages'
 
@@ -14,7 +14,7 @@ import type { GuidePageCardData } from './guidePages'
  */
 const props = defineProps<{ page: GuidePageCardData; big?: boolean; limit?: number }>()
 const { t } = useI18n()
-const { isMaster } = useStudyLevel()
+const { isMaster, level } = useStudyLevel()
 // Only this side's topics: the other side's are hidden on the page, so a link to one leads nowhere.
 const onThisSide = (to: string) => {
   const anchor = to.split('#')[1] ?? ''
@@ -29,7 +29,7 @@ const links = computed(() => {
 <template>
   <li class="card surface" :class="{ big }">
     <span class="card-art" aria-hidden="true"><component :is="page.art" /></span>
-    <a class="card-name" :href="link(page.to)">{{ t(page.name) }}<ArrowRight :size="18" aria-hidden="true" /></a>
+    <a class="card-name" :href="link(page.to)">{{ t(sideKey(page.name, level)) }}<ArrowRight :size="18" aria-hidden="true" /></a>
     <ul class="card-links">
       <li v-for="l in links" :key="l.to"><a :href="link(l.to)">{{ t(l.key) }}</a></li>
     </ul>
