@@ -168,11 +168,13 @@ const specCourses = computed(() =>
         .map((g) => ({ title: g.title, code: g.codes[0]!, n: open.value.filter((c) => c.course === g.codes[0] && !isCourseCard(c.id)).length }))
         .sort((a, b) => a.title.localeCompare(b.title, 'en')),
 )
+// By name without "Master of" or "Graduate Certificate in", the same order as the course chips.
+const sortName = (title: string) => title.replace(/^(Bachelor|Master) of |^Graduate (Certificate|Diploma) in /, '')
 // The browse-all view: course cards and courses with specialisations in one list, by name.
 type ListItem = { kind: 'card'; m: Major; title: string } | { kind: 'specs'; code: string; n: number; title: string }
 const listItems = computed<ListItem[]>(() =>
   [...pool.value.map((m): ListItem => ({ kind: 'card', m, title: m.title })), ...specCourses.value.map((c): ListItem => ({ kind: 'specs', ...c }))].sort((a, b) =>
-    a.title.localeCompare(b.title, 'en'),
+    sortName(a.title).localeCompare(sortName(b.title), 'en'),
   ),
 )
 function openCourse(code: string): void {
