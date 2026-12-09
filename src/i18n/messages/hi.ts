@@ -2089,7 +2089,7 @@ export const hi: Messages = {
   },
   guide: {
     catMaster: {
-      newStudentsTitle: "स्नातक से मास्टर तक",
+      newStudentsTitle: "नए पोस्टग्रेजुएट छात्र",
       newStudentsDesc: "स्नातक से क्या आगे आता है",
       basicsTitle: "शुरुआत: मास्टर डिग्री कैसे चलती है",
       basicsDesc: "एंट्री पॉइंट और क्रेडिट, विशेषज्ञता, कैपस्टोन, ग्रेड और WAM",

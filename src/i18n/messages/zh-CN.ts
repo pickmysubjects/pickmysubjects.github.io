@@ -2090,7 +2090,7 @@ export const zhCN: Messages = {
   },
   guide: {
     catMaster: {
-      newStudentsTitle: "从本科到硕士",
+      newStudentsTitle: "研究生新生",
       newStudentsDesc: "本科有哪些能带过来",
       basicsTitle: "入门：硕士是怎么回事",
       basicsDesc: "入学档位和学分减免、专业方向、毕业项目、成绩和 WAM",

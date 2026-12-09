@@ -4,12 +4,12 @@ import { link, useView } from '@/composables/useView'
 import type { View } from '@/composables/useView'
 import { useI18n } from '@/i18n'
 import { LayoutGrid, X } from 'lucide-vue-next'
-import { computed, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from 'vue'
 import { MENUS, TABS, areaOf, isHere } from './nav'
 
 const props = defineProps<{ view: View }>()
 const { param } = useView()
-const { t } = useI18n()
+const { t, locale } = useI18n()
 const active = computed(() => areaOf(props.view))
 
 /*
@@ -48,16 +48,34 @@ watch(() => [props.view, param.value], closeSheet)
 // The sheet only exists on phones: a window widened past that closes it.
 let wide: MediaQueryList | undefined
 const onWide = () => wide?.matches && closeSheet()
+// A tab name too long for its tab (a long language on a narrow phone) is set a size smaller
+// rather than cut ("Rancan…"); measured, so short names keep the usual size.
+const bar = useTemplateRef<HTMLElement>('bar')
+let resize: ResizeObserver | undefined
+function fitLabels(): void {
+  for (const el of bar.value?.querySelectorAll<HTMLElement>('.tab-label') ?? []) {
+    el.classList.remove('tight')
+    if (el.scrollWidth > el.clientWidth + 1) el.classList.add('tight')
+  }
+}
 onMounted(() => {
   wide = matchMedia('(min-width: 721px)')
   wide.addEventListener('change', onWide)
+  fitLabels()
+  resize = new ResizeObserver(() => fitLabels())
+  if (bar.value) resize.observe(bar.value)
+  void document.fonts?.ready.then(fitLabels)
 })
-onBeforeUnmount(() => wide?.removeEventListener('change', onWide))
+watch(locale, () => void nextTick(fitLabels))
+onBeforeUnmount(() => {
+  wide?.removeEventListener('change', onWide)
+  resize?.disconnect()
+})
 const { level: side } = useStudyLevel()
 </script>
 
 <template>
-  <nav class="tabs" :aria-label="t('nav.main')">
+  <nav ref="bar" class="tabs" :aria-label="t('nav.main')">
     <template v-for="tab in TABS" :key="tab.key">
       <a
         v-if="tab.to !== null"
@@ -174,6 +192,14 @@ const { level: side } = useStudyLevel()
     font-weight: 600;
     white-space: nowrap;
     text-overflow: ellipsis;
+  }
+
+  /* Smaller, and a pixel or two may run into the tab's own padding instead of being cut. */
+  .tab-label.tight {
+    overflow: visible;
+    font-size: 0.6875rem;
+    letter-spacing: -0.02em;
+    text-overflow: clip;
   }
 
   .sheet[open] {

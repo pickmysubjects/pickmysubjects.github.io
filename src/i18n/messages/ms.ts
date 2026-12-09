@@ -2089,7 +2089,7 @@ export const ms: Messages = {
   },
   guide: {
     catMaster: {
-      newStudentsTitle: "Dari sarjana muda ke sarjana",
+      newStudentsTitle: "Pelajar pascasiswazah baharu",
       newStudentsDesc: "Apa yang dibawa dari sarjana muda anda",
       basicsTitle: "Bermula: cara ijazah sarjana berfungsi",
       basicsDesc: "Titik masuk dan kredit, pengkhususan, capstone, gred dan WAM",

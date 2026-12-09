@@ -2089,7 +2089,7 @@ export const vi: Messages = {
   },
   guide: {
     catMaster: {
-      newStudentsTitle: "Từ cử nhân lên thạc sĩ",
+      newStudentsTitle: "Học viên sau đại học mới",
       newStudentsDesc: "Những gì từ bằng cử nhân được tính tiếp",
       basicsTitle: "Bắt đầu: chương trình thạc sĩ hoạt động thế nào",
       basicsDesc: "Mức đầu vào và công nhận tín chỉ, chuyên ngành hẹp, capstone, điểm và WAM",

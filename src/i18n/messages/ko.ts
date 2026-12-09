@@ -2089,7 +2089,7 @@ export const ko: Messages = {
   },
   guide: {
     catMaster: {
-      newStudentsTitle: "학사에서 석사로",
+      newStudentsTitle: "대학원 신입생",
       newStudentsDesc: "학사에서 이어지는 것",
       basicsTitle: "시작하기: 석사 과정의 구조",
       basicsDesc: "입학 경로와 학점 인정, 세부 전공, 캡스톤, 성적과 WAM",

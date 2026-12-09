@@ -2089,7 +2089,7 @@ export const zhTW: Messages = {
   },
   guide: {
     catMaster: {
-      newStudentsTitle: "從學士到碩士",
+      newStudentsTitle: "研究所新生",
       newStudentsDesc: "學士有哪些能帶過來",
       basicsTitle: "入門：碩士是怎麼回事",
       basicsDesc: "入學級別和學分抵免、專業方向、畢業專題、成績和 WAM",

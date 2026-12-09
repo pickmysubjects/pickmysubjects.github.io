@@ -2089,7 +2089,7 @@ export const ja: Messages = {
   },
   guide: {
     catMaster: {
-      newStudentsTitle: "学士から修士へ",
+      newStudentsTitle: "大学院の新入生",
       newStudentsDesc: "学士から引き継げるもの",
       basicsTitle: "はじめに：修士課程のしくみ",
       basicsDesc: "入学ポイントと単位認定、専攻分野、キャップストーン、成績と WAM",

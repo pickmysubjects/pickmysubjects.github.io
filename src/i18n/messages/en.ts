@@ -2096,7 +2096,7 @@ export const en = {
   },
   guide: {
     catMaster: {
-      newStudentsTitle: "From your bachelor's to your master's",
+      newStudentsTitle: "New postgraduate students",
       newStudentsDesc: "What carries over from your bachelor's",
       basicsTitle: "Getting started: how a master's works",
       basicsDesc: "Entry points and credit, specialisations, capstones, grades and WAM",
