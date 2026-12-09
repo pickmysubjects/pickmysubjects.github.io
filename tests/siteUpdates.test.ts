@@ -14,7 +14,8 @@ describe('site update log', () => {
       expect(a[0]! - b[0]! || a[1]! - b[1]! || a[2]! - b[2]!, `${versions[i - 1]} after ${versions[i]}`).toBeGreaterThan(0)
     }
     const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')) as { version: string }
-    expect(versions[0]).toBe(pkg.version)
+    // Bug-fix versions (x.y.1, …) add no entry: the newest one is the feature release x.y.0.
+    expect(versions[0]).toBe(pkg.version.replace(/\.\d+$/, '.0'))
   })
 
   it('dates only shipped versions, never later ones before earlier', () => {
@@ -39,9 +40,11 @@ describe('site update log', () => {
 describe('the release date shown', () => {
   it('is the version’s own date in package.json once it has shipped, matching the update log', () => {
     const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')) as { version: string; released?: string }
-    const entry = SITE_RELEASES.find((r) => r.version === pkg.version)!
-    if (pkg.released) expect(pkg.released).toBe(entry.date)
-    else expect(entry.date).toBeNull()
+    const entry = SITE_RELEASES.find((r) => r.version === pkg.version.replace(/\.\d+$/, '.0'))!
+    const isFix = !pkg.version.endsWith('.0')
+    if (!pkg.released) expect(entry.date).toBeNull()
+    else if (isFix) expect(pkg.released >= entry.date!).toBe(true)
+    else expect(pkg.released).toBe(entry.date)
   })
 })
 

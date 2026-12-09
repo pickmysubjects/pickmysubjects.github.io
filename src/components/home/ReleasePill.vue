@@ -4,6 +4,7 @@ import { useI18n } from '@/i18n'
 import { APP_VERSION, IS_BETA, versionLabel } from '@/release'
 import { link } from '@/composables/useView'
 import { SITE_RELEASES } from '@/content/updates'
+import ReleaseVote from './ReleaseVote.vue'
 
 /**
  * The home page's one release line, a small glass pill at the top of the hero. During the beta
@@ -75,12 +76,16 @@ watch(locale, remeasure)
       <span v-else class="release-text"><span class="release-main">{{ updated }}</span></span>
     </button>
     <div v-show="open" :id="id" class="release-panel" role="region" :aria-label="t('home.release.title')">
-      <p class="release-title">{{ t('home.release.title') }}</p>
-      <p v-if="IS_BETA" class="release-when">{{ updated }}</p>
-      <ul>
-        <li v-for="(p, i) in points" :key="i">{{ p }}</li>
-      </ul>
-      <a class="release-all" :href="link('changes')">{{ t('home.release.all') }}</a>
+      <!-- A long list scrolls on its own; the vote below always stays in view. -->
+      <div class="release-notes">
+        <p class="release-title">{{ t('home.release.title') }}</p>
+        <p v-if="IS_BETA" class="release-when">{{ updated }}</p>
+        <ul>
+          <li v-for="(p, i) in points" :key="i">{{ p }}</li>
+        </ul>
+        <a class="release-all" :href="link('changes')">{{ t('home.release.all') }}</a>
+      </div>
+      <ReleaseVote v-if="!IS_BETA" class="release-vote" />
     </div>
   </div>
 </template>
@@ -203,6 +208,20 @@ watch(locale, remeasure)
   border: 1px solid var(--glass-edge);
   border-radius: var(--radius-sm);
   box-shadow: var(--float-rim), 0 18px 48px -12px rgb(0 0 0 / 28%), 0 4px 12px -4px rgb(0 0 0 / 12%);
+  /* Never taller than the screen: the notes scroll, the vote stays at the bottom. */
+  display: flex;
+  flex-direction: column;
+  max-height: min(520px, 70dvh);
+}
+
+.release-notes {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.release-vote {
+  flex: none;
 }
 
 .release-title {
