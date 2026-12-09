@@ -2465,6 +2465,7 @@ export const ms: Messages = {
     capsDesignInformal: "Design juga ada pengkhususan tidak formal: set pendek 25 mata subjek tahap 3, pilihan, berasingan daripada pengkhususan formal yang juga pilihan.",
     checkTitle: "Perkara yang perlu anda semak sendiri",
     checkShort: "Ujian bahasa, kebenaran, skor VCE dan purata markah minimum.",
+    checkShortMaster: "Ujian bahasa, kebenaran dan purata markah minimum.",
     checkText: "Sesetengah syarat bergantung pada perkara yang laman ini tidak nampak. Semak sebelum mendaftar:",
     checkLanguage: "Ujian penempatan bahasa: perancang tidak tahu tahap bahasa anda, jadi ambil ujian penempatan sebelum mendaftar subjek bahasa.",
     checkPermission: "Kebenaran penyelaras atau permohonan: sesetengah subjek perlu kelulusan atau permohonan dahulu. Caranya ada di halaman Handbook.",

@@ -2466,6 +2466,7 @@ export const zhCN: Messages = {
     capsDesignInformal: "设计学士还有非正式专精：一组 25 学分的三年级课程，可选，和可选的正式专精是分开的。",
     checkTitle: "需要你自己确认的要求",
     checkShort: "语言分级测试、老师批准、VCE 分数和平均分要求。",
+    checkShortMaster: "语言分级测试、老师批准和平均分要求。",
     checkText: "有些选课要求取决于本站看不到的信息。选课前自己确认一下：",
     checkLanguage: "语言分级测试：排课工具不知道你的语言水平，选语言课之前先去做分级测试。",
     checkPermission: "需要课程负责人批准或申请的课：要先拿到批准或提交申请，具体做法写在课程的 Handbook 页面上。",

@@ -2465,6 +2465,7 @@ export const vi: Messages = {
     capsDesignInformal: "Design còn có chuyên sâu không chính thức (informal specialisation): một nhóm 25 tín chỉ gồm các môn level 3, không bắt buộc, học thêm ngoài chuyên sâu chính thức (cũng không bắt buộc).",
     checkTitle: "Những điều bạn phải tự kiểm tra",
     checkShort: "Bài kiểm tra ngôn ngữ, xin phép, điểm VCE và điểm trung bình tối thiểu.",
+    checkShortMaster: "Bài kiểm tra ngôn ngữ, xin phép và điểm trung bình tối thiểu.",
     checkText: "Một số yêu cầu phụ thuộc vào thông tin mà web này không có. Hãy kiểm tra trước khi đăng ký:",
     checkLanguage: "Bài kiểm tra xếp lớp ngôn ngữ: công cụ lên kế hoạch không biết trình độ của bạn, nên hãy làm bài kiểm tra trước khi đăng ký môn ngôn ngữ.",
     checkPermission: "Cần người phụ trách môn cho phép hoặc nộp đơn: một số môn cần được duyệt hoặc nộp đơn trước. Cách làm có trên trang Handbook.",

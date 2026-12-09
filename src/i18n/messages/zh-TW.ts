@@ -2465,6 +2465,7 @@ export const zhTW: Messages = {
     capsDesignInformal: "設計學士還有非正式專精：一組 25 學分的三年級課程，可選，和可選的正式專精是分開的。",
     checkTitle: "需要你自己確認的要求",
     checkShort: "語言分級測驗、老師核准、VCE 分數和平均分要求。",
+    checkShortMaster: "語言分級測驗、老師核准和平均分要求。",
     checkText: "有些選課要求取決於本站看不到的資訊。選課前自己確認一下：",
     checkLanguage: "語言分級測驗：排課工具不知道你的語言程度，選語言課之前先去做分級測驗。",
     checkPermission: "需要課程負責人核准或申請的課：要先拿到核准或提出申請，做法寫在課程的 Handbook 頁面上。",

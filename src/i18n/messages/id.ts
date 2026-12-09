@@ -2465,6 +2465,7 @@ export const id: Messages = {
     capsDesignInformal: "Design juga punya spesialisasi informal: paket pendek 25 poin mata kuliah level 3, opsional, terpisah dari spesialisasi formal yang juga opsional.",
     checkTitle: "Hal yang harus kamu cek sendiri",
     checkShort: "Tes bahasa, izin, nilai VCE dan nilai rata-rata minimum.",
+    checkShortMaster: "Tes bahasa, izin dan nilai rata-rata minimum.",
     checkText: "Beberapa syarat bergantung pada hal yang tidak bisa dilihat situs ini. Cek dulu sebelum mendaftar:",
     checkLanguage: "Tes penempatan bahasa: perencana tidak tahu level bahasamu, jadi ikuti tes penempatan sebelum mendaftar mata kuliah bahasa.",
     checkPermission: "Izin koordinator atau pendaftaran: beberapa mata kuliah perlu disetujui atau dilamar dulu. Caranya ada di halaman Handbook.",

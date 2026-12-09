@@ -2472,6 +2472,7 @@ export const en = {
     capsDesignInformal: "Design also has informal specialisations: a short 25-point set of level-3 subjects, optional, on top of the optional formal specialisation.",
     checkTitle: "Things you have to check yourself",
     checkShort: "Language tests, permission, VCE scores and minimum marks.",
+    checkShortMaster: "Language tests, permission and minimum marks.",
     checkText: "Some subject requirements depend on things this site can’t see. Check these before you enrol:",
     checkLanguage: "Language placement tests: the planner can’t know your level in a language, so do the placement test before you enrol in a language subject.",
     checkPermission: "Coordinator permission or application: some subjects need approval or an application first. The Handbook page says how.",

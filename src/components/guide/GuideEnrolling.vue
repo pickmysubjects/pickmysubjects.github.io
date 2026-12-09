@@ -130,12 +130,12 @@ const { isMaster, level } = useStudyLevel()
     <GuideLinks :links="[{ href: URLS.ENROL_POLICY, label: t('guide.enrolPolicyLink') }]" />
   </GuideItem>
 
-  <GuideItem id="check" :title="t('guide.checkTitle')" :short="t('guide.checkShort')">
+  <GuideItem id="check" :title="t('guide.checkTitle')" :short="t(sideKey('guide.checkShort', level))">
     <p><TermText :text="t('guide.checkText')" /></p>
     <ul class="checks">
       <li><TermText :text="t('guide.checkLanguage')" /></li>
       <li><TermText :text="t('guide.checkPermission')" /></li>
-      <li><TermText :text="t('guide.checkVce')" /></li>
+      <li v-if="!isMaster"><TermText :text="t('guide.checkVce')" /></li>
       <li><TermText :text="t('guide.checkAverage')" /></li>
     </ul>
   </GuideItem>

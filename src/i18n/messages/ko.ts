@@ -2465,6 +2465,7 @@ export const ko: Messages = {
     capsDesignInformal: "Design에는 비공식 세부전공도 있어요. 레벨 3 과목 25학점으로 된 짧은 묶음이고, 들을지는 자유예요. 역시 선택인 정식 세부전공과는 별개예요.",
     checkTitle: "직접 확인해야 하는 것",
     checkShort: "언어 배치고사, 승인, VCE 점수, 평균 점수 조건이에요.",
+    checkShortMaster: "언어 배치고사, 승인, 평균 점수 조건이에요.",
     checkText: "이 사이트가 알 수 없는 조건도 있어요. 수강 신청 전에 확인하세요:",
     checkLanguage: "언어 배치고사: 플래너는 내 언어 실력을 몰라요. 언어 과목을 신청하기 전에 배치고사를 보세요.",
     checkPermission: "코디네이터 승인이나 지원: 먼저 승인이나 지원이 필요한 과목이 있어요. 방법은 Handbook 페이지에 있어요.",

@@ -88,6 +88,7 @@ const MASTER_LABELS: Record<string, string> = {
   'plans.switchMajor': 'plans.switchMajorMaster',
   'guide.majorsPlans': 'guide.majorsPlansMaster',
   'guide.plansSwitch': 'guide.plansSwitchMaster',
+  'guide.checkShort': 'guide.checkShortMaster',
   'plan.tagOption': 'plan.tagOptionMaster',
   'plan.tagLegend': 'plan.tagLegendMaster',
 }
