@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { CSP, GOATCOUNTER } from '../vite.config'
-import { countPage, countedPath, firstVisitEver, looksAutomated, referrerFallback, onFirstInput, optOutToggle, pathLocale, resetAnalytics, trackEvent, visitSource } from '@/utils/analytics'
+import { countPage, countedPath, visitKind, looksAutomated, referrerFallback, onFirstInput, optOutToggle, pathLocale, resetAnalytics, trackEvent, visitSource } from '@/utils/analytics'
 
 const root = new URL('../', import.meta.url)
 
@@ -256,7 +256,7 @@ describe('first visit in this browser', () => {
     countPage('/subjects')
     expect(count.mock.calls.map((c) => c[0].path)).toEqual(['/plan', 'visitor-new', '/subjects'])
     expect(count.mock.calls[1]?.[0]).toMatchObject({ event: true, referrer: 'action' })
-    // A later visit from the same browser is a returning one.
+    // Again the same day: no event.
     resetAnalytics()
     count.mockClear()
     countPage('/')
@@ -265,9 +265,22 @@ describe('first visit in this browser', () => {
     vi.unstubAllGlobals()
   })
 
+  it('sends visitor-return once on each later day', () => {
+    const store = new Map<string, string>()
+    vi.stubGlobal('localStorage', { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => store.set(k, v) })
+    expect(visitKind(new Date(2026, 11, 9, 10))).toBe('new')
+    expect(visitKind(new Date(2026, 11, 9, 23))).toBe(null)
+    expect(visitKind(new Date(2026, 11, 10, 8))).toBe('return')
+    expect(visitKind(new Date(2026, 11, 10, 9))).toBe(null)
+    // The old flag from before days were kept still means "been here before".
+    store.set('pms-seen', '1')
+    expect(visitKind(new Date(2026, 11, 11))).toBe('return')
+    vi.unstubAllGlobals()
+  })
+
   it('never claims a new visitor when storage is blocked', () => {
     vi.stubGlobal('localStorage', { getItem: () => { throw new Error('blocked') }, setItem: () => { throw new Error('blocked') } })
-    expect(firstVisitEver()).toBe(false)
+    expect(visitKind()).toBe(null)
     vi.unstubAllGlobals()
   })
 })
