@@ -2765,7 +2765,6 @@ export const zhTW: Messages = {
       read: "讀一下",
     },
     release: {
-      label: "{v} · 更新於 {date}",
       title: "這次更新",
       all: "全部更新",
     },

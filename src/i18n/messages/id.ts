@@ -2765,7 +2765,6 @@ export const id: Messages = {
       read: "Baca kabar",
     },
     release: {
-      label: "{v} · Diperbarui {date}",
       title: "Yang baru",
       all: "Semua pembaruan",
     },

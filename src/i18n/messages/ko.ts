@@ -2765,7 +2765,6 @@ export const ko: Messages = {
       read: "읽어 보기",
     },
     release: {
-      label: "{v} · {date} 업데이트",
       title: "이번 업데이트",
       all: "전체 업데이트",
     },

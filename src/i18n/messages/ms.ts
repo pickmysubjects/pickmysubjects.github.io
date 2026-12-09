@@ -2765,7 +2765,6 @@ export const ms: Messages = {
       read: "Baca berita",
     },
     release: {
-      label: "{v} · Dikemas kini {date}",
       title: "Apa yang baharu",
       all: "Semua kemas kini",
     },

@@ -2766,7 +2766,6 @@ export const zhCN: Messages = {
       read: "读一下",
     },
     release: {
-      label: "{v} · 更新于 {date}",
       title: "这次更新",
       all: "全部更新",
     },

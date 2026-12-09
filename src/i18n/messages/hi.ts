@@ -2765,7 +2765,6 @@ export const hi: Messages = {
       read: "खबर पढ़ें",
     },
     release: {
-      label: "{v} · {date} को अपडेट",
       title: "इस अपडेट में नया",
       all: "सभी अपडेट",
     },

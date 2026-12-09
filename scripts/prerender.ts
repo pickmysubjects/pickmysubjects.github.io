@@ -18,7 +18,7 @@ import { isGraduateCode, registerGraduateCourses } from '../src/engine/graduateC
 import { masterRoles, subjectRoles, type SubjectRole } from '../src/engine/roles'
 import { isCourseCard, withCourseCards } from '../src/engine/courseCards'
 import { HONOURS_STREAMS, HONOURS_TABLE, honoursEntryUrl, honoursStream } from '../src/content/honours'
-import { APP_VERSION, copyright, releaseDate } from '../src/release'
+import { APP_VERSION, copyright, versionLabel } from '../src/release'
 import { localTitle, pickLocalized, withLocalTitle } from '../src/i18n/localized'
 import { degreeCourses, latestCourse } from '../src/engine/courseRules'
 import { emphasisParts } from '../src/engine/reviewAspects'
@@ -1140,7 +1140,7 @@ function mainPages(code: LocaleCode): Page[] {
       path: '',
       title: listPageTitle(t, 'home'),
       description: listPageDescription(t, 'home', counts),
-      body: `<p>${esc(t('home.release.label', { v: APP_VERSION, date: releaseDate(code) }))}</p><h1>${esc(t('home.title').replaceAll('*', '').replaceAll('|', ['zh-CN', 'zh-TW', 'ja'].includes(code) ? '' : ' '))}</h1><p>${esc(t('home.lede'))}</p><p>${esc(t('home.scope'))}</p>${intro}
+      body: `<p>${esc(versionLabel())}</p><h1>${esc(t('home.title').replaceAll('*', '').replaceAll('|', ['zh-CN', 'zh-TW', 'ja'].includes(code) ? '' : ' '))}</h1><p>${esc(t('home.lede'))}</p><p>${esc(t('home.scope'))}</p>${intro}
 <ul><li><a href="${href(code, 'plan')}">${esc(t('home.cardPlan'))}</a>: ${esc(t('home.cardPlanText'))}</li>
 <li><a href="${href(code, 'subjects')}">${esc(t('browse.switchSubjects'))}</a></li>
 <li><a href="${href(code, 'majors')}">${esc(t('browse.switchMajors'))}</a></li>

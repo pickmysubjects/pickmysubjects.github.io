@@ -2765,7 +2765,6 @@ export const ja: Messages = {
       read: "読む",
     },
     release: {
-      label: "{v} · {date}更新",
       title: "今回のアップデート",
       all: "すべての更新",
     },

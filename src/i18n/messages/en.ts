@@ -2772,7 +2772,6 @@ export const en = {
       read: "Read the news",
     },
     release: {
-      label: "{v} · Updated {date}",
       title: "What's new",
       all: "All updates",
     },

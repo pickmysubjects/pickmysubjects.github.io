@@ -2765,7 +2765,6 @@ export const vi: Messages = {
       read: "Đọc tin",
     },
     release: {
-      label: "{v} · Cập nhật {date}",
       title: "Có gì mới",
       all: "Tất cả cập nhật",
     },
