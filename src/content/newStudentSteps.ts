@@ -9,7 +9,7 @@ export const NEW_STUDENT_STEPS: readonly { id: string; to: string }[] = [
   { id: 'firstSem', to: 'subjects/first-semester/' },
   { id: 'enrol', to: 'guide/enrolling/#enrol' },
   { id: 'timetable', to: 'guide/enrolling/#timetable' },
-  { id: 'orientation', to: 'guide/new-students/#after-atar' },
+  { id: 'orientation', to: 'guide/semester/#first-week' },
   { id: 'semester', to: 'this-semester/' },
 ]
 
