@@ -65,6 +65,7 @@ export const ja: Messages = {
   },
   level: { bachelor: "学部", master: "大学院", label: "課程" },
   search: {
+    recent: "最近見たページ",
     open: "検索",
     label: "サイト内検索",
     placeholder: "科目・機能・ガイドを検索",
@@ -2945,7 +2946,6 @@ export const ja: Messages = {
     insteadTake: "代わりの科目：",
     fullPage: '詳細ページを開く',
     close: '閉じる',
-    back: '戻る',
     level: 'レベル {level}',
     points: '{points} ポイント',
     runsUnknown: '開講時期はまだ未登録',

@@ -65,6 +65,7 @@ export const ko: Messages = {
   },
   level: { bachelor: "학부", master: "대학원", label: "과정" },
   search: {
+    recent: "최근 본 페이지",
     open: "검색",
     label: "사이트 검색",
     placeholder: "과목, 기능, 기본 정보 검색",
@@ -2945,7 +2946,6 @@ export const ko: Messages = {
     insteadTake: "대신 들을 과목:",
     fullPage: '전체 페이지 열기',
     close: '닫기',
-    back: '뒤로',
     level: '레벨 {level}',
     points: '{points}학점',
     runsUnknown: '개설 학기 미등록',

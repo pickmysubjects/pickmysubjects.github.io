@@ -65,6 +65,7 @@ export const ms: Messages = {
   },
   level: { bachelor: "Sarjana muda", master: "Pascasiswazah", label: "Peringkat pengajian" },
   search: {
+    recent: "Baru dilihat",
     open: "Cari",
     label: "Cari dalam laman",
     placeholder: "Cari subjek, ciri, panduan",
@@ -2945,7 +2946,6 @@ export const ms: Messages = {
     insteadTake: "Gantinya ambil:",
     fullPage: 'Buka halaman penuh',
     close: 'Tutup',
-    back: 'Kembali',
     level: 'Tahap {level}',
     points: '{points} mata',
     runsUnknown: 'Semester belum direkodkan',

@@ -65,6 +65,7 @@ export const zhTW: Messages = {
   },
   level: { bachelor: "大學部", master: "研究所", label: "學歷層級" },
   search: {
+    recent: "最近看過",
     open: "搜尋",
     label: "全站搜尋",
     placeholder: "搜尋課程、功能、入門主題",
@@ -2945,7 +2946,6 @@ export const zhTW: Messages = {
     insteadTake: "可以改修：",
     fullPage: '查看完整頁面',
     close: '關閉',
-    back: '返回',
     level: 'Level {level}',
     points: '{points} 學分',
     runsUnknown: '開課學期還沒紀錄',

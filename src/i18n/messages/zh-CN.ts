@@ -65,6 +65,7 @@ export const zhCN: Messages = {
   },
   level: { bachelor: "本科", master: "研究生", label: "学历层次" },
   search: {
+    recent: "最近看过",
     open: "搜索",
     label: "全站搜索",
     placeholder: "搜课程、功能、入门话题",
@@ -2946,7 +2947,6 @@ export const zhCN: Messages = {
     insteadTake: "可以改修：",
     fullPage: '查看完整页面',
     close: '关闭',
-    back: '返回',
     level: 'Level {level}',
     points: '{points} 学分',
     runsUnknown: '开课学期还没记录',

@@ -13,7 +13,7 @@ import SubjectSection from '@/components/subject/SubjectSection.vue'
 import { useProfile } from '@/composables/useProfile'
 import { careerTarget, easierIn, majorForCareer, majorOverview, majorsForCareer, careerText, TIERS, latestCourse } from '@/engine'
 import { careerLabel } from '@/utils/careersHtml'
-import { link, replaceAddress, useView } from '@/composables/useView'
+import { lastList, link, replaceAddress, useView } from '@/composables/useView'
 import { useDataset } from '@/composables/useDataset'
 import { usePlan } from '@/composables/usePlan'
 import { useI18n } from '@/i18n'
@@ -114,7 +114,7 @@ function openMaster(): void {
 
 <template>
   <div v-if="target" class="detail">
-    <DetailHero :back="{ href: link('careers'), label: t('careerPath.back') }" :eyebrow="t('careerPath.title')" :title="label" :art="heroArt">
+    <DetailHero :back="{ href: link(lastList('careers')), label: t('careerPath.back') }" :eyebrow="t('careerPath.title')" :title="label" :art="heroArt">
       <p v-if="majors.length" class="hero-line">{{ t('careerPath.majorsLead', { n: majors.length }) }}</p>
       <div class="actions">
         <button type="button" class="button" :class="isGoal ? 'button-quiet' : 'button-accent'" :aria-pressed="isGoal" @click="setCareer(isGoal ? undefined : id)">
@@ -216,7 +216,7 @@ function openMaster(): void {
   </div>
 
   <div v-else class="detail">
-    <DetailHero :back="{ href: link('careers'), label: t('careerPath.back') }" :title="t('careerPath.noMatch')" :art="heroArt" />
+    <DetailHero :back="{ href: link(lastList('careers')), label: t('careerPath.back') }" :title="t('careerPath.noMatch')" :art="heroArt" />
   </div>
 </template>
 

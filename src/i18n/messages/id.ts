@@ -65,6 +65,7 @@ export const id: Messages = {
   },
   level: { bachelor: "Sarjana", master: "Pascasarjana", label: "Jenjang studi" },
   search: {
+    recent: "Baru dilihat",
     open: "Cari",
     label: "Cari di situs",
     placeholder: "Cari matkul, fitur, panduan",
@@ -2945,7 +2946,6 @@ export const id: Messages = {
     insteadTake: "Gantinya ambil:",
     fullPage: 'Buka halaman lengkap',
     close: 'Tutup',
-    back: 'Kembali',
     level: 'Level {level}',
     points: '{points} poin',
     runsUnknown: 'Semester belum dicatat',

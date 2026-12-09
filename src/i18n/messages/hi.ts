@@ -65,6 +65,7 @@ export const hi: Messages = {
   },
   level: { bachelor: "स्नातक", master: "स्नातकोत्तर", label: "पढ़ाई का स्तर" },
   search: {
+    recent: "हाल में देखे गए",
     open: "खोजें",
     label: "साइट में खोजें",
     placeholder: "सब्जेक्ट, फ़ीचर, गाइड खोजें",
@@ -2945,7 +2946,6 @@ export const hi: Messages = {
     insteadTake: "इसकी जगह लें:",
     fullPage: 'पूरा पेज खोलें',
     close: 'बंद करें',
-    back: 'वापस',
     level: 'लेवल {level}',
     points: '{points} पॉइंट',
     runsUnknown: 'सेमेस्टर अभी दर्ज नहीं',

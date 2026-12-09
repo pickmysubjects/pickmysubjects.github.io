@@ -30,10 +30,39 @@ export function link(path = ''): string {
   return BASE + prefix() + path.replace(/^\/+/, '')
 }
 
+/** A path after the base, without any language part. */
+function sitePath(pathname: string): string {
+  const rest = pathname.startsWith(BASE) ? pathname.slice(BASE.length) : ''
+  return localeInPath(rest) ? rest.split('/').slice(1).join('/') : rest
+}
+
 /** The path after the base, without any language part. */
 function pagePath(): string {
-  const rest = location.pathname.startsWith(BASE) ? location.pathname.slice(BASE.length) : ''
-  return localeInPath(rest) ? rest.split('/').slice(1).join('/') : rest
+  return sitePath(location.pathname)
+}
+
+// List pages whose last address (with its filters) a detail page's way back returns to.
+const LIST_VIEWS: ReadonlySet<View> = new Set(['subjects', 'careers', 'clubs'])
+
+/** Remember the list page just shown, filters and all, for this tab. */
+function noteList(r: Route | null): void {
+  if (!r || !LIST_VIEWS.has(r.view) || (r.param && !FILTER_PARAM.has(r.view))) return
+  try {
+    sessionStorage.setItem(`sc:list:${r.view}`, pagePath() + location.search)
+  } catch {
+    // Storage blocked: the way back goes to the plain list.
+  }
+}
+
+/** The last address of a list page shown in this tab (e.g. "subjects/easy/?q=data"), or the plain list. */
+export function lastList(view: View): string {
+  try {
+    const a = sessionStorage.getItem(`sc:list:${view}`)
+    if (a && a.startsWith(`${view}/`)) return a
+  } catch {
+    // Storage blocked.
+  }
+  return `${view}/`
 }
 
 /**
@@ -117,6 +146,7 @@ export function replaceAddress(path: string): void {
 
 /** A new address for the same page, as its own history entry (Back returns to the last one). */
 export function pushAddress(path: string): void {
+  rememberScroll()
   history.pushState(null, '', link(path))
   route.value = current()
 }
@@ -146,6 +176,7 @@ function upgradeHashLink(): void {
 
 // One route for the whole app; every useView() reads the same one.
 const route = shallowRef<Route | null>(null)
+watch(route, noteList)
 
 // Pages whose path part is one of their own filters, not another page: Find subjects' ready-made
 // lists (/subjects/no-exam/ is the list with "no final exam" ticked).
@@ -170,11 +201,44 @@ function countAfterTitle(): void {
   void nextTick(() => countPage(path, document.title))
 }
 
+/** Note where the student is on this page in its history entry, before moving on from it. */
+function rememberScroll(): void {
+  try {
+    history.replaceState({ ...(history.state ?? {}), y: Math.round(window.scrollY) }, '')
+  } catch {
+    // A browser that refuses: Back just starts at the top, as before.
+  }
+}
+
+// Each restore belongs to one Back: moving on cancels it.
+let restoreVisit = 0
+
+/**
+ * Back to another page puts the student where they were on it. The page draws in steps (its code
+ * may load first, long lists grow), so this tries again for a moment until the page is tall enough.
+ */
+function restoreScroll(y: number): void {
+  const visit = ++restoreVisit
+  const started = Date.now()
+  const step = () => {
+    if (visit !== restoreVisit) return
+    const max = document.documentElement.scrollHeight - window.innerHeight
+    window.scrollTo({ top: Math.min(y, Math.max(0, max)) })
+    if (max < y && Date.now() - started < 2000) window.setTimeout(step, 50)
+  }
+  step()
+}
+
 function sync(fromHistory = false): void {
   const before = route.value
   route.value = current()
   countAfterTitle()
-  if (!(fromHistory && keepsScroll(before, route.value))) window.scrollTo({ top: 0 })
+  restoreVisit++
+  const saved = fromHistory ? (history.state as { y?: unknown } | null)?.y : undefined
+  if (fromHistory && keepsScroll(before, route.value)) {
+    // Same page, only its filters changed: stay where the student is.
+  } else if (typeof saved === 'number' && saved > 0 && !location.hash) restoreScroll(saved)
+  else window.scrollTo({ top: 0 })
   revealHash()
 }
 
@@ -221,7 +285,9 @@ function visit(address: string): void {
     location.assign(address)
     return
   }
-  history.pushState(null, '', address)
+  rememberScroll()
+  // Where the student came from, so a way back to that page can simply go Back (see onClick).
+  history.pushState({ from: pagePath() + location.search }, '', address)
   sync()
 }
 
@@ -243,6 +309,12 @@ function onClick(event: MouseEvent): void {
   // Same page, only a #fragment: let the browser scroll.
   if (url.pathname === location.pathname && url.search === location.search && url.hash) return
   event.preventDefault()
+  // A way back (data-back) to the page the student just came from: Back, which keeps that page's
+  // filters and place.
+  if (a.hasAttribute('data-back') && (history.state as { from?: unknown } | null)?.from === sitePath(url.pathname) + url.search) {
+    history.back()
+    return
+  }
   visit(url.pathname + url.search + url.hash)
 }
 
@@ -259,6 +331,9 @@ function install(): void {
   }
   syncAddress()
   watch(locale, syncAddress)
+  // The site puts the student back where they were itself (see restoreScroll): the browser's own
+  // try comes before the page is drawn, so it landed short or at the top.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
   // Back/forward can land on an address in another language: follow it.
   window.addEventListener('popstate', () => {
     const rest = location.pathname.startsWith(BASE) ? location.pathname.slice(BASE.length) : ''

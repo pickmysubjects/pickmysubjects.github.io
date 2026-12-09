@@ -65,6 +65,7 @@ export const vi: Messages = {
   },
   level: { bachelor: "Cử nhân", master: "Sau đại học", label: "Bậc học" },
   search: {
+    recent: "Đã xem gần đây",
     open: "Tìm kiếm",
     label: "Tìm trong trang",
     placeholder: "Tìm môn, tính năng, hướng dẫn",
@@ -2945,7 +2946,6 @@ export const vi: Messages = {
     insteadTake: "Học thay bằng:",
     fullPage: 'Mở trang đầy đủ',
     close: 'Đóng',
-    back: 'Quay lại',
     level: 'Level {level}',
     points: '{points} tín chỉ',
     runsUnknown: 'Chưa ghi học kỳ mở',

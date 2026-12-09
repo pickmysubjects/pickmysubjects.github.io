@@ -15,7 +15,7 @@ const scene = computed(() => defineAsyncComponent(props.art))
 <template>
   <header class="dhero surface">
     <div class="dhero-text">
-      <a v-if="back" class="dhero-back" :href="back.href"><ArrowLeft :size="15" aria-hidden="true" />{{ back.label }}</a>
+      <a v-if="back" class="dhero-back" :href="back.href" data-back><ArrowLeft :size="15" aria-hidden="true" />{{ back.label }}</a>
       <p v-if="eyebrow" class="dhero-eyebrow">{{ eyebrow }}</p>
       <h1 class="dhero-title">{{ title }}</h1>
       <slot />

@@ -19,6 +19,7 @@ import { latestCourse } from '@/engine'
 import { starterYear } from '@/engine/dataYear'
 import { awardOf } from '@/utils/award'
 import { searchCourses, type CourseItem } from '@/utils/courseSearch'
+import { useRecentPages } from '@/composables/useRecentPages'
 
 /**
  * The site search: a field-like button in the header (an icon when the bar is tight, and on
@@ -52,7 +53,7 @@ const texts = (key: string): string[] => {
   return english && english !== here ? [here, english] : [here]
 }
 
-type Group = FeatureGroup | 'course' | 'subject'
+type Group = 'recent' | FeatureGroup | 'course' | 'subject'
 interface Row {
   key: string
   group: Group
@@ -95,12 +96,28 @@ const courseItems = computed<CourseItem[]>(() => {
 
 const localFirst = computed(() => locale.value === 'zh-CN' || locale.value === 'zh-TW')
 
+// Subject and course pages opened lately, newest first; a page that no longer exists is left out.
+const { recent, remember } = useRecentPages()
+const recentRows = computed<Row[]>(() =>
+  recent.value.flatMap((to): Row[] => {
+    if (to.startsWith('subject/')) {
+      const code = to.slice(8)
+      const s = subjectList.value.find((x) => x.code === code)
+      if (!s) return []
+      const local = localTitle(s, locale.value)
+      return [{ key: `recent:${to}`, group: 'recent', to, href: link(to), code, name: localFirst.value && local ? local : s.title }]
+    }
+    const c = courseItems.value.find((x) => x.id === to.slice(7))
+    return c ? [{ key: `recent:${to}`, group: 'recent', to, href: link(to), name: c.name, line: c.line || undefined, icon: GraduationCap }] : []
+  }),
+)
+
 const rows = computed<Row[]>(() => {
   const q = query.value.trim()
   if (!q) {
-    // Nothing typed yet: the six areas, as a start.
+    // Nothing typed yet: the pages opened lately (to get back to one), then the six areas.
     const sep = t.value('listSep')
-    return MENUS.map((m) => ({
+    return [...recentRows.value, ...MENUS.map((m) => ({
       key: `area:${m.area}`,
       group: 'feature' as const,
       to: m.to,
@@ -108,7 +125,7 @@ const rows = computed<Row[]>(() => {
       name: t.value(m.key),
       line: m.items.slice(0, 3).map((i) => t.value(sideKey(i.key, side.value))).join(sep),
       icon: m.icon,
-    }))
+    }))]
   }
   // Each side's own features and guide topics only.
   const topicOf = (id: string) => (id.startsWith('topic:') ? id.slice(6) : '')
@@ -143,9 +160,9 @@ const rows = computed<Row[]>(() => {
   return [...take('feature', 5), ...take('guide', 5), ...courses, ...subjects]
 })
 
-const GROUP_TITLES: Record<Group, string> = { feature: 'search.features', guide: 'guide.nav', course: 'search.courses', subject: 'search.subjects' }
+const GROUP_TITLES: Record<Group, string> = { recent: 'search.recent', feature: 'search.features', guide: 'guide.nav', course: 'search.courses', subject: 'search.subjects' }
 const groups = computed(() =>
-  (['feature', 'guide', 'course', 'subject'] as Group[])
+  (['recent', 'feature', 'guide', 'course', 'subject'] as Group[])
     .map((g) => ({ group: g, title: GROUP_TITLES[g], rows: rows.value.filter((r) => r.group === g) }))
     .filter((g) => g.rows.length),
 )
@@ -226,6 +243,7 @@ onBeforeUnmount(() => {
   unregister?.()
 })
 watch(() => [view.value, param.value], close)
+watch(() => [view.value, param.value] as const, ([v, p]) => remember(v, p), { immediate: true })
 
 defineExpose({ open })
 const { isMaster, level: side } = useStudyLevel()

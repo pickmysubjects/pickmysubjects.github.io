@@ -70,6 +70,7 @@ export const en = {
   },
   level: { bachelor: "Bachelor's", master: "Postgraduate", label: "Study level" },
   search: {
+    recent: "Recently viewed",
     open: "Search",
     label: "Search the site",
     placeholder: "Subjects, features, guide topics",
@@ -2952,7 +2953,6 @@ export const en = {
     insteadTake: "Take instead:",
     fullPage: 'Open full page',
     close: 'Close',
-    back: 'Back',
     level: 'Level {level}',
     points: '{points} points',
     runsUnknown: 'Semesters not recorded yet',
