@@ -8,10 +8,12 @@ import { useI18n } from '@/i18n'
 import { setNewsPending } from '@/utils/install'
 
 /**
- * The latest news from the person who makes the site, popping up once at the top right (full width
- * on phones) a moment after the home page opens. Closing it or opening it remembers that note, so
+ * The latest news from the person who makes the site, popping up once at the top right a
+ * moment after the home page opens. Closing it or opening it remembers that note, so
  * it comes back only when there is a new one. Home only: most visitors land on a subject page from
  * search, and a note there covers what they came to read. No overlay, the page stays usable.
+ * Wide screens only: from 860px down the hero is one column and the note would sit on the headline
+ * and search box, so there the home card's "News from the maker" line is the way in instead.
  */
 const props = defineProps<{ view: string }>()
 const { t, locale } = useI18n()
@@ -19,8 +21,10 @@ const KEY = 'sc:news-seen'
 const latest = NEWS[0]
 const stamp = latest ? `${latest.date}:${latest.title.en}` : ''
 
+const WIDE = '(min-width: 861px)'
 const seen = shallowRef(true)
 const ready = shallowRef(false)
+const wide = shallowRef(false)
 let timer: ReturnType<typeof setTimeout> | undefined
 onMounted(() => {
   try {
@@ -28,13 +32,14 @@ onMounted(() => {
   } catch {
     seen.value = false
   }
+  wide.value = window.matchMedia?.(WIDE).matches ?? true
   timer = setTimeout(() => (ready.value = true), 1200)
   // The install nudge holds back while this note is up or about to be.
-  watchEffect(() => setNewsPending(!!latest && !seen.value && props.view === 'home'))
+  watchEffect(() => setNewsPending(!!latest && wide.value && !seen.value && props.view === 'home'))
 })
 onBeforeUnmount(() => clearTimeout(timer))
 
-const show = computed(() => !!latest && ready.value && !seen.value && props.view === 'home')
+const show = computed(() => !!latest && wide.value && ready.value && !seen.value && props.view === 'home')
 const lede = computed(() => latest?.body[locale.value]?.[0] ?? '')
 
 function remember(): void {
@@ -183,21 +188,6 @@ function remember(): void {
 .pop-leave-to {
   opacity: 0;
   transform: translateX(24px) scale(0.96);
-}
-
-/* Phones: across the top, under the header. */
-@media (max-width: 640px) {
-  .news-pop {
-    top: 68px;
-    right: 16px;
-    left: 16px;
-    width: auto;
-  }
-
-  .pop-enter-from,
-  .pop-leave-to {
-    transform: translateY(-16px);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

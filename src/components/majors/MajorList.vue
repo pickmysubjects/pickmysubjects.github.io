@@ -149,8 +149,16 @@ const setField = (f: string) => choose({ field: f })
 // kind and field.
 const q = computed(() => query.value.trim().toLowerCase())
 const matches = (c: Major) => c.title.toLowerCase().includes(q.value) || t.value(`majorGroup.${majorGroupOf(c.id)}`).toLowerCase().includes(q.value)
-const pool = computed(() => (q.value ? open.value.filter(matches) : inDegree.value.filter((c) => kindOf(c) === kind.value)))
-const byField = computed(() => !q.value && kind.value === 'major')
+// Graduate certificates and diplomas have no specialisations, one card each: picking one first would
+// hide the rest, so the whole award (in the chosen faculty) is listed at once.
+const listAll = computed(() => isMaster.value && award.value !== 'master')
+const listCodes = computed(
+  () => new Set(degreeGroups.value.filter((g) => awardOf(g.title) === award.value && (!faculty.value || facultyOf(g.codes[0]!) === faculty.value)).flatMap((g) => g.codes)),
+)
+const pool = computed(() =>
+  q.value ? open.value.filter(matches) : listAll.value ? open.value.filter((c) => listCodes.value.has(c.course)) : inDegree.value.filter((c) => kindOf(c) === kind.value),
+)
+const byField = computed(() => !q.value && !listAll.value && kind.value === 'major')
 const fields = computed(() => (byField.value ? groupMajors(pool.value) : []))
 const field = computed(() => (fields.value.some((g) => g.id === wanted.value.field) ? wanted.value.field : ''))
 const shown = computed(() => {
@@ -206,18 +214,18 @@ watch(chosenGroup, (g) => { if (g && isMaster.value) award.value = awardOf(g.tit
         <button type="button" class="opt" :aria-pressed="!faculty" @click="faculty = ''">{{ t('majors.allFaculties') }}</button>
         <button v-for="f in facultiesShown" :key="f" type="button" class="opt" :aria-pressed="faculty === f" @click="pickFaculty(f)">{{ t(`majors.faculties.${f}`) }}</button>
       </div>
-      <div class="pick-row" role="group" :aria-label="t('majors.degree')">
+      <div v-if="!listAll" class="pick-row" role="group" :aria-label="t('majors.degree')">
         <span class="pick-label">{{ t('majors.degree') }}</span>
         <button v-for="g in shownGroups" :key="g.codes[0]" type="button" class="opt" :aria-pressed="g.codes.includes(degree)" @click="g.codes.includes(degree) || setDegree(g.codes[0]!)">
           {{ g.title.replace(/^(Bachelor|Master) of |^Graduate (Certificate|Diploma) in /, '') }}
         </button>
         <button v-if="shownGroups.length < facultyGroups.length" type="button" class="opt opt-more" @click="allDegrees = true">{{ t('wizard.showAllCourses', { n: facultyGroups.length }) }}</button>
       </div>
-      <div v-if="chosenGroup && chosenGroup.codes.length > 1" class="pick-row" role="group" :aria-label="t('majors.program')">
+      <div v-if="!listAll && chosenGroup && chosenGroup.codes.length > 1" class="pick-row" role="group" :aria-label="t('majors.program')">
         <span class="pick-label">{{ t('majors.program') }}</span>
         <button v-for="c in chosenGroup.codes" :key="c" type="button" class="opt" :aria-pressed="degree === c" @click="setDegree(c)">{{ programLabel(c, chosenGroup) }}</button>
       </div>
-      <div class="pick-row" role="group" :aria-label="t('majors.kind')">
+      <div v-if="!listAll" class="pick-row" role="group" :aria-label="t('majors.kind')">
         <span class="pick-label">{{ t('majors.kind') }}</span>
         <button v-for="x in kinds" :key="x.k" type="button" class="opt" :aria-pressed="kind === x.k" @click="setKind(x.k)">
           {{ kindName(x.k) }} <span class="opt-n">{{ x.n }}</span>
