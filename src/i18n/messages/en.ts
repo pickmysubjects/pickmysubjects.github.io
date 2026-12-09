@@ -2462,6 +2462,8 @@ export const en = {
     majorsPairs: "Some majors and minors can’t be taken together because they’re too close (the Handbook calls this “Diversity of study”), for example Chinese Studies with Chinese Societies. You also can’t take a minor with the same name as your major.",
     majorsPlans: "Stuck between two directions? Make a Plan A and a Plan B on the Plan page. Each plan keeps its own major, strengths, interests and goal, while your record of finished subjects is shared.",
     plansSwitch: "Already started and thinking of switching major? Under “{new}”, pick “{item}”. You get a copy of your plan with the new major, side by side with the old one: when each finishes, and how many of the subjects you've passed count toward each major.",
+    majorsPlansMaster: "Stuck between two directions? Make a Plan A and a Plan B on the Plan page. Each plan keeps its own specialisation, strengths, interests and goal, while your record of finished subjects is shared.",
+    plansSwitchMaster: "Already started and thinking of switching specialisation? Under “{new}”, pick “{item}”. You get a copy of your plan with the new specialisation, side by side with the old one: when each finishes, and how many of the subjects you've passed count toward each.",
     majorsPlansLink: "Compare plans on the Plan page",
     capsTitle: "Limits that catch people out",
     capsShort: "Arts and Biomedicine cap one discipline at 125 points.",

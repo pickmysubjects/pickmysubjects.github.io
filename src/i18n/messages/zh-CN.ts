@@ -2456,6 +2456,8 @@ export const zhCN: Messages = {
     majorsPairs: "有些主修和辅修内容太接近，不能一起读（Handbook 里叫 “Diversity of study”），比如 Chinese Studies 和 Chinese Societies。和主修同名的辅修也不能选。",
     majorsPlans: "在两个方向之间犹豫？在排课页做一个计划 A 和一个计划 B。每个计划有自己的主修、擅长、兴趣和目标，已修课程记录是共用的。",
     plansSwitch: "已经开学了，想换主修？在「{new}」里选「{item}」。会复制一份换了主修的计划，和原来的并排对比：各自什么时候读完，已通过的课有几门算进各自的主修。",
+    majorsPlansMaster: "在两个方向之间犹豫？在排课页做一个计划 A 和一个计划 B。每个计划有自己的专业方向、擅长、兴趣和目标，已修课程记录是共用的。",
+    plansSwitchMaster: "已经开学了，想换专业方向？在「{new}」里选「{item}」。会复制一份换了方向的计划，和原来的并排对比：各自什么时候读完，已通过的课有几门算进各自的方向。",
     majorsPlansLink: "去排课页比较计划",
     capsTitle: "容易踩坑的上限",
     capsShort: "文学士和生物医学学士：同一学科最多 125 学分。",

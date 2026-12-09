@@ -86,6 +86,8 @@ const MASTER_LABELS: Record<string, string> = {
   'menu.d.basics': 'guide.catMaster.basicsDesc',
   'plans.tryAsNew': 'plans.tryAsNewMaster',
   'plans.switchMajor': 'plans.switchMajorMaster',
+  'guide.majorsPlans': 'guide.majorsPlansMaster',
+  'guide.plansSwitch': 'guide.plansSwitchMaster',
   'plan.tagOption': 'plan.tagOptionMaster',
   'plan.tagLegend': 'plan.tagLegendMaster',
 }

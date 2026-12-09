@@ -2455,6 +2455,8 @@ export const vi: Messages = {
     majorsPairs: "Có những cặp ngành chính và ngành phụ quá giống nhau nên không học chung được (Handbook gọi là “Diversity of study”), ví dụ Chinese Studies với Chinese Societies. Bạn cũng không thể chọn ngành phụ trùng tên với ngành chính.",
     majorsPlans: "Đang phân vân giữa hai hướng? Tạo Plan A và Plan B ở trang Kế hoạch để so sánh. Mỗi kế hoạch có ngành chính, thế mạnh, sở thích và mục tiêu riêng, còn hồ sơ môn đã học thì dùng chung.",
     plansSwitch: "Đã đi học rồi và đang nghĩ đến chuyện đổi chuyên ngành? Trong “{new}”, chọn “{item}”. Bạn sẽ có một bản sao kế hoạch với chuyên ngành mới, đặt cạnh kế hoạch cũ: mỗi kế hoạch xong khi nào, và bao nhiêu môn bạn đã qua được tính vào từng chuyên ngành.",
+    majorsPlansMaster: "Đang phân vân giữa hai hướng? Tạo Plan A và Plan B ở trang Kế hoạch để so sánh. Mỗi kế hoạch có chuyên ngành hẹp, thế mạnh, sở thích và mục tiêu riêng, còn hồ sơ môn đã học thì dùng chung.",
+    plansSwitchMaster: "Đã đi học rồi và đang nghĩ đến chuyện đổi chuyên ngành hẹp? Trong “{new}”, chọn “{item}”. Bạn sẽ có một bản sao kế hoạch với chuyên ngành hẹp mới, đặt cạnh kế hoạch cũ: mỗi kế hoạch xong khi nào, và bao nhiêu môn bạn đã qua được tính vào từng hướng.",
     majorsPlansLink: "So sánh ở trang Kế hoạch",
     capsTitle: "Những giới hạn dễ bị bỏ sót",
     capsShort: "Arts và Biomedicine: tối đa 125 tín chỉ cho một lĩnh vực (discipline).",

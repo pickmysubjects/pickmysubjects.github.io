@@ -2455,6 +2455,8 @@ export const ms: Messages = {
     majorsPairs: "Ada pasangan major dan minor yang terlalu serupa dan tidak boleh diambil bersama (Handbook memanggilnya “Diversity of study”), contohnya Chinese Studies dengan Chinese Societies. Minor yang sama nama dengan major anda juga tidak dibenarkan.",
     majorsPlans: "Tak pasti antara dua hala tuju? Buat Plan A dan Plan B di halaman Rancangan untuk membandingkan. Setiap rancangan ada major, kekuatan, minat dan matlamatnya sendiri; rekod subjek yang sudah siap dikongsi.",
     plansSwitch: "Sudah mula belajar dan terfikir untuk menukar major? Dalam “{new}”, pilih “{item}”. Anda akan dapat salinan rancangan dengan major baharu, bersebelahan dengan yang lama: bila setiap satu tamat, dan berapa subjek yang anda lulus dikira dalam setiap major.",
+    majorsPlansMaster: "Tak pasti antara dua hala tuju? Buat Plan A dan Plan B di halaman Rancangan untuk membandingkan. Setiap rancangan ada pengkhususan, kekuatan, minat dan matlamatnya sendiri; rekod subjek yang sudah siap dikongsi.",
+    plansSwitchMaster: "Sudah mula belajar dan terfikir untuk menukar pengkhususan? Dalam “{new}”, pilih “{item}”. Anda akan dapat salinan rancangan dengan pengkhususan baharu, bersebelahan dengan yang lama: bila setiap satu tamat, dan berapa subjek yang anda lulus dikira dalam setiap satu.",
     majorsPlansLink: "Bandingkan di halaman Rancangan",
     capsTitle: "Had yang selalu terlepas pandang",
     capsShort: "Arts dan Biomedicine: paling banyak 125 mata dari satu disiplin.",

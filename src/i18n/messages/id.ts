@@ -2455,6 +2455,8 @@ export const id: Messages = {
     majorsPairs: "Ada pasangan major dan minor yang terlalu mirip sehingga tidak boleh diambil bersama (di Handbook disebut “Diversity of study”), misalnya Chinese Studies dengan Chinese Societies. Minor yang namanya sama dengan major-mu juga tidak boleh.",
     majorsPlans: "Bingung di antara dua arah? Buat Plan A dan Plan B di halaman Rencana untuk membandingkan. Tiap rencana punya major, kekuatan, minat dan tujuannya sendiri; catatan mata kuliah yang sudah selesai dipakai bersama.",
     plansSwitch: "Sudah mulai kuliah dan berpikir untuk pindah jurusan? Di “{new}”, pilih “{item}”. Kamu dapat salinan rencana dengan jurusan baru, berdampingan dengan yang lama: kapan masing-masing selesai, dan berapa mata kuliah yang sudah lulus dihitung untuk tiap jurusan.",
+    majorsPlansMaster: "Bingung di antara dua arah? Buat Plan A dan Plan B di halaman Rencana untuk membandingkan. Tiap rencana punya peminatan, kekuatan, minat dan tujuannya sendiri; catatan mata kuliah yang sudah selesai dipakai bersama.",
+    plansSwitchMaster: "Sudah mulai kuliah dan berpikir untuk pindah peminatan? Di “{new}”, pilih “{item}”. Kamu dapat salinan rencana dengan peminatan baru, berdampingan dengan yang lama: kapan masing-masing selesai, dan berapa mata kuliah yang sudah lulus dihitung untuk tiap peminatan.",
     majorsPlansLink: "Bandingkan di halaman Rencana",
     capsTitle: "Batas yang sering terlewat",
     capsShort: "Arts dan Biomedicine: maksimal 125 poin dari satu disiplin.",

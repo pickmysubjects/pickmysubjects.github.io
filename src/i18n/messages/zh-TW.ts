@@ -2455,6 +2455,8 @@ export const zhTW: Messages = {
     majorsPairs: "有些主修和輔修內容太接近，不能一起讀（Handbook 裡叫 “Diversity of study”），例如 Chinese Studies 和 Chinese Societies。和主修同名的輔修也不能選。",
     majorsPlans: "在兩個方向之間猶豫？在排課頁做一個計畫 A 和一個計畫 B。每個計畫有自己的主修、擅長、興趣和目標，已修課程紀錄是共用的。",
     plansSwitch: "已經開學了，想換主修？在「{new}」裡選「{item}」。會複製一份換了主修的計畫，和原本的並排比較：各自什麼時候讀完，已通過的科目有幾門算進各自的主修。",
+    majorsPlansMaster: "在兩個方向之間猶豫？在排課頁做一個計畫 A 和一個計畫 B。每個計畫有自己的專業方向、擅長、興趣和目標，已修課程紀錄是共用的。",
+    plansSwitchMaster: "已經開學了，想換專業方向？在「{new}」裡選「{item}」。會複製一份換了方向的計畫，和原本的並排比較：各自什麼時候讀完，已通過的科目有幾門算進各自的方向。",
     majorsPlansLink: "去排課頁比較計畫",
     capsTitle: "容易踩雷的上限",
     capsShort: "文學士和生物醫學學士：同一學科最多 125 學分。",

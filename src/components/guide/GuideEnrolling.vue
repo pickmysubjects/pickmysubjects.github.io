@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useStudyLevel } from '@/composables/useStudyLevel'
+import { sideKey, useStudyLevel } from '@/composables/useStudyLevel'
 import { ExternalLink } from 'lucide-vue-next'
 import { useI18n } from '@/i18n'
 import GuideItem from './GuideItem.vue'
@@ -19,7 +19,7 @@ const { t } = useI18n()
 // "Try it here": a copy of the plan with another major, side by side (needs a plan first).
 const { canTry, tryMajor } = useTryMajor()
 // The master's side leaves out the bachelor's-only topics (ATAR, first year, changing major).
-const { isMaster } = useStudyLevel()
+const { isMaster, level } = useStudyLevel()
 </script>
 
 <template>
@@ -55,8 +55,8 @@ const { isMaster } = useStudyLevel()
 
   <!-- Planning on this site: everything about plans A and B in one place (was spread over Majors). -->
   <GuideItem id="plans" :title="t('guide.plansTitle')" :short="t('guide.plansShort')">
-    <p><TermText :text="t('guide.majorsPlans')" /></p>
-    <p><TermText :text="t('guide.plansSwitch', { new: t('plans.new'), item: t('plans.switchMajor') })" /></p>
+    <p><TermText :text="t(sideKey('guide.majorsPlans', level))" /></p>
+    <p><TermText :text="t(sideKey('guide.plansSwitch', level), { new: t('plans.new'), item: t(sideKey('plans.switchMajor', level)) })" /></p>
     <p><TermText :text="t('guide.planProfile')" /></p>
     <ul class="plain">
       <li><TermText :text="t('guide.findPlan')" /></li>

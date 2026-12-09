@@ -2455,6 +2455,8 @@ export const ko: Messages = {
     majorsPairs: "내용이 너무 비슷해서 같이 못 하는 전공·부전공 조합이 있어요(Handbook에서는 “Diversity of study”). 예를 들어 Chinese Studies와 Chinese Societies. 전공과 이름이 같은 부전공도 안 돼요.",
     majorsPlans: "두 방향 사이에서 고민 중이라면 계획 페이지에서 Plan A와 Plan B를 만들어 비교해 보세요. 전공, 강점, 관심사, 목표는 계획마다 따로이고, 이수 기록은 같이 써요.",
     plansSwitch: "이미 입학했는데 전공을 바꿀까 고민 중인가요? “{new}”에서 “{item}”을 고르면, 전공만 바꾼 계획 사본이 원래 계획과 나란히 보여요. 각각 언제 졸업하는지, 통과한 과목 중 몇 개가 각 전공에 들어가는지 알 수 있어요.",
+    majorsPlansMaster: "두 방향 사이에서 고민 중이라면 계획 페이지에서 Plan A와 Plan B를 만들어 비교해 보세요. 세부 전공, 강점, 관심사, 목표는 계획마다 따로이고, 이수 기록은 같이 써요.",
+    plansSwitchMaster: "이미 입학했는데 세부 전공을 바꿀까 고민 중인가요? “{new}”에서 “{item}”을 고르면, 세부 전공만 바꾼 계획 사본이 원래 계획과 나란히 보여요. 각각 언제 졸업하는지, 통과한 과목 중 몇 개가 각 세부 전공에 들어가는지 알 수 있어요.",
     majorsPlansLink: "계획 페이지에서 비교하기",
     capsTitle: "놓치기 쉬운 상한",
     capsShort: "Arts와 Biomedicine은 한 분야에서 125학점까지만 인정돼요.",
