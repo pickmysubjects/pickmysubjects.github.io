@@ -20,6 +20,58 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    date: '2026-12-11',
+    title: {
+      en: "Version 1.4.0: graduate certificates and diplomas",
+      'zh-CN': "1.4.0 上线：研究生证书和文凭",
+      'zh-TW': "1.4.0 上線：研究生證書和文憑",
+      ja: "バージョン 1.4.0：Graduate Certificate と Graduate Diploma",
+      ko: "1.4.0 버전: 대학원 수료증과 디플로마",
+      vi: "Bản 1.4.0: chứng chỉ và văn bằng sau đại học",
+      ms: "Versi 1.4.0: sijil dan diploma siswazah",
+      id: "Versi 1.4.0: sertifikat dan diploma pascasarjana",
+      hi: "वर्ज़न 1.4.0: ग्रेजुएट सर्टिफ़िकेट और डिप्लोमा",
+    },
+    body: {
+      en: [
+        "You can now plan graduate certificates and diplomas, the same way as a master's.",
+        "Search finds more too: courses, specialisations and subject ratings.",
+      ],
+      'zh-CN': [
+        "现在可以排研究生证书和研究生文凭了，用法和硕士一样。",
+        "搜索也更好找了：课程、专业方向、给课打分都能直接搜到。",
+      ],
+      'zh-TW': [
+        "現在可以排研究生證書和研究生文憑了，用法和碩士一樣。",
+        "搜尋也更好找了：課程、專業方向、幫課評分都能直接搜到。",
+      ],
+      ja: [
+        "Graduate Certificate と Graduate Diploma も、修士と同じように計画を立てられるようになりました。",
+        "検索も見つけやすくなりました。コース、専攻、科目の評価がそのまま検索できます。",
+      ],
+      ko: [
+        "이제 대학원 수료증(Graduate Certificate)과 디플로마(Graduate Diploma)도 석사와 똑같이 계획할 수 있어요.",
+        "검색도 더 잘 찾아요. 과정, 세부 전공, 과목 평가를 바로 검색할 수 있어요.",
+      ],
+      vi: [
+        "Giờ bạn có thể lập kế hoạch cho Graduate Certificate và Graduate Diploma, giống như thạc sĩ.",
+        "Tìm kiếm cũng tìm được nhiều hơn: khóa học, chuyên ngành và đánh giá môn học.",
+      ],
+      ms: [
+        "Kini anda boleh merancang sijil siswazah dan diploma siswazah, sama seperti sarjana.",
+        "Carian juga menjumpai lebih banyak: kursus, pengkhususan dan penilaian subjek.",
+      ],
+      id: [
+        "Sekarang kamu bisa merencanakan sertifikat dan diploma pascasarjana, sama seperti magister.",
+        "Pencarian juga menemukan lebih banyak: program, spesialisasi, dan penilaian mata kuliah.",
+      ],
+      hi: [
+        "अब आप ग्रेजुएट सर्टिफ़िकेट और ग्रेजुएट डिप्लोमा की योजना भी मास्टर्स की तरह ही बना सकते हैं।",
+        "सर्च में भी अब ज़्यादा मिलता है: कोर्स, स्पेशलाइज़ेशन और विषयों की रेटिंग।",
+      ],
+    },
+  },
+  {
     date: '2026-11-25',
     title: {
       en: "Version 1.1.0: the This semester page",

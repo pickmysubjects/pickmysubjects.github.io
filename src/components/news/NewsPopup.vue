@@ -69,8 +69,10 @@ function remember(): void {
 </template>
 
 <style scoped>
+/* Pinned to the top of the page, not the screen: it scrolls away with the hero instead of
+   covering what the student scrolls down to read. */
 .news-pop {
-  position: fixed;
+  position: absolute;
   top: 84px;
   right: 24px;
   z-index: 60;
