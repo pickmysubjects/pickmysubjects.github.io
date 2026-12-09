@@ -6,6 +6,7 @@ import GuideItem from './GuideItem.vue'
 import TermText from './TermText.vue'
 import GuideLinks from './GuideLinks.vue'
 import FirstYearPreview from './FirstYearPreview.vue'
+import NewStudentChecklist from './NewStudentChecklist.vue'
 import { ADMISSION_STEPS, ADMISSION_YEAR, ATAR_GUARANTEES_URL, ENGLISH_REQS_URL, GET_STARTED_URL, UNIMELB_VTAC_URL, VCE_PREREQS, VTAC_DATES_SOURCE, handbookEntryUrl } from '@/content/admissions'
 import { KEY_DATES, KEY_DATES_SOURCE, melbourneToday } from '@/utils/keyDates'
 import { link } from '@/composables/useView'
@@ -41,6 +42,9 @@ const { isMaster } = useStudyLevel()
 
 <template>
   <GuideMasters v-if="isMaster" part="new-students" />
+  <GuideItem v-if="!isMaster" id="new-checklist" :title="t('guide.ns.checkTitle')" :short="t('guide.ns.checkShort')">
+    <NewStudentChecklist />
+  </GuideItem>
   <GuideItem v-if="!isMaster" id="after-atar" :title="t('guide.ns.timelineTitle')" :short="t('guide.ns.timelineShort')">
     <ol class="steps">
       <li v-for="s in steps" :key="s.id" :class="{ past: s.past }">
