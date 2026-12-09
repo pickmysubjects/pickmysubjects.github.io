@@ -136,6 +136,10 @@ function fit(): void {
   if (!h) return
   for (let i = 1; i <= FIT_STEPS; i++) h.classList.remove(`fit-${i}`)
   for (let i = 1; i <= FIT_STEPS && overflows(); i++) h.classList.add(`fit-${i}`)
+  // Phones: a page name cut short ("Bro…") says nothing, so it goes; the tab bar shows the place.
+  h.classList.remove('title-cut')
+  const title = h.querySelector<HTMLElement>('.phone-title')
+  if (title && title.scrollWidth > title.clientWidth + 1) h.classList.add('title-cut')
 }
 let resize: ResizeObserver | undefined
 
@@ -154,8 +158,8 @@ onBeforeUnmount(() => {
   clearTimeout(timer)
 })
 watch(() => [props.view, param.value], close)
-// A new language (or a page with/without the beta chip) changes the widths.
-watch([locale, () => props.view === 'home', t], () => void nextTick(fit))
+// A new language or page (its name in the phone bar, the beta chip) changes the widths.
+watch([locale, () => props.view, t], () => void nextTick(fit))
 const { level: side } = useStudyLevel()
 </script>
 
@@ -623,6 +627,10 @@ const { level: side } = useStudyLevel()
     font-size: 1rem;
     white-space: nowrap;
     text-overflow: ellipsis;
+  }
+
+  .title-cut .phone-title {
+    visibility: hidden;
   }
 
   /* With a page name beside it, the logo alone is enough. */
