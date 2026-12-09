@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, shallowRef } from 'vue'
 import { FEEDBACK_FORM } from '@/config'
-import { APP_VERSION } from '@/release'
+import { SITE_RELEASES } from '@/content/updates'
 import { usePersisted } from '@/composables/usePersisted'
 import { isFormReady, submitGoogleForm } from '@/utils/googleForm'
 import { useI18n } from '@/i18n'
@@ -23,18 +23,20 @@ const FACES = [
 const voted = usePersisted<{ version: string; score: number } | null>('sc:release-vote', null, (raw) =>
   raw && typeof raw === 'object' && typeof (raw as { version?: unknown }).version === 'string' ? (raw as { version: string; score: number }) : null,
 )
-const mine = computed(() => (voted.value?.version === APP_VERSION ? voted.value.score : 0))
+// Votes are per feature release: a bug-fix version keeps showing (and counting) the notes it ships with.
+const NOTES_VERSION = SITE_RELEASES[0]!.version
+const mine = computed(() => (voted.value?.version === NOTES_VERSION ? voted.value.score : 0))
 const comment = shallowRef('')
 const commentSent = shallowRef(false)
 
 function send(score: number, message: string): void {
-  submitGoogleForm(FEEDBACK_FORM, { topic: 'release', rating: String(score), subject: APP_VERSION, message, contact: '', language: locale.value }).catch(() => {
+  submitGoogleForm(FEEDBACK_FORM, { topic: 'release', rating: String(score), subject: NOTES_VERSION, message, contact: '', language: locale.value }).catch(() => {
     // A lost vote isn't worth bothering the student about.
   })
 }
 function vote(score: number): void {
   if (mine.value) return
-  voted.value = { version: APP_VERSION, score }
+  voted.value = { version: NOTES_VERSION, score }
   send(score, '')
 }
 function sendComment(): void {
