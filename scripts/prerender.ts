@@ -47,7 +47,7 @@ import { componentCareers } from '../src/engine/careers'
 import { URLS } from '../src/utils/guideLinks'
 import { termSegments } from '../src/utils/termLinks'
 import { ADMISSION_STEPS, ADMISSION_YEAR, ATAR_GUARANTEES_URL, ENGLISH_REQS_URL, GET_STARTED_URL, UNIMELB_VTAC_URL, VCE_PREREQS, VTAC_DATES_SOURCE, handbookEntryUrl } from '../src/content/admissions'
-import { NEW_STUDENT_STEPS } from '../src/content/newStudentSteps'
+import { MASTER_NEW_STUDENT_STEPS, NEW_STUDENT_STEPS } from '../src/content/newStudentSteps'
 import type { FirstYearSlot } from '../src/engine/firstYear'
 import { CLUB_CATEGORIES, CLUBS, CLUBS_LISTING, type Club } from '../src/content/clubs'
 import { clubSubjects, similarClubs } from '../src/engine/clubs'
@@ -839,6 +839,10 @@ function guideBody(code: LocaleCode, t: Translate, page: GuideCategory | 'overvi
     'master-graduate': [
       `<h2 id="master-graduate">${esc(t('guide.m.gradTitle'))}</h2>`, p('m.gradShort'), p('m.gradPoints'), p('m.gradCredit'),
       `<p><a href="${href(code, 'majors/')}">${esc(t('guide.m.gradPlan'))}</a></p>`,
+    ].join('\n'),
+    'master-checklist': [
+      `<h2 id="master-checklist">${esc(t('guide.ns.checkMTitle'))}</h2>`, `<p>${esc(t('guide.ns.checkMShort'))}</p>`,
+      `<ol>${MASTER_NEW_STUDENT_STEPS.map((s) => `<li><a href="${BASE}${prefix(code)}${s.to}">${esc(t(`guide.ns.checkM.${s.id}`))}</a></li>`).join('')}</ol>`,
     ].join('\n'),
     'new-checklist': [
       `<h2 id="new-checklist">${esc(t('guide.ns.checkTitle'))}</h2>`, `<p>${esc(t('guide.ns.checkShort'))}</p>`,

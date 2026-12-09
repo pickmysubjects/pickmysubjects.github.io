@@ -20,7 +20,7 @@ export type GuidePageSlug = (typeof GUIDE_PAGES)[number]
  * would look in for it. Other pages link to it instead of repeating it.
  */
 export const GUIDE_TOPICS: Record<GuidePageSlug, readonly string[]> = {
-  'new-students': ['master-from-bachelor', 'new-checklist', 'after-atar', 'vce-prereqs', 'atar-offers', 'accept-enrol', 'first-year', 'first-tips'],
+  'new-students': ['master-checklist', 'master-from-bachelor', 'new-checklist', 'after-atar', 'vce-prereqs', 'atar-offers', 'accept-enrol', 'first-year', 'first-tips'],
   basics: ['first', 'points', 'master-entry', 'master-specs', 'master-capstone', 'master-graduate', 'majors', 'caps', 'rules', 'grades', 'wam', 'honours'],
   systems: ['systems', 'systems-class', 'systems-lookup'],
   enrolling: ['enrol', 'plans', 'change-major', 'load', 'check', 'waiver', 'timetable', 'late-enrol', 'cross-institutional', 'exchange', 'fees'],
@@ -32,12 +32,13 @@ export const GUIDE_TOPICS: Record<GuidePageSlug, readonly string[]> = {
 }
 
 /** Topics only the master's side shows, and the bachelor's-only ones it leaves out. */
-export const MASTER_TOPICS = new Set(['master-from-bachelor', 'master-entry', 'master-specs', 'master-capstone', 'master-graduate'])
+export const MASTER_TOPICS = new Set(['master-checklist', 'master-from-bachelor', 'master-entry', 'master-specs', 'master-capstone', 'master-graduate'])
 export const BACHELOR_TOPICS = new Set(['first', 'points', 'new-checklist', 'after-atar', 'vce-prereqs', 'atar-offers', 'accept-enrol', 'first-year', 'first-tips', 'majors', 'caps', 'rules', 'change-major', 'accreditation', 'honours'])
 
 /** The message key of each topic's title (the topic's h2 and its line in "On this page"). */
 const TITLE_KEYS: Record<string, string> = {
   'new-checklist': 'guide.ns.checkTitle',
+  'master-checklist': 'guide.ns.checkMTitle',
   'after-atar': 'guide.ns.timelineTitle',
   'vce-prereqs': 'guide.ns.preTitle',
   'atar-offers': 'guide.ns.offersTitle',

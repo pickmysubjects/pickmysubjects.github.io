@@ -41,6 +41,9 @@ const { isMaster } = useStudyLevel()
 </script>
 
 <template>
+  <GuideItem v-if="isMaster" id="master-checklist" :title="t('guide.ns.checkMTitle')" :short="t('guide.ns.checkMShort')">
+    <NewStudentChecklist master />
+  </GuideItem>
   <GuideMasters v-if="isMaster" part="new-students" />
   <GuideItem v-if="!isMaster" id="new-checklist" :title="t('guide.ns.checkTitle')" :short="t('guide.ns.checkShort')">
     <NewStudentChecklist />

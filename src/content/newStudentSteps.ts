@@ -12,3 +12,13 @@ export const NEW_STUDENT_STEPS: readonly { id: string; to: string }[] = [
   { id: 'orientation', to: 'guide/new-students/#after-atar' },
   { id: 'semester', to: 'this-semester/' },
 ]
+
+/** The postgraduate side's checklist (guide.ns.checkM.<id>): no ATAR or VTAC, entry and credit first. */
+export const MASTER_NEW_STUDENT_STEPS: readonly { id: string; to: string }[] = [
+  { id: 'entry', to: 'guide/basics/#master-entry' },
+  { id: 'plan', to: 'plan/' },
+  { id: 'specs', to: 'majors/' },
+  { id: 'enrol', to: 'guide/enrolling/#enrol' },
+  { id: 'timetable', to: 'guide/enrolling/#timetable' },
+  { id: 'semester', to: 'this-semester/' },
+]

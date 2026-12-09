@@ -4,18 +4,22 @@ import { Check } from 'lucide-vue-next'
 import { usePersisted } from '@/composables/usePersisted'
 import { link } from '@/composables/useView'
 import { useI18n } from '@/i18n'
-import { NEW_STUDENT_STEPS } from '@/content/newStudentSteps'
+import { MASTER_NEW_STUDENT_STEPS, NEW_STUDENT_STEPS } from '@/content/newStudentSteps'
 
 /**
  * From results to the first week, in order: one line per step, each going to the page that
  * covers it. Students tick what they've done; the ticks stay in this browser only.
  */
+const props = defineProps<{ master?: boolean }>()
 const { t } = useI18n()
-const ids = new Set(NEW_STUDENT_STEPS.map((s) => s.id))
-const done = usePersisted<string[]>('sc:new-steps', [], (raw) => (Array.isArray(raw) ? raw.filter((x): x is string => typeof x === 'string' && ids.has(x)) : []))
-const count = computed(() => NEW_STUDENT_STEPS.filter((s) => done.value.includes(s.id)).length)
+// Each side keeps its own steps and its own ticks.
+const steps = props.master ? MASTER_NEW_STUDENT_STEPS : NEW_STUDENT_STEPS
+const textKey = props.master ? 'guide.ns.checkM' : 'guide.ns.check'
+const ids = new Set(steps.map((s) => s.id))
+const done = usePersisted<string[]>(props.master ? 'sc:new-steps-master' : 'sc:new-steps', [], (raw) => (Array.isArray(raw) ? raw.filter((x): x is string => typeof x === 'string' && ids.has(x)) : []))
+const count = computed(() => steps.filter((s) => done.value.includes(s.id)).length)
 // The first step not ticked yet: the one to do next.
-const next = computed(() => NEW_STUDENT_STEPS.find((s) => !done.value.includes(s.id))?.id)
+const next = computed(() => steps.find((s) => !done.value.includes(s.id))?.id)
 
 function toggle(id: string): void {
   done.value = done.value.includes(id) ? done.value.filter((x) => x !== id) : [...done.value, id]
@@ -23,21 +27,21 @@ function toggle(id: string): void {
 </script>
 
 <template>
-  <p class="progress" role="status">{{ t('guide.ns.checkProgress', { n: count, total: NEW_STUDENT_STEPS.length }) }}</p>
+  <p class="progress" role="status">{{ t('guide.ns.checkProgress', { n: count, total: steps.length }) }}</p>
   <ol class="checklist">
-    <li v-for="(s, i) in NEW_STUDENT_STEPS" :key="s.id" class="step" :class="{ done: done.includes(s.id), next: next === s.id }">
+    <li v-for="(s, i) in steps" :key="s.id" class="step" :class="{ done: done.includes(s.id), next: next === s.id }">
       <button
         type="button"
         class="tick"
         :aria-pressed="done.includes(s.id)"
-        :aria-label="t('guide.ns.checkTick', { step: t(`guide.ns.check.${s.id}`) })"
+        :aria-label="t('guide.ns.checkTick', { step: t(`${textKey}.${s.id}`) })"
         @click="toggle(s.id)"
       >
         <Check v-if="done.includes(s.id)" :size="16" aria-hidden="true" />
         <span v-else aria-hidden="true">{{ i + 1 }}</span>
       </button>
       <a class="step-link" :href="link(s.to)">
-        <span class="step-name">{{ t(`guide.ns.check.${s.id}`) }}</span>
+        <span class="step-name">{{ t(`${textKey}.${s.id}`) }}</span>
         <span class="step-go" aria-hidden="true">→</span>
       </a>
     </li>
