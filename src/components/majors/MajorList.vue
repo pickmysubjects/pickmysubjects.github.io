@@ -66,6 +66,7 @@ const award = shallowRef<Award>('master')
 const awardsShown = computed(() => (isMaster.value ? AWARDS.filter((a) => degreeGroups.value.some((g) => awardOf(g.title) === a)) : []))
 function pickAward(a: Award) {
   award.value = a
+  browseAll.value = true
   faculty.value = ''
   const first = degreeGroups.value.find((g) => awardOf(g.title) === a)
   if (first && chosenGroup.value && awardOf(chosenGroup.value.title) !== a) setDegree(first.codes[0]!)
@@ -82,6 +83,7 @@ const DEGREE_PREVIEW = 12
 const allDegrees = shallowRef(false)
 function pickFaculty(f: Faculty) {
   faculty.value = f
+  browseAll.value = true
   if (facultyOf(degree.value) === f) return
   const first = awardGroups.value.find((g) => facultyOf(g.codes[0]!) === f)
   if (first) setDegree(first.codes[0]!)
@@ -149,14 +151,40 @@ const setField = (f: string) => choose({ field: f })
 // kind and field.
 const q = computed(() => query.value.trim().toLowerCase())
 const matches = (c: Major) => c.title.toLowerCase().includes(q.value) || t.value(`majorGroup.${majorGroupOf(c.id)}`).toLowerCase().includes(q.value)
-// Graduate certificates and diplomas have no specialisations, one card each: picking one first would
-// hide the rest, so the whole award (in the chosen faculty) is listed at once.
-const listAll = computed(() => isMaster.value && award.value !== 'master')
-const listCodes = computed(
-  () => new Set(degreeGroups.value.filter((g) => awardOf(g.title) === award.value && (!faculty.value || facultyOf(g.codes[0]!) === faculty.value)).flatMap((g) => g.codes)),
+// Postgraduate courses are listed whole (the chosen award and faculty) until the student picks one:
+// most have no specialisations, so picking one first would show a single card and hide the rest.
+// A course with specialisations is one card that opens them. Certificates and diplomas never have
+// any, so they are always listed. A course named in the address opens straight away.
+const browseAll = shallowRef(!wanted.value.degree)
+const listAll = computed(() => isMaster.value && (award.value !== 'master' || browseAll.value))
+const listGroups = computed(() => degreeGroups.value.filter((g) => awardOf(g.title) === award.value && (!faculty.value || facultyOf(g.codes[0]!) === faculty.value)))
+const listCodes = computed(() => new Set(listGroups.value.flatMap((g) => g.codes)))
+const hasSpecs = (code: string) => open.value.some((c) => c.course === code && !isCourseCard(c.id))
+const specCourses = computed(() =>
+  !listAll.value || q.value
+    ? []
+    : listGroups.value
+        .filter((g) => hasSpecs(g.codes[0]!))
+        .map((g) => ({ title: g.title, code: g.codes[0]!, n: open.value.filter((c) => c.course === g.codes[0] && !isCourseCard(c.id)).length }))
+        .sort((a, b) => a.title.localeCompare(b.title, 'en')),
 )
+// The browse-all view: course cards and courses with specialisations in one list, by name.
+type ListItem = { kind: 'card'; m: Major; title: string } | { kind: 'specs'; code: string; n: number; title: string }
+const listItems = computed<ListItem[]>(() =>
+  [...pool.value.map((m): ListItem => ({ kind: 'card', m, title: m.title })), ...specCourses.value.map((c): ListItem => ({ kind: 'specs', ...c }))].sort((a, b) =>
+    a.title.localeCompare(b.title, 'en'),
+  ),
+)
+function openCourse(code: string): void {
+  browseAll.value = false
+  setDegree(code)
+}
 const pool = computed(() =>
-  q.value ? open.value.filter(matches) : listAll.value ? open.value.filter((c) => listCodes.value.has(c.course)) : inDegree.value.filter((c) => kindOf(c) === kind.value),
+  q.value
+    ? open.value.filter(matches)
+    : listAll.value
+      ? open.value.filter((c) => listCodes.value.has(c.course) && isCourseCard(c.id))
+      : inDegree.value.filter((c) => kindOf(c) === kind.value),
 )
 const byField = computed(() => !q.value && !listAll.value && kind.value === 'major')
 const fields = computed(() => (byField.value ? groupMajors(pool.value) : []))
@@ -214,9 +242,10 @@ watch(chosenGroup, (g) => { if (g && isMaster.value) award.value = awardOf(g.tit
         <button type="button" class="opt" :aria-pressed="!faculty" @click="faculty = ''">{{ t('majors.allFaculties') }}</button>
         <button v-for="f in facultiesShown" :key="f" type="button" class="opt" :aria-pressed="faculty === f" @click="pickFaculty(f)">{{ t(`majors.faculties.${f}`) }}</button>
       </div>
-      <div v-if="!listAll" class="pick-row" role="group" :aria-label="t('majors.degree')">
+      <div v-if="!listAll || (isMaster && award === 'master')" class="pick-row" role="group" :aria-label="t('majors.degree')">
         <span class="pick-label">{{ t('majors.degree') }}</span>
-        <button v-for="g in shownGroups" :key="g.codes[0]" type="button" class="opt" :aria-pressed="g.codes.includes(degree)" @click="g.codes.includes(degree) || setDegree(g.codes[0]!)">
+        <button v-if="isMaster" type="button" class="opt" :aria-pressed="listAll" @click="browseAll = true">{{ t('browse.any') }}</button>
+        <button v-for="g in shownGroups" :key="g.codes[0]" type="button" class="opt" :aria-pressed="!listAll && g.codes.includes(degree)" @click="openCourse(g.codes[0]!)">
           {{ g.title.replace(/^(Bachelor|Master) of |^Graduate (Certificate|Diploma) in /, '') }}
         </button>
         <button v-if="shownGroups.length < facultyGroups.length" type="button" class="opt opt-more" @click="allDegrees = true">{{ t('wizard.showAllCourses', { n: facultyGroups.length }) }}</button>
@@ -241,36 +270,64 @@ watch(chosenGroup, (g) => { if (g && isMaster.value) award.value = awardOf(g.tit
     </div>
     <p v-else class="found surface" role="status">{{ t('majors.found', { n: count }) }}</p>
 
-    <div v-if="!count" class="empty surface">
+    <div v-if="!count && !specCourses.length" class="empty surface">
       <SearchX :size="28" aria-hidden="true" class="empty-icon" />
       <p>{{ t('wizard.noMajorMatch') }}</p>
       <button type="button" class="button button-quiet" @click="query = ''">{{ t('browse.clearSearch') }}</button>
     </div>
 
-    <section v-for="g in shown" :key="g.id || 'all'" class="group" :aria-label="g.id ? t(`majorGroup.${g.id}`) : undefined">
-      <h2 v-if="g.id && !field" class="group-title">{{ t(`majorGroup.${g.id}`) }} <span class="group-count">{{ g.majors.length }}</span></h2>
+    <section v-if="listAll && !q" class="group" :aria-label="t('majors.degree')">
       <ul class="cards">
-        <li v-for="m in g.majors" :key="m.id">
-          <a class="card" :href="link(`majors/${m.id}`)">
+        <li v-for="x in listItems" :key="x.kind === 'card' ? x.m.id : x.code">
+          <button v-if="x.kind === 'specs'" type="button" class="card card-button" @click="openCourse(x.code)">
             <span class="card-top">
-              <span class="card-kind">{{ cardKind(m) }}<template v-if="q"> · {{ courseTitle(m.course) }}</template></span>
-              <span v-if="accredited.has(m.id)" class="acc-chip" :title="t('careers.accTitle')"><BadgeCheck :size="13" aria-hidden="true" /> {{ t('majors.accChip') }}</span>
+              <span class="card-kind">{{ t('majors.specCount', { n: x.n }) }}</span>
             </span>
-            <span class="card-title">{{ m.title }}</span>
+            <span class="card-title">{{ x.title }}</span>
+            <ChevronRight :size="18" aria-hidden="true" class="go" />
+          </button>
+          <a v-else class="card" :href="link(`majors/${x.m.id}`)">
+            <span class="card-top">
+              <span class="card-kind">{{ cardKind(x.m) }}</span>
+            </span>
+            <span class="card-title">{{ x.m.title }}</span>
             <span class="card-facts">
-              <span>{{ t('majors.points', { n: m.points }) }}</span>
-              <span v-if="factsOf.get(m.id)?.core">{{ t('majors.sumCore', { n: factsOf.get(m.id)!.core }) }}</span>
-              <span v-for="(p, i) in factsOf.get(m.id)?.picks ?? []" :key="i">{{ p }}</span>
-              <span v-if="factsOf.get(m.id)?.levels">{{ t('majors.levels', { x: factsOf.get(m.id)!.levels }) }}</span>
-            </span>
-            <span v-if="factsOf.get(m.id)?.key.length" class="card-key">
-              <span v-for="c in factsOf.get(m.id)!.key" :key="c" class="code">{{ c }}</span>
+              <span>{{ t('majors.points', { n: x.m.points }) }}</span>
+              <span v-if="factsOf.get(x.m.id)?.core">{{ t('majors.sumCore', { n: factsOf.get(x.m.id)!.core }) }}</span>
+              <span v-if="factsOf.get(x.m.id)?.levels">{{ t('majors.levels', { x: factsOf.get(x.m.id)!.levels }) }}</span>
             </span>
             <ChevronRight :size="18" aria-hidden="true" class="go" />
           </a>
         </li>
       </ul>
     </section>
+
+    <template v-else>
+      <section v-for="g in shown" :key="g.id || 'all'" class="group" :aria-label="g.id ? t(`majorGroup.${g.id}`) : undefined">
+        <h2 v-if="g.id && !field" class="group-title">{{ t(`majorGroup.${g.id}`) }} <span class="group-count">{{ g.majors.length }}</span></h2>
+        <ul class="cards">
+          <li v-for="m in g.majors" :key="m.id">
+            <a class="card" :href="link(`majors/${m.id}`)">
+              <span class="card-top">
+                <span class="card-kind">{{ cardKind(m) }}<template v-if="q"> · {{ courseTitle(m.course) }}</template></span>
+                <span v-if="accredited.has(m.id)" class="acc-chip" :title="t('careers.accTitle')"><BadgeCheck :size="13" aria-hidden="true" /> {{ t('majors.accChip') }}</span>
+              </span>
+              <span class="card-title">{{ m.title }}</span>
+              <span class="card-facts">
+                <span>{{ t('majors.points', { n: m.points }) }}</span>
+                <span v-if="factsOf.get(m.id)?.core">{{ t('majors.sumCore', { n: factsOf.get(m.id)!.core }) }}</span>
+                <span v-for="(p, i) in factsOf.get(m.id)?.picks ?? []" :key="i">{{ p }}</span>
+                <span v-if="factsOf.get(m.id)?.levels">{{ t('majors.levels', { x: factsOf.get(m.id)!.levels }) }}</span>
+              </span>
+              <span v-if="factsOf.get(m.id)?.key.length" class="card-key">
+                <span v-for="c in factsOf.get(m.id)!.key" :key="c" class="code">{{ c }}</span>
+              </span>
+              <ChevronRight :size="18" aria-hidden="true" class="go" />
+            </a>
+          </li>
+        </ul>
+      </section>
+    </template>
   </div>
 </template>
 
@@ -437,6 +494,13 @@ watch(chosenGroup, (g) => { if (g && isMaster.value) award.value = awardOf(g.tit
 }
 
 /* A card: kind and badges, the name, its numbers, a few compulsory subjects; same parts, same places. */
+.card-button {
+  width: 100%;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
 .card {
   position: relative;
   display: grid;

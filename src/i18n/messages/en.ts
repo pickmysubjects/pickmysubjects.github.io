@@ -1868,6 +1868,8 @@ export const en = {
     faculty: "Faculty",
     allFaculties: "All faculties",
     award: "Award",
+    withSpecs: "Courses with specialisations",
+    specCount: "{n} specialisations",
     awards: { master: "Master's", diploma: "Graduate diploma", certificate: "Graduate certificate" },
     faculties: { abp: "Architecture, Building and Planning", arts: "Arts", fbe: "Business and Economics", education: "Education", eng: "Engineering and IT", fineArts: "Fine Arts and Music", law: "Law", mdhs: "Medicine, Dentistry and Health Sciences", science: "Science" },
     kind: "Kind",

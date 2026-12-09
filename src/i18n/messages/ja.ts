@@ -1861,6 +1861,8 @@ export const ja: Messages = {
     faculty: "学部",
     allFaculties: "すべての学部",
     award: "学位の種類",
+    withSpecs: "専攻分野のあるコース",
+    specCount: "専攻分野 {n} 件",
     awards: { master: "修士", diploma: "Graduate Diploma", certificate: "Graduate Certificate" },
     faculties: { abp: "建築・建設・計画学部", arts: "文学部", fbe: "ビジネス・経済学部", education: "教育学部", eng: "工学・IT学部", fineArts: "美術・音楽学部", law: "法学部", mdhs: "医学・歯学・健康科学部", science: "理学部" },
     kind: "種類",

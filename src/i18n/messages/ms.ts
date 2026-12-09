@@ -1861,6 +1861,8 @@ export const ms: Messages = {
     faculty: "Fakulti",
     allFaculties: "Semua fakulti",
     award: "Jenis anugerah",
+    withSpecs: "Kursus dengan pengkhususan",
+    specCount: "{n} pengkhususan",
     awards: { master: "Sarjana", diploma: "Diploma siswazah", certificate: "Sijil siswazah" },
     faculties: { abp: "Seni Bina, Pembinaan dan Perancangan", arts: "Sastera", fbe: "Perniagaan dan Ekonomi", education: "Pendidikan", eng: "Kejuruteraan dan IT", fineArts: "Seni Halus dan Muzik", law: "Undang-undang", mdhs: "Perubatan, Pergigian dan Sains Kesihatan", science: "Sains" },
     kind: "Jenis",

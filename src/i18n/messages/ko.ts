@@ -1861,6 +1861,8 @@ export const ko: Messages = {
     faculty: "단과대학",
     allFaculties: "모든 단과대학",
     award: "학위 종류",
+    withSpecs: "세부 전공이 있는 과정",
+    specCount: "세부 전공 {n}개",
     awards: { master: "석사", diploma: "대학원 디플로마", certificate: "대학원 수료증" },
     faculties: { abp: "건축·건설·도시계획대학", arts: "인문대학", fbe: "경영경제대학", education: "교육대학", eng: "공과·IT대학", fineArts: "미술·음악대학", law: "법과대학", mdhs: "의학·치의학·보건과학대학", science: "자연과학대학" },
     kind: "종류",

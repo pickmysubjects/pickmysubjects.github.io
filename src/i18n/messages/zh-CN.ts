@@ -1862,6 +1862,8 @@ export const zhCN: Messages = {
     faculty: "学院",
     allFaculties: "全部学院",
     award: "学位类型",
+    withSpecs: "有专业方向的课程",
+    specCount: "{n} 个专业方向",
     awards: { master: "硕士", diploma: "研究生文凭", certificate: "研究生证书" },
     faculties: { abp: "建筑、建造与规划学院", arts: "文学院", fbe: "商业与经济学院", education: "教育学院", eng: "工程与信息技术学院", fineArts: "美术与音乐学院", law: "法学院", mdhs: "医学、牙科与健康科学学院", science: "理学院" },
     kind: "类型",

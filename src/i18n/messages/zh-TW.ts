@@ -1861,6 +1861,8 @@ export const zhTW: Messages = {
     faculty: "學院",
     allFaculties: "全部學院",
     award: "學位類型",
+    withSpecs: "有專業方向的課程",
+    specCount: "{n} 個專業方向",
     awards: { master: "碩士", diploma: "研究所文憑", certificate: "研究所證書" },
     faculties: { abp: "建築、營建與規劃學院", arts: "文學院", fbe: "商業與經濟學院", education: "教育學院", eng: "工程與資訊科技學院", fineArts: "美術與音樂學院", law: "法學院", mdhs: "醫學、牙醫與健康科學學院", science: "理學院" },
     kind: "類型",
