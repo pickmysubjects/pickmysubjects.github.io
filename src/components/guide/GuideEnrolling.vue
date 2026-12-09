@@ -61,6 +61,7 @@ const { isMaster, level } = useStudyLevel()
     <ul class="plain">
       <li><TermText :text="t('guide.findPlan')" /></li>
       <li><TermText :text="t('guide.findAddFirst')" /></li>
+      <li><TermText :text="t('guide.findRecent')" /></li>
       <li><TermText :text="t('guide.pickBetween')" /></li>
       <li><TermText :text="t('guide.findNotOffered')" /></li>
       <li><TermText :text="t('guide.plansAssumed')" /></li>

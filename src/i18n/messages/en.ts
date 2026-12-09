@@ -2167,6 +2167,7 @@ export const en = {
     findMarks: "Once your marks are in, each subject page estimates the mark you'd likely get. From Me you can also share grade bands anonymously, or back up your record to move to a new device.",
     findShortlist: "Tap ♡ on any subject to save it. Once two or more are saved, Compare side by side on your saved list lines them up.",
     findAddFirst: "Tapped Add to my plan before you had a plan? Answer the questions and that subject goes straight into the new plan.",
+    findRecent: "Lost a subject you looked at? Open the search at the top and, before typing, your recently viewed subjects and courses are listed first. On a subject page, “← Browse” takes you back to your list with its search and filters as you left them.",
     pickBetween: "Some subjects can't both count towards your degree, like Calculus 2 and Calculus 2: Advanced. On such a subject's page, \"Compare with …\" under the subjects you can't take with it puts the two side by side, so you can pick one.",
     findSharePreview: "A plan link someone shares opens as a read-only preview. Import adds it as a new plan after asking; marks never go in a link.",
     findNotOffered: "You can put a subject in a semester it doesn't run, say to record where you really took it. The plan warns you but doesn't stop you.",

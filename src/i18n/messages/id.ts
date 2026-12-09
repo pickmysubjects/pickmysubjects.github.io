@@ -2160,6 +2160,7 @@ export const id: Messages = {
     findMarks: "Setelah nilaimu diisi, setiap halaman mata kuliah memperkirakan nilai yang mungkin kamu dapat. Di Catatanku kamu juga bisa membagikan nilai secara anonim, atau mencadangkan data untuk pindah perangkat.",
     findShortlist: "Ketuk ♡ di mata kuliah mana pun untuk menyimpannya. Kalau sudah dua atau lebih, ketuk Bandingkan berdampingan di daftar Disimpan.",
     findAddFirst: "Menekan “Tambahkan ke rencanaku” sebelum punya rencana? Jawab pertanyaannya, dan mata kuliah itu langsung masuk ke rencana baru.",
+    findRecent: "Tidak menemukan mata kuliah yang tadi dilihat? Buka pencarian di atas; sebelum mengetik, mata kuliah dan program yang baru dilihat muncul paling atas. Di halaman mata kuliah, “← Cari” membawamu kembali ke daftar tadi, dengan pencarian dan filter yang sama.",
     pickBetween: "Ada mata kuliah yang hanya satu bisa dihitung untuk gelarmu, misalnya Calculus 2 dan Calculus 2: Advanced. Di halaman mata kuliah itu, \"Bandingkan dengan …\" di bawah daftar mata kuliah yang tidak bisa diambil bersamaan menampilkan keduanya berdampingan supaya kamu bisa memilih.",
     findSharePreview: "Link rencana yang dibagikan orang lain dibuka sebagai pratinjau yang hanya bisa dilihat. Ketuk Impor lalu konfirmasi untuk menambahkannya sebagai rencana baru; nilai tidak pernah ada di tautan.",
     findNotOffered: "Kamu bisa menaruh mata kuliah di semester yang tidak membukanya, misalnya untuk mencatat di mana kamu benar-benar mengambilnya. Rencana hanya memberi peringatan, tidak memblokir.",

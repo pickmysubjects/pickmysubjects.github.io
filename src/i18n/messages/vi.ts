@@ -2160,6 +2160,7 @@ export const vi: Messages = {
     findMarks: "Nhập điểm rồi thì trang mỗi môn sẽ ước tính bạn được khoảng bao nhiêu. Trong “Hồ sơ của tôi” bạn còn có thể chia sẻ ẩn danh mức điểm, hoặc sao lưu để chuyển sang máy mới.",
     findShortlist: "Bấm ♡ ở môn bất kỳ để lưu. Lưu từ hai môn trở lên thì bấm “So sánh song song” trong danh sách đã lưu.",
     findAddFirst: "Bấm “Thêm vào kế hoạch” khi chưa có kế hoạch? Trả lời vài câu hỏi xong, môn đó sẽ vào thẳng kế hoạch mới.",
+    findRecent: "Không tìm lại được môn đã xem? Mở ô tìm kiếm ở trên cùng, chưa cần gõ, các môn và khóa học xem gần đây nằm ở đầu. Trên trang môn học, “← Môn học” đưa bạn về danh sách lúc nãy, giữ nguyên tìm kiếm và bộ lọc.",
     pickBetween: "Có những môn chỉ được tính một trong hai, như Calculus 2 và Calculus 2: Advanced. Trên trang của môn đó, mục \"So sánh với …\" bên dưới danh sách môn không học cùng được sẽ đặt hai môn cạnh nhau để bạn chọn.",
     findSharePreview: "Link kế hoạch người khác chia sẻ sẽ mở dạng xem trước, chỉ để xem. Bấm Nhập và xác nhận thì nó thành kế hoạch mới; liên kết không bao giờ chứa điểm.",
     findNotOffered: "Bạn có thể đặt môn vào học kỳ môn đó không mở, ví dụ để ghi lại môn đã học đúng kỳ thực tế. Kế hoạch chỉ cảnh báo, không chặn.",

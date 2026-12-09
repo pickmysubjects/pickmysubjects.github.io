@@ -2160,6 +2160,7 @@ export const ms: Messages = {
     findMarks: "Selepas markah diisi, setiap halaman subjek menganggar markah yang mungkin anda dapat. Dalam Rekod saya anda juga boleh berkongsi gred tanpa nama, atau buat sandaran untuk tukar peranti.",
     findShortlist: "Tekan ♡ pada mana-mana subjek untuk menyimpannya. Bila ada dua atau lebih, tekan Banding sebelah-menyebelah dalam senarai Disimpan.",
     findAddFirst: "Tekan “Tambah ke rancangan saya” sebelum ada rancangan? Jawab soalan-soalannya dan subjek itu terus masuk ke rancangan baharu.",
+    findRecent: "Tak jumpa subjek yang pernah dilihat? Buka carian di atas; sebelum menaip, subjek dan kursus yang baru dilihat tersenarai dahulu. Di halaman subjek, “← Subjek” membawa anda kembali ke senarai tadi, dengan carian dan penapis yang sama.",
     pickBetween: "Ada subjek yang hanya satu boleh dikira untuk ijazah, seperti Calculus 2 dan Calculus 2: Advanced. Di halaman subjek itu, \"Banding dengan …\" di bawah senarai subjek yang tidak boleh diambil bersama meletakkan kedua-duanya sebelah-menyebelah supaya anda boleh memilih.",
     findSharePreview: "Pautan rancangan yang dikongsi orang lain dibuka sebagai pratonton baca sahaja. Tekan Import dan sahkan untuk menambahnya sebagai rancangan baharu; markah tidak pernah ada dalam pautan.",
     findNotOffered: "Anda boleh letak subjek dalam semester yang ia tidak ditawarkan, contohnya untuk merekod di mana anda betul-betul mengambilnya. Rancangan hanya memberi amaran, tidak menghalang.",
