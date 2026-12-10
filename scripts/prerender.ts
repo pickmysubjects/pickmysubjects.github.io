@@ -1047,11 +1047,11 @@ function keyDatesBody(code: LocaleCode, t: Translate): string {
   return [
     `<h1>${esc(t('guide.kd.title'))}</h1>`,
     `<p>${esc(t('guide.kd.lede'))}</p>`,
-    `<p>${esc(t('guide.kd.note'))} ${esc(t('guide.kd.notYet'))}</p>`,
+    `<p>${esc(t('guide.kd.note'))}</p>`,
     groups,
     // The usual dates in words (the "dates" topic lives on this page).
     `<h2 id="dates">${esc(t('guide.datesTitle'))}</h2>`,
-    `<ul>${['datesStart', 'datesS1', 'datesS2', 'datesOther'].map((k) => `<li>${esc(t(`guide.${k}`))}</li>`).join('')}</ul>`,
+    `<ul>${['datesS1', 'datesS2', 'datesOther'].map((k) => `<li>${esc(t(`guide.${k}`))}</li>`).join('')}</ul>`,
     `<p>${esc(t('guide.kd.employabilityText'))} <a href="${EMPLOYABILITY_SOURCE}">${esc(t('guide.kd.employabilityLink'))}</a></p>`,
     `<p><a href="${KEY_DATES_SOURCE}">${esc(t('guide.kd.official'))}</a> · <a href="${href(code, 'guide')}">${esc(t('guide.nav'))}</a></p>`,
   ].join('\n')
