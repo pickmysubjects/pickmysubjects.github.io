@@ -58,7 +58,7 @@ function download(): void {
       <CalendarPlus :size="16" aria-hidden="true" />{{ t('guide.kd.add') }}
     </button>
     <!-- What the file holds and where the dates come from, behind one ⓘ. -->
-    <InfoTip :text="[t('guide.kd.addHint'), t('guide.kd.notYet'), t('guide.kd.yearRound')].join(' ')" />
+    <InfoTip :text="[t('guide.kd.addHint'), t('guide.kd.yearRound')].join(' ')" />
   </div>
 
   <section
@@ -95,7 +95,6 @@ function download(): void {
   <!-- The usual dates in words (moved here from Help, so all the dates live on one page). -->
   <GuideItem id="dates" :title="t('guide.datesTitle')" :short="t('guide.datesShort')">
     <ul class="plain">
-      <li>{{ t('guide.datesStart') }}</li>
       <li>{{ t('guide.datesS1') }}</li>
       <li>{{ t('guide.datesS2') }}</li>
       <li>{{ t('guide.datesOther') }}</li>
