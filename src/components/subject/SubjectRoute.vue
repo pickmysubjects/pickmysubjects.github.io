@@ -10,6 +10,7 @@ import { useProfile } from '@/composables/useProfile'
 import { useI18n } from '@/i18n'
 import { isComparePair, pairSlug } from '@/engine/comparePairs'
 import { usePhone } from '@/composables/usePhone'
+import { pickLocalized } from '@/i18n/localized'
 import { describeReq, requirementList, termLabel } from '@/i18n/format'
 import type { Edge } from '@/utils/planBoard'
 
@@ -21,7 +22,8 @@ const props = defineProps<{ subject: Subject; year: number; unlocks: string[] }>
 const plan = usePlan()
 const { data } = useDataset()
 const { profile } = useProfile()
-const { t } = useI18n()
+const { t, locale } = useI18n()
+const requisiteNote = computed(() => (props.subject.requisiteNote ? pickLocalized(props.subject.requisiteNote, locale.value) : ''))
 // On phones the chain above already shows the subjects; the full lists fold under it.
 const phone = usePhone()
 
@@ -86,6 +88,7 @@ function go(c: string): void {
             <p v-for="(m, i) in needsList.manual" :key="i" class="text">“{{ m }}”</p>
           </details>
         </template>
+        <p v-if="requisiteNote" class="text muted">{{ requisiteNote }}</p>
         <details v-if="route.length > needCodes.length" class="more">
           <summary>{{ t('subject.routeTitle', { n: route.length, missing: routeMissing }) }}</summary>
           <SubjectLinks :codes="route" :year="year" />

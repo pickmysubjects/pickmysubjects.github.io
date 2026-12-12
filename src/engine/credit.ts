@@ -67,6 +67,7 @@ function standIn(code: string, c: Credit, course: string): Subject {
     sourceYear: 0,
     verifiedOn: null,
     notes: undefined,
+    requisiteNote: undefined,
     discontinuedFrom: undefined,
     campus: undefined,
     replacedBy: [],
