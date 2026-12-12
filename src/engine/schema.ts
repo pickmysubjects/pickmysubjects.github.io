@@ -308,6 +308,9 @@ export const subjectFileSchema = z
     source_year: z.number().int(),
     verified_on: z.union([z.iso.date(), z.null()]).default(null),
     notes: z.string().optional(),
+    // A short caution beside the prerequisites, in every language, for something students report
+    // that the Handbook doesn't say (never changes the rule the planner uses).
+    requisite_note: z.lazy(() => localized(220, 120)).optional(),
     // A subject the University stops running keeps its file (plans and records still name it):
     // the first year it no longer runs, and what students take instead, if anything.
     discontinued_from: z.number().int().optional(),
@@ -346,6 +349,7 @@ export const subjectFileSchema = z
     sourceYear: s.source_year,
     verifiedOn: s.verified_on,
     notes: s.notes,
+    requisiteNote: s.requisite_note as Localized | undefined,
     discontinuedFrom: s.discontinued_from,
     campus: s.campus,
     replacedBy: s.replaced_by,

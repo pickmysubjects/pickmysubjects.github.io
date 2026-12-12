@@ -38,6 +38,16 @@ handbook: https://handbook.unimelb.edu.au/2027/subjects/comp30022
 source_year: 2027
 verified_on: 2026-11-12
 notes: "Source: 2027 University of Melbourne Handbook; facts summarised and checked."
+requisite_note:
+  en: "A student reports the enrolment system allowed SWEN30006 in the same semester. The Handbook doesn't say so: check with the subject coordinator first."
+  zh: "有同学反映选课系统允许和 SWEN30006 同学期修。Handbook 没这么写，请先向课程协调人确认。"
+  zh-TW: "有同學反映選課系統允許和 SWEN30006 同學期修。Handbook 沒這麼寫，請先向課程協調人確認。"
+  ja: "履修登録システムで SWEN30006 を同じ学期に取れたという学生の報告があります。Handbook には書かれていないので、先に科目コーディネーターに確認してください。"
+  ko: "수강신청 시스템에서 SWEN30006을 같은 학기에 들을 수 있었다는 학생 제보가 있습니다. Handbook에는 그런 내용이 없으니 먼저 과목 코디네이터에게 확인하세요."
+  vi: "Một sinh viên cho biết hệ thống đăng ký cho học SWEN30006 cùng học kỳ. Handbook không ghi như vậy: hãy hỏi điều phối viên môn học trước."
+  ms: "Seorang pelajar melaporkan sistem pendaftaran membenarkan SWEN30006 dalam semester yang sama. Handbook tidak menyatakannya: semak dengan penyelaras subjek dahulu."
+  id: "Seorang mahasiswa melaporkan sistem pendaftaran mengizinkan SWEN30006 di semester yang sama. Handbook tidak menyebutnya: tanyakan dulu ke koordinator mata kuliah."
+  hi: "एक छात्र के अनुसार एनरोलमेंट सिस्टम ने SWEN30006 को उसी सेमेस्टर में लेने दिया। Handbook में ऐसा नहीं लिखा है: पहले सब्जेक्ट कोऑर्डिनेटर से पूछें।"
 skills:
   - programming
   - design
