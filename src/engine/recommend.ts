@@ -30,7 +30,9 @@ export interface Profile {
    */
   // `failed`: a pass/fail subject not passed (it has no mark to show it).
   // `credit`: granted as credit for study elsewhere (specified credit): passed, never a mark.
-  results: { code: string; mark?: number; failed?: boolean; credit?: boolean; year?: number; period?: Period }[]
+  // `planned`: only while rebuilding a plan, a subject in a begun semester the student changed and
+  // keeps: planned around as taken, never stored on the record.
+  results: { code: string; mark?: number; failed?: boolean; credit?: boolean; planned?: boolean; year?: number; period?: Period }[]
   /** Credit for study elsewhere without a named subject (unspecified credit): points only, never in the WAM. */
   credit?: Credit[]
   /** Self-rated skill levels, 1 (weak) – 5 (strong). Missing = not rated. */
@@ -254,9 +256,9 @@ export function isFail(r: { mark?: number; failed?: boolean }): boolean {
  * Done, as everything that reads the record counts it: passed, and a graded subject only with a
  * mark (or as credit from elsewhere). A graded entry with no mark is on the record but not done: no WAM, not a prerequisite met.
  */
-export function isDone(r: { code: string; mark?: number; failed?: boolean; credit?: boolean }, subjects: Record<string, Subject>): boolean {
+export function isDone(r: { code: string; mark?: number; failed?: boolean; credit?: boolean; planned?: boolean }, subjects: Record<string, Subject>): boolean {
   // Credit for a named subject studied elsewhere is passed, and never has a mark.
-  return !isFail(r) && (r.mark !== undefined || r.credit === true || subjects[r.code]?.passFail === true)
+  return !isFail(r) && (r.mark !== undefined || r.credit === true || r.planned === true || subjects[r.code]?.passFail === true)
 }
 
 /** Codes of the subjects done on the record (see isDone): one rule for every page and pass. */

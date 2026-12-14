@@ -53,6 +53,11 @@ export interface GenerateInput {
    * rules, totals or WAM.
    */
   priorStudy?: string[]
+  /**
+   * Begun semesters the student changed and keeps as they are (an emptied one included): nothing
+   * more is planned in them. Their subjects come in `profile.results` as `planned`.
+   */
+  fixedTerms?: { year: number; period: Period }[]
 }
 
 export interface GenerateResult {
@@ -510,7 +515,8 @@ function buildPlan(given: GenerateInput): GenerateResult {
   // Points already on the record in a planned semester (a part-done one the plan carries on in).
   // Enrolled points, a fail included (a year-long result half in each of its semesters).
   const recorded = recordedLoads(profile.results, data)
-  const preload = (t: PlanTerm) => recorded[`${t.year}|${t.period}`] ?? 0
+  const fixed = new Set((input.fixedTerms ?? []).map((t) => `${t.year}|${t.period}`))
+  const preload = (t: PlanTerm) => (fixed.has(`${t.year}|${t.period}`) ? Infinity : (recorded[`${t.year}|${t.period}`] ?? 0))
 
   // A required subject the course closes to its students (B-SCI's INFO30005, for a major only
   // pre-2018 starters may finish) can't be planned without an error: it's left out, with why.
