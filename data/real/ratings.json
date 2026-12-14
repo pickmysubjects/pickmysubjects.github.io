@@ -1,6 +1,21 @@
 {
+  "COMP10002": {
+    "reviews": 3,
+    "difficulty": 4.3,
+    "workload": null,
+    "grading": null,
+    "hoursMedian": null,
+    "recommendRate": null,
+    "skills": [],
+    "examDifficulty": null,
+    "usefulness": null,
+    "interest": null,
+    "teaching": null,
+    "overall": null,
+    "overallCount": 0
+  },
   "MAST10006": {
-    "reviews": 4,
+    "reviews": 5,
     "difficulty": 3,
     "workload": null,
     "grading": null,
