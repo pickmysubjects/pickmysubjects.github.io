@@ -251,11 +251,12 @@ export function usePlan() {
     const undated = results.some((r) => r.year === undefined || r.period === undefined)
     const start = undated ? upcomingStart(planStart(entry, results, startFill())) : entry
     const kept = state.value.terms.filter((x) => x.edited && !isUpcoming(x))
-    const asTaken = kept.flatMap((x) => x.subjects.map((code) => ({ code, year: x.year, period: x.period })))
+    const asTaken = kept.flatMap((x) => x.subjects.map((code) => ({ code, year: x.year, period: x.period, planned: true })))
     const result = generatePlan({
       data: data.value,
       // Kept semesters are planned around, as if taken.
       profile: { ...profile.value, results: [...results, ...asTaken] },
+      fixedTerms: kept.map((x) => ({ year: x.year, period: x.period })),
       course: setup.course,
       courseYear: commencementYear(setup, results),
       major: setup.major || undefined,
