@@ -14,7 +14,7 @@ import {
   fitsLoad,
   termShare,
   referencedSubjects,
-  passedCodes,
+  passedCodes, retakeCodes,
   marksForConditions,
   exactWam,
   planStart,
@@ -73,6 +73,7 @@ export function planFor(state: PlanState, profile: Profile, data: Dataset, prior
     diplomaStream: (state.setup.diploma && state.setup.diplomaStream) || undefined,
     // Done only: a graded subject on the record with no mark isn't (see isDone).
     completed: passedCodes(profile.results, data.subjects),
+    retakes: retakeCodes(profile.results, data.subjects),
     ...(profile.credit?.length ? { credit: profile.credit } : {}),
     ...(priorStudy?.length ? { priorStudy } : {}),
     terms: state.terms,

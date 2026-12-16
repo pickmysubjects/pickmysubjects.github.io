@@ -561,7 +561,22 @@ function buildPlan(given: GenerateInput): GenerateResult {
   // as it can be, rather than never.
   const soonest = earliestStart(pending, needs, terms, data)
   const inFirstYear = (i: number) => terms.slice(0, i).filter((t) => !isShort(t)).length < 2
-  const firstYearBound = (c: string) => firstYear.has(c) && inFirstYear(soonest.get(c) ?? 0)
+  // A first-year subject failed on the record is retaken when it next runs, usually second year:
+  // the first-year (and first-semester) timing was for the first attempt.
+  // So is a subject after one in its chain (SCIE10007 waits for a retaken SCIE10010).
+  const retake = new Set(profile.results.filter((r) => isFail(r) && !done.has(r.code)).map((r) => r.code))
+  for (let grew = true; grew; ) {
+    grew = false
+    for (const c of pending) {
+      const pre = data.subjects[c]?.prerequisites
+      const refs = [...(needs.get(c) ?? []), ...(pre && pre !== 'none' && pre !== 'unknown' ? referencedSubjects(pre) : [])]
+      if (!retake.has(c) && refs.some((n) => retake.has(n))) grew = !!retake.add(c)
+    }
+  }
+  // Semesters the record already fills (a 2024 start planned in 2026) take nothing more, so a
+  // subject's soonest start is no earlier than the first term with room.
+  const firstRoom = Math.max(0, terms.findIndex((t) => preload(t) < load))
+  const firstYearBound = (c: string) => firstYear.has(c) && !retake.has(c) && inFirstYear(Math.max(soonest.get(c) ?? 0, firstRoom))
   // Full course years done before term i (semesters only), and the year a subject is due in.
   const yearAt = (i: number) => Math.floor(terms.slice(0, i).filter((t) => !isShort(t)).length / 2) + 1
   const dueYear = (c: string) => (firstYear.has(c) ? 1 : (yearOf.get(c) ?? Infinity))
@@ -585,7 +600,7 @@ function buildPlan(given: GenerateInput): GenerateResult {
       (needs.get(c) ?? []).every((n) => before.has(n) || group.includes(n) || (term.subjects.includes(n) && alongsideOf(c).includes(n))) &&
       canTake(c, term, before, data, input.course, group, majorsOf(input)) !== 'fail' &&
       // The plan's first semester, not its first term: a leading summer/winter comes before it.
-      (!firstSemester.has(c) || terms.slice(0, termIndex).every(isShort)) &&
+      (!firstSemester.has(c) || retake.has(c) || terms.slice(0, termIndex).every(isShort)) &&
       (!firstYearBound(c) || inFirstYear(termIndex)) &&
       (mustYear.get(c) ?? 1) <= yearAt(termIndex)
     // Again after each pass: a subject placed this term can let its one-way corequisite partner in.
@@ -810,6 +825,7 @@ function buildPlan(given: GenerateInput): GenerateResult {
     minors: input.minors,
     ...(input.diploma ? { diploma: input.diploma, diplomaStream: input.diplomaStream } : {}),
     completed,
+    ...(retake.size ? { retakes: [...retake] } : {}),
     ...prior,
     terms,
   }
