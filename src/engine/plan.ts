@@ -25,6 +25,8 @@ export interface Plan {
   diplomaStream?: string
   /** Subjects already completed before the first planned term (with or without marks). */
   completed: string[]
+  /** Subjects failed on the record and not passed since: their first-semester or first-year timing was for the first attempt. */
+  retakes?: string[]
   /** Credit for study elsewhere with no named subject: counts in the course rules, done before the plan. */
   credit?: Credit[]
   /**

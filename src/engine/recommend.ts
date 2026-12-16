@@ -266,6 +266,12 @@ export function passedCodes(results: Profile['results'], subjects: Record<string
   return results.filter((r) => isDone(r, subjects)).map((r) => r.code)
 }
 
+/** Subjects failed on the record and not passed since: still to retake. */
+export function retakeCodes(results: Profile['results'], subjects: Record<string, Subject>): string[] {
+  const passed = new Set(passedCodes(results, subjects))
+  return [...new Set(results.filter((r) => isFail(r) && !passed.has(r.code)).map((r) => r.code))]
+}
+
 /** Credit-point weighted average of marked results, fails included (UniMelb WAM is points-weighted), to one decimal for showing. */
 export function computeWam(results: Profile['results'], data: Dataset): number | null {
   const wam = exactWam(results, data)

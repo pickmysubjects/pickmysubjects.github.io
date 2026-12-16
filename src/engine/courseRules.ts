@@ -1,5 +1,5 @@
 import { CREDIT_AREA, creditCodes, withCredit } from './credit'
-import type { Tri } from './expr'
+import { referencedSubjects, type Tri } from './expr'
 import type { Issue, Params, Plan } from './plan'
 import type { Component, ComponentLimit, ComponentReq, Course, CourseRule, Dataset, Diploma, Subject } from './schema'
 import { doneBefore } from './yearLong'
@@ -25,7 +25,25 @@ export function findCourse(data: Dataset, code: string, year: number): Course | 
   // A year with no version of its own runs on the version in force then (the nearest earlier
   // one); before the first version we have, the first one is the closest guess.
   const byYear = [...sameCode].sort((a, b) => a.year - b.year)
-  return byYear.filter((c) => c.year <= year).at(-1) ?? byYear[0]
+  const atOrBefore = byYear.filter((c) => c.year <= year).at(-1)
+  if (atOrBefore || !byYear[0]) return atOrBefore
+  return startedEarlier(byYear[0])
+}
+
+// A student who began before our first version (2024, under 2026 rules) wasn't held to that
+// version's "in your first semester / first year" subjects: those came in with it (SCIE10005 in
+// 2026), and a first semester already behind them can't take one. Kept per course so callers
+// still see one object.
+const earlierCache = new WeakMap<Course, Course>()
+function startedEarlier(course: Course): Course {
+  let out = earlierCache.get(course)
+  if (!out) {
+    const all = course.rules ?? []
+    const rules = all.filter((r) => !(r.kind === 'compulsory' && (r.firstSemester || r.firstYear)))
+    out = rules.length === all.length ? course : { ...course, rules }
+    earlierCache.set(course, out)
+  }
+  return out
 }
 
 /** A degree's newest version, for its name and other details that don't depend on the start year. */
@@ -442,16 +460,23 @@ function checkRule(rule: CourseRule, ctx: RuleCtx): RuleStatus {
         return { ...base, status: 'unknown', detail: `${codes} passed in your bachelor's; credit decides`, detailKey: 'passedBefore', params: { codes } }
       }
       if (missing.length > 0) return { ...base, status: 'fail', detail: `missing ${missing.join(', ')}`, detailKey: 'missing', params: { codes: missing.join(', ') } }
+      // A failed subject is retaken when it next runs, and what follows it waits too: the timing
+      // below was for the first attempt.
+      const retakes = new Set(ctx.plan.retakes ?? [])
+      const afterRetake = (c: string) => {
+        const pre = ctx.data.subjects[c]?.prerequisites
+        return retakes.has(c) || (!!pre && pre !== 'none' && pre !== 'unknown' && referencedSubjects(pre).some((r) => retakes.has(r)))
+      }
       if (rule.firstSemester) {
         // The first semester, not a summer term added before it.
         const first = ctx.plan.terms.find((t) => t.period === 'semester-1' || t.period === 'semester-2')?.subjects ?? []
-        const late = rule.subjects.filter((c) => !ctx.plan.completed.includes(c) && !first.includes(c))
+        const late = rule.subjects.filter((c) => !ctx.plan.completed.includes(c) && !first.includes(c) && !afterRetake(c))
         if (late.length > 0) return { ...base, status: 'fail', detail: `${late.join(', ')} must be in your first semester`, detailKey: 'firstSemester', params: { codes: late.join(', ') } }
       }
       if (rule.firstYear) {
         // A foundation year: the first two semesters, not later.
         const year = ctx.plan.terms.filter((t) => t.period === 'semester-1' || t.period === 'semester-2').slice(0, 2).flatMap((t) => t.subjects)
-        const late = rule.subjects.filter((c) => !ctx.plan.completed.includes(c) && !year.includes(c))
+        const late = rule.subjects.filter((c) => !ctx.plan.completed.includes(c) && !year.includes(c) && !afterRetake(c))
         if (late.length > 0) return { ...base, status: 'fail', detail: `${late.join(', ')} must be in your first year`, detailKey: 'firstYear', params: { codes: late.join(', ') } }
       }
       const notFinal = lastStatus(base, lastCodes(rule), ctx.plan)
